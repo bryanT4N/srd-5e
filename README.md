@@ -4,7 +4,8 @@ This is the 5E System Reference Document in web page document format. The docume
 
 <div align="center">
 <a href="https://bryant4n.github.io/srd-5e/en/index.html">Online Browsing (English)</a> ｜
-<a href="https://bryant4n.github.io/srd-5e/zh-Hans/index.html">在线浏览 (简体中文)</a>
+<a href="https://bryant4n.github.io/srd-5e/zh-Hans/index.html">在线浏览 (简体中文)</a> ｜
+<a href="https://bryant4n.github.io/srd-5e/zh-Hant/index.html">線上瀏覽 (繁體中文)</a>
 </div>
 
 <br>
