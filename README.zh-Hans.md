@@ -1,14 +1,22 @@
 # 系统参考文档 5.2.1
 
-[English](README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
+<p align="center">
+  <a href="README.zh-Hans.md">简体中文</a> | <a href="README.zh-Hant.md">繁體中文</a> | <a href="README.md">English</a>
+</p>
 
-![License: CC-BY-4.0](https://img.shields.io/badge/license-CC--BY--4.0-green)
+<p align="center">
+  <img src="https://img.shields.io/badge/license-CC--BY--4.0-green" alt="License: CC-BY-4.0">
+</p>
 
-在线阅读：[English](https://bryant4n.github.io/srd-5e/en/index.html) · [简体中文](https://bryant4n.github.io/srd-5e/zh-Hans/index.html) · [繁體中文](https://bryant4n.github.io/srd-5e/zh-Hant/index.html)
+<p align="center">
+  <a href="https://bryant4n.github.io/srd-5e/zh-Hans/index.html">简体中文站</a> | <a href="https://bryant4n.github.io/srd-5e/zh-Hant/index.html">繁體中文站</a> | <a href="https://bryant4n.github.io/srd-5e/en/index.html">英文站</a>
+</p>
 
 《系统参考文档 5.2.1》（SRD 5.2.1）全文的网页文档站，收录英文原文与简体、繁体中文译本，用仓库里的静态文件即可离线使用。
 
-![英文站的角色创建页](preview.png)
+<p align="center">
+  <img src="preview-zh-Hans.png" width="1000" alt="简体中文站的创建角色页" style="border-radius: 12px">
+</p>
 
 ## 已知限制
 
