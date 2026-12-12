@@ -4,7 +4,7 @@ The full System Reference Document 5.2.1 (SRD 5.2.1), typeset as a web documenta
 
 <div align="center">
 <a href="https://bryant4n.github.io/srd-5e/en/index.html">Online Browsing (English)</a> ｜
-<a href="https://bryant4n.github.io/srd-5e/en/index.html">在线浏览 (简体中文)</a>
+<a href="https://bryant4n.github.io/srd-5e/zh-Hans/index.html">在线浏览 (简体中文)</a>
 </div>
 
 <br>
