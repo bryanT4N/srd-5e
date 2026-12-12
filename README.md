@@ -15,7 +15,7 @@
 The full System Reference Document 5.2.1 (SRD 5.2.1), typeset as a web documentation site, in English plus Simplified and Traditional Chinese translations. Works offline from the plain files in this repository.
 
 <p align="center">
-  <img src="preview-en.png" width="1000" alt="Character Creation page of the English site" style="border-radius: 12px">
+  <img src="preview-en.png" width="1000" alt="Character Creation page of the English site">
 </p>
 
 ## Known issues

@@ -15,7 +15,7 @@
 《系統參考文件 5.2.1》（SRD 5.2.1）全文的網頁文件站，收錄英文原文與簡體、繁體中文譯本，用倉庫裡的靜態檔案即可離線使用。
 
 <p align="center">
-  <img src="preview-zh-Hant.png" width="1000" alt="繁體中文站的創建角色頁" style="border-radius: 12px">
+  <img src="preview-zh-Hant.png" width="1000" alt="繁體中文站的創建角色頁">
 </p>
 
 ## 已知限制

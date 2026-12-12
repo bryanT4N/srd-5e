@@ -15,7 +15,7 @@
 《系统参考文档 5.2.1》（SRD 5.2.1）全文的网页文档站，收录英文原文与简体、繁体中文译本，用仓库里的静态文件即可离线使用。
 
 <p align="center">
-  <img src="preview-zh-Hans.png" width="1000" alt="简体中文站的创建角色页" style="border-radius: 12px">
+  <img src="preview-zh-Hans.png" width="1000" alt="简体中文站的创建角色页">
 </p>
 
 ## 已知限制
