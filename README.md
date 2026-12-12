@@ -13,7 +13,7 @@ It can work offline using the source files provided in this repository.
 <br>
 
 <p align="center">
-  <img src="preview-en.png" width="1000" alt="Character Creation page of the English site">
+  <img src="preview-en.png" width="1000" alt="Playing the Game page of the English site">
 </p>
 
 ## Known issues
