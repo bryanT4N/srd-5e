@@ -15,7 +15,8 @@ The full System Reference Document 5.2.1 (SRD 5.2.1), typeset as a web documenta
 
 ## Known issues
 
-Site search looks up titles only.
+- Site search looks up titles only.
+- The original text is not always self-consistent. For example, the Ability Scores and Backgrounds table lists only the Soldier and Acolyte backgrounds, while the Character Backgrounds chapter also includes Criminal and Sage.
 
 ## License
 
