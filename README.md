@@ -1,6 +1,8 @@
 # System Reference Document 5.2.1
 
-This is the 5E System Reference Document in web page document format. The document preserves the original PDF layout as much as possible and provides the original English text and Chinese translation. It can work offline using the source files provided in this repository.
+This is the 5E System Reference Document in web page document format. The document preserves the original PDF layout as much as possible and provides the original English text and Chinese translation. The document also provides options for filtering and sorting creatures, spells, and items.
+
+It can work offline using the source files provided in this repository.
 
 <div align="center">
 <a href="https://bryant4n.github.io/srd-5e/en/index.html">Online Browsing (English)</a> ｜
