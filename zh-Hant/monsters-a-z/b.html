@@ -1,0 +1,1049 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>怪物 A–Z：B · 系統參考文件5.2.1</title>
+<script>if(location.search!=="?static"&&!!(window.MessageChannel&&window.ResizeObserver&&window.WeakRef&&window.CSS&&CSS.escape&&CSS.supports&&Element.prototype.replaceChildren)){location.replace("../index.html#monsters-a-z/b.html"+location.hash);document.write("<style>html{display:none}<\/style>")}</script>
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/srd.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/shell.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar">
+<div class="topbar-inner">
+<button class="menu" type="button" aria-controls="sitenav" aria-expanded="false" aria-label="章節"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<a class="brand" href="../index.html">系統參考文件5.2.1</a>
+<div class="search" id="site-search" role="search">
+<label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="search-input" type="search" placeholder="搜尋" aria-label="搜尋" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><kbd class="search-key">/</kbd></label>
+<div id="search-results" class="search-results" role="listbox"></div>
+</div>
+<button class="search-toggle" type="button" aria-controls="site-search" aria-expanded="false" aria-label="搜尋"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+</div>
+</header>
+<div class="layout">
+<nav id="sitenav" class="sitenav" aria-label="章節">
+<ul class="nav">
+<li class="chapter"><a href="../playing-the-game.html">進行遊戲</a><details><summary aria-label="進行遊戲"></summary><ul><li><a href="../playing-the-game.html#rhythm-of-play">遊戲節奏</a></li><li><a href="../playing-the-game.html#the-six-abilities">六項屬性</a></li><li><a href="../playing-the-game.html#d20-tests">D20檢定</a><details><summary aria-label="D20檢定"></summary><ul><li><a href="../playing-the-game.html#ability-checks">屬性檢定</a></li><li><a href="../playing-the-game.html#saving-throws">豁免檢定</a></li><li><a href="../playing-the-game.html#attack-rolls">攻擊檢定</a></li><li><a href="../playing-the-game.html#advantage-disadvantage">優勢/劣勢</a></li></ul></details></li><li><a href="../playing-the-game.html#proficiency">熟練</a></li><li><a href="../playing-the-game.html#actions">動作</a><details><summary aria-label="動作"></summary><ul><li><a href="../playing-the-game.html#bonus-actions">附贈動作</a></li><li><a href="../playing-the-game.html#reactions">反應</a></li></ul></details></li><li><a href="../playing-the-game.html#social-interaction">交涉</a></li><li><a href="../playing-the-game.html#exploration">探索</a><details><summary aria-label="探索"></summary><ul><li><a href="../playing-the-game.html#vision-and-light">視野與光照</a></li><li><a href="../playing-the-game.html#hiding">躲藏</a></li><li><a href="../playing-the-game.html#interacting-with-objects">與物件交互</a></li><li><a href="../playing-the-game.html#hazards">危害</a></li><li><a href="../playing-the-game.html#travel">旅行</a></li></ul></details></li><li><a href="../playing-the-game.html#combat">戰鬥</a><details><summary aria-label="戰鬥"></summary><ul><li><a href="../playing-the-game.html#the-order-of-combat">戰鬥流程</a></li><li><a href="../playing-the-game.html#movement-and-position">移動和位置</a></li><li><a href="../playing-the-game.html#making-an-attack">發動攻擊</a></li><li><a href="../playing-the-game.html#cover">掩護</a></li><li><a href="../playing-the-game.html#ranged-attacks">遠程攻擊</a></li><li><a href="../playing-the-game.html#melee-attacks">近戰攻擊</a></li><li><a href="../playing-the-game.html#mounted-combat">騎乘戰鬥</a></li><li><a href="../playing-the-game.html#underwater-combat">水下戰鬥</a></li></ul></details></li><li><a href="../playing-the-game.html#damage-and-healing">傷害與治療</a><details><summary aria-label="傷害與治療"></summary><ul><li><a href="../playing-the-game.html#hit-points">生命值</a></li><li><a href="../playing-the-game.html#damage-rolls">傷害擲骰</a></li><li><a href="../playing-the-game.html#critical-hits">重擊</a></li><li><a href="../playing-the-game.html#saving-throws-and-damage">豁免檢定與傷害</a></li><li><a href="../playing-the-game.html#damage-types">傷害類型</a></li><li><a href="../playing-the-game.html#resistance-and-vulnerability">抗性和易傷</a></li><li><a href="../playing-the-game.html#immunity">免疫</a></li><li><a href="../playing-the-game.html#healing">治療</a></li><li><a href="../playing-the-game.html#dropping-to-0-hit-points">生命值降至0點</a></li><li><a href="../playing-the-game.html#temporary-hit-points">臨時生命值</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../character-creation.html">創建角色</a><details><summary aria-label="創建角色"></summary><ul><li><a href="../character-creation.html#choose-a-character-sheet">選擇一張角色卡</a></li><li><a href="../character-creation.html#create-your-character">創建你的角色</a><details><summary aria-label="創建你的角色"></summary><ul><li><a href="../character-creation.html#step-1-choose-class">第一步：選擇職業</a></li><li><a href="../character-creation.html#step-2-character-origin">第二步：角色起源</a></li><li><a href="../character-creation.html#step-3-ability-scores">第三步：屬性值</a></li><li><a href="../character-creation.html#step-4-alignment">第四步：陣營</a></li><li><a href="../character-creation.html#step-5-character-creation-details">第五步：創建角色細節</a></li></ul></details></li><li><a href="../character-creation.html#level-advancement">等級提升</a></li><li><a href="../character-creation.html#starting-at-higher-levels">以更高等級開始</a></li><li><a href="../character-creation.html#multiclassing">兼職</a></li><li><a href="../character-creation.html#trinkets">飾品</a></li></ul></details></li>
+<li class="chapter"><a href="../classes.html">職業</a><details><summary aria-label="職業"></summary><ul><li><a href="../classes/barbarian.html">野蠻人</a><details><summary aria-label="野蠻人"></summary><ul><li><a href="../classes/barbarian.html#barbarian-subclass-path-of-the-berserker">野蠻人子職：狂戰士道途</a></li></ul></details></li><li><a href="../classes/bard.html">吟遊詩人</a><details><summary aria-label="吟遊詩人"></summary><ul><li><a href="../classes/bard.html#bard-spell-list">吟遊詩人法術列表</a></li><li><a href="../classes/bard.html#bard-subclass-college-of-lore">吟遊詩人子職：逸聞學院</a></li></ul></details></li><li><a href="../classes/cleric.html">牧師</a><details><summary aria-label="牧師"></summary><ul><li><a href="../classes/cleric.html#cleric-spell-list">牧師法術列表</a></li><li><a href="../classes/cleric.html#cleric-subclass-life-domain">牧師子職：生命領域</a></li></ul></details></li><li><a href="../classes/druid.html">德魯伊</a><details><summary aria-label="德魯伊"></summary><ul><li><a href="../classes/druid.html#druid-spell-list">德魯伊法術列表</a></li><li><a href="../classes/druid.html#druid-subclass-circle-of-the-land">德魯伊子職：大地結社</a></li></ul></details></li><li><a href="../classes/fighter.html">戰士</a><details><summary aria-label="戰士"></summary><ul><li><a href="../classes/fighter.html#fighter-subclass-champion">戰士子職：勇士</a></li></ul></details></li><li><a href="../classes/monk.html">武僧</a><details><summary aria-label="武僧"></summary><ul><li><a href="../classes/monk.html#monk-subclass-warrior-of-the-open-hand">武僧子職：散打武者</a></li></ul></details></li><li><a href="../classes/paladin.html">聖武士</a><details><summary aria-label="聖武士"></summary><ul><li><a href="../classes/paladin.html#paladin-spell-list">聖武士法術列表</a></li><li><a href="../classes/paladin.html#paladin-subclass-oath-of-devotion">聖武士子職：奉獻之誓</a></li></ul></details></li><li><a href="../classes/ranger.html">遊俠</a><details><summary aria-label="遊俠"></summary><ul><li><a href="../classes/ranger.html#ranger-spell-list">遊俠法術列表</a></li><li><a href="../classes/ranger.html#ranger-subclass-hunter">遊俠子職：獵人</a></li></ul></details></li><li><a href="../classes/rogue.html">遊蕩者</a><details><summary aria-label="遊蕩者"></summary><ul><li><a href="../classes/rogue.html#rogue-subclass-thief">遊蕩者子職：盜賊</a></li></ul></details></li><li><a href="../classes/sorcerer.html">術士</a><details><summary aria-label="術士"></summary><ul><li><a href="../classes/sorcerer.html#metamagic-options">超魔法選項</a></li><li><a href="../classes/sorcerer.html#sorcerer-spell-list">術士法術列表</a></li><li><a href="../classes/sorcerer.html#sorcerer-subclass-draconic-sorcery">術士子職：龍族術法</a></li></ul></details></li><li><a href="../classes/warlock.html">魔契師</a><details><summary aria-label="魔契師"></summary><ul><li><a href="../classes/warlock.html#eldritch-invocation-options">魔能祈喚選項</a></li><li><a href="../classes/warlock.html#warlock-spell-list">魔契師法術列表</a></li><li><a href="../classes/warlock.html#warlock-subclass-fiend-patron">魔契師子職：邪魔宗主</a></li></ul></details></li><li><a href="../classes/wizard.html">法師</a><details><summary aria-label="法師"></summary><ul><li><a href="../classes/wizard.html#wizard-spell-list">法師法術列表</a></li><li><a href="../classes/wizard.html#wizard-subclass-evoker">法師子職：塑能師</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../character-origins.html">角色起源</a><details><summary aria-label="角色起源"></summary><ul><li><a href="../character-origins.html#character-backgrounds">角色背景</a><details><summary aria-label="角色背景"></summary><ul><li><a href="../character-origins.html#acolyte">侍僧</a></li><li><a href="../character-origins.html#criminal">罪犯</a></li><li><a href="../character-origins.html#sage">智者</a></li><li><a href="../character-origins.html#soldier">士兵</a></li></ul></details></li><li><a href="../character-origins.html#character-species">角色種族</a><details><summary aria-label="角色種族"></summary><ul><li><a href="../character-origins.html#dragonborn">龍裔</a></li><li><a href="../character-origins.html#dwarf">矮人</a></li><li><a href="../character-origins.html#elf">精靈</a></li><li><a href="../character-origins.html#gnome">侏儒</a></li><li><a href="../character-origins.html#goliath">歌利亞</a></li><li><a href="../character-origins.html#halfling">半身人</a></li><li><a href="../character-origins.html#human">人類</a></li><li><a href="../character-origins.html#orc">獸人</a></li><li><a href="../character-origins.html#tiefling">提夫林</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../feats.html">專長</a><details><summary aria-label="專長"></summary><ul><li><a href="../feats.html#feat-descriptions">專長描述</a><details><summary aria-label="專長描述"></summary><ul><li><a href="../feats.html#origin-feats">起源專長</a></li><li><a href="../feats.html#general-feats">通用專長</a></li><li><a href="../feats.html#fighting-style-feats">戰鬥風格專長</a></li><li><a href="../feats.html#epic-boon-feats">傳奇恩惠專長</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../equipment.html">裝備</a><details><summary aria-label="裝備"></summary><ul><li><a href="../equipment.html#coins">錢幣</a></li><li><a href="../equipment.html#weapons">武器</a><details><summary aria-label="武器"></summary><ul><li><a href="../equipment.html#properties">詞條</a></li><li><a href="../equipment.html#mastery-properties">精通詞條</a></li></ul></details></li><li><a href="../equipment.html#armor">護甲</a></li><li><a href="../equipment.html#tools">工具</a></li><li><a href="../equipment.html#adventuring-gear">冒險裝備</a></li><li><a href="../equipment.html#mounts-and-vehicles">坐騎與載具</a></li><li><a href="../equipment.html#lifestyle-expenses">生活開支</a></li><li><a href="../equipment.html#food-drink-and-lodging">飲食與住宿</a></li><li><a href="../equipment.html#hirelings">僱工</a></li><li><a href="../equipment.html#spellcasting">施法</a></li><li><a href="../equipment.html#magic-items">魔法物品</a></li><li><a href="../equipment.html#crafting-nonmagical-items">製造非魔法物品</a></li><li><a href="../equipment.html#brewing-potions-of-healing">釀造治療藥水</a></li><li><a href="../equipment.html#scribing-spell-scrolls">抄錄法術卷軸</a></li></ul></details></li>
+<li class="chapter"><a href="../spells.html">法術</a><details><summary aria-label="法術"></summary><ul><li><a href="../spells.html#gaining-spells">獲得法術</a></li><li><a href="../spells.html#casting-spells">施展法術</a></li><li><a href="../spells.html#spell-descriptions">法術詳述</a><details><summary aria-label="法術詳述"></summary><ul><li><ul class="letters"><li class="browse"><a href="../spells/list.html">法術一覽</a></li><li><a href="../spells/a.html">A</a></li><li><a href="../spells/b.html">B</a></li><li><a href="../spells/c.html">C</a></li><li><a href="../spells/d.html">D</a></li><li><a href="../spells/e.html">E</a></li><li><a href="../spells/f.html">F</a></li><li><a href="../spells/g.html">G</a></li><li><a href="../spells/h.html">H</a></li><li><a href="../spells/i.html">I</a></li><li><a href="../spells/j.html">J</a></li><li><a href="../spells/k.html">K</a></li><li><a href="../spells/l.html">L</a></li><li><a href="../spells/m.html">M</a></li><li><a href="../spells/n.html">N</a></li><li><a href="../spells/p.html">P</a></li><li><a href="../spells/r.html">R</a></li><li><a href="../spells/s.html">S</a></li><li><a href="../spells/t.html">T</a></li><li><a href="../spells/u.html">U</a></li><li><a href="../spells/v.html">V</a></li><li><a href="../spells/w.html">W</a></li><li><a href="../spells/z.html">Z</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../rules-glossary.html">術語彙編</a><details><summary aria-label="術語彙編"></summary><ul><li><ul class="letters"><li class="browse"><a href="../rules-glossary/list.html">術語一覽</a></li><li><a href="../rules-glossary/a.html">A</a></li><li><a href="../rules-glossary/b.html">B</a></li><li><a href="../rules-glossary/c.html">C</a></li><li><a href="../rules-glossary/d.html">D</a></li><li><a href="../rules-glossary/e.html">E</a></li><li><a href="../rules-glossary/f.html">F</a></li><li><a href="../rules-glossary/g.html">G</a></li><li><a href="../rules-glossary/h.html">H</a></li><li><a href="../rules-glossary/i.html">I</a></li><li><a href="../rules-glossary/j.html">J</a></li><li><a href="../rules-glossary/k.html">K</a></li><li><a href="../rules-glossary/l.html">L</a></li><li><a href="../rules-glossary/m.html">M</a></li><li><a href="../rules-glossary/n.html">N</a></li><li><a href="../rules-glossary/o.html">O</a></li><li><a href="../rules-glossary/p.html">P</a></li><li><a href="../rules-glossary/r.html">R</a></li><li><a href="../rules-glossary/s.html">S</a></li><li><a href="../rules-glossary/t.html">T</a></li><li><a href="../rules-glossary/u.html">U</a></li><li><a href="../rules-glossary/v.html">V</a></li><li><a href="../rules-glossary/w.html">W</a></li></ul></li></ul></details></li>
+<li class="chapter"><a href="../gameplay-toolbox.html">Gameplay 工具箱</a><details><summary aria-label="Gameplay 工具箱"></summary><ul><li><a href="../gameplay-toolbox.html#travel-pace">旅行步調</a></li><li><a href="../gameplay-toolbox.html#creating-a-background">創建背景</a></li><li><a href="../gameplay-toolbox.html#curses-and-magical-contagions">詛咒與魔法疫病</a><details><summary aria-label="詛咒與魔法疫病"></summary><ul><li><a href="../gameplay-toolbox.html#curses">詛咒</a></li><li><a href="../gameplay-toolbox.html#magical-contagions">魔法疫病</a></li></ul></details></li><li><a href="../gameplay-toolbox.html#environmental-effects">環境影響</a></li><li><a href="../gameplay-toolbox.html#fear-and-mental-stress">恐懼與精神壓力</a><details><summary aria-label="恐懼與精神壓力"></summary><ul><li><a href="../gameplay-toolbox.html#fear-effects">恐懼效應</a></li><li><a href="../gameplay-toolbox.html#mental-stress-effects">精神壓力效應</a></li></ul></details></li><li><a href="../gameplay-toolbox.html#poison">毒藥</a></li><li><a href="../gameplay-toolbox.html#traps">陷阱</a></li><li><a href="../gameplay-toolbox.html#combat-encounters">戰鬥遭遇</a></li></ul></details></li>
+<li class="chapter"><a href="../magic-items.html">魔法物品</a><details><summary aria-label="魔法物品"></summary><ul><li><a href="../magic-items.html#magic-item-categories">魔法物品的類別</a></li><li><a href="../magic-items.html#magic-item-rarity">魔法物品的稀有度</a></li><li><a href="../magic-items.html#activating-a-magic-item">激活魔法物品</a></li><li><a href="../magic-items.html#the-next-dawn">「下個黎明」</a></li><li><a href="../magic-items.html#cursed-items">被詛咒的物品</a></li><li><a href="../magic-items.html#magic-item-resilience">魔法物品的耐久</a></li><li><a href="../magic-items.html#crafting-magic-items">製造魔法物品</a></li><li><a href="../magic-items.html#sentient-magic-items">智能魔法物品</a></li><li><a href="../magic-items.html#magic-items-a-z">魔法物品詳述</a><details><summary aria-label="魔法物品詳述"></summary><ul><li><ul class="letters"><li class="browse"><a href="../magic-items/list.html">魔法物品一覽</a></li><li><a href="../magic-items/a.html">A</a></li><li><a href="../magic-items/b.html">B</a></li><li><a href="../magic-items/c.html">C</a></li><li><a href="../magic-items/d.html">D</a></li><li><a href="../magic-items/e.html">E</a></li><li><a href="../magic-items/f.html">F</a></li><li><a href="../magic-items/g.html">G</a></li><li><a href="../magic-items/h.html">H</a></li><li><a href="../magic-items/i.html">I</a></li><li><a href="../magic-items/j.html">J</a></li><li><a href="../magic-items/l.html">L</a></li><li><a href="../magic-items/m.html">M</a></li><li><a href="../magic-items/n.html">N</a></li><li><a href="../magic-items/o.html">O</a></li><li><a href="../magic-items/p.html">P</a></li><li><a href="../magic-items/q.html">Q</a></li><li><a href="../magic-items/r.html">R</a></li><li><a href="../magic-items/s.html">S</a></li><li><a href="../magic-items/t.html">T</a></li><li><a href="../magic-items/u.html">U</a></li><li><a href="../magic-items/v.html">V</a></li><li><a href="../magic-items/w.html">W</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../monsters.html">怪物</a><details><summary aria-label="怪物"></summary><ul><li><a href="../monsters.html#stat-block-overview">數據卡概覽</a></li><li><a href="../monsters.html#parts-of-a-stat-block">數據卡的組成部分</a></li><li><a href="../monsters.html#running-a-monster">運作怪物</a></li></ul></details></li>
+<li class="chapter current"><a href="../monsters-a-z.html">怪物 A–Z</a><details open><summary aria-label="怪物 A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="../index-of-stat-blocks.html#source=monsters">怪物一覽</a></li><li><a href="a.html">A</a></li><li><a href="b.html" aria-current="page">B</a></li><li><a href="c.html">C</a></li><li><a href="d.html">D</a></li><li><a href="e.html">E</a></li><li><a href="f.html">F</a></li><li><a href="g.html">G</a></li><li><a href="h.html">H</a></li><li><a href="i.html">I</a></li><li><a href="k.html">K</a></li><li><a href="l.html">L</a></li><li><a href="m.html">M</a></li><li><a href="n.html">N</a></li><li><a href="o.html">O</a></li><li><a href="p.html">P</a></li><li><a href="q.html">Q</a></li><li><a href="r.html">R</a></li><li><a href="s.html">S</a></li><li><a href="t.html">T</a></li><li><a href="u.html">U</a></li><li><a href="v.html">V</a></li><li><a href="w.html">W</a></li><li><a href="x.html">X</a></li><li><a href="z.html">Z</a></li></ul></li><li><a href="a.html#aboleth">底棲魔魚</a></li><li><a href="a.html#air-elemental">氣元素</a></li><li><a href="a.html#animated-objects">活化物件</a><details><summary aria-label="活化物件"></summary><ul><li><a href="a.html#animated-armor">活化盔甲</a></li><li><a href="a.html#animated-flying-sword">活化凌空劍</a></li><li><a href="a.html#animated-rug-of-smothering">活化悶人毯</a></li></ul></details></li><li><a href="a.html#ankheg">掘地蟲</a></li><li><a href="a.html#assassin">刺客</a></li><li><a href="a.html#awakened-plants">啟蒙植物</a><details><summary aria-label="啟蒙植物"></summary><ul><li><a href="a.html#awakened-shrub">啟蒙灌木</a></li><li><a href="a.html#awakened-tree">啟蒙大樹</a></li></ul></details></li><li><a href="a.html#axe-beak">斧嘴鳥</a></li><li><a href="a.html#azer-sentinel">火矮人哨兵</a></li><li><a href="#balor">炎魔</a></li><li><a href="#bandits">匪徒</a><details><summary aria-label="匪徒"></summary><ul><li><a href="#bandit">匪徒</a></li><li><a href="#bandit-captain">匪幫隊長</a></li></ul></details></li><li><a href="#barbed-devil">蝟魔</a></li><li><a href="#basilisk">石化蜥蜴</a></li><li><a href="#bearded-devil">鬚魔</a></li><li><a href="#behir">青足龍蛇</a></li><li><a href="#berserker">狂戰士</a></li><li><a href="#black-dragons">黑龍</a><details><summary aria-label="黑龍"></summary><ul><li><a href="#black-dragon-wyrmling">黑龍雛龍</a></li><li><a href="#young-black-dragon">青年黑龍</a></li><li><a href="#adult-black-dragon">成年黑龍</a></li><li><a href="#ancient-black-dragon">遠古黑龍</a></li></ul></details></li><li><a href="#black-pudding">黑布丁</a></li><li><a href="#blink-dog">閃現犬</a></li><li><a href="#blue-dragons">藍龍</a><details><summary aria-label="藍龍"></summary><ul><li><a href="#blue-dragon-wyrmling">藍龍雛龍</a></li><li><a href="#young-blue-dragon">青年藍龍</a></li><li><a href="#adult-blue-dragon">成年藍龍</a></li><li><a href="#ancient-blue-dragon">遠古藍龍</a></li></ul></details></li><li><a href="#bone-devil">骨魔</a></li><li><a href="#brass-dragons">黃銅龍</a><details><summary aria-label="黃銅龍"></summary><ul><li><a href="#brass-dragon-wyrmling">黃銅龍雛龍</a></li><li><a href="#young-brass-dragon">青年黃銅龍</a></li><li><a href="#adult-brass-dragon">成年黃銅龍</a></li><li><a href="#ancient-brass-dragon">遠古黃銅龍</a></li></ul></details></li><li><a href="#bronze-dragons">青銅龍</a><details><summary aria-label="青銅龍"></summary><ul><li><a href="#bronze-dragon-wyrmling">青銅龍雛龍</a></li><li><a href="#young-bronze-dragon">青年青銅龍</a></li><li><a href="#adult-bronze-dragon">成年青銅龍</a></li><li><a href="#ancient-bronze-dragon">遠古青銅龍</a></li></ul></details></li><li><a href="#bugbears">熊地精</a><details><summary aria-label="熊地精"></summary><ul><li><a href="#bugbear-stalker">熊地精追獵者</a></li><li><a href="#bugbear-warrior">熊地精武者</a></li></ul></details></li><li><a href="#bulette">鯊蜥</a></li><li><a href="c.html#centaur-trooper">人馬驃騎</a></li><li><a href="c.html#chain-devil">鏈魔</a></li><li><a href="c.html#chimera">奇美拉</a></li><li><a href="c.html#chuul">甲伏怪</a></li><li><a href="c.html#clay-golem">黏土魔像</a></li><li><a href="c.html#cloaker">斗篷怪</a></li><li><a href="c.html#cloud-giant">雲巨人</a></li><li><a href="c.html#cockatrice">蛇雞</a></li><li><a href="c.html#commoner">平民</a></li><li><a href="c.html#copper-dragons">赤銅龍</a><details><summary aria-label="赤銅龍"></summary><ul><li><a href="c.html#copper-dragon-wyrmling">赤銅龍雛龍</a></li><li><a href="c.html#young-copper-dragon">青年赤銅龍</a></li><li><a href="c.html#adult-copper-dragon">成年赤銅龍</a></li><li><a href="c.html#ancient-copper-dragon">遠古赤銅龍</a></li></ul></details></li><li><a href="c.html#couatl">羽蛇</a></li><li><a href="c.html#swarm-of-crawling-claws">蠕行之爪集群</a></li><li><a href="c.html#cultists">邪教徒</a><details><summary aria-label="邪教徒"></summary><ul><li><a href="c.html#cultist">邪教徒</a></li><li><a href="c.html#cultist-fanatic">邪教狂信者</a></li></ul></details></li><li><a href="d.html#darkmantle">暗幕魔獸</a></li><li><a href="d.html#death-dog">亡命惡犬</a></li><li><a href="d.html#deva">天神使徒</a></li><li><a href="d.html#djinni">氣巨靈</a></li><li><a href="d.html#doppelganger">變形怪</a></li><li><a href="d.html#dragon-turtle">龍龜</a></li><li><a href="d.html#dretch">怯魔</a></li><li><a href="d.html#drider">蛛化卓爾</a></li><li><a href="d.html#druid">德魯伊</a></li><li><a href="d.html#dryad">樹精</a></li><li><a href="e.html#earth-elemental">土元素</a></li><li><a href="e.html#efreeti">火巨靈</a></li><li><a href="e.html#erinyes">罪魔</a></li><li><a href="e.html#ettercap">伊特怪</a></li><li><a href="e.html#ettin">雙頭巨人</a></li><li><a href="f.html#fire-elemental">火元素</a></li><li><a href="f.html#fire-giant">火巨人</a></li><li><a href="f.html#flesh-golem">血肉魔像</a></li><li><a href="f.html#frost-giant">霜巨人</a></li><li><a href="f.html#fungi">真菌</a><details><summary aria-label="真菌"></summary><ul><li><a href="f.html#shrieker-fungus">尖叫菌</a></li><li><a href="f.html#violet-fungus">紫腐菌</a></li></ul></details></li><li><a href="g.html#gargoyle">石像鬼</a></li><li><a href="g.html#gelatinous-cube">凝膠方塊</a></li><li><a href="g.html#ghast">妖鬼</a></li><li><a href="g.html#ghost">幽魂</a></li><li><a href="g.html#ghoul">食屍鬼</a></li><li><a href="g.html#gibbering-mouther">囈語之口</a></li><li><a href="g.html#glabrezu">迷誘魔</a></li><li><a href="g.html#gladiator">角鬥士</a></li><li><a href="g.html#gnoll-warrior">鬣狗人武者</a></li><li><a href="g.html#goblins">地精</a><details><summary aria-label="地精"></summary><ul><li><a href="g.html#goblin-minion">地精嘍囉</a></li><li><a href="g.html#goblin-warrior">地精武者</a></li><li><a href="g.html#goblin-boss">地精老大</a></li></ul></details></li><li><a href="g.html#gold-dragons">金龍</a><details><summary aria-label="金龍"></summary><ul><li><a href="g.html#gold-dragon-wyrmling">金龍雛龍</a></li><li><a href="g.html#young-gold-dragon">青年金龍</a></li><li><a href="g.html#adult-gold-dragon">成年金龍</a></li><li><a href="g.html#ancient-gold-dragon">遠古金龍</a></li></ul></details></li><li><a href="g.html#gorgon">石化鐵牛</a></li><li><a href="g.html#gray-ooze">灰泥怪</a></li><li><a href="g.html#green-dragons">綠龍</a><details><summary aria-label="綠龍"></summary><ul><li><a href="g.html#green-dragon-wyrmling">綠龍雛龍</a></li><li><a href="g.html#young-green-dragon">青年綠龍</a></li><li><a href="g.html#adult-green-dragon">成年綠龍</a></li><li><a href="g.html#ancient-green-dragon">遠古綠龍</a></li></ul></details></li><li><a href="g.html#green-hag">綠鬼婆</a></li><li><a href="g.html#grick">穴居攫怪</a></li><li><a href="g.html#griffon">獅鷲</a></li><li><a href="g.html#grimlock">幽邃盲族</a></li><li><a href="g.html#guardian-naga">守秘納迦</a></li><li><a href="g.html#guards">警衛</a><details><summary aria-label="警衛"></summary><ul><li><a href="g.html#guard">警衛</a></li><li><a href="g.html#guard-captain">警衛隊長</a></li></ul></details></li><li><a href="h.html#half-dragon">半龍</a></li><li><a href="h.html#harpy">鳥妖</a></li><li><a href="h.html#hell-hound">地獄犬</a></li><li><a href="h.html#hezrou">狂蟾魔</a></li><li><a href="h.html#hill-giant">山丘巨人</a></li><li><a href="h.html#hippogriff">駿鷹</a></li><li><a href="h.html#hobgoblins">大地精</a><details><summary aria-label="大地精"></summary><ul><li><a href="h.html#hobgoblin-warrior">大地精武者</a></li><li><a href="h.html#hobgoblin-captain">大地精長官</a></li></ul></details></li><li><a href="h.html#homunculus">人工生命體</a></li><li><a href="h.html#horned-devil">角魔</a></li><li><a href="h.html#hydra">多頭蛇</a></li><li><a href="i.html#ice-devil">冰魔</a></li><li><a href="i.html#imp">小魔鬼</a></li><li><a href="i.html#incubus">夢魔</a></li><li><a href="i.html#invisible-stalker">隱形追獵者</a></li><li><a href="i.html#iron-golem">鐵魔像</a></li><li><a href="k.html#knight">騎士</a></li><li><a href="k.html#kobold-warrior">狗頭人武者</a></li><li><a href="k.html#kraken">克拉肯</a></li><li><a href="l.html#lamia">拉迷亞</a></li><li><a href="l.html#lemure">劣魔</a></li><li><a href="l.html#lich">巫妖</a></li><li><a href="m.html#mages">魔法師</a><details><summary aria-label="魔法師"></summary><ul><li><a href="m.html#mage">魔法師</a></li><li><a href="m.html#archmage">大法師</a></li></ul></details></li><li><a href="m.html#magmin">火童</a></li><li><a href="m.html#manticore">刺尾獅</a></li><li><a href="m.html#marilith">六臂蛇魔</a></li><li><a href="m.html#medusa">美杜莎</a></li><li><a href="m.html#mephits">魔蝠</a><details><summary aria-label="魔蝠"></summary><ul><li><a href="m.html#dust-mephit">塵魔蝠</a></li><li><a href="m.html#ice-mephit">冰魔蝠</a></li><li><a href="m.html#magma-mephit">熔岩魔蝠</a></li><li><a href="m.html#steam-mephit">蒸汽魔蝠</a></li></ul></details></li><li><a href="m.html#merfolk-skirmisher">巡海人魚</a></li><li><a href="m.html#merrow">梅洛</a></li><li><a href="m.html#mimic">擬身怪</a></li><li><a href="m.html#minotaur-of-baphomet">巴弗滅的牛頭人</a></li><li><a href="m.html#mummies">木乃伊</a><details><summary aria-label="木乃伊"></summary><ul><li><a href="m.html#mummy">木乃伊</a></li><li><a href="m.html#mummy-lord">木乃伊領主</a></li></ul></details></li><li><a href="n.html#nalfeshnee">判魂魔</a></li><li><a href="n.html#night-hag">夜鬼婆</a></li><li><a href="n.html#nightmare">夢魘</a></li><li><a href="n.html#noble">貴族</a></li><li><a href="o.html#ochre-jelly">赭果凍</a></li><li><a href="o.html#ogre">食人魔</a></li><li><a href="o.html#oni">惡鬼</a></li><li><a href="o.html#otyugh">食腐獸</a></li><li><a href="o.html#owlbear">梟熊</a></li><li><a href="p.html#pegasus">天馬</a></li><li><a href="p.html#phase-spider">相位蜘蛛</a></li><li><a href="p.html#pirates">海盜</a><details><summary aria-label="海盜"></summary><ul><li><a href="p.html#pirate">海盜</a></li><li><a href="p.html#pirate-captain">海盜船長</a></li></ul></details></li><li><a href="p.html#pit-fiend">深獄煉魔</a></li><li><a href="p.html#planetar">星天神使</a></li><li><a href="p.html#priests">祭司</a><details><summary aria-label="祭司"></summary><ul><li><a href="p.html#priest-acolyte">侍祭僧侶</a></li><li><a href="p.html#priest">祭司</a></li></ul></details></li><li><a href="p.html#pseudodragon">偽龍</a></li><li><a href="p.html#purple-worm">紫蟲</a></li><li><a href="q.html#quasit">小惡魔</a></li><li><a href="r.html#rakshasa">羅剎</a></li><li><a href="r.html#red-dragons">紅龍</a><details><summary aria-label="紅龍"></summary><ul><li><a href="r.html#red-dragon-wyrmling">紅龍雛龍</a></li><li><a href="r.html#young-red-dragon">青年紅龍</a></li><li><a href="r.html#adult-red-dragon">成年紅龍</a></li><li><a href="r.html#ancient-red-dragon">遠古紅龍</a></li></ul></details></li><li><a href="r.html#remorhaz">百足魔獸</a></li><li><a href="r.html#roc">鵬鳥</a></li><li><a href="r.html#roper">石繩怪</a></li><li><a href="r.html#rust-monster">鏽蝕怪</a></li><li><a href="s.html#sahuagin-warrior">鯊華武者</a></li><li><a href="s.html#salamander">火蜥蜴</a></li><li><a href="s.html#satyr">半羊人</a></li><li><a href="s.html#scout">斥候</a></li><li><a href="s.html#sea-hag">海鬼婆</a></li><li><a href="s.html#shadow">幽影</a></li><li><a href="s.html#shambling-mound">蔓生怪</a></li><li><a href="s.html#shield-guardian">盾衛</a></li><li><a href="s.html#silver-dragons">銀龍</a><details><summary aria-label="銀龍"></summary><ul><li><a href="s.html#silver-dragon-wyrmling">銀龍雛龍</a></li><li><a href="s.html#young-silver-dragon">青年銀龍</a></li><li><a href="s.html#adult-silver-dragon">成年銀龍</a></li><li><a href="s.html#ancient-silver-dragon">遠古銀龍</a></li></ul></details></li><li><a href="s.html#skeletons">骷髏</a><details><summary aria-label="骷髏"></summary><ul><li><a href="s.html#skeleton">骷髏</a></li><li><a href="s.html#warhorse-skeleton">戰馬骷髏</a></li><li><a href="s.html#minotaur-skeleton">牛頭人骷髏</a></li></ul></details></li><li><a href="s.html#solar">熾天神使</a></li><li><a href="s.html#specter">惡靈</a></li><li><a href="s.html#sphinxes">斯芬克斯</a><details><summary aria-label="斯芬克斯"></summary><ul><li><a href="s.html#sphinx-of-wonder">求索斯芬克斯</a></li><li><a href="s.html#sphinx-of-lore">曉諭斯芬克斯</a></li><li><a href="s.html#sphinx-of-valor">勇氣斯芬克斯</a></li></ul></details></li><li><a href="s.html#spirit-naga">陰魂納迦</a></li><li><a href="s.html#sprite">小仙靈</a></li><li><a href="s.html#spy">間諜</a></li><li><a href="s.html#stirge">蚊蝠</a></li><li><a href="s.html#stone-giant">石巨人</a></li><li><a href="s.html#stone-golem">石魔像</a></li><li><a href="s.html#storm-giant">風暴巨人</a></li><li><a href="s.html#succubus">魅魔</a></li><li><a href="t.html#tarrasque">泰拉斯奎</a></li><li><a href="t.html#toughs">打手</a><details><summary aria-label="打手"></summary><ul><li><a href="t.html#tough">打手</a></li><li><a href="t.html#tough-boss">打手老大</a></li></ul></details></li><li><a href="t.html#treant">樹人</a></li><li><a href="t.html#troll">巨魔</a></li><li><a href="t.html#troll-limb">巨魔斷肢</a></li><li><a href="u.html#unicorn">獨角獸</a></li><li><a href="v.html#vampires">吸血鬼</a><details><summary aria-label="吸血鬼"></summary><ul><li><a href="v.html#vampire-familiar">血僕</a></li><li><a href="v.html#vampire-spawn">初生吸血鬼</a></li><li><a href="v.html#vampire">吸血鬼</a></li></ul></details></li><li><a href="v.html#vrock">鷲魔</a></li><li><a href="w.html#warriors">武者</a></li><li><a href="w.html#warrior-infantry">新晉武者</a></li><li><a href="w.html#warrior-veteran">歷戰武者</a></li><li><a href="w.html#water-elemental">水元素</a></li><li><a href="w.html#werebear">熊人</a></li><li><a href="w.html#wereboar">野豬人</a></li><li><a href="w.html#wererat">鼠人</a></li><li><a href="w.html#weretiger">虎人</a></li><li><a href="w.html#werewolf">狼人</a></li><li><a href="w.html#white-dragons">白龍</a><details><summary aria-label="白龍"></summary><ul><li><a href="w.html#white-dragon-wyrmling">白龍雛龍</a></li><li><a href="w.html#young-white-dragon">青年白龍</a></li><li><a href="w.html#adult-white-dragon">成年白龍</a></li><li><a href="w.html#ancient-white-dragon">遠古白龍</a></li></ul></details></li><li><a href="w.html#wight">屍妖</a></li><li><a href="w.html#will-o-wisp">鬼火</a></li><li><a href="w.html#winter-wolf">冬狼</a></li><li><a href="w.html#worg">座狼</a></li><li><a href="w.html#wraith">邪靈</a></li><li><a href="w.html#wyvern">飛龍</a></li><li><a href="x.html#xorn">石鼎獸</a></li><li><a href="z.html#zombies">喪屍</a><details><summary aria-label="喪屍"></summary><ul><li><a href="z.html#zombie">喪屍</a></li><li><a href="z.html#ogre-zombie">食人魔喪屍</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../animals.html">動物 A–Z</a><details><summary aria-label="動物 A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="../index-of-stat-blocks.html#source=animals">動物一覽</a></li><li><a href="../animals/a.html">A</a></li><li><a href="../animals/b.html">B</a></li><li><a href="../animals/c.html">C</a></li><li><a href="../animals/d.html">D</a></li><li><a href="../animals/e.html">E</a></li><li><a href="../animals/f.html">F</a></li><li><a href="../animals/g.html">G</a></li><li><a href="../animals/h.html">H</a></li><li><a href="../animals/j.html">J</a></li><li><a href="../animals/k.html">K</a></li><li><a href="../animals/l.html">L</a></li><li><a href="../animals/m.html">M</a></li><li><a href="../animals/o.html">O</a></li><li><a href="../animals/p.html">P</a></li><li><a href="../animals/r.html">R</a></li><li><a href="../animals/s.html">S</a></li><li><a href="../animals/t.html">T</a></li><li><a href="../animals/v.html">V</a></li><li><a href="../animals/w.html">W</a></li></ul></li><li><a href="../animals/a.html#allosaurus">異特龍</a></li><li><a href="../animals/a.html#ankylosaurus">甲龍</a></li><li><a href="../animals/a.html#ape">猿</a></li><li><a href="../animals/a.html#archelon">帝龜</a></li><li><a href="../animals/b.html#baboon">狒狒</a></li><li><a href="../animals/b.html#badger">獾</a></li><li><a href="../animals/b.html#bat">蝙蝠</a></li><li><a href="../animals/b.html#black-bear">黑熊</a></li><li><a href="../animals/b.html#blood-hawk">血鷹</a></li><li><a href="../animals/b.html#boar">野豬</a></li><li><a href="../animals/b.html#brown-bear">棕熊</a></li><li><a href="../animals/c.html#camel">駱駝</a></li><li><a href="../animals/c.html#cat">貓</a></li><li><a href="../animals/c.html#constrictor-snake">蟒蛇</a></li><li><a href="../animals/c.html#crab">蟹</a></li><li><a href="../animals/c.html#crocodile">鱷魚</a></li><li><a href="../animals/d.html#deer">鹿</a></li><li><a href="../animals/d.html#dire-wolf">恐狼</a></li><li><a href="../animals/d.html#draft-horse">馱用馬</a></li><li><a href="../animals/e.html#eagle">鷹</a></li><li><a href="../animals/e.html#elephant">象</a></li><li><a href="../animals/e.html#elk">赤鹿</a></li><li><a href="../animals/f.html#flying-snake">飛蛇</a></li><li><a href="../animals/f.html#frog">蛙</a></li><li><a href="../animals/g.html#giant-ape">巨猿</a></li><li><a href="../animals/g.html#giant-badger">巨獾</a></li><li><a href="../animals/g.html#giant-bat">巨蝙蝠</a></li><li><a href="../animals/g.html#giant-boar">巨野豬</a></li><li><a href="../animals/g.html#giant-centipede">巨蜈蚣</a></li><li><a href="../animals/g.html#giant-constrictor-snake">巨蟒蛇</a></li><li><a href="../animals/g.html#giant-crab">巨蟹</a></li><li><a href="../animals/g.html#giant-crocodile">巨鱷魚</a></li><li><a href="../animals/g.html#giant-eagle">巨鷹</a></li><li><a href="../animals/g.html#giant-elk">巨赤鹿</a></li><li><a href="../animals/g.html#giant-fire-beetle">巨火甲蟲</a></li><li><a href="../animals/g.html#giant-frog">巨蛙</a></li><li><a href="../animals/g.html#giant-goat">巨山羊</a></li><li><a href="../animals/g.html#giant-hyena">巨鬣狗</a></li><li><a href="../animals/g.html#giant-lizard">巨蜥蜴</a></li><li><a href="../animals/g.html#giant-octopus">巨章魚</a></li><li><a href="../animals/g.html#giant-owl">巨貓頭鷹</a></li><li><a href="../animals/g.html#giant-rat">巨鼠</a></li><li><a href="../animals/g.html#giant-scorpion">巨蠍</a></li><li><a href="../animals/g.html#giant-seahorse">巨海馬</a></li><li><a href="../animals/g.html#giant-shark">巨鯊</a></li><li><a href="../animals/g.html#giant-spider">巨蜘蛛</a></li><li><a href="../animals/g.html#giant-toad">巨蟾蜍</a></li><li><a href="../animals/g.html#giant-venomous-snake">巨毒蛇</a></li><li><a href="../animals/g.html#giant-vulture">巨禿鷲</a></li><li><a href="../animals/g.html#giant-wasp">巨黃蜂</a></li><li><a href="../animals/g.html#giant-weasel">巨鼬</a></li><li><a href="../animals/g.html#giant-wolf-spider">巨狼蛛</a></li><li><a href="../animals/g.html#goat">山羊</a></li><li><a href="../animals/h.html#hawk">隼</a></li><li><a href="../animals/h.html#hippopotamus">河馬</a></li><li><a href="../animals/h.html#hunter-shark">尋獵鯊</a></li><li><a href="../animals/h.html#hyena">鬣狗</a></li><li><a href="../animals/j.html#jackal">胡狼</a></li><li><a href="../animals/k.html#killer-whale">虎鯨</a></li><li><a href="../animals/l.html#lion">獅子</a></li><li><a href="../animals/l.html#lizard">蜥蜴</a></li><li><a href="../animals/m.html#mammoth">猛獁</a></li><li><a href="../animals/m.html#mastiff">獒犬</a></li><li><a href="../animals/m.html#mule">騾</a></li><li><a href="../animals/o.html#octopus">章魚</a></li><li><a href="../animals/o.html#owl">貓頭鷹</a></li><li><a href="../animals/p.html#panther">豹</a></li><li><a href="../animals/p.html#piranha">食人魚</a></li><li><a href="../animals/p.html#plesiosaurus">蛇頸龍</a></li><li><a href="../animals/p.html#polar-bear">白熊</a></li><li><a href="../animals/p.html#pony">矮種馬</a></li><li><a href="../animals/p.html#pteranodon">無齒翼龍</a></li><li><a href="../animals/r.html#rat">鼠</a></li><li><a href="../animals/r.html#raven">渡鴉</a></li><li><a href="../animals/r.html#reef-shark">礁鯊</a></li><li><a href="../animals/r.html#rhinoceros">犀牛</a></li><li><a href="../animals/r.html#riding-horse">乘用馬</a></li><li><a href="../animals/s.html#saber-toothed-tiger">劍齒虎</a></li><li><a href="../animals/s.html#scorpion">蠍</a></li><li><a href="../animals/s.html#seahorse">海馬</a></li><li><a href="../animals/s.html#spider">蜘蛛</a></li><li><a href="../animals/s.html#swarm-of-bats">蝙蝠集群</a></li><li><a href="../animals/s.html#swarm-of-insects">昆蟲集群</a></li><li><a href="../animals/s.html#swarm-of-piranhas">食人魚集群</a></li><li><a href="../animals/s.html#swarm-of-rats">鼠集群</a></li><li><a href="../animals/s.html#swarm-of-ravens">渡鴉集群</a></li><li><a href="../animals/s.html#swarm-of-venomous-snakes">毒蛇集群</a></li><li><a href="../animals/t.html#tiger">虎</a></li><li><a href="../animals/t.html#triceratops">三角龍</a></li><li><a href="../animals/t.html#tyrannosaurus-rex">霸王龍</a></li><li><a href="../animals/v.html#venomous-snake">毒蛇</a></li><li><a href="../animals/v.html#vulture">禿鷲</a></li><li><a href="../animals/w.html#warhorse">戰馬</a></li><li><a href="../animals/w.html#weasel">鼬</a></li><li><a href="../animals/w.html#wolf">狼</a></li></ul></details></li>
+<li class="chapter"><a href="../index-of-stat-blocks.html">數據卡一覽</a></li>
+</ul>
+</nav>
+<div class="scrim"></div>
+<main id="main" class="main">
+<article class="doc">
+<p class="eyebrow"><a href="../monsters-a-z.html">怪物 A–Z</a></p>
+<h1 class="chapter" id="b">怪物 A–Z：B</h1>
+<details class="toc-inline">
+<summary>本頁目錄</summary>
+<ul>
+<li class="lvl-0"><a href="#balor">炎魔</a></li>
+<li class="lvl-0"><a href="#bandits">匪徒</a></li>
+<li class="lvl-1"><a href="#bandit">匪徒</a></li>
+<li class="lvl-1"><a href="#bandit-captain">匪幫隊長</a></li>
+<li class="lvl-0"><a href="#barbed-devil">蝟魔</a></li>
+<li class="lvl-0"><a href="#basilisk">石化蜥蜴</a></li>
+<li class="lvl-0"><a href="#bearded-devil">鬚魔</a></li>
+<li class="lvl-0"><a href="#behir">青足龍蛇</a></li>
+<li class="lvl-0"><a href="#berserker">狂戰士</a></li>
+<li class="lvl-0"><a href="#black-dragons">黑龍</a></li>
+<li class="lvl-1"><a href="#black-dragon-wyrmling">黑龍雛龍</a></li>
+<li class="lvl-1"><a href="#young-black-dragon">青年黑龍</a></li>
+<li class="lvl-1"><a href="#adult-black-dragon">成年黑龍</a></li>
+<li class="lvl-1"><a href="#ancient-black-dragon">遠古黑龍</a></li>
+<li class="lvl-0"><a href="#black-pudding">黑布丁</a></li>
+<li class="lvl-0"><a href="#blink-dog">閃現犬</a></li>
+<li class="lvl-0"><a href="#blue-dragons">藍龍</a></li>
+<li class="lvl-1"><a href="#blue-dragon-wyrmling">藍龍雛龍</a></li>
+<li class="lvl-1"><a href="#young-blue-dragon">青年藍龍</a></li>
+<li class="lvl-1"><a href="#adult-blue-dragon">成年藍龍</a></li>
+<li class="lvl-1"><a href="#ancient-blue-dragon">遠古藍龍</a></li>
+<li class="lvl-0"><a href="#bone-devil">骨魔</a></li>
+<li class="lvl-0"><a href="#brass-dragons">黃銅龍</a></li>
+<li class="lvl-1"><a href="#brass-dragon-wyrmling">黃銅龍雛龍</a></li>
+<li class="lvl-1"><a href="#young-brass-dragon">青年黃銅龍</a></li>
+<li class="lvl-1"><a href="#adult-brass-dragon">成年黃銅龍</a></li>
+<li class="lvl-1"><a href="#ancient-brass-dragon">遠古黃銅龍</a></li>
+<li class="lvl-0"><a href="#bronze-dragons">青銅龍</a></li>
+<li class="lvl-1"><a href="#bronze-dragon-wyrmling">青銅龍雛龍</a></li>
+<li class="lvl-1"><a href="#young-bronze-dragon">青年青銅龍</a></li>
+<li class="lvl-1"><a href="#adult-bronze-dragon">成年青銅龍</a></li>
+<li class="lvl-1"><a href="#ancient-bronze-dragon">遠古青銅龍</a></li>
+<li class="lvl-0"><a href="#bugbears">熊地精</a></li>
+<li class="lvl-1"><a href="#bugbear-stalker">熊地精追獵者</a></li>
+<li class="lvl-1"><a href="#bugbear-warrior">熊地精武者</a></li>
+<li class="lvl-0"><a href="#bulette">鯊蜥</a></li>
+</ul>
+</details>
+<h2 id="balor">炎魔<span class="en" lang="en">Balor</span><a class="anchor" href="#balor" aria-label="本節連結">#</a></h2>
+<section class="statblock" id="p261-b004">
+<h5 class="sb-name" id="balor-1"><span>炎魔<span class="en" lang="en">Balor</span></span><a class="anchor" href="#balor-1" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p261-b004.sb2">巨型邪魔（惡魔），混亂邪惡</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p261-b004.sb3"><strong>AC</strong> 19</p>
+<p class="sb-prop" id="p261-b004.sb4"><strong>先攻</strong> +14（24）</p>
+</div>
+<p class="sb-prop" id="p261-b004.sb5"><strong>HP</strong> 287（23d12+138）</p>
+<p class="sb-prop" id="p261-b004.sb6"><strong>速度</strong> 40尺，飛行80尺</p>
+<table class="sb-abilities" id="p261-b004.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">26</span></th><td>+8</td><td>+8</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">15</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">22</span></th><td>+6</td><td>+12</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">20</span></th><td>+5</td><td>+5</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">16</span></th><td>+3</td><td>+9</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">22</span></th><td>+6</td><td>+6</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p261-b004.sb8"><strong>技能</strong> 察覺+9</p>
+<p class="sb-prop" id="p261-b004.sb9"><strong>抗性</strong> 寒冷，閃電</p>
+<p class="sb-prop" id="p261-b004.sb10"><strong>免疫</strong> 火焰，毒素；魅惑，恐慌，中毒</p>
+<p class="sb-prop" id="p261-b004.sb11"><strong>感官</strong> 真實視覺120尺；被動察覺19</p>
+<p class="sb-prop" id="p261-b004.sb12"><strong>語言</strong> 深淵語；心靈感應120尺</p>
+<p class="sb-prop" id="p261-b004.sb13"><strong>CR</strong> 19（XP22,000；PB+6）</p>
+<h6 class="sb-section" id="traits">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p261-b004.sb15"><strong><em>焚身爆<span class="en" lang="en">Death Throes</span>。</em></strong>炎魔在死亡時爆炸。<em>敏捷豁免檢定：</em>DC20，源自炎魔的30尺光環區域內的每名生物。<em>失敗：</em>31（9d6）火焰傷害外加31（9d6）力場傷害。<em>成功：</em>半傷。<em>失敗或成功：</em>若炎魔在無底深淵之外死亡，其會立即獲得一具新的身體，在無底深淵的某處以全部生命值復活。</p>
+<p class="sb-entry" id="p261-b004.sb16"><strong><em>火焰靈光<span class="en" lang="en">Fire Aura</span>。</em></strong>在炎魔的每個回合結束時，位於源自炎魔的5尺光環區域內的每名生物受到13（3d8）火焰傷害。</p>
+<p class="sb-entry" id="p261-b004.sb17"><strong><em>傳奇抗性<span class="en" lang="en">Legendary Resistance</span>（3/日）。</em></strong>炎魔豁免失敗時，可以將其改為豁免成功。</p>
+<p class="sb-entry" id="p261-b004.sb18"><strong><em>魔法抗性<span class="en" lang="en">Magic Resistance</span>。</em></strong>炎魔對抗法術和其他魔法效應時進行的豁免檢定具有優勢。</p>
+<h6 class="sb-section" id="actions">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p261-b004.sb20"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>炎魔發動一次火舌長鞭攻擊和一次閃電劍攻擊。</p>
+<p class="sb-entry" id="p261-b004.sb21"><strong><em>火舌長鞭<span class="en" lang="en">Flame Whip</span>。</em></strong><em>近戰攻擊檢定：</em>+14，觸及30尺。<em>命中：</em>18（3d6+8）力場傷害外加17（5d6）火焰傷害。若目標生物體型不超過巨型，則炎魔將目標徑直拉向自身至多25尺，且目標陷入倒地狀態。</p>
+<p class="sb-entry" id="p261-b004.sb22"><strong><em>閃電劍<span class="en" lang="en">Lightning Blade</span>。</em></strong><em>近戰攻擊檢定：</em>+14，觸及10尺。<em>命中：</em>21（3d8+8）力場傷害外加22（4d10）閃電傷害，且目標無法執行反應，直至炎魔的下個回合開始。</p>
+<h6 class="sb-section" id="bonus-actions">附贈動作<span class="en" lang="en">Bonus Actions</span></h6>
+<p class="sb-entry" id="p261-b004.sb24"><strong><em>傳送<span class="en" lang="en">Teleport</span>。</em></strong>炎魔將自身或其10尺內的一名自願惡魔傳送至多60尺至一處炎魔可見的未佔據空間。</p>
+</section>
+<h2 id="bandits">匪徒<span class="en" lang="en">Bandits</span><a class="anchor" href="#bandits" aria-label="本節連結">#</a></h2>
+<section class="statblock" id="p261-b006">
+<h5 class="sb-name" id="bandit"><span>匪徒<span class="en" lang="en">Bandit</span></span><a class="anchor" href="#bandit" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p261-b006.sb2">中型或小型類人生物，中立</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p261-b006.sb3"><strong>AC</strong> 12</p>
+<p class="sb-prop" id="p261-b006.sb4"><strong>先攻</strong> +1（11）</p>
+</div>
+<p class="sb-prop" id="p261-b006.sb5"><strong>HP</strong> 11（2d8+2）</p>
+<p class="sb-prop" id="p261-b006.sb6"><strong>速度</strong> 30尺</p>
+<table class="sb-abilities" id="p261-b006.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">11</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">12</span></th><td>+1</td><td>+1</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">10</span></th><td>+0</td><td>+0</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p261-b006.sb8"><strong>裝備</strong> 皮甲，輕弩，彎刀</p>
+<p class="sb-prop" id="p261-b006.sb9"><strong>感官</strong> 被動察覺10</p>
+<p class="sb-prop" id="p261-b006.sb10"><strong>語言</strong> 通用語，盜賊黑話</p>
+<p class="sb-prop" id="p261-b006.sb11"><strong>CR</strong> 1/8（XP25；PB+2）</p>
+<h6 class="sb-section" id="actions-1">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p261-b006.sb13"><strong><em>彎刀<span class="en" lang="en">Scimitar</span>。</em></strong><em>近戰攻擊檢定：</em>+3，觸及5尺。<em>命中：</em>4（1d6+1）揮砍傷害。</p>
+<p class="sb-entry" id="p261-b006.sb14"><strong><em>輕弩<span class="en" lang="en">Light Crossbow</span>。</em></strong><em>遠程攻擊檢定：</em>+3，射程80/320尺。<em>命中：</em>5（1d8+1）穿刺傷害。</p>
+</section>
+<section class="statblock" id="p261-b007">
+<h5 class="sb-name" id="bandit-captain"><span>匪幫隊長<span class="en" lang="en">Bandit Captain</span></span><a class="anchor" href="#bandit-captain" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p261-b007.sb2">中型或小型類人生物，中立</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p261-b007.sb3"><strong>AC</strong> 15</p>
+<p class="sb-prop" id="p261-b007.sb4"><strong>先攻</strong> +3（13）</p>
+</div>
+<p class="sb-prop" id="p261-b007.sb5"><strong>HP</strong> 52（8d8+16）</p>
+<p class="sb-prop" id="p261-b007.sb6"><strong>速度</strong> 30尺</p>
+<table class="sb-abilities" id="p261-b007.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">15</span></th><td>+2</td><td>+4</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">16</span></th><td>+3</td><td>+5</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">14</span></th><td>+2</td><td>+2</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">11</span></th><td>+0</td><td>+2</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">14</span></th><td>+2</td><td>+2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p261-b007.sb8"><strong>技能</strong> 運動+4，欺瞞+4</p>
+<p class="sb-prop" id="p261-b007.sb9"><strong>裝備</strong> 手銃，彎刀，鑲釘皮甲</p>
+<p class="sb-prop" id="p261-b007.sb10"><strong>感官</strong> 被動察覺10</p>
+<p class="sb-prop" id="p261-b007.sb11"><strong>語言</strong> 通用語，盜賊黑話</p>
+<p class="sb-prop" id="p261-b007.sb12"><strong>CR</strong> 2（XP450；PB+2）</p>
+<h6 class="sb-section" id="actions-2">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p261-b007.sb14"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>匪幫隊長使用彎刀或手銃發動共計兩次攻擊。</p>
+<p class="sb-entry" id="p261-b007.sb15"><strong><em>彎刀<span class="en" lang="en">Scimitar</span>。</em></strong><em>近戰攻擊檢定：</em>+5，觸及5尺。<em>命中：</em>6（1d6+3）揮砍傷害。</p>
+<p class="sb-entry" id="p261-b007.sb16"><strong><em>手銃<span class="en" lang="en">Pistol</span>。</em></strong><em>遠程攻擊檢定：</em>+5，射程30/90尺。<em>命中：</em>8（1d10+3）穿刺傷害。</p>
+<h6 class="sb-section" id="reactions">反應<span class="en" lang="en">Reactions</span></h6>
+<p class="sb-entry" id="p261-b007.sb18"><strong><em>格擋<span class="en" lang="en">Parry</span>。</em></strong><em>觸發：</em>匪幫隊長在持握武器期間被一次近戰攻擊檢定命中。<em>響應：</em>匪幫隊長對抗該次攻擊的AC增加2，這可能使該次攻擊改為失手。</p>
+</section>
+<h2 id="barbed-devil">蝟魔<span class="en" lang="en">Barbed Devil</span><a class="anchor" href="#barbed-devil" aria-label="本節連結">#</a></h2>
+<section class="statblock" id="p262-b002">
+<h5 class="sb-name" id="barbed-devil-1"><span>蝟魔<span class="en" lang="en">Barbed Devil</span></span><a class="anchor" href="#barbed-devil-1" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p262-b002.sb2">中型邪魔（魔鬼），守序邪惡</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p262-b002.sb3"><strong>AC</strong> 15</p>
+<p class="sb-prop" id="p262-b002.sb4"><strong>先攻</strong> +3（13）</p>
+</div>
+<p class="sb-prop" id="p262-b002.sb5"><strong>HP</strong> 110（13d8+52）</p>
+<p class="sb-prop" id="p262-b002.sb6"><strong>速度</strong> 30尺，攀爬30尺</p>
+<table class="sb-abilities" id="p262-b002.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">16</span></th><td>+3</td><td>+6</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">17</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">18</span></th><td>+4</td><td>+7</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">14</span></th><td>+2</td><td>+5</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">14</span></th><td>+2</td><td>+5</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p262-b002.sb8"><strong>技能</strong> 欺瞞+5，洞悉+5，察覺+8</p>
+<p class="sb-prop" id="p262-b002.sb9"><strong>抗性</strong> 寒冷</p>
+<p class="sb-prop" id="p262-b002.sb10"><strong>免疫</strong> 火焰，毒素；中毒</p>
+<p class="sb-prop" id="p262-b002.sb11"><strong>感官</strong> 黑暗視覺120尺（不受魔法黑暗阻礙）；被動察覺18</p>
+<p class="sb-prop" id="p262-b002.sb12"><strong>語言</strong> 煉獄語；心靈感應120尺</p>
+<p class="sb-prop" id="p262-b002.sb13"><strong>CR</strong> 5（XP1,800；PB+3）</p>
+<h6 class="sb-section" id="traits-1">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p262-b002.sb15"><strong><em>蝟皮<span class="en" lang="en">Barbed Hide</span>。</em></strong>在其回合開始時，蝟魔對其正在擒抱的任何生物或任何正在擒抱它的生物造成5（1d10）穿刺傷害。</p>
+<p class="sb-entry" id="p262-b002.sb16"><strong><em>魔鬼復甦<span class="en" lang="en">Diabolical Restoration</span>。</em></strong>若蝟魔在九層地獄之外死亡，其身體會化為硫磺煙霧消失，並立即獲得一具新的身體，在九層地獄的某處以全部生命值復活。</p>
+<p class="sb-entry" id="p262-b002.sb17"><strong><em>魔法抗性<span class="en" lang="en">Magic Resistance</span>。</em></strong>蝟魔對抗法術和其他魔法效應時進行的豁免檢定具有優勢。</p>
+<h6 class="sb-section" id="actions-3">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p262-b002.sb19"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>蝟魔發動一次爪擊攻擊和一次尾擊攻擊，或發動兩次投擲烈焰攻擊。</p>
+<p class="sb-entry" id="p262-b002.sb20"><strong><em>爪擊<span class="en" lang="en">Claws</span>。</em></strong><em>近戰攻擊檢定：</em>+6，觸及5尺。<em>命中：</em>10（2d6+3）穿刺傷害。若目標生物體型不超過大型，則其會被雙爪擒抱，陷入受擒狀態（逃脫DC13）。</p>
+<p class="sb-entry" id="p262-b002.sb21"><strong><em>尾擊<span class="en" lang="en">Tail</span>。</em></strong><em>近戰攻擊檢定：</em>+6，觸及10尺。<em>命中：</em>14（2d10+3）揮砍傷害。</p>
+<p class="sb-entry" id="p262-b002.sb22"><strong><em>投擲烈焰<span class="en" lang="en">Hurl Flame</span>。</em></strong><em>遠程攻擊檢定：</em>+5，射程150尺。<em>命中：</em>17（5d6）火焰傷害。若目標是未被著裝或攜帶的可燃物件，則其開始燃燒。</p>
+</section>
+<h2 id="basilisk">石化蜥蜴<span class="en" lang="en">Basilisk</span><a class="anchor" href="#basilisk" aria-label="本節連結">#</a></h2>
+<section class="statblock" id="p262-b004">
+<h5 class="sb-name" id="basilisk-1"><span>石化蜥蜴<span class="en" lang="en">Basilisk</span></span><a class="anchor" href="#basilisk-1" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p262-b004.sb2">中型怪獸，無陣營</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p262-b004.sb3"><strong>AC</strong> 15</p>
+<p class="sb-prop" id="p262-b004.sb4"><strong>先攻</strong> -1（9）</p>
+</div>
+<p class="sb-prop" id="p262-b004.sb5"><strong>HP</strong> 52（8d8+16）</p>
+<p class="sb-prop" id="p262-b004.sb6"><strong>速度</strong> 20尺</p>
+<table class="sb-abilities" id="p262-b004.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">8</span></th><td>-1</td><td>-1</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">15</span></th><td>+2</td><td>+2</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">2</span></th><td>-4</td><td>-4</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">8</span></th><td>-1</td><td>-1</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">7</span></th><td>-2</td><td>-2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p262-b004.sb8"><strong>感官</strong> 黑暗視覺60尺；被動察覺9</p>
+<p class="sb-prop" id="p262-b004.sb9"><strong>語言</strong> 無</p>
+<p class="sb-prop" id="p262-b004.sb10"><strong>CR</strong> 3（XP700；PB+2）</p>
+<h6 class="sb-section" id="actions-4">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p262-b004.sb12"><strong><em>啃咬<span class="en" lang="en">Bite</span>。</em></strong><em>近戰攻擊檢定：</em>+5，觸及5尺。<em>命中：</em>10（2d6+3）穿刺傷害外加7（2d6）毒素傷害。</p>
+<h6 class="sb-section" id="bonus-actions-1">附贈動作<span class="en" lang="en">Bonus Actions</span></h6>
+<p class="sb-entry" id="p262-b004.sb14"><strong><em>石化凝視<span class="en" lang="en">Petrifying Gaze</span>（充能4~6）。</em></strong><em>體質豁免檢定：</em>DC12，30尺錐形區域內的每名生物。若石化蜥蜴在該錐形區域內看到自己的倒影，則其必須進行此豁免。<em>首次失敗：</em>目標陷入束縛狀態；若目標在其下個回合結束時仍處於束縛狀態，則重複豁免，成功則終止其身上的該效應。<em>再次失敗：</em>目標陷入石化狀態，以取代束縛狀態。</p>
+</section>
+<h2 id="bearded-devil">鬚魔<span class="en" lang="en">Bearded Devil</span><a class="anchor" href="#bearded-devil" aria-label="本節連結">#</a></h2>
+<section class="statblock" id="p262-b006">
+<h5 class="sb-name" id="bearded-devil-1"><span>鬚魔<span class="en" lang="en">Bearded Devil</span></span><a class="anchor" href="#bearded-devil-1" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p262-b006.sb2">中型邪魔（魔鬼），守序邪惡</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p262-b006.sb3"><strong>AC</strong> 13</p>
+<p class="sb-prop" id="p262-b006.sb4"><strong>先攻</strong> +2（12）</p>
+</div>
+<p class="sb-prop" id="p262-b006.sb5"><strong>HP</strong> 58（9d8+18）</p>
+<p class="sb-prop" id="p262-b006.sb6"><strong>速度</strong> 30尺</p>
+<table class="sb-abilities" id="p262-b006.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">16</span></th><td>+3</td><td>+5</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">15</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">15</span></th><td>+2</td><td>+4</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">9</span></th><td>-1</td><td>-1</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">11</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">14</span></th><td>+2</td><td>+4</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p262-b006.sb8"><strong>抗性</strong> 寒冷</p>
+<p class="sb-prop" id="p262-b006.sb9"><strong>免疫</strong> 火焰，毒素；恐慌，中毒</p>
+<p class="sb-prop" id="p262-b006.sb10"><strong>感官</strong> 黑暗視覺120尺（不受魔法黑暗阻礙）；被動察覺10</p>
+<p class="sb-prop" id="p262-b006.sb11"><strong>語言</strong> 煉獄語；心靈感應120尺</p>
+<p class="sb-prop" id="p262-b006.sb12"><strong>CR</strong> 3（XP700；PB+2）</p>
+<h6 class="sb-section" id="traits-2">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p262-b006.sb14"><strong><em>魔法抗性<span class="en" lang="en">Magic Resistance</span>。</em></strong>鬚魔對抗法術和其他魔法效應時進行的豁免檢定具有優勢。</p>
+<h6 class="sb-section" id="actions-5">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p262-b006.sb16"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>鬚魔發動一次鬚刺攻擊和一次地獄砍刀攻擊。</p>
+<p class="sb-entry" id="p262-b006.sb17"><strong><em>鬚刺<span class="en" lang="en">Beard</span>。</em></strong><em>近戰攻擊檢定：</em>+5，觸及5尺。<em>命中：</em>7（1d8+3）穿刺傷害，且目標陷入中毒狀態直至鬚魔的下個回合開始。直至該中毒狀態結束，目標都無法恢復生命值。</p>
+<p class="sb-entry" id="p262-b006.sb18"><strong><em>地獄砍刀<span class="en" lang="en">Infernal Glaive</span>。</em></strong><em>近戰攻擊檢定：</em>+5，觸及10尺。<em>命中：</em>8（1d10+3）揮砍傷害。若目標是生物且尚未身負地獄創口，則其承受以下效應。<em>體質豁免檢定：</em>DC12。<em>失敗：</em>目標身負地獄創口。負傷期間，目標在其回合開始時失去5（1d10）生命值。創口會在1分鐘後、在一道法術為目標恢復生命值後，或在目標或其5尺內的一名生物執行一個動作止血後癒合；止血需要成功通過一次DC12的感知（醫療）檢定。</p>
+</section>
+<h2 id="behir">青足龍蛇<span class="en" lang="en">Behir</span><a class="anchor" href="#behir" aria-label="本節連結">#</a></h2>
+<section class="statblock" id="p263-b002">
+<h5 class="sb-name" id="behir-1"><span>青足龍蛇<span class="en" lang="en">Behir</span></span><a class="anchor" href="#behir-1" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p263-b002.sb2">巨型怪獸，中立邪惡</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p263-b002.sb3"><strong>AC</strong> 17</p>
+<p class="sb-prop" id="p263-b002.sb4"><strong>先攻</strong> +3（13）</p>
+</div>
+<p class="sb-prop" id="p263-b002.sb5"><strong>HP</strong> 168（16d12+64）</p>
+<p class="sb-prop" id="p263-b002.sb6"><strong>速度</strong> 50尺，攀爬50尺</p>
+<table class="sb-abilities" id="p263-b002.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">23</span></th><td>+6</td><td>+6</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">18</span></th><td>+4</td><td>+4</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">7</span></th><td>-2</td><td>-2</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">12</span></th><td>+1</td><td>+1</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p263-b002.sb8"><strong>技能</strong> 察覺+6，隱匿+7</p>
+<p class="sb-prop" id="p263-b002.sb9"><strong>免疫</strong> 閃電</p>
+<p class="sb-prop" id="p263-b002.sb10"><strong>感官</strong> 黑暗視覺90尺；被動察覺16</p>
+<p class="sb-prop" id="p263-b002.sb11"><strong>語言</strong> 龍語</p>
+<p class="sb-prop" id="p263-b002.sb12"><strong>CR</strong> 11（XP7,200；PB+4）</p>
+<h6 class="sb-section" id="actions-6">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p263-b002.sb14"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>青足龍蛇發動一次啃咬攻擊並使用絞纏。</p>
+<p class="sb-entry" id="p263-b002.sb15"><strong><em>啃咬<span class="en" lang="en">Bite</span>。</em></strong><em>近戰攻擊檢定：</em>+10，觸及10尺。<em>命中：</em>19（2d12+6）穿刺傷害外加11（2d10）閃電傷害。</p>
+<p class="sb-entry" id="p263-b002.sb16"><strong><em>絞纏<span class="en" lang="en">Constrict</span>。</em></strong><em>力量豁免檢定：</em>DC18，單一5尺內體型不超過大型且青足龍蛇可見的生物。<em>失敗：</em>28（5d8+6）鈍擊傷害。目標陷入受擒狀態（逃脫DC16），且陷入束縛狀態直至擒抱結束。</p>
+<p class="sb-entry" id="p263-b002.sb17"><strong><em>閃電吐息<span class="en" lang="en">Lightning Breath</span>（充能5~6）。</em></strong><em>敏捷豁免檢定：</em>DC16，90尺長、5尺寬的線狀區域內的每名生物。<em>失敗：</em>66（12d10）閃電傷害。<em>成功：</em>半傷。</p>
+<h6 class="sb-section" id="bonus-actions-2">附贈動作<span class="en" lang="en">Bonus Actions</span></h6>
+<p class="sb-entry" id="p263-b002.sb19"><strong><em>吞嚥<span class="en" lang="en">Swallow</span>。</em></strong><em>敏捷豁免檢定：</em>DC18，單一受擒於青足龍蛇且體型不超過大型的生物（青足龍蛇同一時間只能吞嚥一名生物）。<em>失敗：</em>青足龍蛇吞嚥目標，目標不再處於受擒狀態。被吞嚥期間，生物陷入目盲和束縛狀態，對來自青足龍蛇體外的攻擊和其他效應具有全身掩護，並在青足龍蛇的回合開始時受到21（6d6）強酸傷害。</p>
+<p class="sb-text" id="p263-b002.sb20">若青足龍蛇在單個回合內從被吞嚥的生物處受到30或更多傷害，則青足龍蛇必須在該回合結束時成功通過一次DC14的體質豁免，否則會吐出該生物；該生物落入青足龍蛇10尺內的一處空間，並陷入倒地狀態。若青足龍蛇死亡，則被吞嚥的生物不再處於束縛狀態，並可以消耗15尺移動力從屍體中脫身，脫身後陷入倒地狀態。</p>
+</section>
+<h2 id="berserker">狂戰士<span class="en" lang="en">Berserker</span><a class="anchor" href="#berserker" aria-label="本節連結">#</a></h2>
+<section class="statblock" id="p263-b004">
+<h5 class="sb-name" id="berserker-1"><span>狂戰士<span class="en" lang="en">Berserker</span></span><a class="anchor" href="#berserker-1" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p263-b004.sb2">中型或小型類人生物，中立</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p263-b004.sb3"><strong>AC</strong> 13</p>
+<p class="sb-prop" id="p263-b004.sb4"><strong>先攻</strong> +1（11）</p>
+</div>
+<p class="sb-prop" id="p263-b004.sb5"><strong>HP</strong> 67（9d8+27）</p>
+<p class="sb-prop" id="p263-b004.sb6"><strong>速度</strong> 30尺</p>
+<table class="sb-abilities" id="p263-b004.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">17</span></th><td>+3</td><td>+3</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">9</span></th><td>-1</td><td>-1</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">11</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">9</span></th><td>-1</td><td>-1</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p263-b004.sb8"><strong>裝備</strong> 巨斧，獸皮甲</p>
+<p class="sb-prop" id="p263-b004.sb9"><strong>感官</strong> 被動察覺10</p>
+<p class="sb-prop" id="p263-b004.sb10"><strong>語言</strong> 通用語</p>
+<p class="sb-prop" id="p263-b004.sb11"><strong>CR</strong> 2（XP450；PB+2）</p>
+<h6 class="sb-section" id="traits-3">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p263-b004.sb13"><strong><em>浴血狂怒<span class="en" lang="en">Bloodied Frenzy</span>。</em></strong>狂戰士在浴血期間進行的攻擊檢定與豁免檢定具有優勢。</p>
+<h6 class="sb-section" id="actions-7">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p263-b004.sb15"><strong><em>巨斧<span class="en" lang="en">Greataxe</span>。</em></strong><em>近戰攻擊檢定：</em>+5，觸及5尺。<em>命中：</em>9（1d12+3）揮砍傷害。</p>
+</section>
+<h2 id="black-dragons">黑龍<span class="en" lang="en">Black Dragons</span><a class="anchor" href="#black-dragons" aria-label="本節連結">#</a></h2>
+<section class="statblock" id="p263-b006">
+<h5 class="sb-name" id="black-dragon-wyrmling"><span>黑龍雛龍<span class="en" lang="en">Black Dragon Wyrmling</span></span><a class="anchor" href="#black-dragon-wyrmling" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p263-b006.sb2">中型龍類（色彩龍），混亂邪惡</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p263-b006.sb3"><strong>AC</strong> 17</p>
+<p class="sb-prop" id="p263-b006.sb4"><strong>先攻</strong> +4（14）</p>
+</div>
+<p class="sb-prop" id="p263-b006.sb5"><strong>HP</strong> 33（6d8+6）</p>
+<p class="sb-prop" id="p263-b006.sb6"><strong>速度</strong> 30尺，飛行60尺，游泳30尺</p>
+<table class="sb-abilities" id="p263-b006.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">15</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">14</span></th><td>+2</td><td>+4</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">13</span></th><td>+1</td><td>+1</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">11</span></th><td>+0</td><td>+2</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">13</span></th><td>+1</td><td>+1</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p263-b006.sb8"><strong>技能</strong> 察覺+4，隱匿+4</p>
+<p class="sb-prop" id="p263-b006.sb9"><strong>免疫</strong> 強酸</p>
+<p class="sb-prop" id="p263-b006.sb10"><strong>感官</strong> 盲視10尺，黑暗視覺60尺；被動察覺14</p>
+<p class="sb-prop" id="p263-b006.sb11"><strong>語言</strong> 龍語</p>
+<p class="sb-prop" id="p263-b006.sb12"><strong>CR</strong> 2（XP450；PB+2）</p>
+<h6 class="sb-section" id="traits-4">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p263-b006.sb14"><strong><em>水陸兩棲<span class="en" lang="en">Amphibious</span>。</em></strong>黑龍可以在空氣和水中呼吸。</p>
+<h6 class="sb-section" id="actions-8">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p263-b006.sb16"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>黑龍發動兩次撕裂攻擊。</p>
+<p class="sb-entry" id="p263-b006.sb17"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近戰攻擊檢定：</em>+4，觸及5尺。<em>命中：</em>5（1d6+2）揮砍傷害外加2（1d4）強酸傷害。</p>
+<p class="sb-entry" id="p263-b006.sb18"><strong><em>強酸吐息<span class="en" lang="en">Acid Breath</span>（充能5~6）。</em></strong><em>敏捷豁免檢定：</em>DC11，15尺長、5尺寬的線狀區域內的每名生物。<em>失敗：</em>22（5d8）強酸傷害。<em>成功：</em>半傷。</p>
+</section>
+<section class="statblock" id="p264-b001">
+<h5 class="sb-name" id="young-black-dragon"><span>青年黑龍<span class="en" lang="en">Young Black Dragon</span></span><a class="anchor" href="#young-black-dragon" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p264-b001.sb2">大型龍類（色彩龍），混亂邪惡</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p264-b001.sb3"><strong>AC</strong> 18</p>
+<p class="sb-prop" id="p264-b001.sb4"><strong>先攻</strong> +5（15）</p>
+</div>
+<p class="sb-prop" id="p264-b001.sb5"><strong>HP</strong> 127（15d10+45）</p>
+<p class="sb-prop" id="p264-b001.sb6"><strong>速度</strong> 40尺，飛行80尺，游泳40尺</p>
+<table class="sb-abilities" id="p264-b001.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">19</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">14</span></th><td>+2</td><td>+5</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">17</span></th><td>+3</td><td>+3</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">11</span></th><td>+0</td><td>+3</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">15</span></th><td>+2</td><td>+2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p264-b001.sb8"><strong>技能</strong> 察覺+6，隱匿+5</p>
+<p class="sb-prop" id="p264-b001.sb9"><strong>免疫</strong> 強酸</p>
+<p class="sb-prop" id="p264-b001.sb10"><strong>感官</strong> 盲視30尺，黑暗視覺120尺；被動察覺16</p>
+<p class="sb-prop" id="p264-b001.sb11"><strong>語言</strong> 通用語，龍語</p>
+<p class="sb-prop" id="p264-b001.sb12"><strong>CR</strong> 7（XP2,900；PB+3）</p>
+<h6 class="sb-section" id="traits-5">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p264-b001.sb14"><strong><em>水陸兩棲<span class="en" lang="en">Amphibious</span>。</em></strong>黑龍可以在空氣和水中呼吸。</p>
+<h6 class="sb-section" id="actions-9">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p264-b001.sb16"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>黑龍發動三次撕裂攻擊。</p>
+<p class="sb-entry" id="p264-b001.sb17"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近戰攻擊檢定：</em>+7，觸及10尺。<em>命中：</em>9（2d4+4）揮砍傷害外加3（1d6）強酸傷害。</p>
+<p class="sb-entry" id="p264-b001.sb18"><strong><em>強酸吐息<span class="en" lang="en">Acid Breath</span>（充能5~6）。</em></strong><em>敏捷豁免檢定：</em>DC14，30尺長、5尺寬的線狀區域內的每名生物。<em>失敗：</em>49（14d6）強酸傷害。<em>成功：</em>半傷。</p>
+</section>
+<section class="statblock" id="p264-b002">
+<h5 class="sb-name" id="adult-black-dragon"><span>成年黑龍<span class="en" lang="en">Adult Black Dragon</span></span><a class="anchor" href="#adult-black-dragon" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p264-b002.sb2">巨型龍類（色彩龍），混亂邪惡</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p264-b002.sb3"><strong>AC</strong> 19</p>
+<p class="sb-prop" id="p264-b002.sb4"><strong>先攻</strong> +12（22）</p>
+</div>
+<p class="sb-prop" id="p264-b002.sb5"><strong>HP</strong> 195（17d12+85）</p>
+<p class="sb-prop" id="p264-b002.sb6"><strong>速度</strong> 40尺，飛行80尺，游泳40尺</p>
+<table class="sb-abilities" id="p264-b002.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">23</span></th><td>+6</td><td>+6</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">14</span></th><td>+2</td><td>+7</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">21</span></th><td>+5</td><td>+5</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">13</span></th><td>+1</td><td>+6</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">19</span></th><td>+4</td><td>+4</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p264-b002.sb8"><strong>技能</strong> 察覺+11，隱匿+7</p>
+<p class="sb-prop" id="p264-b002.sb9"><strong>免疫</strong> 強酸</p>
+<p class="sb-prop" id="p264-b002.sb10"><strong>感官</strong> 盲視60尺，黑暗視覺120尺；被動察覺21</p>
+<p class="sb-prop" id="p264-b002.sb11"><strong>語言</strong> 通用語，龍語</p>
+<p class="sb-prop" id="p264-b002.sb12"><strong>CR</strong> 14（XP11,500，或巢穴內13,000；PB+5）</p>
+<h6 class="sb-section" id="traits-6">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p264-b002.sb14"><strong><em>水陸兩棲<span class="en" lang="en">Amphibious</span>。</em></strong>黑龍可以在空氣和水中呼吸。</p>
+<p class="sb-entry" id="p264-b002.sb15"><strong><em>傳奇抗性<span class="en" lang="en">Legendary Resistance</span>（3/日，或巢穴內4/日）。</em></strong>黑龍豁免失敗時，可以將其改為豁免成功。</p>
+<h6 class="sb-section" id="actions-10">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p264-b002.sb17"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>黑龍發動三次撕裂攻擊，其可以將其中一次攻擊替換為使用施法施展<em>°強酸箭Acid Arrow</em>（三環版本）。</p>
+<p class="sb-entry" id="p264-b002.sb18"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近戰攻擊檢定：</em>+11，觸及10尺。<em>命中：</em>13（2d6+6）揮砍傷害外加4（1d8）強酸傷害。</p>
+<p class="sb-entry" id="p264-b002.sb19"><strong><em>強酸吐息<span class="en" lang="en">Acid Breath</span>（充能5~6）。</em></strong><em>敏捷豁免檢定：</em>DC18，60尺長、5尺寬的線狀區域內的每名生物。<em>失敗：</em>54（12d8）強酸傷害。<em>成功：</em>半傷。</p>
+<p class="sb-entry" id="p264-b002.sb20"><strong><em>施法<span class="en" lang="en">Spellcasting</span>。</em></strong>黑龍施展以下一道法術，無需材料成分並使用魅力作為施法屬性（法術豁免DC17，法術攻擊命中+9）：</p>
+<ul class="sb-text spells" id="p264-b002.sb21">
+<li><strong>隨意施展：</strong><em>°強酸箭Acid Arrow</em>（三環版本），<em>偵測魔法Detect Magic</em>，<em>恐懼術Fear</em></li>
+<li><strong>每日各1次：</strong><em>死者交談Speak with Dead</em>，<em>濃酸球Vitriolic Sphere</em></li>
+</ul>
+<h6 class="sb-section" id="legendary-actions">傳奇動作<span class="en" lang="en">Legendary Actions</span></h6>
+<p class="sb-text intro" id="p264-b002.sb23"><em>傳奇動作次數：3（巢穴內4）。黑龍可以在另一生物的回合後立即消耗一次傳奇動作來執行以下一道動作。黑龍在其回合開始時回復所有已消耗的傳奇動作次數。</em></p>
+<p class="sb-entry" id="p264-b002.sb24"><strong><em>蟲群雲聚<span class="en" lang="en">Cloud of Insects</span>。</em></strong><em>敏捷豁免檢定：</em>DC17，單一120尺內黑龍可見的生物。<em>失敗：</em>22（4d10）毒素傷害，且目標為維持專注而進行的豁免檢定具有劣勢，直至其下個回合結束。<em>失敗或成功：</em>黑龍直至其下個回合開始都無法再執行此動作。</p>
+<p class="sb-entry" id="p264-b002.sb25"><strong><em>駭人威儀<span class="en" lang="en">Frightful Presence</span>。</em></strong>黑龍使用施法施展<em>恐懼術Fear</em>。黑龍直至其下個回合開始都無法再執行此動作。</p>
+<p class="sb-entry" id="p264-b002.sb26"><strong><em>撲殺<span class="en" lang="en">Pounce</span>。</em></strong>黑龍移動至多等於其速度一半的距離，並發動一次撕裂攻擊。</p>
+</section>
+<section class="statblock" id="p265-b001">
+<h5 class="sb-name" id="ancient-black-dragon"><span>遠古黑龍<span class="en" lang="en">Ancient Black Dragon</span></span><a class="anchor" href="#ancient-black-dragon" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p265-b001.sb2">超巨型龍類（色彩龍），混亂邪惡</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p265-b001.sb3"><strong>AC</strong> 22</p>
+<p class="sb-prop" id="p265-b001.sb4"><strong>先攻</strong> +16（26）</p>
+</div>
+<p class="sb-prop" id="p265-b001.sb5"><strong>HP</strong> 367（21d20+147）</p>
+<p class="sb-prop" id="p265-b001.sb6"><strong>速度</strong> 40尺，飛行80尺，游泳40尺</p>
+<table class="sb-abilities" id="p265-b001.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">27</span></th><td>+8</td><td>+8</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">14</span></th><td>+2</td><td>+9</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">25</span></th><td>+7</td><td>+7</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">15</span></th><td>+2</td><td>+9</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">22</span></th><td>+6</td><td>+6</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p265-b001.sb8"><strong>技能</strong> 察覺+16，隱匿+9</p>
+<p class="sb-prop" id="p265-b001.sb9"><strong>免疫</strong> 強酸</p>
+<p class="sb-prop" id="p265-b001.sb10"><strong>感官</strong> 盲視60尺，黑暗視覺120尺；被動察覺26</p>
+<p class="sb-prop" id="p265-b001.sb11"><strong>語言</strong> 通用語，龍語</p>
+<p class="sb-prop" id="p265-b001.sb12"><strong>CR</strong> 21（XP33,000，或巢穴內41,000；PB+7）</p>
+<h6 class="sb-section" id="traits-7">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p265-b001.sb14"><strong><em>水陸兩棲<span class="en" lang="en">Amphibious</span>。</em></strong>黑龍可以在空氣和水中呼吸。</p>
+<p class="sb-entry" id="p265-b001.sb15"><strong><em>傳奇抗性<span class="en" lang="en">Legendary Resistance</span>（4/日，或巢穴內5/日）。</em></strong>黑龍豁免失敗時，可以將其改為豁免成功。</p>
+<h6 class="sb-section" id="actions-11">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p265-b001.sb17"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>黑龍發動三次撕裂攻擊，其可以將其中一次攻擊替換為使用施法施展<em>°強酸箭Acid Arrow</em>（四環版本）。</p>
+<p class="sb-entry" id="p265-b001.sb18"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近戰攻擊檢定：</em>+15，觸及15尺。<em>命中：</em>17（2d8+8）揮砍傷害外加9（2d8）強酸傷害。</p>
+<p class="sb-entry" id="p265-b001.sb19"><strong><em>強酸吐息<span class="en" lang="en">Acid Breath</span>（充能5~6）。</em></strong><em>敏捷豁免檢定：</em>DC22，90尺長、10尺寬的線狀區域內的每名生物。<em>失敗：</em>67（15d8）強酸傷害。<em>成功：</em>半傷。</p>
+<p class="sb-entry" id="p265-b001.sb20"><strong><em>施法<span class="en" lang="en">Spellcasting</span>。</em></strong>黑龍施展以下一道法術，無需材料成分並使用魅力作為施法屬性（法術豁免DC21，法術攻擊命中+13）：</p>
+<ul class="sb-text spells" id="p265-b001.sb21">
+<li><strong>隨意施展：</strong><em>°強酸箭Acid Arrow</em>（四環版本），<em>偵測魔法Detect Magic</em>，<em>恐懼術Fear</em></li>
+<li><strong>每日各1次：</strong><em>喚起亡靈Create Undead</em>，<em>死者交談Speak with Dead</em>，<em>濃酸球Vitriolic Sphere</em>（五環版本）</li>
+</ul>
+<h6 class="sb-section" id="legendary-actions-1">傳奇動作<span class="en" lang="en">Legendary Actions</span></h6>
+<p class="sb-text intro" id="p265-b001.sb23"><em>傳奇動作次數：3（巢穴內4）。黑龍可以在另一生物的回合後立即消耗一次傳奇動作來執行以下一道動作。黑龍在其回合開始時回復所有已消耗的傳奇動作次數。</em></p>
+<p class="sb-entry" id="p265-b001.sb24"><strong><em>蟲群雲聚<span class="en" lang="en">Cloud of Insects</span>。</em></strong><em>敏捷豁免檢定：</em>DC21，單一120尺內黑龍可見的生物。<em>失敗：</em>33（6d10）毒素傷害，且目標為維持專注而進行的豁免檢定具有劣勢，直至其下個回合結束。<em>失敗或成功：</em>黑龍直至其下個回合開始都無法再執行此動作。</p>
+<p class="sb-entry" id="p265-b001.sb25"><strong><em>駭人威儀<span class="en" lang="en">Frightful Presence</span>。</em></strong>黑龍使用施法施展<em>恐懼術Fear</em>。黑龍直至其下個回合開始都無法再執行此動作。</p>
+<p class="sb-entry" id="p265-b001.sb26"><strong><em>撲殺<span class="en" lang="en">Pounce</span>。</em></strong>黑龍移動至多等於其速度一半的距離，並發動一次撕裂攻擊。</p>
+</section>
+<h2 id="black-pudding">黑布丁<span class="en" lang="en">Black Pudding</span><a class="anchor" href="#black-pudding" aria-label="本節連結">#</a></h2>
+<section class="statblock" id="p265-b003">
+<h5 class="sb-name" id="black-pudding-1"><span>黑布丁<span class="en" lang="en">Black Pudding</span></span><a class="anchor" href="#black-pudding-1" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p265-b003.sb2">大型軟泥，無陣營</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p265-b003.sb3"><strong>AC</strong> 7</p>
+<p class="sb-prop" id="p265-b003.sb4"><strong>先攻</strong> -3（7）</p>
+</div>
+<p class="sb-prop" id="p265-b003.sb5"><strong>HP</strong> 68（8d10+24）</p>
+<p class="sb-prop" id="p265-b003.sb6"><strong>速度</strong> 20尺，攀爬20尺</p>
+<table class="sb-abilities" id="p265-b003.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">5</span></th><td>-3</td><td>-3</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">16</span></th><td>+3</td><td>+3</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">1</span></th><td>-5</td><td>-5</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">6</span></th><td>-2</td><td>-2</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">1</span></th><td>-5</td><td>-5</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p265-b003.sb8"><strong>免疫</strong> 強酸，寒冷，閃電，揮砍；魅惑，耳聾，力竭，恐慌，受擒，倒地，束縛</p>
+<p class="sb-prop" id="p265-b003.sb9"><strong>感官</strong> 盲視60尺；被動察覺8</p>
+<p class="sb-prop" id="p265-b003.sb10"><strong>語言</strong> 無</p>
+<p class="sb-prop" id="p265-b003.sb11"><strong>CR</strong> 4（XP1,100；PB+2）</p>
+<h6 class="sb-section" id="traits-8">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p265-b003.sb13"><strong><em>無定形<span class="en" lang="en">Amorphous</span>。</em></strong>布丁可以移動穿過最窄1寸寬的空間，而無需為此消耗額外的移動力。</p>
+<p class="sb-entry" id="p265-b003.sb14"><strong><em>腐蝕形態<span class="en" lang="en">Corrosive Form</span>。</em></strong>生物以近戰攻擊檢定命中布丁時，其受到4（1d8）強酸傷害。非魔法彈藥在命中布丁並造成傷害後立即被摧毀。非魔法武器在對布丁造成傷害並與其接觸後，立即累積-1的攻擊檢定減值。若該武器的減值達到-5，則其被摧毀。對武器施展<em>修復術Mending</em>可以移除這一減值。</p>
+<p class="sb-text" id="p265-b003.sb15">布丁可以用1分鐘蝕穿2尺厚的非魔法木材或金屬。</p>
+<p class="sb-entry" id="p265-b003.sb16"><strong><em>蛛行<span class="en" lang="en">Spider Climb</span>。</em></strong>布丁可以在難以攀爬的表面上攀爬，包括沿著天花板攀爬，且無需進行屬性檢定。</p>
+<h6 class="sb-section" id="actions-12">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p265-b003.sb18"><strong><em>消化偽肢<span class="en" lang="en">Dissolving Pseudopod</span>。</em></strong><em>近戰攻擊檢定：</em>+5，觸及10尺。<em>命中：</em>17（4d6+3）強酸傷害。目標著裝的非魔法護甲提供的AC承受-1的減值。若護甲的AC因減值降至10，則其被摧毀。對護甲施展<em>修復術Mending</em>可以移除這一減值。</p>
+<h6 class="sb-section" id="reactions-1">反應<span class="en" lang="en">Reactions</span></h6>
+<p class="sb-entry" id="p265-b003.sb20"><strong><em>分裂<span class="en" lang="en">Split</span>。</em></strong><em>觸發：</em>在體型為大型或中型且具有10+生命值期間，布丁進入浴血，或遭受閃電傷害或揮砍傷害。<em>響應：</em>布丁分裂為兩塊新的<strong>黑布丁</strong>。每塊新布丁的體型都比原布丁小一級，並按原布丁的先攻值行動。原布丁的生命值平均分配給新布丁（向下取整）。</p>
+</section>
+<h2 id="blink-dog">閃現犬<span class="en" lang="en">Blink Dog</span><a class="anchor" href="#blink-dog" aria-label="本節連結">#</a></h2>
+<section class="statblock" id="p266-b002">
+<h5 class="sb-name" id="blink-dog-1"><span>閃現犬<span class="en" lang="en">Blink Dog</span></span><a class="anchor" href="#blink-dog-1" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p266-b002.sb2">中型精類，守序善良</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p266-b002.sb3"><strong>AC</strong> 13</p>
+<p class="sb-prop" id="p266-b002.sb4"><strong>先攻</strong> +3（13）</p>
+</div>
+<p class="sb-prop" id="p266-b002.sb5"><strong>HP</strong> 22（4d8+4）</p>
+<p class="sb-prop" id="p266-b002.sb6"><strong>速度</strong> 40尺</p>
+<table class="sb-abilities" id="p266-b002.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">17</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">12</span></th><td>+1</td><td>+1</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">13</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">11</span></th><td>+0</td><td>+0</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p266-b002.sb8"><strong>技能</strong> 察覺+5，隱匿+5</p>
+<p class="sb-prop" id="p266-b002.sb9"><strong>感官</strong> 黑暗視覺60尺；被動察覺15</p>
+<p class="sb-prop" id="p266-b002.sb10"><strong>語言</strong> 閃現犬語；理解精靈語和木族語，但不會說</p>
+<p class="sb-prop" id="p266-b002.sb11"><strong>CR</strong> 1/4（XP50；PB+2）</p>
+<h6 class="sb-section" id="actions-13">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p266-b002.sb13"><strong><em>啃咬<span class="en" lang="en">Bite</span>。</em></strong><em>近戰攻擊檢定：</em>+5，觸及5尺。<em>命中：</em>5（1d4+3）穿刺傷害。</p>
+<h6 class="sb-section" id="bonus-actions-3">附贈動作<span class="en" lang="en">Bonus Actions</span></h6>
+<p class="sb-entry" id="p266-b002.sb15"><strong><em>傳送<span class="en" lang="en">Teleport</span>（充能4~6）。</em></strong>閃現犬傳送至多40尺至一處其可見的未佔據空間。</p>
+</section>
+<h2 id="blue-dragons">藍龍<span class="en" lang="en">Blue Dragons</span><a class="anchor" href="#blue-dragons" aria-label="本節連結">#</a></h2>
+<section class="statblock" id="p266-b004">
+<h5 class="sb-name" id="blue-dragon-wyrmling"><span>藍龍雛龍<span class="en" lang="en">Blue Dragon Wyrmling</span></span><a class="anchor" href="#blue-dragon-wyrmling" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p266-b004.sb2">中型龍類（色彩龍），守序邪惡</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p266-b004.sb3"><strong>AC</strong> 17</p>
+<p class="sb-prop" id="p266-b004.sb4"><strong>先攻</strong> +2（12）</p>
+</div>
+<p class="sb-prop" id="p266-b004.sb5"><strong>HP</strong> 65（10d8+20）</p>
+<p class="sb-prop" id="p266-b004.sb6"><strong>速度</strong> 30尺，掘穴15尺，飛行60尺</p>
+<table class="sb-abilities" id="p266-b004.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">17</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">10</span></th><td>+0</td><td>+2</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">15</span></th><td>+2</td><td>+2</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">11</span></th><td>+0</td><td>+2</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">15</span></th><td>+2</td><td>+2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p266-b004.sb8"><strong>技能</strong> 察覺+4，隱匿+2</p>
+<p class="sb-prop" id="p266-b004.sb9"><strong>免疫</strong> 閃電</p>
+<p class="sb-prop" id="p266-b004.sb10"><strong>感官</strong> 盲視10尺，黑暗視覺60尺；被動察覺14</p>
+<p class="sb-prop" id="p266-b004.sb11"><strong>語言</strong> 龍語</p>
+<p class="sb-prop" id="p266-b004.sb12"><strong>CR</strong> 3（XP700；PB+2）</p>
+<h6 class="sb-section" id="actions-14">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p266-b004.sb14"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>藍龍發動兩次撕裂攻擊。</p>
+<p class="sb-entry" id="p266-b004.sb15"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近戰攻擊檢定：</em>+5，觸及5尺。<em>命中：</em>8（1d10+3）揮砍傷害外加3（1d6）閃電傷害。</p>
+<p class="sb-entry" id="p266-b004.sb16"><strong><em>閃電吐息<span class="en" lang="en">Lightning Breath</span>（充能5~6）。</em></strong><em>敏捷豁免檢定：</em>DC12，30尺長、5尺寬的線狀區域內的每名生物。<em>失敗：</em>21（6d6）閃電傷害。<em>成功：</em>半傷。</p>
+</section>
+<section class="statblock" id="p266-b005">
+<h5 class="sb-name" id="young-blue-dragon"><span>青年藍龍<span class="en" lang="en">Young Blue Dragon</span></span><a class="anchor" href="#young-blue-dragon" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p266-b005.sb2">大型龍類（色彩龍），守序邪惡</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p266-b005.sb3"><strong>AC</strong> 18</p>
+<p class="sb-prop" id="p266-b005.sb4"><strong>先攻</strong> +4（14）</p>
+</div>
+<p class="sb-prop" id="p266-b005.sb5"><strong>HP</strong> 152（16d10+64）</p>
+<p class="sb-prop" id="p266-b005.sb6"><strong>速度</strong> 40尺，掘穴20尺，飛行80尺</p>
+<table class="sb-abilities" id="p266-b005.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">21</span></th><td>+5</td><td>+5</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">10</span></th><td>+0</td><td>+4</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">19</span></th><td>+4</td><td>+4</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">13</span></th><td>+1</td><td>+5</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">17</span></th><td>+3</td><td>+3</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p266-b005.sb8"><strong>技能</strong> 察覺+9，隱匿+4</p>
+<p class="sb-prop" id="p266-b005.sb9"><strong>免疫</strong> 閃電</p>
+<p class="sb-prop" id="p266-b005.sb10"><strong>感官</strong> 盲視30尺，黑暗視覺120尺；被動察覺19</p>
+<p class="sb-prop" id="p266-b005.sb11"><strong>語言</strong> 通用語，龍語</p>
+<p class="sb-prop" id="p266-b005.sb12"><strong>CR</strong> 9（XP5,000；PB+4）</p>
+<h6 class="sb-section" id="actions-15">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p266-b005.sb14"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>藍龍發動三次撕裂攻擊。</p>
+<p class="sb-entry" id="p266-b005.sb15"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近戰攻擊檢定：</em>+9，觸及10尺。<em>命中：</em>12（2d6+5）揮砍傷害外加5（1d10）閃電傷害。</p>
+<p class="sb-entry" id="p266-b005.sb16"><strong><em>閃電吐息<span class="en" lang="en">Lightning Breath</span>（充能5~6）。</em></strong><em>敏捷豁免檢定：</em>DC16，60尺長、5尺寬的線狀區域內的每名生物。<em>失敗：</em>55（10d10）閃電傷害。<em>成功：</em>半傷。</p>
+</section>
+<section class="statblock" id="p266-b006">
+<h5 class="sb-name" id="adult-blue-dragon"><span>成年藍龍<span class="en" lang="en">Adult Blue Dragon</span></span><a class="anchor" href="#adult-blue-dragon" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p266-b006.sb2">巨型龍類（色彩龍），守序邪惡</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p266-b006.sb3"><strong>AC</strong> 19</p>
+<p class="sb-prop" id="p266-b006.sb4"><strong>先攻</strong> +10（20）</p>
+</div>
+<p class="sb-prop" id="p266-b006.sb5"><strong>HP</strong> 212（17d12+102）</p>
+<p class="sb-prop" id="p266-b006.sb6"><strong>速度</strong> 40尺，掘穴30尺，飛行80尺</p>
+<table class="sb-abilities" id="p266-b006.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">25</span></th><td>+7</td><td>+7</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">10</span></th><td>+0</td><td>+5</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">23</span></th><td>+6</td><td>+6</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">15</span></th><td>+2</td><td>+7</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">20</span></th><td>+5</td><td>+5</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p266-b006.sb8"><strong>技能</strong> 察覺+12，隱匿+5</p>
+<p class="sb-prop" id="p266-b006.sb9"><strong>免疫</strong> 閃電</p>
+<p class="sb-prop" id="p266-b006.sb10"><strong>感官</strong> 盲視60尺，黑暗視覺120尺；被動察覺22</p>
+<p class="sb-prop" id="p266-b006.sb11"><strong>語言</strong> 通用語，龍語</p>
+<p class="sb-prop" id="p266-b006.sb12"><strong>CR</strong> 16（XP15,000，或巢穴內18,000；PB+5）</p>
+<h6 class="sb-section" id="traits-9">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p266-b006.sb14"><strong><em>傳奇抗性<span class="en" lang="en">Legendary Resistance</span>（3/日，或巢穴內4/日）。</em></strong>藍龍豁免失敗時，可以將其改為豁免成功。</p>
+<h6 class="sb-section" id="actions-16">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p266-b006.sb16"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>藍龍發動三次撕裂攻擊，其可以將其中一次攻擊替換為使用施法施展<em>粉碎音波Shatter</em>。</p>
+<p class="sb-entry" id="p266-b006.sb17"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近戰攻擊檢定：</em>+12，觸及10尺。<em>命中：</em>16（2d8+7）揮砍傷害外加5（1d10）閃電傷害。</p>
+<p class="sb-entry" id="p266-b006.sb18"><strong><em>閃電吐息<span class="en" lang="en">Lightning Breath</span>（充能5~6）。</em></strong><em>敏捷豁免檢定：</em>DC19，90尺長、5尺寬的線狀區域內的每名生物。<em>失敗：</em>60（11d10）閃電傷害。<em>成功：</em>半傷。</p>
+<p class="sb-entry" id="p266-b006.sb19"><strong><em>施法<span class="en" lang="en">Spellcasting</span>。</em></strong>藍龍施展以下一道法術，無需材料成分並使用魅力作為施法屬性（法術豁免DC18）：</p>
+<ul class="sb-text spells" id="p266-b006.sb20">
+<li><strong>隨意施展：</strong><em>偵測魔法Detect Magic</em>，<em>隱形術Invisibility</em>，<em>法師之手Mage Hand</em>，<em>粉碎音波Shatter</em></li>
+<li><strong>每日各1次：</strong><em>探知術Scrying</em>，<em>短訊術Sending</em></li>
+</ul>
+<h6 class="sb-section" id="legendary-actions-2">傳奇動作<span class="en" lang="en">Legendary Actions</span></h6>
+<p class="sb-text intro" id="p266-b006.sb22"><em>傳奇動作次數：3（巢穴內4）。藍龍可以在另一生物的回合後立即消耗一次傳奇動作來執行以下一道動作。藍龍在其回合開始時回復所有已消耗的傳奇動作次數。</em></p>
+<p class="sb-entry" id="p266-b006.sb23"><strong><em>翔空無影<span class="en" lang="en">Cloaked Flight</span>。</em></strong>藍龍使用施法對自身施展<em>隱形術Invisibility</em>，並且可以飛行至多等於其飛行速度一半的距離。藍龍直至其下個回合開始都無法再執行此動作。</p>
+<p class="sb-entry" id="p266-b006.sb24"><strong><em>音爆<span class="en" lang="en">Sonic Boom</span>。</em></strong>藍龍使用施法施展<em>粉碎音波Shatter</em>。藍龍直至其下個回合開始都無法再執行此動作。</p>
+<p class="sb-entry" id="p266-b006.sb25"><strong><em>尾掃<span class="en" lang="en">Tail Swipe</span>。</em></strong>藍龍發動一次撕裂攻擊。</p>
+</section>
+<section class="statblock" id="p267-b001">
+<h5 class="sb-name" id="ancient-blue-dragon"><span>遠古藍龍<span class="en" lang="en">Ancient Blue Dragon</span></span><a class="anchor" href="#ancient-blue-dragon" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p267-b001.sb2">超巨型龍類（色彩龍），守序邪惡</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p267-b001.sb3"><strong>AC</strong> 22</p>
+<p class="sb-prop" id="p267-b001.sb4"><strong>先攻</strong> +14（24）</p>
+</div>
+<p class="sb-prop" id="p267-b001.sb5"><strong>HP</strong> 481（26d20+208）</p>
+<p class="sb-prop" id="p267-b001.sb6"><strong>速度</strong> 40尺，掘穴40尺，飛行80尺</p>
+<table class="sb-abilities" id="p267-b001.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">29</span></th><td>+9</td><td>+9</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">10</span></th><td>+0</td><td>+7</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">27</span></th><td>+8</td><td>+8</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">17</span></th><td>+3</td><td>+10</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">25</span></th><td>+7</td><td>+7</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p267-b001.sb8"><strong>技能</strong> 察覺+17，隱匿+7</p>
+<p class="sb-prop" id="p267-b001.sb9"><strong>免疫</strong> 閃電</p>
+<p class="sb-prop" id="p267-b001.sb10"><strong>感官</strong> 盲視60尺，黑暗視覺120尺；被動察覺27</p>
+<p class="sb-prop" id="p267-b001.sb11"><strong>語言</strong> 通用語，龍語</p>
+<p class="sb-prop" id="p267-b001.sb12"><strong>CR</strong> 23（XP50,000，或巢穴內62,000；PB+7）</p>
+<h6 class="sb-section" id="traits-10">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p267-b001.sb14"><strong><em>傳奇抗性<span class="en" lang="en">Legendary Resistance</span>（4/日，或巢穴內5/日）。</em></strong>藍龍豁免失敗時，可以將其改為豁免成功。</p>
+<h6 class="sb-section" id="actions-17">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p267-b001.sb16"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>藍龍發動三次撕裂攻擊，其可以將其中一次攻擊替換為使用施法施展<em>粉碎音波Shatter</em>（三環版本）。</p>
+<p class="sb-entry" id="p267-b001.sb17"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近戰攻擊檢定：</em>+16，觸及15尺。<em>命中：</em>18（2d8+9）揮砍傷害外加11（2d10）閃電傷害。</p>
+<p class="sb-entry" id="p267-b001.sb18"><strong><em>閃電吐息<span class="en" lang="en">Lightning Breath</span>（充能5~6）。</em></strong><em>敏捷豁免檢定：</em>DC23，120尺長、10尺寬的線狀區域內的每名生物。<em>失敗：</em>88（16d10）閃電傷害。<em>成功：</em>半傷。</p>
+<p class="sb-entry" id="p267-b001.sb19"><strong><em>施法<span class="en" lang="en">Spellcasting</span>。</em></strong>藍龍施展以下一道法術，無需材料成分並使用魅力作為施法屬性（法術豁免DC22）：</p>
+<ul class="sb-text spells" id="p267-b001.sb20">
+<li><strong>隨意施展：</strong><em>偵測魔法Detect Magic</em>，<em>隱形術Invisibility</em>，<em>法師之手Mage Hand</em>，<em>粉碎音波Shatter</em>（三環版本）</li>
+<li><strong>每日各1次：</strong><em>探知術Scrying</em>，<em>短訊術Sending</em></li>
+</ul>
+<h6 class="sb-section" id="legendary-actions-3">傳奇動作<span class="en" lang="en">Legendary Actions</span></h6>
+<p class="sb-text intro" id="p267-b001.sb22"><em>傳奇動作次數：3（巢穴內4）。藍龍可以在另一生物的回合後立即消耗一次傳奇動作來執行以下一道動作。藍龍在其回合開始時回復所有已消耗的傳奇動作次數。</em></p>
+<p class="sb-entry" id="p267-b001.sb23"><strong><em>翔空無影<span class="en" lang="en">Cloaked Flight</span>。</em></strong>藍龍使用施法對自身施展<em>隱形術Invisibility</em>，並且可以飛行至多等於其飛行速度一半的距離。藍龍直至其下個回合開始都無法再執行此動作。</p>
+<p class="sb-entry" id="p267-b001.sb24"><strong><em>音爆<span class="en" lang="en">Sonic Boom</span>。</em></strong>藍龍使用施法施展<em>粉碎音波Shatter</em>（三環版本）。藍龍直至其下個回合開始都無法再執行此動作。</p>
+<p class="sb-entry" id="p267-b001.sb25"><strong><em>尾掃<span class="en" lang="en">Tail Swipe</span>。</em></strong>藍龍發動一次撕裂攻擊。</p>
+</section>
+<h2 id="bone-devil">骨魔<span class="en" lang="en">Bone Devil</span><a class="anchor" href="#bone-devil" aria-label="本節連結">#</a></h2>
+<section class="statblock" id="p267-b003">
+<h5 class="sb-name" id="bone-devil-1"><span>骨魔<span class="en" lang="en">Bone Devil</span></span><a class="anchor" href="#bone-devil-1" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p267-b003.sb2">大型邪魔（魔鬼），守序邪惡</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p267-b003.sb3"><strong>AC</strong> 16</p>
+<p class="sb-prop" id="p267-b003.sb4"><strong>先攻</strong> +7（17）</p>
+</div>
+<p class="sb-prop" id="p267-b003.sb5"><strong>HP</strong> 161（17d10+68）</p>
+<p class="sb-prop" id="p267-b003.sb6"><strong>速度</strong> 40尺，飛行40尺</p>
+<table class="sb-abilities" id="p267-b003.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">18</span></th><td>+4</td><td>+8</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">18</span></th><td>+4</td><td>+4</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">13</span></th><td>+1</td><td>+5</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">14</span></th><td>+2</td><td>+6</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">16</span></th><td>+3</td><td>+7</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p267-b003.sb8"><strong>技能</strong> 欺瞞+7，洞悉+6</p>
+<p class="sb-prop" id="p267-b003.sb9"><strong>抗性</strong> 寒冷</p>
+<p class="sb-prop" id="p267-b003.sb10"><strong>免疫</strong> 火焰，毒素；中毒</p>
+<p class="sb-prop" id="p267-b003.sb11"><strong>感官</strong> 黑暗視覺120尺（不受魔法黑暗阻礙）；被動察覺12</p>
+<p class="sb-prop" id="p267-b003.sb12"><strong>語言</strong> 煉獄語；心靈感應120尺</p>
+<p class="sb-prop" id="p267-b003.sb13"><strong>CR</strong> 9（XP5,000；PB+4）</p>
+<h6 class="sb-section" id="traits-11">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p267-b003.sb15"><strong><em>魔鬼復甦<span class="en" lang="en">Diabolical Restoration</span>。</em></strong>若骨魔在九層地獄之外死亡，其身體會化為硫磺煙霧消失，並立即獲得一具新的身體，在九層地獄的某處以全部生命值復活。</p>
+<p class="sb-entry" id="p267-b003.sb16"><strong><em>魔法抗性<span class="en" lang="en">Magic Resistance</span>。</em></strong>骨魔對抗法術和其他魔法效應時進行的豁免檢定具有優勢。</p>
+<h6 class="sb-section" id="actions-18">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p267-b003.sb18"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>骨魔發動兩次爪擊攻擊和一次地獄釘刺攻擊。</p>
+<p class="sb-entry" id="p267-b003.sb19"><strong><em>爪擊<span class="en" lang="en">Claw</span>。</em></strong><em>近戰攻擊檢定：</em>+8，觸及10尺。<em>命中：</em>13（2d8+4）揮砍傷害。</p>
+<p class="sb-entry" id="p267-b003.sb20"><strong><em>地獄釘刺<span class="en" lang="en">Infernal Sting</span>。</em></strong><em>近戰攻擊檢定：</em>+8，觸及10尺。<em>命中：</em>15（2d10+4）穿刺傷害外加18（4d8）毒素傷害，且目標陷入中毒狀態直至骨魔的下個回合開始。中毒期間，目標無法恢復生命值。</p>
+</section>
+<h2 id="brass-dragons">黃銅龍<span class="en" lang="en">Brass Dragons</span><a class="anchor" href="#brass-dragons" aria-label="本節連結">#</a></h2>
+<section class="statblock" id="p268-b002">
+<h5 class="sb-name" id="brass-dragon-wyrmling"><span>黃銅龍雛龍<span class="en" lang="en">Brass Dragon Wyrmling</span></span><a class="anchor" href="#brass-dragon-wyrmling" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p268-b002.sb2">中型龍類（金屬龍），混亂善良</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p268-b002.sb3"><strong>AC</strong> 15</p>
+<p class="sb-prop" id="p268-b002.sb4"><strong>先攻</strong> +2（12）</p>
+</div>
+<p class="sb-prop" id="p268-b002.sb5"><strong>HP</strong> 22（4d8+4）</p>
+<p class="sb-prop" id="p268-b002.sb6"><strong>速度</strong> 30尺，掘穴15尺，飛行60尺</p>
+<table class="sb-abilities" id="p268-b002.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">15</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">10</span></th><td>+0</td><td>+2</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">13</span></th><td>+1</td><td>+1</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">11</span></th><td>+0</td><td>+2</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">13</span></th><td>+1</td><td>+1</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p268-b002.sb8"><strong>技能</strong> 察覺+4，隱匿+2</p>
+<p class="sb-prop" id="p268-b002.sb9"><strong>免疫</strong> 火焰</p>
+<p class="sb-prop" id="p268-b002.sb10"><strong>感官</strong> 盲視10尺，黑暗視覺60尺；被動察覺14</p>
+<p class="sb-prop" id="p268-b002.sb11"><strong>語言</strong> 龍語</p>
+<p class="sb-prop" id="p268-b002.sb12"><strong>CR</strong> 1（XP200；PB+2）</p>
+<h6 class="sb-section" id="actions-19">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p268-b002.sb14"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近戰攻擊檢定：</em>+4，觸及5尺。<em>命中：</em>7（1d10+2）揮砍傷害。</p>
+<p class="sb-entry" id="p268-b002.sb15"><strong><em>火焰吐息<span class="en" lang="en">Fire Breath</span>（充能5~6）。</em></strong><em>敏捷豁免檢定：</em>DC11，20尺長、5尺寬的線狀區域內的每名生物。<em>失敗：</em>14（4d6）火焰傷害。<em>成功：</em>半傷。</p>
+<p class="sb-entry" id="p268-b002.sb16"><strong><em>睡眠吐息<span class="en" lang="en">Sleep Breath</span>。</em></strong><em>體質豁免檢定：</em>DC11，15尺錐形區域內的每名生物。<em>失敗：</em>目標陷入失能狀態直至其下個回合結束，此時目標重複豁免。<em>再次失敗：</em>目標陷入昏迷狀態，持續1分鐘。若目標受到傷害，或其5尺內的一名生物執行一個動作將其喚醒，則目標身上的此效應結束。</p>
+</section>
+<section class="statblock" id="p268-b003">
+<h5 class="sb-name" id="young-brass-dragon"><span>青年黃銅龍<span class="en" lang="en">Young Brass Dragon</span></span><a class="anchor" href="#young-brass-dragon" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p268-b003.sb2">大型龍類（金屬龍），混亂善良</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p268-b003.sb3"><strong>AC</strong> 17</p>
+<p class="sb-prop" id="p268-b003.sb4"><strong>先攻</strong> +3（13）</p>
+</div>
+<p class="sb-prop" id="p268-b003.sb5"><strong>HP</strong> 110（13d10+39）</p>
+<p class="sb-prop" id="p268-b003.sb6"><strong>速度</strong> 40尺，掘穴20尺，飛行80尺</p>
+<table class="sb-abilities" id="p268-b003.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">19</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">10</span></th><td>+0</td><td>+3</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">17</span></th><td>+3</td><td>+3</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">11</span></th><td>+0</td><td>+3</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">15</span></th><td>+2</td><td>+2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p268-b003.sb8"><strong>技能</strong> 察覺+6，說服+5，隱匿+3</p>
+<p class="sb-prop" id="p268-b003.sb9"><strong>免疫</strong> 火焰</p>
+<p class="sb-prop" id="p268-b003.sb10"><strong>感官</strong> 盲視30尺，黑暗視覺120尺；被動察覺16</p>
+<p class="sb-prop" id="p268-b003.sb11"><strong>語言</strong> 通用語，龍語</p>
+<p class="sb-prop" id="p268-b003.sb12"><strong>CR</strong> 6（XP2,300；PB+3）</p>
+<h6 class="sb-section" id="actions-20">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p268-b003.sb14"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>黃銅龍發動三次撕裂攻擊，其可以將其中兩次攻擊替換為使用睡眠吐息。</p>
+<p class="sb-entry" id="p268-b003.sb15"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近戰攻擊檢定：</em>+7，觸及10尺。<em>命中：</em>15（2d10+4）揮砍傷害。</p>
+<p class="sb-entry" id="p268-b003.sb16"><strong><em>火焰吐息<span class="en" lang="en">Fire Breath</span>（充能5~6）</em></strong><strong>。</strong><em>敏捷豁免檢定：</em>DC14，40尺長、5尺寬的線狀區域內的每名生物。<em>失敗：</em>38（11d6）火焰傷害。<em>成功：</em>半傷。</p>
+<p class="sb-entry" id="p268-b003.sb17"><strong><em>睡眠吐息<span class="en" lang="en">Sleep Breath</span>。</em></strong><em>體質豁免檢定：</em>DC14，30尺錐形區域內的每名生物。<em>失敗：</em>目標陷入失能狀態直至其下個回合結束，此時目標重複豁免。<em>再次失敗：</em>目標陷入昏迷狀態，持續1分鐘。若目標受到傷害，或其5尺內的一名生物執行一個動作將其喚醒，則目標身上的此效應結束。</p>
+</section>
+<section class="statblock" id="p268-b004">
+<h5 class="sb-name" id="adult-brass-dragon"><span>成年黃銅龍<span class="en" lang="en">Adult Brass Dragon</span></span><a class="anchor" href="#adult-brass-dragon" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p268-b004.sb2">巨型龍類（金屬龍），混亂善良</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p268-b004.sb3"><strong>AC</strong> 18</p>
+<p class="sb-prop" id="p268-b004.sb4"><strong>先攻</strong> +10（20）</p>
+</div>
+<p class="sb-prop" id="p268-b004.sb5"><strong>HP</strong> 172（15d12+75）</p>
+<p class="sb-prop" id="p268-b004.sb6"><strong>速度</strong> 40尺，掘穴30尺，飛行80尺</p>
+<table class="sb-abilities" id="p268-b004.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">23</span></th><td>+6</td><td>+6</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">10</span></th><td>+0</td><td>+5</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">21</span></th><td>+5</td><td>+5</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">13</span></th><td>+1</td><td>+6</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">17</span></th><td>+3</td><td>+3</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p268-b004.sb8"><strong>技能</strong> 歷史+7，察覺+11，說服+8，隱匿+5</p>
+<p class="sb-prop" id="p268-b004.sb9"><strong>免疫</strong> 火焰</p>
+<p class="sb-prop" id="p268-b004.sb10"><strong>感官</strong> 盲視60尺，黑暗視覺120尺；被動察覺21</p>
+<p class="sb-prop" id="p268-b004.sb11"><strong>語言</strong> 通用語，龍語</p>
+<p class="sb-prop" id="p268-b004.sb12"><strong>CR</strong> 13（XP10,000，或巢穴內11,500；PB+5）</p>
+<h6 class="sb-section" id="traits-12">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p268-b004.sb14"><strong><em>傳奇抗性<span class="en" lang="en">Legendary Resistance</span>（3/日，或巢穴內4/日）。</em></strong>黃銅龍豁免失敗時，可以將其改為豁免成功。</p>
+<h6 class="sb-section" id="actions-21">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p268-b004.sb16"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>黃銅龍發動三次撕裂攻擊，其可以將其中一次攻擊替換為使用（A）睡眠吐息或（B）施法施展<em>灼熱射線Scorching Ray</em>。</p>
+<p class="sb-entry" id="p268-b004.sb17"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近戰攻擊檢定：</em>+11，觸及10尺。<em>命中：</em>17（2d10+6）揮砍傷害外加4（1d8）火焰傷害。</p>
+<p class="sb-entry" id="p268-b004.sb18"><strong><em>火焰吐息<span class="en" lang="en">Fire Breath</span>（充能5~6）</em></strong><strong>。</strong><em>敏捷豁免檢定：</em>DC18，60尺長、5尺寬的線狀區域內的每名生物。<em>失敗：</em>45（10d8）火焰傷害。<em>成功：</em>半傷。</p>
+<p class="sb-entry" id="p268-b004.sb19"><strong><em>睡眠吐息<span class="en" lang="en">Sleep Breath</span>。</em></strong><em>體質豁免檢定：</em>DC18，60尺錐形區域內的每名生物。<em>失敗：</em>目標陷入失能狀態直至其下個回合結束，此時目標重複豁免。<em>再次失敗：</em>目標陷入昏迷狀態，持續10分鐘。若目標受到傷害，或其5尺內的一名生物執行一個動作將其喚醒，則目標身上的此效應結束。</p>
+<p class="sb-entry" id="p268-b004.sb20"><strong><em>施法<span class="en" lang="en">Spellcasting</span>。</em></strong>黃銅龍施展以下一道法術，無需材料成分並使用魅力作為施法屬性（法術豁免DC16）：</p>
+<ul class="sb-text spells" id="p268-b004.sb21">
+<li><strong>隨意施展：</strong><em>偵測魔法Detect Magic</em>，<em>次級幻象Minor Illusion</em>，<em>灼熱射線Scorching Ray</em>，<em>形體變化Shapechange</em>（僅限野獸或類人生物形態，不會因此法術獲得臨時生命值，且維持此法術無需專注或保有臨時生命值），<em>動物交談Speak with Animals</em></li>
+<li><strong>每日各1次：</strong><em>偵測思想Detect Thoughts</em>，<em>操控天氣Control Weather</em></li>
+</ul>
+<h6 class="sb-section" id="legendary-actions-4">傳奇動作<span class="en" lang="en">Legendary Actions</span></h6>
+<p class="sb-text intro" id="p268-b004.sb23"><em>傳奇動作次數：3（巢穴內4）。黃銅龍可以在另一生物的回合後立即消耗一次傳奇動作來執行以下一道動作。黃銅龍在其回合開始時回復所有已消耗的傳奇動作次數。</em></p>
+<p class="sb-entry" id="p268-b004.sb24"><strong><em>光炎燒卻<span class="en" lang="en">Blazing Light</span>。</em></strong>黃銅龍使用施法施展<em>灼熱射線Scorching Ray</em>。</p>
+<p class="sb-entry" id="p268-b004.sb25"><strong><em>撲殺<span class="en" lang="en">Pounce</span>。</em></strong>黃銅龍移動至多等於其速度一半的距離，並發動一次撕裂攻擊。</p>
+<p class="sb-entry" id="p268-b004.sb26"><strong><em>塵沙灼<span class="en" lang="en">Scorching Sands</span>。</em></strong><em>敏捷豁免檢定：</em>DC16，單一120尺內黃銅龍可見的生物。<em>失敗：</em>27（6d8）火焰傷害，且目標的速度減半，直至其下個回合結束。<em>失敗或成功：</em>黃銅龍直至其下個回合開始都無法再執行此動作。</p>
+</section>
+<section class="statblock" id="p269-b001">
+<h5 class="sb-name" id="ancient-brass-dragon"><span>遠古黃銅龍<span class="en" lang="en">Ancient Brass Dragon</span></span><a class="anchor" href="#ancient-brass-dragon" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p269-b001.sb2">超巨型龍類（金屬龍），混亂善良</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p269-b001.sb3"><strong>AC</strong> 20</p>
+<p class="sb-prop" id="p269-b001.sb4"><strong>先攻</strong> +12（22）</p>
+</div>
+<p class="sb-prop" id="p269-b001.sb5"><strong>HP</strong> 332（19d20+133）</p>
+<p class="sb-prop" id="p269-b001.sb6"><strong>速度</strong> 40尺，掘穴40尺，飛行80尺</p>
+<table class="sb-abilities" id="p269-b001.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">27</span></th><td>+8</td><td>+8</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">10</span></th><td>+0</td><td>+6</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">25</span></th><td>+7</td><td>+7</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">15</span></th><td>+2</td><td>+8</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">22</span></th><td>+6</td><td>+6</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p269-b001.sb8"><strong>技能</strong> 歷史+9，察覺+14，說服+12，隱匿+6</p>
+<p class="sb-prop" id="p269-b001.sb9"><strong>免疫</strong> 火焰</p>
+<p class="sb-prop" id="p269-b001.sb10"><strong>感官</strong> 盲視60尺，黑暗視覺120尺；被動察覺24</p>
+<p class="sb-prop" id="p269-b001.sb11"><strong>語言</strong> 通用語，龍語</p>
+<p class="sb-prop" id="p269-b001.sb12"><strong>CR</strong> 20（XP25,000，或巢穴內33,000；PB+6）</p>
+<h6 class="sb-section" id="traits-13">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p269-b001.sb14"><strong><em>傳奇抗性<span class="en" lang="en">Legendary Resistance</span>（4/日，或巢穴內5/日）。</em></strong>黃銅龍豁免失敗時，可以將其改為豁免成功。</p>
+<h6 class="sb-section" id="actions-22">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p269-b001.sb16"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>黃銅龍發動三次撕裂攻擊，其可以將其中一次攻擊替換為使用（A）睡眠吐息或（B）施法施展<em>灼熱射線Scorching Ray</em>（三環版本）。</p>
+<p class="sb-entry" id="p269-b001.sb17"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近戰攻擊檢定：</em>+14，觸及15尺。<em>命中：</em>19（2d10+8）揮砍傷害外加7（2d6）火焰傷害。</p>
+<p class="sb-entry" id="p269-b001.sb18"><strong><em>火焰吐息<span class="en" lang="en">Fire Breath</span>（充能5~6）</em></strong><strong>。</strong><em>敏捷豁免檢定：</em>DC21，90尺長、5尺寬的線狀區域內的每名生物。<em>失敗：</em>58（13d8）火焰傷害。<em>成功：</em>半傷。</p>
+<p class="sb-entry" id="p269-b001.sb19"><strong><em>睡眠吐息<span class="en" lang="en">Sleep Breath</span>。</em></strong><em>體質豁免檢定：</em>DC21，90尺錐形區域內的每名生物。<em>失敗：</em>目標陷入失能狀態直至其下個回合結束，此時目標重複豁免。<em>再次失敗：</em>目標陷入昏迷狀態，持續10分鐘。若目標受到傷害，或其5尺內的一名生物執行一個動作將其喚醒，則目標身上的此效應結束。</p>
+<p class="sb-entry" id="p269-b001.sb20"><strong><em>施法<span class="en" lang="en">Spellcasting</span>。</em></strong>黃銅龍施展以下一道法術，無需材料成分並使用魅力作為施法屬性（法術豁免DC20）：</p>
+<ul class="sb-text spells" id="p269-b001.sb21">
+<li><strong>隨意施展：</strong><em>偵測魔法Detect Magic</em>，<em>次級幻象Minor Illusion</em>，<em>灼熱射線Scorching Ray</em>（三環版本），<em>形體變化Shapechange</em>（僅限野獸或類人生物形態，不會因此法術獲得臨時生命值，且維持此法術無需專注或保有臨時生命值），<em>動物交談Speak with Animals</em></li>
+<li><strong>每日各1次：</strong><em>操控天氣Control Weather</em>，<em>偵測思想Detect Thoughts</em></li>
+</ul>
+<h6 class="sb-section" id="legendary-actions-5">傳奇動作<span class="en" lang="en">Legendary Actions</span></h6>
+<p class="sb-text intro" id="p269-b001.sb23"><em>傳奇動作次數：3（巢穴內4）。黃銅龍可以在另一生物的回合後立即消耗一次傳奇動作來執行以下一道動作。黃銅龍在其回合開始時回復所有已消耗的傳奇動作次數。</em></p>
+<p class="sb-entry" id="p269-b001.sb24"><strong><em>光炎燒卻<span class="en" lang="en">Blazing Light</span>。</em></strong>黃銅龍使用施法施展<em>灼熱射線Scorching Ray</em>（三環版本）。</p>
+<p class="sb-entry" id="p269-b001.sb25"><strong><em>撲殺<span class="en" lang="en">Pounce</span>。</em></strong>黃銅龍移動至多等於其速度一半的距離，並發動一次撕裂攻擊。</p>
+<p class="sb-entry" id="p269-b001.sb26"><strong><em>塵沙灼<span class="en" lang="en">Scorching Sands</span>。</em></strong><em>敏捷豁免檢定：</em>DC20，單一120尺內黃銅龍可見的生物。<em>失敗：</em>36（8d8）火焰傷害，且目標的速度減半，直至其下個回合結束。<em>失敗或成功：</em>黃銅龍直至其下個回合開始都無法再執行此動作。</p>
+</section>
+<h2 id="bronze-dragons">青銅龍<span class="en" lang="en">Bronze Dragons</span><a class="anchor" href="#bronze-dragons" aria-label="本節連結">#</a></h2>
+<section class="statblock" id="p269-b003">
+<h5 class="sb-name" id="bronze-dragon-wyrmling"><span>青銅龍雛龍<span class="en" lang="en">Bronze Dragon Wyrmling</span></span><a class="anchor" href="#bronze-dragon-wyrmling" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p269-b003.sb2">中型龍類（金屬龍），守序善良</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p269-b003.sb3"><strong>AC</strong> 15</p>
+<p class="sb-prop" id="p269-b003.sb4"><strong>先攻</strong> +2（12）</p>
+</div>
+<p class="sb-prop" id="p269-b003.sb5"><strong>HP</strong> 39（6d8+12）</p>
+<p class="sb-prop" id="p269-b003.sb6"><strong>速度</strong> 30尺，飛行60尺，游泳30尺</p>
+<table class="sb-abilities" id="p269-b003.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">17</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">10</span></th><td>+0</td><td>+2</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">15</span></th><td>+2</td><td>+2</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">11</span></th><td>+0</td><td>+2</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">15</span></th><td>+2</td><td>+2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p269-b003.sb8"><strong>技能</strong> 察覺+4，隱匿+2</p>
+<p class="sb-prop" id="p269-b003.sb9"><strong>免疫</strong> 閃電</p>
+<p class="sb-prop" id="p269-b003.sb10"><strong>感官</strong> 盲視10尺，黑暗視覺60尺；被動察覺14</p>
+<p class="sb-prop" id="p269-b003.sb11"><strong>語言</strong> 龍語</p>
+<p class="sb-prop" id="p269-b003.sb12"><strong>CR</strong> 2（XP450；PB+2）</p>
+<h6 class="sb-section" id="traits-14">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p269-b003.sb14"><strong><em>水陸兩棲<span class="en" lang="en">Amphibious</span>。</em></strong>青銅龍可以在空氣和水中呼吸。</p>
+<h6 class="sb-section" id="actions-23">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p269-b003.sb16"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>青銅龍發動兩次撕裂攻擊。</p>
+<p class="sb-entry" id="p269-b003.sb17"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近戰攻擊檢定：</em>+5，觸及5尺。<em>命中：</em>8（1d10+3）揮砍傷害。</p>
+<p class="sb-entry" id="p269-b003.sb18"><strong><em>閃電吐息<span class="en" lang="en">Lightning Breath</span>（充能5~6）</em></strong><strong>。</strong><em>敏捷豁免檢定：</em>DC12，40尺長、5尺寬的線狀區域內的每名生物。<em>失敗：</em>16（3d10）閃電傷害。<em>成功：</em>半傷。</p>
+<p class="sb-entry" id="p269-b003.sb19"><strong><em>斥力吐息<span class="en" lang="en">Repulsion Breath</span>。</em></strong><em>力量豁免檢定：</em>DC12，30尺錐形區域內的每名生物。<em>失敗：</em>目標被徑直推離青銅龍至多30尺，並陷入倒地狀態。</p>
+</section>
+<section class="statblock" id="p270-b001">
+<h5 class="sb-name" id="young-bronze-dragon"><span>青年青銅龍<span class="en" lang="en">Young Bronze Dragon</span></span><a class="anchor" href="#young-bronze-dragon" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p270-b001.sb2">大型龍類（金屬龍），守序善良</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p270-b001.sb3"><strong>AC</strong> 17</p>
+<p class="sb-prop" id="p270-b001.sb4"><strong>先攻</strong> +3（13）</p>
+</div>
+<p class="sb-prop" id="p270-b001.sb5"><strong>HP</strong> 142（15d10+60）</p>
+<p class="sb-prop" id="p270-b001.sb6"><strong>速度</strong> 40尺，飛行80尺，游泳40尺</p>
+<table class="sb-abilities" id="p270-b001.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">21</span></th><td>+5</td><td>+5</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">10</span></th><td>+0</td><td>+3</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">19</span></th><td>+4</td><td>+4</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">13</span></th><td>+1</td><td>+4</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">17</span></th><td>+3</td><td>+3</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p270-b001.sb8"><strong>技能</strong> 洞悉+4，察覺+7，隱匿+3</p>
+<p class="sb-prop" id="p270-b001.sb9"><strong>免疫</strong> 閃電</p>
+<p class="sb-prop" id="p270-b001.sb10"><strong>感官</strong> 盲視30尺，黑暗視覺120尺；被動察覺17</p>
+<p class="sb-prop" id="p270-b001.sb11"><strong>語言</strong> 通用語，龍語</p>
+<p class="sb-prop" id="p270-b001.sb12"><strong>CR</strong> 8（XP3,900；PB+3）</p>
+<h6 class="sb-section" id="traits-15">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p270-b001.sb14"><strong><em>水陸兩棲<span class="en" lang="en">Amphibious</span>。</em></strong>青銅龍可以在空氣和水中呼吸。</p>
+<h6 class="sb-section" id="actions-24">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p270-b001.sb16"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>青銅龍發動三次撕裂攻擊，其可以將其中一次攻擊替換為使用斥力吐息。</p>
+<p class="sb-entry" id="p270-b001.sb17"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近戰攻擊檢定：</em>+8，觸及10尺。<em>命中：</em>16（2d10+5）揮砍傷害。</p>
+<p class="sb-entry" id="p270-b001.sb18"><strong><em>閃電吐息<span class="en" lang="en">Lightning Breath</span>（充能5~6）</em></strong><strong>。</strong><em>敏捷豁免檢定：</em>DC15，60尺長、5尺寬的線狀區域內的每名生物。<em>失敗：</em>49（9d10）閃電傷害。<em>成功：</em>半傷。</p>
+<p class="sb-entry" id="p270-b001.sb19"><strong><em>斥力吐息<span class="en" lang="en">Repulsion Breath</span>。</em></strong><em>力量豁免檢定：</em>DC15，30尺錐形區域內的每名生物。<em>失敗：</em>目標被徑直推離青銅龍至多40尺，並陷入倒地狀態。</p>
+</section>
+<section class="statblock" id="p270-b002">
+<h5 class="sb-name" id="adult-bronze-dragon"><span>成年青銅龍<span class="en" lang="en">Adult Bronze Dragon</span></span><a class="anchor" href="#adult-bronze-dragon" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p270-b002.sb2">巨型龍類（金屬龍），守序善良</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p270-b002.sb3"><strong>AC</strong> 18</p>
+<p class="sb-prop" id="p270-b002.sb4"><strong>先攻</strong> +10（20）</p>
+</div>
+<p class="sb-prop" id="p270-b002.sb5"><strong>HP</strong> 212（17d12+102）</p>
+<p class="sb-prop" id="p270-b002.sb6"><strong>速度</strong> 40尺，飛行80尺，游泳40尺</p>
+<table class="sb-abilities" id="p270-b002.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">25</span></th><td>+7</td><td>+7</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">10</span></th><td>+0</td><td>+5</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">23</span></th><td>+6</td><td>+6</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">15</span></th><td>+2</td><td>+7</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">20</span></th><td>+5</td><td>+5</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p270-b002.sb8"><strong>技能</strong> 洞悉+7，察覺+12，隱匿+5</p>
+<p class="sb-prop" id="p270-b002.sb9"><strong>免疫</strong> 閃電</p>
+<p class="sb-prop" id="p270-b002.sb10"><strong>感官</strong> 盲視60尺，黑暗視覺120尺；被動察覺22</p>
+<p class="sb-prop" id="p270-b002.sb11"><strong>語言</strong> 通用語，龍語</p>
+<p class="sb-prop" id="p270-b002.sb12"><strong>CR</strong> 15（XP13,000，或巢穴內15,000；PB+5）</p>
+<h6 class="sb-section" id="traits-16">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p270-b002.sb14"><strong><em>水陸兩棲<span class="en" lang="en">Amphibious</span>。</em></strong>青銅龍可以在空氣和水中呼吸。</p>
+<p class="sb-entry" id="p270-b002.sb15"><strong><em>傳奇抗性<span class="en" lang="en">Legendary Resistance</span>（3/日，或巢穴內4/日）。</em></strong>青銅龍豁免失敗時，可以將其改為豁免成功。</p>
+<h6 class="sb-section" id="actions-25">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p270-b002.sb17"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>青銅龍發動三次撕裂攻擊，其可以將其中一次攻擊替換為使用（A）斥力吐息或（B）施法施展<em>光導箭Guiding Bolt</em>（二環版本）。</p>
+<p class="sb-entry" id="p270-b002.sb18"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近戰攻擊檢定：</em>+12，觸及10尺。<em>命中：</em>16（2d8+7）揮砍傷害外加5（1d10）閃電傷害。</p>
+<p class="sb-entry" id="p270-b002.sb19"><strong><em>閃電吐息<span class="en" lang="en">Lightning Breath</span>（充能5~6）</em></strong><strong>。</strong><em>敏捷豁免檢定：</em>DC19，90尺長、5尺寬的線狀區域內的每名生物。<em>失敗：</em>55（10d10）閃電傷害。<em>成功：</em>半傷。</p>
+<p class="sb-entry" id="p270-b002.sb20"><strong><em>斥力吐息<span class="en" lang="en">Repulsion Breath</span>。</em></strong><em>力量豁免檢定：</em>DC19，30尺錐形區域內的每名生物。<em>失敗：</em>目標被徑直推離青銅龍至多60尺，並陷入倒地狀態。</p>
+<p class="sb-entry" id="p270-b002.sb21"><strong><em>施法<span class="en" lang="en">Spellcasting</span>。</em></strong>青銅龍施展以下一道法術，無需材料成分並使用魅力作為施法屬性（法術豁免DC17，法術攻擊命中+10）：</p>
+<ul class="sb-text spells" id="p270-b002.sb22">
+<li><strong>隨意施展：</strong><em>偵測魔法Detect Magic</em>，<em>光導箭Guiding Bolt</em>（二環版本），<em>形體變化Shapechange</em>（僅限野獸或類人生物形態，不會因此法術獲得臨時生命值，且維持此法術無需專注或保有臨時生命值），<em>動物交談Speak with Animals</em>，<em>奇術Thaumaturgy</em></li>
+<li><strong>每日各1次：</strong><em>偵測思想Detect Thoughts</em>，<em>水下呼吸Water Breathing</em></li>
+</ul>
+<h6 class="sb-section" id="legendary-actions-6">傳奇動作<span class="en" lang="en">Legendary Actions</span></h6>
+<p class="sb-text intro" id="p270-b002.sb24"><em>傳奇動作次數：3（巢穴內4）。青銅龍可以在另一生物的回合後立即消耗一次傳奇動作來執行以下一道動作。青銅龍在其回合開始時回復所有已消耗的傳奇動作次數。</em></p>
+<p class="sb-entry" id="p270-b002.sb25"><strong><em>明光道標<span class="en" lang="en">Guiding Light</span>。</em></strong>青銅龍使用施法施展<em>光導箭Guiding Bolt</em>（二環版本）。</p>
+<p class="sb-entry" id="p270-b002.sb26"><strong><em>撲殺<span class="en" lang="en">Pounce</span>。</em></strong>青銅龍移動至多等於其速度一半的距離，並發動一次撕裂攻擊。</p>
+<p class="sb-entry" id="p270-b002.sb27"><strong><em>鳴雷霆爆<span class="en" lang="en">Thunderclap</span>。</em></strong><em>體質豁免檢定：</em>DC17，以90尺內青銅龍可見的一點為中心、半徑20尺球形區域內的每名生物。<em>失敗：</em>10（3d6）雷鳴傷害，且目標陷入耳聾狀態直至其下個回合結束。</p>
+</section>
+<section class="statblock" id="p271-b001">
+<h5 class="sb-name" id="ancient-bronze-dragon"><span>遠古青銅龍<span class="en" lang="en">Ancient Bronze Dragon</span></span><a class="anchor" href="#ancient-bronze-dragon" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p271-b001.sb2">超巨型龍類（金屬龍），守序善良</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p271-b001.sb3"><strong>AC</strong> 22</p>
+<p class="sb-prop" id="p271-b001.sb4"><strong>先攻</strong> +14（24）</p>
+</div>
+<p class="sb-prop" id="p271-b001.sb5"><strong>HP</strong> 444（24d20+192）</p>
+<p class="sb-prop" id="p271-b001.sb6"><strong>速度</strong> 40尺，飛行80尺，游泳40尺</p>
+<table class="sb-abilities" id="p271-b001.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">29</span></th><td>+9</td><td>+9</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">10</span></th><td>+0</td><td>+7</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">27</span></th><td>+8</td><td>+8</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">17</span></th><td>+3</td><td>+10</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">25</span></th><td>+7</td><td>+7</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p271-b001.sb8"><strong>技能</strong> 洞悉+10，察覺+17，隱匿+7</p>
+<p class="sb-prop" id="p271-b001.sb9"><strong>免疫</strong> 閃電</p>
+<p class="sb-prop" id="p271-b001.sb10"><strong>感官</strong> 盲視60尺，黑暗視覺120尺；被動察覺27</p>
+<p class="sb-prop" id="p271-b001.sb11"><strong>語言</strong> 通用語，龍語</p>
+<p class="sb-prop" id="p271-b001.sb12"><strong>CR</strong> 22（XP41,000，或巢穴內50,000；PB+7）</p>
+<h6 class="sb-section" id="traits-17">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p271-b001.sb14"><strong><em>水陸兩棲<span class="en" lang="en">Amphibious</span>。</em></strong>青銅龍可以在空氣和水中呼吸。</p>
+<p class="sb-entry" id="p271-b001.sb15"><strong><em>傳奇抗性<span class="en" lang="en">Legendary Resistance</span>（4/日，或巢穴內5/日）。</em></strong>青銅龍豁免失敗時，可以將其改為豁免成功。</p>
+<h6 class="sb-section" id="actions-26">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p271-b001.sb17"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>青銅龍發動三次撕裂攻擊，其可以將其中一次攻擊替換為使用（A）斥力吐息或（B）施法施展<em>光導箭Guiding Bolt</em>（二環版本）。</p>
+<p class="sb-entry" id="p271-b001.sb18"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近戰攻擊檢定：</em>+16，觸及15尺。<em>命中：</em>18（2d8+9）揮砍傷害外加9（2d8）閃電傷害。</p>
+<p class="sb-entry" id="p271-b001.sb19"><strong><em>閃電吐息<span class="en" lang="en">Lightning Breath</span>（充能5~6）</em></strong><strong>。</strong><em>敏捷豁免檢定：</em>DC23，120尺長、10尺寬的線狀區域內的每名生物。<em>失敗：</em>82（15d10）閃電傷害。<em>成功：</em>半傷。</p>
+<p class="sb-entry" id="p271-b001.sb20"><strong><em>斥力吐息<span class="en" lang="en">Repulsion Breath</span>。</em></strong><em>力量豁免檢定：</em>DC23，30尺錐形區域內的每名生物。<em>失敗：</em>目標被徑直推離青銅龍至多60尺，並陷入倒地狀態。</p>
+<p class="sb-entry" id="p271-b001.sb21"><strong><em>施法<span class="en" lang="en">Spellcasting</span>。</em></strong>青銅龍施展以下一道法術，無需材料成分並使用魅力作為施法屬性（法術豁免DC22，法術攻擊命中+14）：</p>
+<ul class="sb-text spells" id="p271-b001.sb22">
+<li><strong>隨意施展：</strong><em>偵測魔法Detect Magic</em>，<em>光導箭Guiding Bolt</em>（二環版本），<em>形體變化Shapechange</em>（僅限野獸或類人生物形態，不會因此法術獲得臨時生命值，且維持此法術無需專注或保有臨時生命值），<em>動物交談Speak with Animals</em>，<em>奇術Thaumaturgy</em></li>
+<li><strong>每日各1次：</strong><em>偵測思想Detect Thoughts</em>，<em>操控水體Control Water</em>，<em>探知術Scrying</em>，<em>水下呼吸Water Breathing</em></li>
+</ul>
+<h6 class="sb-section" id="legendary-actions-7">傳奇動作<span class="en" lang="en">Legendary Actions</span></h6>
+<p class="sb-text intro" id="p271-b001.sb24"><em>傳奇動作次數：3（巢穴內4）。青銅龍可以在另一生物的回合後立即消耗一次傳奇動作來執行以下一道動作。青銅龍在其回合開始時回復所有已消耗的傳奇動作次數。</em></p>
+<p class="sb-entry" id="p271-b001.sb25"><strong><em>明光道標<span class="en" lang="en">Guiding Light</span>。</em></strong>青銅龍使用施法施展<em>光導箭Guiding Bolt</em>（二環版本）。</p>
+<p class="sb-entry" id="p271-b001.sb26"><strong><em>撲殺<span class="en" lang="en">Pounce</span>。</em></strong>青銅龍移動至多等於其速度一半的距離，並發動一次撕裂攻擊。</p>
+<p class="sb-entry" id="p271-b001.sb27"><strong><em>鳴雷霆爆<span class="en" lang="en">Thunderclap</span>。</em></strong><em>體質豁免檢定：</em>DC22，以120尺內青銅龍可見的一點為中心、半徑20尺球形區域內的每名生物。<em>失敗：</em>13（3d8）雷鳴傷害，且目標陷入耳聾狀態直至其下個回合結束。</p>
+</section>
+<h2 id="bugbears">熊地精<span class="en" lang="en">Bugbears</span><a class="anchor" href="#bugbears" aria-label="本節連結">#</a></h2>
+<section class="statblock" id="p271-b003">
+<h5 class="sb-name" id="bugbear-stalker"><span>熊地精追獵者<span class="en" lang="en">Bugbear Stalker</span></span><a class="anchor" href="#bugbear-stalker" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p271-b003.sb2">中型精類（類地精），混亂邪惡</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p271-b003.sb3"><strong>AC</strong> 15</p>
+<p class="sb-prop" id="p271-b003.sb4"><strong>先攻</strong> +2（12）</p>
+</div>
+<p class="sb-prop" id="p271-b003.sb5"><strong>HP</strong> 65（10d8+20）</p>
+<p class="sb-prop" id="p271-b003.sb6"><strong>速度</strong> 30尺</p>
+<table class="sb-abilities" id="p271-b003.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">17</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">14</span></th><td>+2</td><td>+4</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">11</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">12</span></th><td>+1</td><td>+3</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">11</span></th><td>+0</td><td>+0</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p271-b003.sb8"><strong>技能</strong> 隱匿+6，求生+3</p>
+<p class="sb-prop" id="p271-b003.sb9"><strong>裝備</strong> 鍊甲衫，標槍（6），釘頭錘</p>
+<p class="sb-prop" id="p271-b003.sb10"><strong>感官</strong> 黑暗視覺60尺；被動察覺11</p>
+<p class="sb-prop" id="p271-b003.sb11"><strong>語言</strong> 通用語，哥布林語</p>
+<p class="sb-prop" id="p271-b003.sb12"><strong>CR</strong> 3（XP700；PB+2）</p>
+<h6 class="sb-section" id="traits-18">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p271-b003.sb14"><strong><em>劫持<span class="en" lang="en">Abduct</span>。</em></strong>熊地精移動一名正被其擒抱的生物時無需額外消耗移動力。</p>
+<h6 class="sb-section" id="actions-27">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p271-b003.sb16"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>熊地精發動兩次標槍或釘頭錘攻擊。</p>
+<p class="sb-entry" id="p271-b003.sb17"><strong><em>標槍<span class="en" lang="en">Javelin</span>。</em></strong><em>近戰或遠程攻擊檢定：</em>+5，觸及10尺或射程30/120尺。<em>命中：</em>13（3d6+3）穿刺傷害。</p>
+<p class="sb-entry" id="p271-b003.sb18"><strong><em>釘頭錘<span class="en" lang="en">Morningstar</span>。</em></strong><em>近戰攻擊檢定：</em>+5（若目標受擒於熊地精則具有優勢），觸及10尺。<em>命中：</em>12（2d8+3）穿刺傷害。</p>
+<h6 class="sb-section" id="bonus-actions-4">附贈動作<span class="en" lang="en">Bonus Actions</span></h6>
+<p class="sb-entry" id="p271-b003.sb20"><strong><em>快速擒抱<span class="en" lang="en">Quick Grapple</span>。</em></strong><em>敏捷豁免檢定：</em>DC13，單一10尺內體型不超過中型且熊地精可見的生物。<em>失敗：</em>目標陷入受擒狀態（逃脫DC13）。</p>
+</section>
+<section class="statblock" id="p272-b001">
+<h5 class="sb-name" id="bugbear-warrior"><span>熊地精武者<span class="en" lang="en">Bugbear Warrior</span></span><a class="anchor" href="#bugbear-warrior" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p272-b001.sb2">中型精類（類地精），混亂邪惡</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p272-b001.sb3"><strong>AC</strong> 14</p>
+<p class="sb-prop" id="p272-b001.sb4"><strong>先攻</strong> +2（12）</p>
+</div>
+<p class="sb-prop" id="p272-b001.sb5"><strong>HP</strong> 33（6d8+6）</p>
+<p class="sb-prop" id="p272-b001.sb6"><strong>速度</strong> 30尺</p>
+<table class="sb-abilities" id="p272-b001.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">15</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">13</span></th><td>+1</td><td>+1</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">8</span></th><td>-1</td><td>-1</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">11</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">9</span></th><td>-1</td><td>-1</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p272-b001.sb8"><strong>技能</strong> 隱匿+6，求生+2</p>
+<p class="sb-prop" id="p272-b001.sb9"><strong>裝備</strong> 獸皮甲，輕錘（3）</p>
+<p class="sb-prop" id="p272-b001.sb10"><strong>感官</strong> 黑暗視覺60尺；被動察覺10</p>
+<p class="sb-prop" id="p272-b001.sb11"><strong>語言</strong> 通用語，哥布林語</p>
+<p class="sb-prop" id="p272-b001.sb12"><strong>CR</strong> 1（XP200；PB+2）</p>
+<h6 class="sb-section" id="traits-19">特質<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p272-b001.sb14"><strong><em>劫持<span class="en" lang="en">Abduct</span>。</em></strong>熊地精移動一名正被其擒抱的生物時無需額外消耗移動力。</p>
+<h6 class="sb-section" id="actions-28">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p272-b001.sb16"><strong><em>擒拿<span class="en" lang="en">Grab</span>。</em></strong><em>近戰攻擊檢定：</em>+4，觸及10尺。<em>命中：</em>9（2d6+2）鈍擊傷害。若目標生物體型不超過中型，則其陷入受擒狀態（逃脫DC12）。</p>
+<p class="sb-entry" id="p272-b001.sb17"><strong><em>輕錘<span class="en" lang="en">Light Hammer</span>。</em></strong><em>近戰或遠程攻擊檢定：</em>+4（若目標受擒於熊地精則具有優勢），觸及10尺或射程20/60尺。<em>命中：</em>9（3d4+2）鈍擊傷害。</p>
+</section>
+<h2 id="bulette">鯊蜥<span class="en" lang="en">Bulette</span><a class="anchor" href="#bulette" aria-label="本節連結">#</a></h2>
+<section class="statblock" id="p272-b003">
+<h5 class="sb-name" id="bulette-1"><span>鯊蜥<span class="en" lang="en">Bulette</span></span><a class="anchor" href="#bulette-1" aria-label="本節連結">#</a></h5>
+<p class="sb-type" id="p272-b003.sb2">大型怪獸，無陣營</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p272-b003.sb3"><strong>AC</strong> 17</p>
+<p class="sb-prop" id="p272-b003.sb4"><strong>先攻</strong> +0（10）</p>
+</div>
+<p class="sb-prop" id="p272-b003.sb5"><strong>HP</strong> 94（9d10+45）</p>
+<p class="sb-prop" id="p272-b003.sb6"><strong>速度</strong> 40尺，掘穴40尺</p>
+<table class="sb-abilities" id="p272-b003.sb7">
+<thead><tr><td></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">調整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">19</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">11</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">體質</span> <span class="score">21</span></th><td>+5</td><td>+5</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">2</span></th><td>-4</td><td>-4</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">5</span></th><td>-3</td><td>-3</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p272-b003.sb8"><strong>技能</strong> 察覺+6</p>
+<p class="sb-prop" id="p272-b003.sb9"><strong>感官</strong> 黑暗視覺60尺，顫動感知120尺；被動察覺16</p>
+<p class="sb-prop" id="p272-b003.sb10"><strong>語言</strong> 無</p>
+<p class="sb-prop" id="p272-b003.sb11"><strong>CR</strong> 5（XP1,800；PB+3）</p>
+<h6 class="sb-section" id="actions-29">動作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p272-b003.sb13"><strong><em>多重攻擊<span class="en" lang="en">Multiattack</span>。</em></strong>鯊蜥發動兩次啃咬攻擊。</p>
+<p class="sb-entry" id="p272-b003.sb14"><strong><em>啃咬<span class="en" lang="en">Bite</span>。</em></strong><em>近戰攻擊檢定：</em>+7，觸及5尺。<em>命中：</em>17（2d12+4）穿刺傷害。</p>
+<p class="sb-entry" id="p272-b003.sb15"><strong><em>鯊戮強躍<span class="en" lang="en">Deadly Leap</span>。</em></strong>鯊蜥消耗5尺移動力跳躍至15尺內的一處空間，該空間內須有一名或更多體型不超過大型的生物。<em>敏捷豁免檢定：</em>DC15，鯊蜥目的地空間內的每名生物。<em>失敗：</em>19（3d12）鈍擊傷害，且目標陷入倒地狀態。<em>成功：</em>半傷，且目標被徑直推離鯊蜥5尺。</p>
+<h6 class="sb-section" id="bonus-actions-5">附贈動作<span class="en" lang="en">Bonus Actions</span></h6>
+<p class="sb-entry" id="p272-b003.sb17"><strong><em>跳躍<span class="en" lang="en">Leap</span>。</em></strong>鯊蜥消耗10尺移動力跳躍至多30尺。</p>
+</section>
+</article>
+<nav class="pager" aria-label="翻頁"><a class="prev" href="a.html" rel="prev"><span class="pager-label">上一頁</span><span class="pager-title">怪物 A–Z：A</span></a><a class="next" href="c.html" rel="next"><span class="pager-label">下一頁</span><span class="pager-title">怪物 A–Z：C</span></a></nav>
+<footer class="site-footer"><p><span lang="en">This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd">https://www.dndbeyond.com/srd</a>. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</span> <span class="modification-notice">本站是SRD 5.2.1的非官方中文譯本，由英文原文翻譯並重新編排為簡體本，再由簡體本轉換為繁體；譯文按CC-BY-4.0發佈。</span> <a href="../legal-information.html">法律資訊</a> · <a href="../legal-information.html#font-licenses">字型授權</a></p></footer>
+</main>
+<aside class="toc" aria-label="本頁目錄">
+<p class="toc-title">本頁目錄</p>
+<ul>
+<li class="lvl-0"><a href="#balor">炎魔</a></li>
+<li class="lvl-0"><a href="#bandits">匪徒</a></li>
+<li class="lvl-1"><a href="#bandit">匪徒</a></li>
+<li class="lvl-1"><a href="#bandit-captain">匪幫隊長</a></li>
+<li class="lvl-0"><a href="#barbed-devil">蝟魔</a></li>
+<li class="lvl-0"><a href="#basilisk">石化蜥蜴</a></li>
+<li class="lvl-0"><a href="#bearded-devil">鬚魔</a></li>
+<li class="lvl-0"><a href="#behir">青足龍蛇</a></li>
+<li class="lvl-0"><a href="#berserker">狂戰士</a></li>
+<li class="lvl-0"><a href="#black-dragons">黑龍</a></li>
+<li class="lvl-1"><a href="#black-dragon-wyrmling">黑龍雛龍</a></li>
+<li class="lvl-1"><a href="#young-black-dragon">青年黑龍</a></li>
+<li class="lvl-1"><a href="#adult-black-dragon">成年黑龍</a></li>
+<li class="lvl-1"><a href="#ancient-black-dragon">遠古黑龍</a></li>
+<li class="lvl-0"><a href="#black-pudding">黑布丁</a></li>
+<li class="lvl-0"><a href="#blink-dog">閃現犬</a></li>
+<li class="lvl-0"><a href="#blue-dragons">藍龍</a></li>
+<li class="lvl-1"><a href="#blue-dragon-wyrmling">藍龍雛龍</a></li>
+<li class="lvl-1"><a href="#young-blue-dragon">青年藍龍</a></li>
+<li class="lvl-1"><a href="#adult-blue-dragon">成年藍龍</a></li>
+<li class="lvl-1"><a href="#ancient-blue-dragon">遠古藍龍</a></li>
+<li class="lvl-0"><a href="#bone-devil">骨魔</a></li>
+<li class="lvl-0"><a href="#brass-dragons">黃銅龍</a></li>
+<li class="lvl-1"><a href="#brass-dragon-wyrmling">黃銅龍雛龍</a></li>
+<li class="lvl-1"><a href="#young-brass-dragon">青年黃銅龍</a></li>
+<li class="lvl-1"><a href="#adult-brass-dragon">成年黃銅龍</a></li>
+<li class="lvl-1"><a href="#ancient-brass-dragon">遠古黃銅龍</a></li>
+<li class="lvl-0"><a href="#bronze-dragons">青銅龍</a></li>
+<li class="lvl-1"><a href="#bronze-dragon-wyrmling">青銅龍雛龍</a></li>
+<li class="lvl-1"><a href="#young-bronze-dragon">青年青銅龍</a></li>
+<li class="lvl-1"><a href="#adult-bronze-dragon">成年青銅龍</a></li>
+<li class="lvl-1"><a href="#ancient-bronze-dragon">遠古青銅龍</a></li>
+<li class="lvl-0"><a href="#bugbears">熊地精</a></li>
+<li class="lvl-1"><a href="#bugbear-stalker">熊地精追獵者</a></li>
+<li class="lvl-1"><a href="#bugbear-warrior">熊地精武者</a></li>
+<li class="lvl-0"><a href="#bulette">鯊蜥</a></li>
+</ul>
+</aside>
+</div>
+</body>
+</html>

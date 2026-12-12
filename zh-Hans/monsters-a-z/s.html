@@ -1,0 +1,968 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>怪物 A–Z：S · 系统参考文档5.2.1</title>
+<script>if(location.search!=="?static"&&!!(window.MessageChannel&&window.ResizeObserver&&window.WeakRef&&window.CSS&&CSS.escape&&CSS.supports&&Element.prototype.replaceChildren)){location.replace("../index.html#monsters-a-z/s.html"+location.hash);document.write("<style>html{display:none}<\/style>")}</script>
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/srd.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/shell.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar">
+<div class="topbar-inner">
+<button class="menu" type="button" aria-controls="sitenav" aria-expanded="false" aria-label="章节"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<a class="brand" href="../index.html">系统参考文档5.2.1</a>
+<div class="search" id="site-search" role="search">
+<label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="search-input" type="search" placeholder="搜索" aria-label="搜索" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><kbd class="search-key">/</kbd></label>
+<div id="search-results" class="search-results" role="listbox"></div>
+</div>
+<button class="search-toggle" type="button" aria-controls="site-search" aria-expanded="false" aria-label="搜索"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+</div>
+</header>
+<div class="layout">
+<nav id="sitenav" class="sitenav" aria-label="章节">
+<ul class="nav">
+<li class="chapter"><a href="../playing-the-game.html">进行游戏</a><details><summary aria-label="进行游戏"></summary><ul><li><a href="../playing-the-game.html#rhythm-of-play">游戏节奏</a></li><li><a href="../playing-the-game.html#the-six-abilities">六项属性</a></li><li><a href="../playing-the-game.html#d20-tests">D20检定</a><details><summary aria-label="D20检定"></summary><ul><li><a href="../playing-the-game.html#ability-checks">属性检定</a></li><li><a href="../playing-the-game.html#saving-throws">豁免检定</a></li><li><a href="../playing-the-game.html#attack-rolls">攻击检定</a></li><li><a href="../playing-the-game.html#advantage-disadvantage">优势/劣势</a></li></ul></details></li><li><a href="../playing-the-game.html#proficiency">熟练</a></li><li><a href="../playing-the-game.html#actions">动作</a><details><summary aria-label="动作"></summary><ul><li><a href="../playing-the-game.html#bonus-actions">附赠动作</a></li><li><a href="../playing-the-game.html#reactions">反应</a></li></ul></details></li><li><a href="../playing-the-game.html#social-interaction">交涉</a></li><li><a href="../playing-the-game.html#exploration">探索</a><details><summary aria-label="探索"></summary><ul><li><a href="../playing-the-game.html#vision-and-light">视野与光照</a></li><li><a href="../playing-the-game.html#hiding">躲藏</a></li><li><a href="../playing-the-game.html#interacting-with-objects">与物件交互</a></li><li><a href="../playing-the-game.html#hazards">危害</a></li><li><a href="../playing-the-game.html#travel">旅行</a></li></ul></details></li><li><a href="../playing-the-game.html#combat">战斗</a><details><summary aria-label="战斗"></summary><ul><li><a href="../playing-the-game.html#the-order-of-combat">战斗流程</a></li><li><a href="../playing-the-game.html#movement-and-position">移动和位置</a></li><li><a href="../playing-the-game.html#making-an-attack">发动攻击</a></li><li><a href="../playing-the-game.html#cover">掩护</a></li><li><a href="../playing-the-game.html#ranged-attacks">远程攻击</a></li><li><a href="../playing-the-game.html#melee-attacks">近战攻击</a></li><li><a href="../playing-the-game.html#mounted-combat">骑乘战斗</a></li><li><a href="../playing-the-game.html#underwater-combat">水下战斗</a></li></ul></details></li><li><a href="../playing-the-game.html#damage-and-healing">伤害与治疗</a><details><summary aria-label="伤害与治疗"></summary><ul><li><a href="../playing-the-game.html#hit-points">生命值</a></li><li><a href="../playing-the-game.html#damage-rolls">伤害掷骰</a></li><li><a href="../playing-the-game.html#critical-hits">重击</a></li><li><a href="../playing-the-game.html#saving-throws-and-damage">豁免检定与伤害</a></li><li><a href="../playing-the-game.html#damage-types">伤害类型</a></li><li><a href="../playing-the-game.html#resistance-and-vulnerability">抗性和易伤</a></li><li><a href="../playing-the-game.html#immunity">免疫</a></li><li><a href="../playing-the-game.html#healing">治疗</a></li><li><a href="../playing-the-game.html#dropping-to-0-hit-points">生命值降至0点</a></li><li><a href="../playing-the-game.html#temporary-hit-points">临时生命值</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../character-creation.html">创建角色</a><details><summary aria-label="创建角色"></summary><ul><li><a href="../character-creation.html#choose-a-character-sheet">选择一张角色卡</a></li><li><a href="../character-creation.html#create-your-character">创建你的角色</a><details><summary aria-label="创建你的角色"></summary><ul><li><a href="../character-creation.html#step-1-choose-class">第一步：选择职业</a></li><li><a href="../character-creation.html#step-2-character-origin">第二步：角色起源</a></li><li><a href="../character-creation.html#step-3-ability-scores">第三步：属性值</a></li><li><a href="../character-creation.html#step-4-alignment">第四步：阵营</a></li><li><a href="../character-creation.html#step-5-character-creation-details">第五步：创建角色细节</a></li></ul></details></li><li><a href="../character-creation.html#level-advancement">等级提升</a></li><li><a href="../character-creation.html#starting-at-higher-levels">以更高等级开始</a></li><li><a href="../character-creation.html#multiclassing">兼职</a></li><li><a href="../character-creation.html#trinkets">饰品</a></li></ul></details></li>
+<li class="chapter"><a href="../classes.html">职业</a><details><summary aria-label="职业"></summary><ul><li><a href="../classes/barbarian.html">野蛮人</a><details><summary aria-label="野蛮人"></summary><ul><li><a href="../classes/barbarian.html#barbarian-subclass-path-of-the-berserker">野蛮人子职：狂战士道途</a></li></ul></details></li><li><a href="../classes/bard.html">吟游诗人</a><details><summary aria-label="吟游诗人"></summary><ul><li><a href="../classes/bard.html#bard-spell-list">吟游诗人法术列表</a></li><li><a href="../classes/bard.html#bard-subclass-college-of-lore">吟游诗人子职：逸闻学院</a></li></ul></details></li><li><a href="../classes/cleric.html">牧师</a><details><summary aria-label="牧师"></summary><ul><li><a href="../classes/cleric.html#cleric-spell-list">牧师法术列表</a></li><li><a href="../classes/cleric.html#cleric-subclass-life-domain">牧师子职：生命领域</a></li></ul></details></li><li><a href="../classes/druid.html">德鲁伊</a><details><summary aria-label="德鲁伊"></summary><ul><li><a href="../classes/druid.html#druid-spell-list">德鲁伊法术列表</a></li><li><a href="../classes/druid.html#druid-subclass-circle-of-the-land">德鲁伊子职：大地结社</a></li></ul></details></li><li><a href="../classes/fighter.html">战士</a><details><summary aria-label="战士"></summary><ul><li><a href="../classes/fighter.html#fighter-subclass-champion">战士子职：勇士</a></li></ul></details></li><li><a href="../classes/monk.html">武僧</a><details><summary aria-label="武僧"></summary><ul><li><a href="../classes/monk.html#monk-subclass-warrior-of-the-open-hand">武僧子职：散打武者</a></li></ul></details></li><li><a href="../classes/paladin.html">圣武士</a><details><summary aria-label="圣武士"></summary><ul><li><a href="../classes/paladin.html#paladin-spell-list">圣武士法术列表</a></li><li><a href="../classes/paladin.html#paladin-subclass-oath-of-devotion">圣武士子职：奉献之誓</a></li></ul></details></li><li><a href="../classes/ranger.html">游侠</a><details><summary aria-label="游侠"></summary><ul><li><a href="../classes/ranger.html#ranger-spell-list">游侠法术列表</a></li><li><a href="../classes/ranger.html#ranger-subclass-hunter">游侠子职：猎人</a></li></ul></details></li><li><a href="../classes/rogue.html">游荡者</a><details><summary aria-label="游荡者"></summary><ul><li><a href="../classes/rogue.html#rogue-subclass-thief">游荡者子职：盗贼</a></li></ul></details></li><li><a href="../classes/sorcerer.html">术士</a><details><summary aria-label="术士"></summary><ul><li><a href="../classes/sorcerer.html#metamagic-options">超魔法选项</a></li><li><a href="../classes/sorcerer.html#sorcerer-spell-list">术士法术列表</a></li><li><a href="../classes/sorcerer.html#sorcerer-subclass-draconic-sorcery">术士子职：龙族术法</a></li></ul></details></li><li><a href="../classes/warlock.html">魔契师</a><details><summary aria-label="魔契师"></summary><ul><li><a href="../classes/warlock.html#eldritch-invocation-options">魔能祈唤选项</a></li><li><a href="../classes/warlock.html#warlock-spell-list">魔契师法术列表</a></li><li><a href="../classes/warlock.html#warlock-subclass-fiend-patron">魔契师子职：邪魔宗主</a></li></ul></details></li><li><a href="../classes/wizard.html">法师</a><details><summary aria-label="法师"></summary><ul><li><a href="../classes/wizard.html#wizard-spell-list">法师法术列表</a></li><li><a href="../classes/wizard.html#wizard-subclass-evoker">法师子职：塑能师</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../character-origins.html">角色起源</a><details><summary aria-label="角色起源"></summary><ul><li><a href="../character-origins.html#character-backgrounds">角色背景</a><details><summary aria-label="角色背景"></summary><ul><li><a href="../character-origins.html#acolyte">侍僧</a></li><li><a href="../character-origins.html#criminal">罪犯</a></li><li><a href="../character-origins.html#sage">智者</a></li><li><a href="../character-origins.html#soldier">士兵</a></li></ul></details></li><li><a href="../character-origins.html#character-species">角色种族</a><details><summary aria-label="角色种族"></summary><ul><li><a href="../character-origins.html#dragonborn">龙裔</a></li><li><a href="../character-origins.html#dwarf">矮人</a></li><li><a href="../character-origins.html#elf">精灵</a></li><li><a href="../character-origins.html#gnome">侏儒</a></li><li><a href="../character-origins.html#goliath">歌利亚</a></li><li><a href="../character-origins.html#halfling">半身人</a></li><li><a href="../character-origins.html#human">人类</a></li><li><a href="../character-origins.html#orc">兽人</a></li><li><a href="../character-origins.html#tiefling">提夫林</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../feats.html">专长</a><details><summary aria-label="专长"></summary><ul><li><a href="../feats.html#feat-descriptions">专长描述</a><details><summary aria-label="专长描述"></summary><ul><li><a href="../feats.html#origin-feats">起源专长</a></li><li><a href="../feats.html#general-feats">通用专长</a></li><li><a href="../feats.html#fighting-style-feats">战斗风格专长</a></li><li><a href="../feats.html#epic-boon-feats">传奇恩惠专长</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../equipment.html">装备</a><details><summary aria-label="装备"></summary><ul><li><a href="../equipment.html#coins">钱币</a></li><li><a href="../equipment.html#weapons">武器</a><details><summary aria-label="武器"></summary><ul><li><a href="../equipment.html#properties">词条</a></li><li><a href="../equipment.html#mastery-properties">精通词条</a></li></ul></details></li><li><a href="../equipment.html#armor">护甲</a></li><li><a href="../equipment.html#tools">工具</a></li><li><a href="../equipment.html#adventuring-gear">冒险装备</a></li><li><a href="../equipment.html#mounts-and-vehicles">坐骑与载具</a></li><li><a href="../equipment.html#lifestyle-expenses">生活开支</a></li><li><a href="../equipment.html#food-drink-and-lodging">饮食与住宿</a></li><li><a href="../equipment.html#hirelings">雇工</a></li><li><a href="../equipment.html#spellcasting">施法</a></li><li><a href="../equipment.html#magic-items">魔法物品</a></li><li><a href="../equipment.html#crafting-nonmagical-items">制造非魔法物品</a></li><li><a href="../equipment.html#brewing-potions-of-healing">酿造治疗药水</a></li><li><a href="../equipment.html#scribing-spell-scrolls">抄录法术卷轴</a></li></ul></details></li>
+<li class="chapter"><a href="../spells.html">法术</a><details><summary aria-label="法术"></summary><ul><li><a href="../spells.html#gaining-spells">获得法术</a></li><li><a href="../spells.html#casting-spells">施展法术</a></li><li><a href="../spells.html#spell-descriptions">法术详述</a><details><summary aria-label="法术详述"></summary><ul><li><ul class="letters"><li class="browse"><a href="../spells/list.html">法术一览</a></li><li><a href="../spells/a.html">A</a></li><li><a href="../spells/b.html">B</a></li><li><a href="../spells/c.html">C</a></li><li><a href="../spells/d.html">D</a></li><li><a href="../spells/e.html">E</a></li><li><a href="../spells/f.html">F</a></li><li><a href="../spells/g.html">G</a></li><li><a href="../spells/h.html">H</a></li><li><a href="../spells/i.html">I</a></li><li><a href="../spells/j.html">J</a></li><li><a href="../spells/k.html">K</a></li><li><a href="../spells/l.html">L</a></li><li><a href="../spells/m.html">M</a></li><li><a href="../spells/n.html">N</a></li><li><a href="../spells/p.html">P</a></li><li><a href="../spells/r.html">R</a></li><li><a href="../spells/s.html">S</a></li><li><a href="../spells/t.html">T</a></li><li><a href="../spells/u.html">U</a></li><li><a href="../spells/v.html">V</a></li><li><a href="../spells/w.html">W</a></li><li><a href="../spells/z.html">Z</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../rules-glossary.html">术语汇编</a><details><summary aria-label="术语汇编"></summary><ul><li><ul class="letters"><li class="browse"><a href="../rules-glossary/list.html">术语一览</a></li><li><a href="../rules-glossary/a.html">A</a></li><li><a href="../rules-glossary/b.html">B</a></li><li><a href="../rules-glossary/c.html">C</a></li><li><a href="../rules-glossary/d.html">D</a></li><li><a href="../rules-glossary/e.html">E</a></li><li><a href="../rules-glossary/f.html">F</a></li><li><a href="../rules-glossary/g.html">G</a></li><li><a href="../rules-glossary/h.html">H</a></li><li><a href="../rules-glossary/i.html">I</a></li><li><a href="../rules-glossary/j.html">J</a></li><li><a href="../rules-glossary/k.html">K</a></li><li><a href="../rules-glossary/l.html">L</a></li><li><a href="../rules-glossary/m.html">M</a></li><li><a href="../rules-glossary/n.html">N</a></li><li><a href="../rules-glossary/o.html">O</a></li><li><a href="../rules-glossary/p.html">P</a></li><li><a href="../rules-glossary/r.html">R</a></li><li><a href="../rules-glossary/s.html">S</a></li><li><a href="../rules-glossary/t.html">T</a></li><li><a href="../rules-glossary/u.html">U</a></li><li><a href="../rules-glossary/v.html">V</a></li><li><a href="../rules-glossary/w.html">W</a></li></ul></li></ul></details></li>
+<li class="chapter"><a href="../gameplay-toolbox.html">Gameplay 工具箱</a><details><summary aria-label="Gameplay 工具箱"></summary><ul><li><a href="../gameplay-toolbox.html#travel-pace">旅行步调</a></li><li><a href="../gameplay-toolbox.html#creating-a-background">创建背景</a></li><li><a href="../gameplay-toolbox.html#curses-and-magical-contagions">诅咒与魔法疫病</a><details><summary aria-label="诅咒与魔法疫病"></summary><ul><li><a href="../gameplay-toolbox.html#curses">诅咒</a></li><li><a href="../gameplay-toolbox.html#magical-contagions">魔法疫病</a></li></ul></details></li><li><a href="../gameplay-toolbox.html#environmental-effects">环境影响</a></li><li><a href="../gameplay-toolbox.html#fear-and-mental-stress">恐惧与精神压力</a><details><summary aria-label="恐惧与精神压力"></summary><ul><li><a href="../gameplay-toolbox.html#fear-effects">恐惧效应</a></li><li><a href="../gameplay-toolbox.html#mental-stress-effects">精神压力效应</a></li></ul></details></li><li><a href="../gameplay-toolbox.html#poison">毒药</a></li><li><a href="../gameplay-toolbox.html#traps">陷阱</a></li><li><a href="../gameplay-toolbox.html#combat-encounters">战斗遭遇</a></li></ul></details></li>
+<li class="chapter"><a href="../magic-items.html">魔法物品</a><details><summary aria-label="魔法物品"></summary><ul><li><a href="../magic-items.html#magic-item-categories">魔法物品的类别</a></li><li><a href="../magic-items.html#magic-item-rarity">魔法物品的稀有度</a></li><li><a href="../magic-items.html#activating-a-magic-item">激活魔法物品</a></li><li><a href="../magic-items.html#the-next-dawn">“下个黎明”</a></li><li><a href="../magic-items.html#cursed-items">被诅咒的物品</a></li><li><a href="../magic-items.html#magic-item-resilience">魔法物品的耐久</a></li><li><a href="../magic-items.html#crafting-magic-items">制造魔法物品</a></li><li><a href="../magic-items.html#sentient-magic-items">智能魔法物品</a></li><li><a href="../magic-items.html#magic-items-a-z">魔法物品详述</a><details><summary aria-label="魔法物品详述"></summary><ul><li><ul class="letters"><li class="browse"><a href="../magic-items/list.html">魔法物品一览</a></li><li><a href="../magic-items/a.html">A</a></li><li><a href="../magic-items/b.html">B</a></li><li><a href="../magic-items/c.html">C</a></li><li><a href="../magic-items/d.html">D</a></li><li><a href="../magic-items/e.html">E</a></li><li><a href="../magic-items/f.html">F</a></li><li><a href="../magic-items/g.html">G</a></li><li><a href="../magic-items/h.html">H</a></li><li><a href="../magic-items/i.html">I</a></li><li><a href="../magic-items/j.html">J</a></li><li><a href="../magic-items/l.html">L</a></li><li><a href="../magic-items/m.html">M</a></li><li><a href="../magic-items/n.html">N</a></li><li><a href="../magic-items/o.html">O</a></li><li><a href="../magic-items/p.html">P</a></li><li><a href="../magic-items/q.html">Q</a></li><li><a href="../magic-items/r.html">R</a></li><li><a href="../magic-items/s.html">S</a></li><li><a href="../magic-items/t.html">T</a></li><li><a href="../magic-items/u.html">U</a></li><li><a href="../magic-items/v.html">V</a></li><li><a href="../magic-items/w.html">W</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../monsters.html">怪物</a><details><summary aria-label="怪物"></summary><ul><li><a href="../monsters.html#stat-block-overview">数据卡概览</a></li><li><a href="../monsters.html#parts-of-a-stat-block">数据卡的组成部分</a></li><li><a href="../monsters.html#running-a-monster">运作怪物</a></li></ul></details></li>
+<li class="chapter current"><a href="../monsters-a-z.html">怪物 A–Z</a><details open><summary aria-label="怪物 A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="../index-of-stat-blocks.html#source=monsters">怪物一览</a></li><li><a href="a.html">A</a></li><li><a href="b.html">B</a></li><li><a href="c.html">C</a></li><li><a href="d.html">D</a></li><li><a href="e.html">E</a></li><li><a href="f.html">F</a></li><li><a href="g.html">G</a></li><li><a href="h.html">H</a></li><li><a href="i.html">I</a></li><li><a href="k.html">K</a></li><li><a href="l.html">L</a></li><li><a href="m.html">M</a></li><li><a href="n.html">N</a></li><li><a href="o.html">O</a></li><li><a href="p.html">P</a></li><li><a href="q.html">Q</a></li><li><a href="r.html">R</a></li><li><a href="s.html" aria-current="page">S</a></li><li><a href="t.html">T</a></li><li><a href="u.html">U</a></li><li><a href="v.html">V</a></li><li><a href="w.html">W</a></li><li><a href="x.html">X</a></li><li><a href="z.html">Z</a></li></ul></li><li><a href="a.html#aboleth">底栖魔鱼</a></li><li><a href="a.html#air-elemental">气元素</a></li><li><a href="a.html#animated-objects">活化物件</a><details><summary aria-label="活化物件"></summary><ul><li><a href="a.html#animated-armor">活化盔甲</a></li><li><a href="a.html#animated-flying-sword">活化凌空剑</a></li><li><a href="a.html#animated-rug-of-smothering">活化闷人毯</a></li></ul></details></li><li><a href="a.html#ankheg">掘地虫</a></li><li><a href="a.html#assassin">刺客</a></li><li><a href="a.html#awakened-plants">启蒙植物</a><details><summary aria-label="启蒙植物"></summary><ul><li><a href="a.html#awakened-shrub">启蒙灌木</a></li><li><a href="a.html#awakened-tree">启蒙大树</a></li></ul></details></li><li><a href="a.html#axe-beak">斧嘴鸟</a></li><li><a href="a.html#azer-sentinel">火矮人哨兵</a></li><li><a href="b.html#balor">炎魔</a></li><li><a href="b.html#bandits">匪徒</a><details><summary aria-label="匪徒"></summary><ul><li><a href="b.html#bandit">匪徒</a></li><li><a href="b.html#bandit-captain">匪帮队长</a></li></ul></details></li><li><a href="b.html#barbed-devil">猬魔</a></li><li><a href="b.html#basilisk">石化蜥蜴</a></li><li><a href="b.html#bearded-devil">须魔</a></li><li><a href="b.html#behir">青足龙蛇</a></li><li><a href="b.html#berserker">狂战士</a></li><li><a href="b.html#black-dragons">黑龙</a><details><summary aria-label="黑龙"></summary><ul><li><a href="b.html#black-dragon-wyrmling">黑龙雏龙</a></li><li><a href="b.html#young-black-dragon">青年黑龙</a></li><li><a href="b.html#adult-black-dragon">成年黑龙</a></li><li><a href="b.html#ancient-black-dragon">远古黑龙</a></li></ul></details></li><li><a href="b.html#black-pudding">黑布丁</a></li><li><a href="b.html#blink-dog">闪现犬</a></li><li><a href="b.html#blue-dragons">蓝龙</a><details><summary aria-label="蓝龙"></summary><ul><li><a href="b.html#blue-dragon-wyrmling">蓝龙雏龙</a></li><li><a href="b.html#young-blue-dragon">青年蓝龙</a></li><li><a href="b.html#adult-blue-dragon">成年蓝龙</a></li><li><a href="b.html#ancient-blue-dragon">远古蓝龙</a></li></ul></details></li><li><a href="b.html#bone-devil">骨魔</a></li><li><a href="b.html#brass-dragons">黄铜龙</a><details><summary aria-label="黄铜龙"></summary><ul><li><a href="b.html#brass-dragon-wyrmling">黄铜龙雏龙</a></li><li><a href="b.html#young-brass-dragon">青年黄铜龙</a></li><li><a href="b.html#adult-brass-dragon">成年黄铜龙</a></li><li><a href="b.html#ancient-brass-dragon">远古黄铜龙</a></li></ul></details></li><li><a href="b.html#bronze-dragons">青铜龙</a><details><summary aria-label="青铜龙"></summary><ul><li><a href="b.html#bronze-dragon-wyrmling">青铜龙雏龙</a></li><li><a href="b.html#young-bronze-dragon">青年青铜龙</a></li><li><a href="b.html#adult-bronze-dragon">成年青铜龙</a></li><li><a href="b.html#ancient-bronze-dragon">远古青铜龙</a></li></ul></details></li><li><a href="b.html#bugbears">熊地精</a><details><summary aria-label="熊地精"></summary><ul><li><a href="b.html#bugbear-stalker">熊地精追猎者</a></li><li><a href="b.html#bugbear-warrior">熊地精武者</a></li></ul></details></li><li><a href="b.html#bulette">鲨蜥</a></li><li><a href="c.html#centaur-trooper">人马骠骑</a></li><li><a href="c.html#chain-devil">链魔</a></li><li><a href="c.html#chimera">奇美拉</a></li><li><a href="c.html#chuul">甲伏怪</a></li><li><a href="c.html#clay-golem">黏土魔像</a></li><li><a href="c.html#cloaker">斗篷怪</a></li><li><a href="c.html#cloud-giant">云巨人</a></li><li><a href="c.html#cockatrice">蛇鸡</a></li><li><a href="c.html#commoner">平民</a></li><li><a href="c.html#copper-dragons">赤铜龙</a><details><summary aria-label="赤铜龙"></summary><ul><li><a href="c.html#copper-dragon-wyrmling">赤铜龙雏龙</a></li><li><a href="c.html#young-copper-dragon">青年赤铜龙</a></li><li><a href="c.html#adult-copper-dragon">成年赤铜龙</a></li><li><a href="c.html#ancient-copper-dragon">远古赤铜龙</a></li></ul></details></li><li><a href="c.html#couatl">羽蛇</a></li><li><a href="c.html#swarm-of-crawling-claws">蠕行之爪集群</a></li><li><a href="c.html#cultists">邪教徒</a><details><summary aria-label="邪教徒"></summary><ul><li><a href="c.html#cultist">邪教徒</a></li><li><a href="c.html#cultist-fanatic">邪教狂信者</a></li></ul></details></li><li><a href="d.html#darkmantle">暗幕魔兽</a></li><li><a href="d.html#death-dog">亡命恶犬</a></li><li><a href="d.html#deva">天神使徒</a></li><li><a href="d.html#djinni">气巨灵</a></li><li><a href="d.html#doppelganger">变形怪</a></li><li><a href="d.html#dragon-turtle">龙龟</a></li><li><a href="d.html#dretch">怯魔</a></li><li><a href="d.html#drider">蛛化卓尔</a></li><li><a href="d.html#druid">德鲁伊</a></li><li><a href="d.html#dryad">树精</a></li><li><a href="e.html#earth-elemental">土元素</a></li><li><a href="e.html#efreeti">火巨灵</a></li><li><a href="e.html#erinyes">罪魔</a></li><li><a href="e.html#ettercap">伊特怪</a></li><li><a href="e.html#ettin">双头巨人</a></li><li><a href="f.html#fire-elemental">火元素</a></li><li><a href="f.html#fire-giant">火巨人</a></li><li><a href="f.html#flesh-golem">血肉魔像</a></li><li><a href="f.html#frost-giant">霜巨人</a></li><li><a href="f.html#fungi">真菌</a><details><summary aria-label="真菌"></summary><ul><li><a href="f.html#shrieker-fungus">尖叫菌</a></li><li><a href="f.html#violet-fungus">紫腐菌</a></li></ul></details></li><li><a href="g.html#gargoyle">石像鬼</a></li><li><a href="g.html#gelatinous-cube">凝胶方块</a></li><li><a href="g.html#ghast">妖鬼</a></li><li><a href="g.html#ghost">幽魂</a></li><li><a href="g.html#ghoul">食尸鬼</a></li><li><a href="g.html#gibbering-mouther">呓语之口</a></li><li><a href="g.html#glabrezu">迷诱魔</a></li><li><a href="g.html#gladiator">角斗士</a></li><li><a href="g.html#gnoll-warrior">鬣狗人武者</a></li><li><a href="g.html#goblins">地精</a><details><summary aria-label="地精"></summary><ul><li><a href="g.html#goblin-minion">地精喽啰</a></li><li><a href="g.html#goblin-warrior">地精武者</a></li><li><a href="g.html#goblin-boss">地精老大</a></li></ul></details></li><li><a href="g.html#gold-dragons">金龙</a><details><summary aria-label="金龙"></summary><ul><li><a href="g.html#gold-dragon-wyrmling">金龙雏龙</a></li><li><a href="g.html#young-gold-dragon">青年金龙</a></li><li><a href="g.html#adult-gold-dragon">成年金龙</a></li><li><a href="g.html#ancient-gold-dragon">远古金龙</a></li></ul></details></li><li><a href="g.html#gorgon">石化铁牛</a></li><li><a href="g.html#gray-ooze">灰泥怪</a></li><li><a href="g.html#green-dragons">绿龙</a><details><summary aria-label="绿龙"></summary><ul><li><a href="g.html#green-dragon-wyrmling">绿龙雏龙</a></li><li><a href="g.html#young-green-dragon">青年绿龙</a></li><li><a href="g.html#adult-green-dragon">成年绿龙</a></li><li><a href="g.html#ancient-green-dragon">远古绿龙</a></li></ul></details></li><li><a href="g.html#green-hag">绿鬼婆</a></li><li><a href="g.html#grick">穴居攫怪</a></li><li><a href="g.html#griffon">狮鹫</a></li><li><a href="g.html#grimlock">幽邃盲族</a></li><li><a href="g.html#guardian-naga">守秘纳迦</a></li><li><a href="g.html#guards">警卫</a><details><summary aria-label="警卫"></summary><ul><li><a href="g.html#guard">警卫</a></li><li><a href="g.html#guard-captain">警卫队长</a></li></ul></details></li><li><a href="h.html#half-dragon">半龙</a></li><li><a href="h.html#harpy">鸟妖</a></li><li><a href="h.html#hell-hound">地狱犬</a></li><li><a href="h.html#hezrou">狂蟾魔</a></li><li><a href="h.html#hill-giant">山丘巨人</a></li><li><a href="h.html#hippogriff">骏鹰</a></li><li><a href="h.html#hobgoblins">大地精</a><details><summary aria-label="大地精"></summary><ul><li><a href="h.html#hobgoblin-warrior">大地精武者</a></li><li><a href="h.html#hobgoblin-captain">大地精长官</a></li></ul></details></li><li><a href="h.html#homunculus">人工生命体</a></li><li><a href="h.html#horned-devil">角魔</a></li><li><a href="h.html#hydra">多头蛇</a></li><li><a href="i.html#ice-devil">冰魔</a></li><li><a href="i.html#imp">小魔鬼</a></li><li><a href="i.html#incubus">梦魔</a></li><li><a href="i.html#invisible-stalker">隐形追猎者</a></li><li><a href="i.html#iron-golem">铁魔像</a></li><li><a href="k.html#knight">骑士</a></li><li><a href="k.html#kobold-warrior">狗头人武者</a></li><li><a href="k.html#kraken">克拉肯</a></li><li><a href="l.html#lamia">拉迷亚</a></li><li><a href="l.html#lemure">劣魔</a></li><li><a href="l.html#lich">巫妖</a></li><li><a href="m.html#mages">魔法师</a><details><summary aria-label="魔法师"></summary><ul><li><a href="m.html#mage">魔法师</a></li><li><a href="m.html#archmage">大法师</a></li></ul></details></li><li><a href="m.html#magmin">火童</a></li><li><a href="m.html#manticore">刺尾狮</a></li><li><a href="m.html#marilith">六臂蛇魔</a></li><li><a href="m.html#medusa">美杜莎</a></li><li><a href="m.html#mephits">魔蝠</a><details><summary aria-label="魔蝠"></summary><ul><li><a href="m.html#dust-mephit">尘魔蝠</a></li><li><a href="m.html#ice-mephit">冰魔蝠</a></li><li><a href="m.html#magma-mephit">熔岩魔蝠</a></li><li><a href="m.html#steam-mephit">蒸汽魔蝠</a></li></ul></details></li><li><a href="m.html#merfolk-skirmisher">巡海人鱼</a></li><li><a href="m.html#merrow">梅洛</a></li><li><a href="m.html#mimic">拟身怪</a></li><li><a href="m.html#minotaur-of-baphomet">巴弗灭的牛头人</a></li><li><a href="m.html#mummies">木乃伊</a><details><summary aria-label="木乃伊"></summary><ul><li><a href="m.html#mummy">木乃伊</a></li><li><a href="m.html#mummy-lord">木乃伊领主</a></li></ul></details></li><li><a href="n.html#nalfeshnee">判魂魔</a></li><li><a href="n.html#night-hag">夜鬼婆</a></li><li><a href="n.html#nightmare">梦魇</a></li><li><a href="n.html#noble">贵族</a></li><li><a href="o.html#ochre-jelly">赭果冻</a></li><li><a href="o.html#ogre">食人魔</a></li><li><a href="o.html#oni">恶鬼</a></li><li><a href="o.html#otyugh">食腐兽</a></li><li><a href="o.html#owlbear">枭熊</a></li><li><a href="p.html#pegasus">天马</a></li><li><a href="p.html#phase-spider">相位蜘蛛</a></li><li><a href="p.html#pirates">海盗</a><details><summary aria-label="海盗"></summary><ul><li><a href="p.html#pirate">海盗</a></li><li><a href="p.html#pirate-captain">海盗船长</a></li></ul></details></li><li><a href="p.html#pit-fiend">深狱炼魔</a></li><li><a href="p.html#planetar">星天神使</a></li><li><a href="p.html#priests">祭司</a><details><summary aria-label="祭司"></summary><ul><li><a href="p.html#priest-acolyte">侍祭僧侣</a></li><li><a href="p.html#priest">祭司</a></li></ul></details></li><li><a href="p.html#pseudodragon">伪龙</a></li><li><a href="p.html#purple-worm">紫虫</a></li><li><a href="q.html#quasit">小恶魔</a></li><li><a href="r.html#rakshasa">罗刹</a></li><li><a href="r.html#red-dragons">红龙</a><details><summary aria-label="红龙"></summary><ul><li><a href="r.html#red-dragon-wyrmling">红龙雏龙</a></li><li><a href="r.html#young-red-dragon">青年红龙</a></li><li><a href="r.html#adult-red-dragon">成年红龙</a></li><li><a href="r.html#ancient-red-dragon">远古红龙</a></li></ul></details></li><li><a href="r.html#remorhaz">百足魔兽</a></li><li><a href="r.html#roc">鹏鸟</a></li><li><a href="r.html#roper">石绳怪</a></li><li><a href="r.html#rust-monster">锈蚀怪</a></li><li><a href="#sahuagin-warrior">鲨华武者</a></li><li><a href="#salamander">火蜥蜴</a></li><li><a href="#satyr">半羊人</a></li><li><a href="#scout">斥候</a></li><li><a href="#sea-hag">海鬼婆</a></li><li><a href="#shadow">幽影</a></li><li><a href="#shambling-mound">蔓生怪</a></li><li><a href="#shield-guardian">盾卫</a></li><li><a href="#silver-dragons">银龙</a><details><summary aria-label="银龙"></summary><ul><li><a href="#silver-dragon-wyrmling">银龙雏龙</a></li><li><a href="#young-silver-dragon">青年银龙</a></li><li><a href="#adult-silver-dragon">成年银龙</a></li><li><a href="#ancient-silver-dragon">远古银龙</a></li></ul></details></li><li><a href="#skeletons">骷髅</a><details><summary aria-label="骷髅"></summary><ul><li><a href="#skeleton">骷髅</a></li><li><a href="#warhorse-skeleton">战马骷髅</a></li><li><a href="#minotaur-skeleton">牛头人骷髅</a></li></ul></details></li><li><a href="#solar">炽天神使</a></li><li><a href="#specter">恶灵</a></li><li><a href="#sphinxes">斯芬克斯</a><details><summary aria-label="斯芬克斯"></summary><ul><li><a href="#sphinx-of-wonder">求索斯芬克斯</a></li><li><a href="#sphinx-of-lore">晓谕斯芬克斯</a></li><li><a href="#sphinx-of-valor">勇气斯芬克斯</a></li></ul></details></li><li><a href="#spirit-naga">阴魂纳迦</a></li><li><a href="#sprite">小仙灵</a></li><li><a href="#spy">间谍</a></li><li><a href="#stirge">蚊蝠</a></li><li><a href="#stone-giant">石巨人</a></li><li><a href="#stone-golem">石魔像</a></li><li><a href="#storm-giant">风暴巨人</a></li><li><a href="#succubus">魅魔</a></li><li><a href="t.html#tarrasque">泰拉斯奎</a></li><li><a href="t.html#toughs">打手</a><details><summary aria-label="打手"></summary><ul><li><a href="t.html#tough">打手</a></li><li><a href="t.html#tough-boss">打手老大</a></li></ul></details></li><li><a href="t.html#treant">树人</a></li><li><a href="t.html#troll">巨魔</a></li><li><a href="t.html#troll-limb">巨魔断肢</a></li><li><a href="u.html#unicorn">独角兽</a></li><li><a href="v.html#vampires">吸血鬼</a><details><summary aria-label="吸血鬼"></summary><ul><li><a href="v.html#vampire-familiar">血仆</a></li><li><a href="v.html#vampire-spawn">初生吸血鬼</a></li><li><a href="v.html#vampire">吸血鬼</a></li></ul></details></li><li><a href="v.html#vrock">鹫魔</a></li><li><a href="w.html#warriors">武者</a></li><li><a href="w.html#warrior-infantry">新晋武者</a></li><li><a href="w.html#warrior-veteran">历战武者</a></li><li><a href="w.html#water-elemental">水元素</a></li><li><a href="w.html#werebear">熊人</a></li><li><a href="w.html#wereboar">野猪人</a></li><li><a href="w.html#wererat">鼠人</a></li><li><a href="w.html#weretiger">虎人</a></li><li><a href="w.html#werewolf">狼人</a></li><li><a href="w.html#white-dragons">白龙</a><details><summary aria-label="白龙"></summary><ul><li><a href="w.html#white-dragon-wyrmling">白龙雏龙</a></li><li><a href="w.html#young-white-dragon">青年白龙</a></li><li><a href="w.html#adult-white-dragon">成年白龙</a></li><li><a href="w.html#ancient-white-dragon">远古白龙</a></li></ul></details></li><li><a href="w.html#wight">尸妖</a></li><li><a href="w.html#will-o-wisp">鬼火</a></li><li><a href="w.html#winter-wolf">冬狼</a></li><li><a href="w.html#worg">座狼</a></li><li><a href="w.html#wraith">邪灵</a></li><li><a href="w.html#wyvern">飞龙</a></li><li><a href="x.html#xorn">石鼎兽</a></li><li><a href="z.html#zombies">丧尸</a><details><summary aria-label="丧尸"></summary><ul><li><a href="z.html#zombie">丧尸</a></li><li><a href="z.html#ogre-zombie">食人魔丧尸</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../animals.html">动物 A–Z</a><details><summary aria-label="动物 A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="../index-of-stat-blocks.html#source=animals">动物一览</a></li><li><a href="../animals/a.html">A</a></li><li><a href="../animals/b.html">B</a></li><li><a href="../animals/c.html">C</a></li><li><a href="../animals/d.html">D</a></li><li><a href="../animals/e.html">E</a></li><li><a href="../animals/f.html">F</a></li><li><a href="../animals/g.html">G</a></li><li><a href="../animals/h.html">H</a></li><li><a href="../animals/j.html">J</a></li><li><a href="../animals/k.html">K</a></li><li><a href="../animals/l.html">L</a></li><li><a href="../animals/m.html">M</a></li><li><a href="../animals/o.html">O</a></li><li><a href="../animals/p.html">P</a></li><li><a href="../animals/r.html">R</a></li><li><a href="../animals/s.html">S</a></li><li><a href="../animals/t.html">T</a></li><li><a href="../animals/v.html">V</a></li><li><a href="../animals/w.html">W</a></li></ul></li><li><a href="../animals/a.html#allosaurus">异特龙</a></li><li><a href="../animals/a.html#ankylosaurus">甲龙</a></li><li><a href="../animals/a.html#ape">猿</a></li><li><a href="../animals/a.html#archelon">帝龟</a></li><li><a href="../animals/b.html#baboon">狒狒</a></li><li><a href="../animals/b.html#badger">獾</a></li><li><a href="../animals/b.html#bat">蝙蝠</a></li><li><a href="../animals/b.html#black-bear">黑熊</a></li><li><a href="../animals/b.html#blood-hawk">血鹰</a></li><li><a href="../animals/b.html#boar">野猪</a></li><li><a href="../animals/b.html#brown-bear">棕熊</a></li><li><a href="../animals/c.html#camel">骆驼</a></li><li><a href="../animals/c.html#cat">猫</a></li><li><a href="../animals/c.html#constrictor-snake">蟒蛇</a></li><li><a href="../animals/c.html#crab">蟹</a></li><li><a href="../animals/c.html#crocodile">鳄鱼</a></li><li><a href="../animals/d.html#deer">鹿</a></li><li><a href="../animals/d.html#dire-wolf">恐狼</a></li><li><a href="../animals/d.html#draft-horse">驮用马</a></li><li><a href="../animals/e.html#eagle">鹰</a></li><li><a href="../animals/e.html#elephant">象</a></li><li><a href="../animals/e.html#elk">赤鹿</a></li><li><a href="../animals/f.html#flying-snake">飞蛇</a></li><li><a href="../animals/f.html#frog">蛙</a></li><li><a href="../animals/g.html#giant-ape">巨猿</a></li><li><a href="../animals/g.html#giant-badger">巨獾</a></li><li><a href="../animals/g.html#giant-bat">巨蝙蝠</a></li><li><a href="../animals/g.html#giant-boar">巨野猪</a></li><li><a href="../animals/g.html#giant-centipede">巨蜈蚣</a></li><li><a href="../animals/g.html#giant-constrictor-snake">巨蟒蛇</a></li><li><a href="../animals/g.html#giant-crab">巨蟹</a></li><li><a href="../animals/g.html#giant-crocodile">巨鳄鱼</a></li><li><a href="../animals/g.html#giant-eagle">巨鹰</a></li><li><a href="../animals/g.html#giant-elk">巨赤鹿</a></li><li><a href="../animals/g.html#giant-fire-beetle">巨火甲虫</a></li><li><a href="../animals/g.html#giant-frog">巨蛙</a></li><li><a href="../animals/g.html#giant-goat">巨山羊</a></li><li><a href="../animals/g.html#giant-hyena">巨鬣狗</a></li><li><a href="../animals/g.html#giant-lizard">巨蜥蜴</a></li><li><a href="../animals/g.html#giant-octopus">巨章鱼</a></li><li><a href="../animals/g.html#giant-owl">巨猫头鹰</a></li><li><a href="../animals/g.html#giant-rat">巨鼠</a></li><li><a href="../animals/g.html#giant-scorpion">巨蝎</a></li><li><a href="../animals/g.html#giant-seahorse">巨海马</a></li><li><a href="../animals/g.html#giant-shark">巨鲨</a></li><li><a href="../animals/g.html#giant-spider">巨蜘蛛</a></li><li><a href="../animals/g.html#giant-toad">巨蟾蜍</a></li><li><a href="../animals/g.html#giant-venomous-snake">巨毒蛇</a></li><li><a href="../animals/g.html#giant-vulture">巨秃鹫</a></li><li><a href="../animals/g.html#giant-wasp">巨黄蜂</a></li><li><a href="../animals/g.html#giant-weasel">巨鼬</a></li><li><a href="../animals/g.html#giant-wolf-spider">巨狼蛛</a></li><li><a href="../animals/g.html#goat">山羊</a></li><li><a href="../animals/h.html#hawk">隼</a></li><li><a href="../animals/h.html#hippopotamus">河马</a></li><li><a href="../animals/h.html#hunter-shark">寻猎鲨</a></li><li><a href="../animals/h.html#hyena">鬣狗</a></li><li><a href="../animals/j.html#jackal">胡狼</a></li><li><a href="../animals/k.html#killer-whale">虎鲸</a></li><li><a href="../animals/l.html#lion">狮子</a></li><li><a href="../animals/l.html#lizard">蜥蜴</a></li><li><a href="../animals/m.html#mammoth">猛犸</a></li><li><a href="../animals/m.html#mastiff">獒犬</a></li><li><a href="../animals/m.html#mule">骡</a></li><li><a href="../animals/o.html#octopus">章鱼</a></li><li><a href="../animals/o.html#owl">猫头鹰</a></li><li><a href="../animals/p.html#panther">豹</a></li><li><a href="../animals/p.html#piranha">食人鱼</a></li><li><a href="../animals/p.html#plesiosaurus">蛇颈龙</a></li><li><a href="../animals/p.html#polar-bear">白熊</a></li><li><a href="../animals/p.html#pony">矮种马</a></li><li><a href="../animals/p.html#pteranodon">无齿翼龙</a></li><li><a href="../animals/r.html#rat">鼠</a></li><li><a href="../animals/r.html#raven">渡鸦</a></li><li><a href="../animals/r.html#reef-shark">礁鲨</a></li><li><a href="../animals/r.html#rhinoceros">犀牛</a></li><li><a href="../animals/r.html#riding-horse">乘用马</a></li><li><a href="../animals/s.html#saber-toothed-tiger">剑齿虎</a></li><li><a href="../animals/s.html#scorpion">蝎</a></li><li><a href="../animals/s.html#seahorse">海马</a></li><li><a href="../animals/s.html#spider">蜘蛛</a></li><li><a href="../animals/s.html#swarm-of-bats">蝙蝠集群</a></li><li><a href="../animals/s.html#swarm-of-insects">昆虫集群</a></li><li><a href="../animals/s.html#swarm-of-piranhas">食人鱼集群</a></li><li><a href="../animals/s.html#swarm-of-rats">鼠集群</a></li><li><a href="../animals/s.html#swarm-of-ravens">渡鸦集群</a></li><li><a href="../animals/s.html#swarm-of-venomous-snakes">毒蛇集群</a></li><li><a href="../animals/t.html#tiger">虎</a></li><li><a href="../animals/t.html#triceratops">三角龙</a></li><li><a href="../animals/t.html#tyrannosaurus-rex">霸王龙</a></li><li><a href="../animals/v.html#venomous-snake">毒蛇</a></li><li><a href="../animals/v.html#vulture">秃鹫</a></li><li><a href="../animals/w.html#warhorse">战马</a></li><li><a href="../animals/w.html#weasel">鼬</a></li><li><a href="../animals/w.html#wolf">狼</a></li></ul></details></li>
+<li class="chapter"><a href="../index-of-stat-blocks.html">数据卡一览</a></li>
+</ul>
+</nav>
+<div class="scrim"></div>
+<main id="main" class="main">
+<article class="doc">
+<p class="eyebrow"><a href="../monsters-a-z.html">怪物 A–Z</a></p>
+<h1 class="chapter" id="s">怪物 A–Z：S</h1>
+<details class="toc-inline">
+<summary>本页目录</summary>
+<ul>
+<li class="lvl-0"><a href="#sahuagin">鲨华鱼人</a></li>
+<li class="lvl-1"><a href="#sahuagin-warrior">鲨华武者</a></li>
+<li class="lvl-0"><a href="#salamander">火蜥蜴</a></li>
+<li class="lvl-0"><a href="#satyr">半羊人</a></li>
+<li class="lvl-0"><a href="#scout">斥候</a></li>
+<li class="lvl-0"><a href="#sea-hag">海鬼婆</a></li>
+<li class="lvl-0"><a href="#shadow">幽影</a></li>
+<li class="lvl-0"><a href="#shambling-mound">蔓生怪</a></li>
+<li class="lvl-0"><a href="#shield-guardian">盾卫</a></li>
+<li class="lvl-0"><a href="#silver-dragons">银龙</a></li>
+<li class="lvl-1"><a href="#silver-dragon-wyrmling">银龙雏龙</a></li>
+<li class="lvl-1"><a href="#young-silver-dragon">青年银龙</a></li>
+<li class="lvl-1"><a href="#adult-silver-dragon">成年银龙</a></li>
+<li class="lvl-1"><a href="#ancient-silver-dragon">远古银龙</a></li>
+<li class="lvl-0"><a href="#skeletons">骷髅</a></li>
+<li class="lvl-1"><a href="#skeleton">骷髅</a></li>
+<li class="lvl-1"><a href="#warhorse-skeleton">战马骷髅</a></li>
+<li class="lvl-1"><a href="#minotaur-skeleton">牛头人骷髅</a></li>
+<li class="lvl-0"><a href="#solar">炽天神使</a></li>
+<li class="lvl-0"><a href="#specter">恶灵</a></li>
+<li class="lvl-0"><a href="#sphinxes">斯芬克斯</a></li>
+<li class="lvl-1"><a href="#sphinx-of-wonder">求索斯芬克斯</a></li>
+<li class="lvl-1"><a href="#sphinx-of-lore">晓谕斯芬克斯</a></li>
+<li class="lvl-1"><a href="#sphinx-of-valor">勇气斯芬克斯</a></li>
+<li class="lvl-0"><a href="#spirit-naga">阴魂纳迦</a></li>
+<li class="lvl-0"><a href="#sprite">小仙灵</a></li>
+<li class="lvl-0"><a href="#spy">间谍</a></li>
+<li class="lvl-0"><a href="#stirge">蚊蝠</a></li>
+<li class="lvl-0"><a href="#stone-giant">石巨人</a></li>
+<li class="lvl-0"><a href="#stone-golem">石魔像</a></li>
+<li class="lvl-0"><a href="#storm-giant">风暴巨人</a></li>
+<li class="lvl-0"><a href="#succubus">魅魔</a></li>
+</ul>
+</details>
+<h2 id="sahuagin">鲨华鱼人<span class="en" lang="en">Sahuagin</span><a class="anchor" href="#sahuagin" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p321-b002">
+<h5 class="sb-name" id="sahuagin-warrior"><span>鲨华武者<span class="en" lang="en">Sahuagin Warrior</span></span><a class="anchor" href="#sahuagin-warrior" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p321-b002.sb2">中型邪魔，守序邪恶</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p321-b002.sb3"><strong>AC</strong> 12</p>
+<p class="sb-prop" id="p321-b002.sb4"><strong>先攻</strong> +0（10）</p>
+</div>
+<p class="sb-prop" id="p321-b002.sb5"><strong>HP</strong> 22（4d8+4）</p>
+<p class="sb-prop" id="p321-b002.sb6"><strong>速度</strong> 30尺，游泳40尺</p>
+<table class="sb-abilities" id="p321-b002.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">13</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">11</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">12</span></th><td>+1</td><td>+1</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">13</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">9</span></th><td>-1</td><td>-1</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p321-b002.sb8"><strong>技能</strong> 察觉+5</p>
+<p class="sb-prop" id="p321-b002.sb9"><strong>抗性</strong> 强酸，寒冷</p>
+<p class="sb-prop" id="p321-b002.sb10"><strong>感官</strong> 黑暗视觉120尺；被动察觉15</p>
+<p class="sb-prop" id="p321-b002.sb11"><strong>语言</strong> 鲨华鱼人语</p>
+<p class="sb-prop" id="p321-b002.sb12"><strong>CR</strong> 1/2（XP100；PB+2）</p>
+<h6 class="sb-section" id="traits">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p321-b002.sb14"><strong><em>嗜血狂怒<span class="en" lang="en">Blood Frenzy</span>。</em></strong>鲨华鱼人对任何生命值未满的生物进行的攻击检定具有优势。</p>
+<p class="sb-entry" id="p321-b002.sb15"><strong><em>有限两栖<span class="en" lang="en">Limited Amphibiousness</span>。</em></strong>鲨华鱼人可以在空气和水中呼吸，但其必须至少每4小时浸入水中一次，以免在水外窒息。</p>
+<p class="sb-entry" id="p321-b002.sb16"><strong><em>鲨心感应<span class="en" lang="en">Shark Telepathy</span>。</em></strong>鲨华鱼人可以通过一种特殊的心灵感应，以魔法控制其120尺内的鲨鱼。</p>
+<h6 class="sb-section" id="actions">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p321-b002.sb18"><strong><em>多重攻击<span class="en" lang="en">Multiattack</span>。</em></strong>鲨华鱼人发动两次爪击攻击。</p>
+<p class="sb-entry" id="p321-b002.sb19"><strong><em>爪击<span class="en" lang="en">Claw</span>。</em></strong><em>近战攻击检定：</em>+3，触及5尺。<em>命中：</em>4（1d6+1）挥砍伤害。</p>
+<h6 class="sb-section" id="bonus-actions">附赠动作<span class="en" lang="en">Bonus Actions</span></h6>
+<p class="sb-entry" id="p321-b002.sb21"><strong><em>水下冲锋<span class="en" lang="en">Aquatic Charge</span>。</em></strong>鲨华鱼人径直朝一名其可见的敌人游动至多等于其游泳速度的距离。</p>
+</section>
+<h2 id="salamander">火蜥蜴<span class="en" lang="en">Salamander</span><a class="anchor" href="#salamander" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p321-b004">
+<h5 class="sb-name" id="salamander-1"><span>火蜥蜴<span class="en" lang="en">Salamander</span></span><a class="anchor" href="#salamander-1" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p321-b004.sb2">大型元素，中立邪恶</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p321-b004.sb3"><strong>AC</strong> 15</p>
+<p class="sb-prop" id="p321-b004.sb4"><strong>先攻</strong> +2（12）</p>
+</div>
+<p class="sb-prop" id="p321-b004.sb5"><strong>HP</strong> 90（12d10+24）</p>
+<p class="sb-prop" id="p321-b004.sb6"><strong>速度</strong> 30尺，攀爬30尺</p>
+<table class="sb-abilities" id="p321-b004.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">15</span></th><td>+2</td><td>+2</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">11</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">12</span></th><td>+1</td><td>+1</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p321-b004.sb8"><strong>易伤</strong> 寒冷</p>
+<p class="sb-prop" id="p321-b004.sb9"><strong>免疫</strong> 火焰</p>
+<p class="sb-prop" id="p321-b004.sb10"><strong>感官</strong> 黑暗视觉60尺；被动察觉10</p>
+<p class="sb-prop" id="p321-b004.sb11"><strong>语言</strong> 原初语（火族语）</p>
+<p class="sb-prop" id="p321-b004.sb12"><strong>CR</strong> 5（XP1,800；PB+3）</p>
+<h6 class="sb-section" id="traits-1">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p321-b004.sb14"><strong><em>火焰灵光<span class="en" lang="en">Fire Aura</span>。</em></strong>在火蜥蜴的每个回合结束时，位于源自火蜥蜴的5尺光环区域内、由其选择的每名生物受到7（2d6）火焰伤害。</p>
+<h6 class="sb-section" id="actions-1">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p321-b004.sb16"><strong><em>多重攻击<span class="en" lang="en">Multiattack</span>。</em></strong>火蜥蜴发动两次烈焰长矛攻击，其可以将其中一次攻击替换为使用绞缠。</p>
+<p class="sb-entry" id="p321-b004.sb17"><strong><em>烈焰长矛<span class="en" lang="en">Flame Spear</span>。</em></strong><em>近战或远程攻击检定：</em>+7，触及5尺或射程20/60尺。<em>命中：</em>13（2d8+4）穿刺伤害外加7（2d6）火焰伤害。<em>命中或失手：</em>长矛在远程攻击后立即以魔法方式回到火蜥蜴手中。</p>
+<p class="sb-entry" id="p321-b004.sb18"><strong><em>绞缠<span class="en" lang="en">Constrict</span>。</em></strong><em>力量豁免检定：</em>DC15，单一10尺内体型不超过大型且火蜥蜴可见的生物。<em>失败：</em>11（2d6+4）钝击伤害外加7（2d6）火焰伤害。目标陷入受擒状态（逃脱DC14），且陷入束缚状态直至擒抱结束。</p>
+</section>
+<h2 id="satyr">半羊人<span class="en" lang="en">Satyr</span><a class="anchor" href="#satyr" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p321-b006">
+<h5 class="sb-name" id="satyr-1"><span>半羊人<span class="en" lang="en">Satyr</span></span><a class="anchor" href="#satyr-1" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p321-b006.sb2">中型妖精，混乱中立</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p321-b006.sb3"><strong>AC</strong> 13</p>
+<p class="sb-prop" id="p321-b006.sb4"><strong>先攻</strong> +3（13）</p>
+</div>
+<p class="sb-prop" id="p321-b006.sb5"><strong>HP</strong> 31（7d8）</p>
+<p class="sb-prop" id="p321-b006.sb6"><strong>速度</strong> 40尺</p>
+<table class="sb-abilities" id="p321-b006.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">11</span></th><td>+0</td><td>+0</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">14</span></th><td>+2</td><td>+2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p321-b006.sb8"><strong>技能</strong> 察觉+2，表演+6，隐匿+5</p>
+<p class="sb-prop" id="p321-b006.sb9"><strong>感官</strong> 被动察觉12</p>
+<p class="sb-prop" id="p321-b006.sb10"><strong>语言</strong> 通用语，精灵语，木族语</p>
+<p class="sb-prop" id="p321-b006.sb11"><strong>CR</strong> 1/2（XP100；PB+2）</p>
+<h6 class="sb-section" id="traits-2">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p321-b006.sb13"><strong><em>魔法抗性<span class="en" lang="en">Magic Resistance</span>。</em></strong>半羊人对抗法术和其他魔法效应时进行的豁免检定具有优势。</p>
+<h6 class="sb-section" id="actions-2">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p321-b006.sb15"><strong><em>蹄击<span class="en" lang="en">Hooves</span>。</em></strong><em>近战攻击检定：</em>+5，触及5尺。<em>命中：</em>5（1d4+3）钝击伤害。若目标生物体型不超过中型，则半羊人将目标径直推离自身至多10尺。</p>
+<p class="sb-entry" id="p321-b006.sb16"><strong><em>嘲讽<span class="en" lang="en">Mockery</span>。</em></strong><em>感知豁免检定：</em>DC12，单一90尺内半羊人可见的生物。<em>失败：</em>5（1d6+2）心灵伤害。</p>
+</section>
+<h2 id="scout">斥候<span class="en" lang="en">Scout</span><a class="anchor" href="#scout" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p322-b002">
+<h5 class="sb-name" id="scout-1"><span>斥候<span class="en" lang="en">Scout</span></span><a class="anchor" href="#scout-1" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p322-b002.sb2">中型或小型类人，中立</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p322-b002.sb3"><strong>AC</strong> 13</p>
+<p class="sb-prop" id="p322-b002.sb4"><strong>先攻</strong> +2（12）</p>
+</div>
+<p class="sb-prop" id="p322-b002.sb5"><strong>HP</strong> 16（3d8+3）</p>
+<p class="sb-prop" id="p322-b002.sb6"><strong>速度</strong> 30尺</p>
+<table class="sb-abilities" id="p322-b002.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">11</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">12</span></th><td>+1</td><td>+1</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">11</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">13</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">11</span></th><td>+0</td><td>+0</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p322-b002.sb8"><strong>技能</strong> 自然+4，察觉+5，隐匿+6，求生+5</p>
+<p class="sb-prop" id="p322-b002.sb9"><strong>装备</strong> 皮甲，长弓，短剑</p>
+<p class="sb-prop" id="p322-b002.sb10"><strong>感官</strong> 被动察觉15</p>
+<p class="sb-prop" id="p322-b002.sb11"><strong>语言</strong> 通用语以及一门其他语言</p>
+<p class="sb-prop" id="p322-b002.sb12"><strong>CR</strong> 1/2（XP100；PB+2）</p>
+<h6 class="sb-section" id="actions-3">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p322-b002.sb14"><strong><em>多重攻击<span class="en" lang="en">Multiattack</span>。</em></strong>斥候使用短剑或长弓发动共计两次攻击。</p>
+<p class="sb-entry" id="p322-b002.sb15"><strong><em>短剑<span class="en" lang="en">Shortsword</span>。</em></strong><em>近战攻击检定：</em>+4，触及5尺。<em>命中：</em>5（1d6+2）穿刺伤害。</p>
+<p class="sb-entry" id="p322-b002.sb16"><strong><em>长弓<span class="en" lang="en">Longbow</span>。</em></strong><em>远程攻击检定：</em>+4，射程150/600尺。<em>命中：</em>6（1d8+2）穿刺伤害。</p>
+</section>
+<h2 id="sea-hag">海鬼婆<span class="en" lang="en">Sea Hag</span><a class="anchor" href="#sea-hag" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p322-b004">
+<h5 class="sb-name" id="sea-hag-1"><span>海鬼婆<span class="en" lang="en">Sea Hag</span></span><a class="anchor" href="#sea-hag-1" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p322-b004.sb2">中型妖精，混乱邪恶</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p322-b004.sb3"><strong>AC</strong> 14</p>
+<p class="sb-prop" id="p322-b004.sb4"><strong>先攻</strong> +1（11）</p>
+</div>
+<p class="sb-prop" id="p322-b004.sb5"><strong>HP</strong> 52（7d8+21）</p>
+<p class="sb-prop" id="p322-b004.sb6"><strong>速度</strong> 30尺，游泳40尺</p>
+<table class="sb-abilities" id="p322-b004.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">13</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">16</span></th><td>+3</td><td>+3</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">13</span></th><td>+1</td><td>+1</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p322-b004.sb8"><strong>感官</strong> 黑暗视觉60尺；被动察觉11</p>
+<p class="sb-prop" id="p322-b004.sb9"><strong>语言</strong> 通用语，巨人语，原初语（水族语）</p>
+<p class="sb-prop" id="p322-b004.sb10"><strong>CR</strong> 2（XP450；PB+2）</p>
+<h6 class="sb-section" id="traits-3">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p322-b004.sb12"><strong><em>水陆两栖<span class="en" lang="en">Amphibious</span>。</em></strong>鬼婆可以在空气和水中呼吸。</p>
+<p class="sb-entry" id="p322-b004.sb13"><strong><em>集会魔法<span class="en" lang="en">Coven Magic</span>。</em></strong>位于至少两名鬼婆盟友30尺内时，鬼婆可以施展以下一道法术，无需材料成分，使用所施法术的正常施法时间，并使用智力作为施法属性（法术豁免DC11）：<em>卜筮术Augury</em>、<em>寻获魔宠Find Familiar</em>、<em>鉴定术Identify</em>、<em>物件定位术Locate Object</em>、<em>探知术Scrying</em>或<em>隐形仆役Unseen Servant</em>。鬼婆必须完成一次长休，才能再次通过此特质施展该法术。</p>
+<p class="sb-entry" id="p322-b004.sb14"><strong><em>丑恶容貌<span class="en" lang="en">Vile Appearance</span>。</em></strong><em>感知豁免检定：</em>DC11，在鬼婆30尺内开始其回合且能看见鬼婆真实形态的任意野兽或类人。<em>失败：</em>目标陷入恐慌状态直至其下个回合开始。<em>成功：</em>目标在24小时内免疫此鬼婆的丑恶容貌。</p>
+<h6 class="sb-section" id="actions-4">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p322-b004.sb16"><strong><em>爪击<span class="en" lang="en">Claw</span>。</em></strong><em>近战攻击检定：</em>+5，触及5尺。<em>命中：</em>10（2d6+3）挥砍伤害。</p>
+<p class="sb-entry" id="p322-b004.sb17"><strong><em>死亡凝视<span class="en" lang="en">Death Glare</span>（充能5~6）。</em></strong><em>感知豁免检定：</em>DC11，单一30尺内鬼婆可见的恐慌生物。<em>失败：</em>若目标的生命值为20或以下，则其生命值降至0。否则，目标受到13（3d8）心灵伤害。</p>
+<p class="sb-entry" id="p322-b004.sb18"><strong><em>幻形<span class="en" lang="en">Illusory Appearance</span>。</em></strong>鬼婆施展<em>易容术Disguise Self</em>，使用体质作为施法属性（法术豁免DC13）。此法术的持续时间为24小时。</p>
+</section>
+<h2 id="shadow">幽影<span class="en" lang="en">Shadow</span><a class="anchor" href="#shadow" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p322-b006">
+<h5 class="sb-name" id="shadow-1"><span>幽影<span class="en" lang="en">Shadow</span></span><a class="anchor" href="#shadow-1" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p322-b006.sb2">中型亡灵，混乱邪恶</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p322-b006.sb3"><strong>AC</strong> 12</p>
+<p class="sb-prop" id="p322-b006.sb4"><strong>先攻</strong> +2（12）</p>
+</div>
+<p class="sb-prop" id="p322-b006.sb5"><strong>HP</strong> 27（5d8+5）</p>
+<p class="sb-prop" id="p322-b006.sb6"><strong>速度</strong> 40尺</p>
+<table class="sb-abilities" id="p322-b006.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">6</span></th><td>-2</td><td>-2</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">13</span></th><td>+1</td><td>+1</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">6</span></th><td>-2</td><td>-2</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">8</span></th><td>-1</td><td>-1</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p322-b006.sb8"><strong>技能</strong> 隐匿+6</p>
+<p class="sb-prop" id="p322-b006.sb9"><strong>易伤</strong> 光耀</p>
+<p class="sb-prop" id="p322-b006.sb10"><strong>抗性</strong> 强酸，寒冷，火焰，闪电，雷鸣</p>
+<p class="sb-prop" id="p322-b006.sb11"><strong>免疫</strong> 黯蚀，毒素；力竭，恐慌，受擒，麻痹，石化，中毒，倒地，束缚，昏迷</p>
+<p class="sb-prop" id="p322-b006.sb12"><strong>感官</strong> 黑暗视觉60尺；被动察觉10</p>
+<p class="sb-prop" id="p322-b006.sb13"><strong>语言</strong> 无</p>
+<p class="sb-prop" id="p322-b006.sb14"><strong>CR</strong> 1/2（XP100；PB+2）</p>
+<h6 class="sb-section" id="traits-4">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p322-b006.sb16"><strong><em>无定形<span class="en" lang="en">Amorphous</span>。</em></strong>幽影可以移动穿过最窄1寸宽的空间，而无需为此消耗额外的移动力。</p>
+<p class="sb-entry" id="p322-b006.sb17"><strong><em>日照弱点<span class="en" lang="en">Sunlight Weakness</span>。</em></strong>身处阳光下时，幽影进行的D20检定具有劣势。</p>
+<h6 class="sb-section" id="actions-5">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p322-b006.sb19"><strong><em>汲命击<span class="en" lang="en">Draining Swipe</span>。</em></strong><em>近战攻击检定：</em>+4，触及5尺。<em>命中：</em>5（1d6+2）黯蚀伤害，且目标的力量值降低1d4。若该属性值因此降至0，则目标死亡。若一名类人被此攻击杀死，则一只<strong>幽影</strong>会在1d4小时后从其尸体中升起。</p>
+<h6 class="sb-section" id="bonus-actions-1">附赠动作<span class="en" lang="en">Bonus Actions</span></h6>
+<p class="sb-entry" id="p322-b006.sb21"><strong><em>幽影隐匿<span class="en" lang="en">Shadow Stealth</span>。</em></strong>身处微光光照或黑暗中时，幽影执行躲藏动作。</p>
+</section>
+<h2 id="shambling-mound">蔓生怪<span class="en" lang="en">Shambling Mound</span><a class="anchor" href="#shambling-mound" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p323-b002">
+<h5 class="sb-name" id="shambling-mound-1"><span>蔓生怪<span class="en" lang="en">Shambling Mound</span></span><a class="anchor" href="#shambling-mound-1" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p323-b002.sb2">大型植物，无阵营</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p323-b002.sb3"><strong>AC</strong> 15</p>
+<p class="sb-prop" id="p323-b002.sb4"><strong>先攻</strong> -1（9）</p>
+</div>
+<p class="sb-prop" id="p323-b002.sb5"><strong>HP</strong> 110（13d10+39）</p>
+<p class="sb-prop" id="p323-b002.sb6"><strong>速度</strong> 30尺，游泳20尺</p>
+<table class="sb-abilities" id="p323-b002.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">8</span></th><td>-1</td><td>-1</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">16</span></th><td>+3</td><td>+3</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">5</span></th><td>-3</td><td>-3</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">5</span></th><td>-3</td><td>-3</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p323-b002.sb8"><strong>技能</strong> 隐匿+3</p>
+<p class="sb-prop" id="p323-b002.sb9"><strong>抗性</strong> 寒冷，火焰</p>
+<p class="sb-prop" id="p323-b002.sb10"><strong>免疫</strong> 闪电；耳聋，力竭</p>
+<p class="sb-prop" id="p323-b002.sb11"><strong>感官</strong> 盲视60尺；被动察觉10</p>
+<p class="sb-prop" id="p323-b002.sb12"><strong>语言</strong> 无</p>
+<p class="sb-prop" id="p323-b002.sb13"><strong>CR</strong> 5（XP1,800；PB+3）</p>
+<h6 class="sb-section" id="traits-5">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p323-b002.sb15"><strong><em>闪电吸收<span class="en" lang="en">Lightning Absorption</span>。</em></strong>每当蔓生怪遭受闪电伤害时，其恢复等于所造成闪电伤害的生命值。</p>
+<h6 class="sb-section" id="actions-6">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p323-b002.sb17"><strong><em>多重攻击<span class="en" lang="en">Multiattack</span>。</em></strong>蔓生怪发动三次带电卷须攻击，其可以将其中一次攻击替换为使用吞没。</p>
+<p class="sb-entry" id="p323-b002.sb18"><strong><em>带电卷须<span class="en" lang="en">Charged Tendril</span>。</em></strong><em>近战攻击检定：</em>+7，触及10尺。<em>命中：</em>7（1d6+4）钝击伤害外加5（2d4）闪电伤害。若目标生物体型不超过中型，则蔓生怪将目标径直拉向自身5尺。</p>
+<p class="sb-entry" id="p323-b002.sb19"><strong><em>吞没<span class="en" lang="en">Engulf</span>。</em></strong><em>力量豁免检定：</em>DC15，单一5尺内体型不超过中型的生物。<em>失败：</em>目标被拉入蔓生怪所在的空间，并陷入受擒状态（逃脱DC14）。直至擒抱结束，目标陷入目盲和束缚状态，并在其回合开始时受到10（3d6）闪电伤害。蔓生怪移动时，受擒目标随之移动，且蔓生怪不会因此消耗额外的移动力。蔓生怪同一时间只能以此动作擒抱一名生物。</p>
+</section>
+<h2 id="shield-guardian">盾卫<span class="en" lang="en">Shield Guardian</span><a class="anchor" href="#shield-guardian" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p323-b004">
+<h5 class="sb-name" id="shield-guardian-1"><span>盾卫<span class="en" lang="en">Shield Guardian</span></span><a class="anchor" href="#shield-guardian-1" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p323-b004.sb2">大型构装，无阵营</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p323-b004.sb3"><strong>AC</strong> 17</p>
+<p class="sb-prop" id="p323-b004.sb4"><strong>先攻</strong> -1（9）</p>
+</div>
+<p class="sb-prop" id="p323-b004.sb5"><strong>HP</strong> 142（15d10+60）</p>
+<p class="sb-prop" id="p323-b004.sb6"><strong>速度</strong> 30尺</p>
+<table class="sb-abilities" id="p323-b004.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">8</span></th><td>-1</td><td>-1</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">18</span></th><td>+4</td><td>+4</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">7</span></th><td>-2</td><td>-2</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">3</span></th><td>-4</td><td>-4</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p323-b004.sb8"><strong>免疫</strong> 毒素；魅惑，力竭，恐慌，麻痹，石化，中毒</p>
+<p class="sb-prop" id="p323-b004.sb9"><strong>感官</strong> 盲视10尺，黑暗视觉60尺；被动察觉10</p>
+<p class="sb-prop" id="p323-b004.sb10"><strong>语言</strong> 理解用任何语言下达的命令，但不会说</p>
+<p class="sb-prop" id="p323-b004.sb11"><strong>CR</strong> 7（XP2,900；PB+3）</p>
+<h6 class="sb-section" id="traits-6">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p323-b004.sb13"><strong><em>连接<span class="en" lang="en">Bound</span>。</em></strong>盾卫以魔法与一枚护符相连。在盾卫与其护符位于同一存在位面期间，护符的佩戴者可以通过心灵感应呼唤盾卫前往其所在之处，并且盾卫知晓自己与护符之间的距离和方向。若盾卫位于护符佩戴者60尺内，则佩戴者所受任何伤害的一半（向上取整）会转移给盾卫。</p>
+<p class="sb-entry" id="p323-b004.sb14"><strong><em>再生<span class="en" lang="en">Regeneration</span>。</em></strong>若盾卫至少拥有1生命值，则在其回合开始时恢复10生命值。</p>
+<p class="sb-entry" id="p323-b004.sb15"><strong><em>法术储存<span class="en" lang="en">Spell Storing</span>。</em></strong>佩戴盾卫护符的施法者可以让盾卫储存一道四环或更低环阶的法术。为此，佩戴者必须位于盾卫5尺内，并对盾卫施展该法术。该法术不会产生任何效应，而是被储存于盾卫体内。储存新法术时，先前储存的任何法术都会丢失。盾卫可以施展所储存的法术，沿用原施法者设定的任何参数，无需法术成分，并使用该施法者的施法属性。所储存的法术随后丢失。</p>
+<h6 class="sb-section" id="actions-7">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p323-b004.sb17"><strong><em>多重攻击<span class="en" lang="en">Multiattack</span>。</em></strong>盾卫发动两次拳击攻击。</p>
+<p class="sb-entry" id="p323-b004.sb18"><strong><em>拳击<span class="en" lang="en">Fist</span>。</em></strong><em>近战攻击检定：</em>+7，触及10尺。<em>命中：</em>11（2d6+4）钝击伤害外加7（2d6）力场伤害。</p>
+<h6 class="sb-section" id="reactions">反应<span class="en" lang="en">Reactions</span></h6>
+<p class="sb-entry" id="p323-b004.sb20"><strong><em>守护<span class="en" lang="en">Protection</span>。</em></strong><em>触发：</em>盾卫护符的佩戴者位于盾卫5尺内时，被一次攻击检定命中。<em>响应：</em>直至盾卫的下个回合开始，佩戴者的AC获得+5加值，对触发攻击同样有效，这可能使该次攻击改为失手。</p>
+</section>
+<h2 id="silver-dragons">银龙<span class="en" lang="en">Silver Dragons</span><a class="anchor" href="#silver-dragons" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p324-b002">
+<h5 class="sb-name" id="silver-dragon-wyrmling"><span>银龙雏龙<span class="en" lang="en">Silver Dragon Wyrmling</span></span><a class="anchor" href="#silver-dragon-wyrmling" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p324-b002.sb2">中型龙类（金属龙），守序善良</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p324-b002.sb3"><strong>AC</strong> 17</p>
+<p class="sb-prop" id="p324-b002.sb4"><strong>先攻</strong> +2（12）</p>
+</div>
+<p class="sb-prop" id="p324-b002.sb5"><strong>HP</strong> 45（6d8+18）</p>
+<p class="sb-prop" id="p324-b002.sb6"><strong>速度</strong> 30尺，飞行60尺</p>
+<table class="sb-abilities" id="p324-b002.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">19</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">10</span></th><td>+0</td><td>+2</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">17</span></th><td>+3</td><td>+3</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">11</span></th><td>+0</td><td>+2</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">15</span></th><td>+2</td><td>+2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p324-b002.sb8"><strong>技能</strong> 察觉+4，隐匿+2</p>
+<p class="sb-prop" id="p324-b002.sb9"><strong>免疫</strong> 寒冷</p>
+<p class="sb-prop" id="p324-b002.sb10"><strong>感官</strong> 盲视10尺，黑暗视觉60尺；被动察觉14</p>
+<p class="sb-prop" id="p324-b002.sb11"><strong>语言</strong> 龙语</p>
+<p class="sb-prop" id="p324-b002.sb12"><strong>CR</strong> 2（XP450；PB+2）</p>
+<h6 class="sb-section" id="actions-8">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p324-b002.sb14"><strong><em>多重攻击<span class="en" lang="en">Multiattack</span>。</em></strong>银龙发动两次撕裂攻击。</p>
+<p class="sb-entry" id="p324-b002.sb15"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近战攻击检定：</em>+6，触及5尺。<em>命中：</em>9（1d10+4）穿刺伤害。</p>
+<p class="sb-entry" id="p324-b002.sb16"><strong><em>寒冷吐息<span class="en" lang="en">Cold Breath</span>（充能5~6）</em></strong><strong>。</strong><em>体质豁免检定：</em>DC13，15尺锥状区域内的每名生物。<em>失败：</em>18（4d8）寒冷伤害。<em>成功：</em>半伤。</p>
+<p class="sb-entry" id="p324-b002.sb17"><strong><em>麻痹吐息<span class="en" lang="en">Paralyzing Breath</span>。</em></strong><em>体质豁免检定：</em>DC13，15尺锥状区域内的每名生物。<em>首次失败：</em>目标陷入失能状态直至其下个回合结束，此时目标重复豁免。<em>再次失败：</em>目标陷入麻痹状态，并在其每个回合结束时重复豁免，成功则终止其身上的该效应。1分钟后，其豁免自动成功。</p>
+</section>
+<section class="statblock" id="p324-b003">
+<h5 class="sb-name" id="young-silver-dragon"><span>青年银龙<span class="en" lang="en">Young Silver Dragon</span></span><a class="anchor" href="#young-silver-dragon" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p324-b003.sb2">大型龙类（金属龙），守序善良</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p324-b003.sb3"><strong>AC</strong> 18</p>
+<p class="sb-prop" id="p324-b003.sb4"><strong>先攻</strong> +4（14）</p>
+</div>
+<p class="sb-prop" id="p324-b003.sb5"><strong>HP</strong> 168（16d10+80）</p>
+<p class="sb-prop" id="p324-b003.sb6"><strong>速度</strong> 40尺，飞行80尺</p>
+<table class="sb-abilities" id="p324-b003.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">23</span></th><td>+6</td><td>+6</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">10</span></th><td>+0</td><td>+4</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">21</span></th><td>+5</td><td>+5</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">11</span></th><td>+0</td><td>+4</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">19</span></th><td>+4</td><td>+4</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p324-b003.sb8"><strong>技能</strong> 历史+6，察觉+8，隐匿+4</p>
+<p class="sb-prop" id="p324-b003.sb9"><strong>免疫</strong> 寒冷</p>
+<p class="sb-prop" id="p324-b003.sb10"><strong>感官</strong> 盲视30尺，黑暗视觉120尺；被动察觉18</p>
+<p class="sb-prop" id="p324-b003.sb11"><strong>语言</strong> 通用语，龙语</p>
+<p class="sb-prop" id="p324-b003.sb12"><strong>CR</strong> 9（XP5,000；PB+4）</p>
+<h6 class="sb-section" id="actions-9">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p324-b003.sb14"><strong><em>多重攻击<span class="en" lang="en">Multiattack</span>。</em></strong>银龙发动三次撕裂攻击，其可以将其中一次攻击替换为使用麻痹吐息。</p>
+<p class="sb-entry" id="p324-b003.sb15"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近战攻击检定：</em>+10，触及10尺。<em>命中：</em>15（2d8+6）挥砍伤害。</p>
+<p class="sb-entry" id="p324-b003.sb16"><strong><em>寒冷吐息<span class="en" lang="en">Cold Breath</span>（充能5~6）</em></strong><strong>。</strong><em>体质豁免检定：</em>DC17，30尺锥状区域内的每名生物。<em>失败：</em>49（11d8）寒冷伤害。<em>成功：</em>半伤。</p>
+<p class="sb-entry" id="p324-b003.sb17"><strong><em>麻痹吐息<span class="en" lang="en">Paralyzing Breath</span>。</em></strong><em>体质豁免检定：</em>DC17，30尺锥状区域内的每名生物。<em>首次失败：</em>目标陷入失能状态直至其下个回合结束，此时目标重复豁免。<em>再次失败：</em>目标陷入麻痹状态，并在其每个回合结束时重复豁免，成功则终止其身上的该效应。1分钟后，其豁免自动成功。</p>
+</section>
+<section class="statblock" id="p324-b004">
+<h5 class="sb-name" id="adult-silver-dragon"><span>成年银龙<span class="en" lang="en">Adult Silver Dragon</span></span><a class="anchor" href="#adult-silver-dragon" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p324-b004.sb2">巨型龙类（金属龙），守序善良</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p324-b004.sb3"><strong>AC</strong> 19</p>
+<p class="sb-prop" id="p324-b004.sb4"><strong>先攻</strong> +10（20）</p>
+</div>
+<p class="sb-prop" id="p324-b004.sb5"><strong>HP</strong> 216（16d12+112）</p>
+<p class="sb-prop" id="p324-b004.sb6"><strong>速度</strong> 40尺，飞行80尺</p>
+<table class="sb-abilities" id="p324-b004.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">27</span></th><td>+8</td><td>+8</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">10</span></th><td>+0</td><td>+5</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">25</span></th><td>+7</td><td>+7</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">13</span></th><td>+1</td><td>+6</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">22</span></th><td>+6</td><td>+6</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p324-b004.sb8"><strong>技能</strong> 历史+8，察觉+11，隐匿+5</p>
+<p class="sb-prop" id="p324-b004.sb9"><strong>免疫</strong> 寒冷</p>
+<p class="sb-prop" id="p324-b004.sb10"><strong>感官</strong> 盲视60尺，黑暗视觉120尺；被动察觉21</p>
+<p class="sb-prop" id="p324-b004.sb11"><strong>语言</strong> 通用语，龙语</p>
+<p class="sb-prop" id="p324-b004.sb12"><strong>CR</strong> 16（XP15,000，或巢穴内18,000；PB+5）</p>
+<h6 class="sb-section" id="traits-7">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p324-b004.sb14"><strong><em>传奇抗性<span class="en" lang="en">Legendary Resistance</span>（3/日，或巢穴内4/日）。</em></strong>银龙豁免失败时，可以将其改为豁免成功。</p>
+<h6 class="sb-section" id="actions-10">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p324-b004.sb16"><strong><em>多重攻击<span class="en" lang="en">Multiattack</span>。</em></strong>银龙发动三次撕裂攻击，其可以将其中一次攻击替换为使用（A）麻痹吐息或（B）施法施展<em>冰刃Ice Knife</em>。</p>
+<p class="sb-entry" id="p324-b004.sb17"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近战攻击检定：</em>+13，触及10尺。<em>命中：</em>17（2d8+8）挥砍伤害外加4（1d8）寒冷伤害。</p>
+<p class="sb-entry" id="p324-b004.sb18"><strong><em>寒冷吐息<span class="en" lang="en">Cold Breath</span>（充能5~6）</em></strong><strong>。</strong><em>体质豁免检定：</em>DC20，60尺锥状区域内的每名生物。<em>失败：</em>54（12d8）寒冷伤害。<em>成功：</em>半伤。</p>
+<p class="sb-entry" id="p324-b004.sb19"><strong><em>麻痹吐息<span class="en" lang="en">Paralyzing Breath</span>。</em></strong><em>体质豁免检定：</em>DC20，60尺锥状区域内的每名生物。<em>首次失败：</em>目标陷入失能状态直至其下个回合结束，此时目标重复豁免。<em>再次失败：</em>目标陷入麻痹状态，并在其每个回合结束时重复豁免，成功则终止其身上的该效应。1分钟后，其豁免自动成功。</p>
+<p class="sb-entry" id="p324-b004.sb20"><strong><em>施法<span class="en" lang="en">Spellcasting</span>。</em></strong>银龙施展以下一道法术，无需材料成分并使用魅力作为施法属性（法术豁免DC19，法术攻击命中+11）：</p>
+<ul class="sb-text spells" id="p324-b004.sb21">
+<li><strong>随意施展：</strong><em>侦测魔法Detect Magic</em>，<em>定身怪物Hold Monster</em>，<em>冰刃Ice Knife</em>，<em>形体变化Shapechange</em>（仅限野兽或类人形态，不会因此法术获得临时生命值，且维持此法术无需专注或保有临时生命值）</li>
+<li><strong>每日各1次：</strong><em>冰风暴Ice Storm</em>（五环版本），<em>诚实之域Zone of Truth</em></li>
+</ul>
+<h6 class="sb-section" id="legendary-actions">传奇动作<span class="en" lang="en">Legendary Actions</span></h6>
+<p class="sb-text intro" id="p324-b004.sb23"><em>传奇动作次数：3（巢穴内4）。银龙可以在另一生物的回合后立即消耗一次传奇动作来执行以下一道动作。银龙在其回合开始时回复所有已消耗的传奇动作次数。</em></p>
+<p class="sb-entry" id="p324-b004.sb24"><strong><em>彻骨冻寒<span class="en" lang="en">Chill</span>。</em></strong>银龙使用施法施展<em>定身怪物Hold Monster</em>。银龙直至其下个回合开始都无法再执行此动作。</p>
+<p class="sb-entry" id="p324-b004.sb25"><strong><em>寒风掠<span class="en" lang="en">Cold Gale</span>。</em></strong><em>敏捷豁免检定：</em>DC19，60尺长、10尺宽的线状区域内的每名生物。<em>失败：</em>14（4d6）寒冷伤害，且目标被径直推离银龙至多30尺。<em>成功：</em>仅半伤。<em>失败或成功：</em>银龙直至其下个回合开始都无法再执行此动作。</p>
+<p class="sb-entry" id="p324-b004.sb26"><strong><em>扑杀<span class="en" lang="en">Pounce</span>。</em></strong>银龙移动至多等于其速度一半的距离，并发动一次撕裂攻击。</p>
+</section>
+<section class="statblock" id="p325-b001">
+<h5 class="sb-name" id="ancient-silver-dragon"><span>远古银龙<span class="en" lang="en">Ancient Silver Dragon</span></span><a class="anchor" href="#ancient-silver-dragon" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p325-b001.sb2">超巨型龙类（金属龙），守序善良</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p325-b001.sb3"><strong>AC</strong> 22</p>
+<p class="sb-prop" id="p325-b001.sb4"><strong>先攻</strong> +14（24）</p>
+</div>
+<p class="sb-prop" id="p325-b001.sb5"><strong>HP</strong> 468（24d20+216）</p>
+<p class="sb-prop" id="p325-b001.sb6"><strong>速度</strong> 40尺，飞行80尺</p>
+<table class="sb-abilities" id="p325-b001.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">30</span></th><td>+10</td><td>+10</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">10</span></th><td>+0</td><td>+7</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">29</span></th><td>+9</td><td>+9</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">15</span></th><td>+2</td><td>+9</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">26</span></th><td>+8</td><td>+8</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p325-b001.sb8"><strong>技能</strong> 历史+11，察觉+16，隐匿+7</p>
+<p class="sb-prop" id="p325-b001.sb9"><strong>免疫</strong> 寒冷</p>
+<p class="sb-prop" id="p325-b001.sb10"><strong>感官</strong> 盲视60尺，黑暗视觉120尺；被动察觉26</p>
+<p class="sb-prop" id="p325-b001.sb11"><strong>语言</strong> 通用语，龙语</p>
+<p class="sb-prop" id="p325-b001.sb12"><strong>CR</strong> 23（XP50,000，或巢穴内62,000；PB+7）</p>
+<h6 class="sb-section" id="traits-8">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p325-b001.sb14"><strong><em>传奇抗性<span class="en" lang="en">Legendary Resistance</span>（4/日，或巢穴内5/日）。</em></strong>银龙豁免失败时，可以将其改为豁免成功。</p>
+<h6 class="sb-section" id="actions-11">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p325-b001.sb16"><strong><em>多重攻击<span class="en" lang="en">Multiattack</span>。</em></strong>银龙发动三次撕裂攻击，其可以将其中一次攻击替换为使用（A）麻痹吐息或（B）施法施展<em>冰刃Ice Knife</em>（二环版本）。</p>
+<p class="sb-entry" id="p325-b001.sb17"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近战攻击检定：</em>+17，触及15尺。<em>命中：</em>19（2d8+10）挥砍伤害外加9（2d8）寒冷伤害。</p>
+<p class="sb-entry" id="p325-b001.sb18"><strong><em>寒冷吐息<span class="en" lang="en">Cold Breath</span>（充能5~6）</em></strong><strong>。</strong><em>体质豁免检定：</em>DC24，90尺锥状区域内的每名生物。<em>失败：</em>67（15d8）寒冷伤害。<em>成功：</em>半伤。</p>
+<p class="sb-entry" id="p325-b001.sb19"><strong><em>麻痹吐息<span class="en" lang="en">Paralyzing Breath</span>。</em></strong><em>体质豁免检定：</em>DC24，90尺锥状区域内的每名生物。<em>首次失败：</em>目标陷入失能状态直至其下个回合结束，此时目标重复豁免。<em>再次失败：</em>目标陷入麻痹状态，并在其每个回合结束时重复豁免，成功则终止其身上的该效应。1分钟后，其豁免自动成功。</p>
+<p class="sb-entry" id="p325-b001.sb20"><strong><em>施法<span class="en" lang="en">Spellcasting</span>。</em></strong>银龙施展以下一道法术，无需材料成分并使用魅力作为施法属性（法术豁免DC23，法术攻击命中+15）：</p>
+<ul class="sb-text spells" id="p325-b001.sb21">
+<li><strong>随意施展：</strong><em>侦测魔法Detect Magic</em>，<em>定身怪物Hold Monster</em>，<em>冰刃Ice Knife</em>（二环版本），<em>形体变化Shapechange</em>（仅限野兽或类人形态，不会因此法术获得临时生命值，且维持此法术无需专注或保有临时生命值）</li>
+<li><strong>每日各1次：</strong><em>操控天气Control Weather</em>，<em>冰风暴Ice Storm</em>（七环版本），<em>传送术Teleport</em>，<em>诚实之域Zone of Truth</em></li>
+</ul>
+<h6 class="sb-section" id="legendary-actions-1">传奇动作<span class="en" lang="en">Legendary Actions</span></h6>
+<p class="sb-text intro" id="p325-b001.sb23"><em>传奇动作次数：3（巢穴内4）。银龙可以在另一生物的回合后立即消耗一次传奇动作来执行以下一道动作。银龙在其回合开始时回复所有已消耗的传奇动作次数。</em></p>
+<p class="sb-entry" id="p325-b001.sb24"><strong><em>彻骨冻寒<span class="en" lang="en">Chill</span>。</em></strong>银龙使用施法施展<em>定身怪物Hold Monster</em>。银龙直至其下个回合开始都无法再执行此动作。</p>
+<p class="sb-entry" id="p325-b001.sb25"><strong><em>寒风掠<span class="en" lang="en">Cold Gale</span>。</em></strong><em>敏捷豁免检定：</em>DC23，60尺长、10尺宽的线状区域内的每名生物。<em>失败：</em>14（4d6）寒冷伤害，且目标被径直推离银龙至多30尺。<em>成功：</em>仅半伤。<em>失败或成功：</em>银龙直至其下个回合开始都无法再执行此动作。</p>
+<p class="sb-entry" id="p325-b001.sb26"><strong><em>扑杀<span class="en" lang="en">Pounce</span>。</em></strong>银龙移动至多等于其速度一半的距离，并发动一次撕裂攻击。</p>
+</section>
+<h2 id="skeletons">骷髅<span class="en" lang="en">Skeletons</span><a class="anchor" href="#skeletons" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p325-b003">
+<h5 class="sb-name" id="skeleton"><span>骷髅<span class="en" lang="en">Skeleton</span></span><a class="anchor" href="#skeleton" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p325-b003.sb2">中型亡灵，守序邪恶</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p325-b003.sb3"><strong>AC</strong> 14</p>
+<p class="sb-prop" id="p325-b003.sb4"><strong>先攻</strong> +3（13）</p>
+</div>
+<p class="sb-prop" id="p325-b003.sb5"><strong>HP</strong> 13（2d8+4）</p>
+<p class="sb-prop" id="p325-b003.sb6"><strong>速度</strong> 30尺</p>
+<table class="sb-abilities" id="p325-b003.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">15</span></th><td>+2</td><td>+2</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">6</span></th><td>-2</td><td>-2</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">8</span></th><td>-1</td><td>-1</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">5</span></th><td>-3</td><td>-3</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p325-b003.sb8"><strong>易伤</strong> 钝击</p>
+<p class="sb-prop" id="p325-b003.sb9"><strong>免疫</strong> 毒素；力竭，中毒</p>
+<p class="sb-prop" id="p325-b003.sb10"><strong>装备</strong> 短弓，短剑</p>
+<p class="sb-prop" id="p325-b003.sb11"><strong>感官</strong> 黑暗视觉60尺；被动察觉9</p>
+<p class="sb-prop" id="p325-b003.sb12"><strong>语言</strong> 理解通用语以及一门其他语言，但不会说</p>
+<p class="sb-prop" id="p325-b003.sb13"><strong>CR</strong> 1/4（XP50；PB+2）</p>
+<h6 class="sb-section" id="actions-12">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p325-b003.sb15"><strong><em>短剑<span class="en" lang="en">Shortsword</span>。</em></strong><em>近战攻击检定：</em>+5，触及5尺。<em>命中：</em>6（1d6+3）穿刺伤害。</p>
+<p class="sb-entry" id="p325-b003.sb16"><strong><em>短弓<span class="en" lang="en">Shortbow</span>。</em></strong><em>远程攻击检定：</em>+5，射程80/320尺。<em>命中：</em>6（1d6+3）穿刺伤害。</p>
+</section>
+<section class="statblock" id="p326-b001">
+<h5 class="sb-name" id="warhorse-skeleton"><span>战马骷髅<span class="en" lang="en">Warhorse Skeleton</span></span><a class="anchor" href="#warhorse-skeleton" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p326-b001.sb2">大型亡灵，守序邪恶</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p326-b001.sb3"><strong>AC</strong> 13</p>
+<p class="sb-prop" id="p326-b001.sb4"><strong>先攻</strong> +1（11）</p>
+</div>
+<p class="sb-prop" id="p326-b001.sb5"><strong>HP</strong> 22（3d10+6）</p>
+<p class="sb-prop" id="p326-b001.sb6"><strong>速度</strong> 60尺</p>
+<table class="sb-abilities" id="p326-b001.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">15</span></th><td>+2</td><td>+2</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">2</span></th><td>-4</td><td>-4</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">8</span></th><td>-1</td><td>-1</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">5</span></th><td>-3</td><td>-3</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p326-b001.sb8"><strong>易伤</strong> 钝击</p>
+<p class="sb-prop" id="p326-b001.sb9"><strong>免疫</strong> 毒素；力竭，中毒</p>
+<p class="sb-prop" id="p326-b001.sb10"><strong>感官</strong> 黑暗视觉60尺；被动察觉9</p>
+<p class="sb-prop" id="p326-b001.sb11"><strong>语言</strong> 无</p>
+<p class="sb-prop" id="p326-b001.sb12"><strong>CR</strong> 1/2（XP100；PB+2）</p>
+<h6 class="sb-section" id="actions-13">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p326-b001.sb14"><strong><em>蹄击<span class="en" lang="en">Hooves</span>。</em></strong><em>近战攻击检定：</em>+6，触及5尺。<em>命中：</em>7（1d6+4）钝击伤害。若目标生物体型不超过大型，且骷髅在此次命中前立即向着目标直线移动了20+尺，则目标陷入倒地状态。</p>
+</section>
+<section class="statblock" id="p326-b002">
+<h5 class="sb-name" id="minotaur-skeleton"><span>牛头人骷髅<span class="en" lang="en">Minotaur Skeleton</span></span><a class="anchor" href="#minotaur-skeleton" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p326-b002.sb2">大型亡灵，守序邪恶</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p326-b002.sb3"><strong>AC</strong> 12</p>
+<p class="sb-prop" id="p326-b002.sb4"><strong>先攻</strong> +0（10）</p>
+</div>
+<p class="sb-prop" id="p326-b002.sb5"><strong>HP</strong> 45（6d10+12）</p>
+<p class="sb-prop" id="p326-b002.sb6"><strong>速度</strong> 40尺</p>
+<table class="sb-abilities" id="p326-b002.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">11</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">15</span></th><td>+2</td><td>+2</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">6</span></th><td>-2</td><td>-2</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">8</span></th><td>-1</td><td>-1</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">5</span></th><td>-3</td><td>-3</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p326-b002.sb8"><strong>易伤</strong> 钝击</p>
+<p class="sb-prop" id="p326-b002.sb9"><strong>免疫</strong> 毒素；力竭，中毒</p>
+<p class="sb-prop" id="p326-b002.sb10"><strong>感官</strong> 黑暗视觉60尺；被动察觉9</p>
+<p class="sb-prop" id="p326-b002.sb11"><strong>语言</strong> 理解深渊语，但不会说</p>
+<p class="sb-prop" id="p326-b002.sb12"><strong>CR</strong> 2（XP450；PB+2）</p>
+<h6 class="sb-section" id="actions-14">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p326-b002.sb14"><strong><em>顶撞<span class="en" lang="en">Gore</span>。</em></strong><em>近战攻击检定：</em>+6，触及5尺。<em>命中：</em>11（2d6+4）穿刺伤害。若目标生物体型不超过大型，且骷髅在此次命中前立即向着目标直线移动了20+尺，则目标额外受到9（2d8）穿刺伤害并陷入倒地状态。</p>
+<p class="sb-entry" id="p326-b002.sb15"><strong><em>猛击<span class="en" lang="en">Slam</span>。</em></strong><em>近战攻击检定：</em>+6，触及5尺。<em>命中：</em>15（2d10+4）钝击伤害。</p>
+</section>
+<h2 id="solar">炽天神使<span class="en" lang="en">Solar</span><a class="anchor" href="#solar" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p326-b004">
+<h5 class="sb-name" id="solar-1"><span>炽天神使<span class="en" lang="en">Solar</span></span><a class="anchor" href="#solar-1" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p326-b004.sb2">大型天族（天使），守序善良</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p326-b004.sb3"><strong>AC</strong> 21</p>
+<p class="sb-prop" id="p326-b004.sb4"><strong>先攻</strong> +20（30）</p>
+</div>
+<p class="sb-prop" id="p326-b004.sb5"><strong>HP</strong> 297（22d10+176）</p>
+<p class="sb-prop" id="p326-b004.sb6"><strong>速度</strong> 50尺，飞行150尺（悬浮）</p>
+<table class="sb-abilities" id="p326-b004.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">26</span></th><td>+8</td><td>+8</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">22</span></th><td>+6</td><td>+6</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">26</span></th><td>+8</td><td>+8</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">25</span></th><td>+7</td><td>+7</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">25</span></th><td>+7</td><td>+7</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">30</span></th><td>+10</td><td>+10</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p326-b004.sb8"><strong>技能</strong> 察觉+14</p>
+<p class="sb-prop" id="p326-b004.sb9"><strong>免疫</strong> 毒素，光耀；魅惑，力竭，恐慌，中毒</p>
+<p class="sb-prop" id="p326-b004.sb10"><strong>感官</strong> 真实视觉120尺；被动察觉24</p>
+<p class="sb-prop" id="p326-b004.sb11"><strong>语言</strong> 全部；心灵感应120尺</p>
+<p class="sb-prop" id="p326-b004.sb12"><strong>CR</strong> 21（XP33,000；PB+7）</p>
+<h6 class="sb-section" id="traits-9">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p326-b004.sb14"><strong><em>神性警觉<span class="en" lang="en">Divine Awareness</span>。</em></strong>炽天神使能够辨别其听到的谎言。</p>
+<p class="sb-entry" id="p326-b004.sb15"><strong><em>圣灵复苏<span class="en" lang="en">Exalted Restoration</span>。</em></strong>若炽天神使在天界山之外死亡，其身体会消失，并立即获得一具新的身体，在天界山的某处以全部生命值复活。</p>
+<p class="sb-entry" id="p326-b004.sb16"><strong><em>传奇抗性<span class="en" lang="en">Legendary Resistance</span>（4/日）。</em></strong>炽天神使豁免失败时，可以将其改为豁免成功。</p>
+<p class="sb-entry" id="p326-b004.sb17"><strong><em>魔法抗性<span class="en" lang="en">Magic Resistance</span>。</em></strong>炽天神使对抗法术和其他魔法效应时进行的豁免检定具有优势。</p>
+<h6 class="sb-section" id="actions-15">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p326-b004.sb19"><strong><em>多重攻击<span class="en" lang="en">Multiattack</span>。</em></strong>炽天神使发动两次凌空剑攻击，其可以将其中一次攻击替换为使用杀戮神弓。</p>
+<p class="sb-entry" id="p326-b004.sb20"><strong><em>凌空剑<span class="en" lang="en">Flying Sword</span>。</em></strong><em>近战或远程攻击检定：</em>+15，触及10尺或射程120尺。<em>命中：</em>22（4d6+8）挥砍伤害外加36（8d8）光耀伤害。<em>命中或失手：</em>该剑在远程攻击后立即以魔法方式回到炽天神使手中，或悬浮于炽天神使5尺内。</p>
+<p class="sb-entry" id="p326-b004.sb21"><strong><em>杀戮神弓<span class="en" lang="en">Slaying Bow</span>。</em></strong><em>敏捷豁免检定：</em>DC21，单一600尺内炽天神使可见的生物。<em>失败：</em>若该生物的生命值为100或以下，则其死亡。否则，该生物受到24（4d8+6）穿刺伤害外加36（8d8）光耀伤害。</p>
+<p class="sb-entry" id="p326-b004.sb22"><strong><em>施法<span class="en" lang="en">Spellcasting</span>。</em></strong>炽天神使施展以下一道法术，无需材料成分并使用魅力作为施法属性（法术豁免DC25）：</p>
+<ul class="sb-text spells" id="p326-b004.sb23">
+<li><strong>随意施展：</strong><em>侦测善恶Detect Evil and Good</em></li>
+<li><strong>每日各1次：</strong><em>通神术Commune</em>，<em>操控天气Control Weather</em>，<em>驱逐善恶Dispel Evil and Good</em>，<em>复生术Resurrection</em></li>
+</ul>
+<h6 class="sb-section" id="bonus-actions-2">附赠动作<span class="en" lang="en">Bonus Actions</span></h6>
+<p class="sb-entry" id="p326-b004.sb25"><strong><em>至圣援护<span class="en" lang="en">Divine Aid</span>（3/日）。</em></strong>炽天神使施展<em>疗伤术Cure Wounds</em>（二环版本）、<em>次等复原术Lesser Restoration</em>或<em>移除诅咒Remove Curse</em>，使用与施法动作相同的施法属性。</p>
+<h6 class="sb-section" id="legendary-actions-2">传奇动作<span class="en" lang="en">Legendary Actions</span></h6>
+<p class="sb-text intro" id="p326-b004.sb27"><em>传奇动作次数：3。炽天神使可以在另一生物的回合后立即消耗一次传奇动作来执行以下一道动作。炽天神使在其回合开始时回复所有已消耗的传奇动作次数。</em></p>
+<p class="sb-entry" id="p326-b004.sb28"><strong><em>致盲凝视<span class="en" lang="en">Blinding Gaze</span>。</em></strong><em>体质豁免检定：</em>DC25，单一120尺内炽天神使可见的生物。<em>失败：</em>目标陷入目盲状态，持续1分钟。<em>失败或成功：</em>炽天神使直至其下个回合开始都无法再执行此动作。</p>
+<p class="sb-entry" id="p326-b004.sb29"><strong><em>光耀传送<span class="en" lang="en">Radiant Teleport</span>。</em></strong>炽天神使传送至多60尺至一处其可见的未占据空间。<em>敏捷豁免检定：</em>DC25，源自位于目的地空间的炽天神使的10尺光环区域内的每名生物。<em>失败：</em>11（2d10）光耀伤害。<em>成功：</em>半伤。</p>
+</section>
+<h2 id="specter">恶灵<span class="en" lang="en">Specter</span><a class="anchor" href="#specter" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p327-b002">
+<h5 class="sb-name" id="specter-1"><span>恶灵<span class="en" lang="en">Specter</span></span><a class="anchor" href="#specter-1" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p327-b002.sb2">中型亡灵，混乱邪恶</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p327-b002.sb3"><strong>AC</strong> 12</p>
+<p class="sb-prop" id="p327-b002.sb4"><strong>先攻</strong> +2（12）</p>
+</div>
+<p class="sb-prop" id="p327-b002.sb5"><strong>HP</strong> 22（5d8）</p>
+<p class="sb-prop" id="p327-b002.sb6"><strong>速度</strong> 30尺，飞行50尺（悬浮）</p>
+<table class="sb-abilities" id="p327-b002.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">1</span></th><td>-5</td><td>-5</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">11</span></th><td>+0</td><td>+0</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">11</span></th><td>+0</td><td>+0</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p327-b002.sb8"><strong>抗性</strong> 强酸，钝击，寒冷，火焰，闪电，穿刺，挥砍，雷鸣</p>
+<p class="sb-prop" id="p327-b002.sb9"><strong>免疫</strong> 黯蚀，毒素；魅惑，力竭，受擒，麻痹，石化，中毒，倒地，束缚，昏迷</p>
+<p class="sb-prop" id="p327-b002.sb10"><strong>感官</strong> 黑暗视觉60尺；被动察觉10</p>
+<p class="sb-prop" id="p327-b002.sb11"><strong>语言</strong> 理解通用语以及一门其他语言，但不会说</p>
+<p class="sb-prop" id="p327-b002.sb12"><strong>CR</strong> 1（XP200；PB+2）</p>
+<h6 class="sb-section" id="traits-10">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p327-b002.sb14"><strong><em>虚体移动<span class="en" lang="en">Incorporeal Movement</span>。</em></strong>恶灵可以移动穿过其他生物和物件，如同穿过困难地形一般。在其回合结束时，若恶灵仍处于物件内，则其受到5（1d10）力场伤害。</p>
+<p class="sb-entry" id="p327-b002.sb15"><strong><em>日照敏感<span class="en" lang="en">Sunlight Sensitivity</span>。</em></strong>身处阳光下时，恶灵进行的属性检定和攻击检定具有劣势。</p>
+<h6 class="sb-section" id="actions-16">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p327-b002.sb17"><strong><em>吸取生命<span class="en" lang="en">Life Drain</span>。</em></strong><em>近战攻击检定：</em>+4，触及5尺。<em>命中：</em>7（2d6）黯蚀伤害。若目标是生物，则其生命值上限会降低，降低量等于其所受的伤害。</p>
+</section>
+<h2 id="sphinxes">斯芬克斯<span class="en" lang="en">Sphinxes</span><a class="anchor" href="#sphinxes" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p327-b004">
+<h5 class="sb-name" id="sphinx-of-wonder"><span>求索斯芬克斯<span class="en" lang="en">Sphinx of Wonder</span></span><a class="anchor" href="#sphinx-of-wonder" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p327-b004.sb2">微型天族，守序善良</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p327-b004.sb3"><strong>AC</strong> 13</p>
+<p class="sb-prop" id="p327-b004.sb4"><strong>先攻</strong> +3（13）</p>
+</div>
+<p class="sb-prop" id="p327-b004.sb5"><strong>HP</strong> 24（7d4+7）</p>
+<p class="sb-prop" id="p327-b004.sb6"><strong>速度</strong> 20尺，飞行40尺</p>
+<table class="sb-abilities" id="p327-b004.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">6</span></th><td>-2</td><td>-2</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">17</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">13</span></th><td>+1</td><td>+1</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">15</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">11</span></th><td>+0</td><td>+0</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p327-b004.sb8"><strong>技能</strong> 奥秘+4，宗教+4，隐匿+5</p>
+<p class="sb-prop" id="p327-b004.sb9"><strong>抗性</strong> 黯蚀，心灵，光耀</p>
+<p class="sb-prop" id="p327-b004.sb10"><strong>感官</strong> 黑暗视觉60尺；被动察觉11</p>
+<p class="sb-prop" id="p327-b004.sb11"><strong>语言</strong> 天界语，通用语</p>
+<p class="sb-prop" id="p327-b004.sb12"><strong>CR</strong> 1（XP200；PB+2）</p>
+<h6 class="sb-section" id="traits-11">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p327-b004.sb14"><strong><em>魔法抗性<span class="en" lang="en">Magic Resistance</span>。</em></strong>斯芬克斯对抗法术和其他魔法效应时进行的豁免检定具有优势。</p>
+<h6 class="sb-section" id="actions-17">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p327-b004.sb16"><strong><em>撕裂<span class="en" lang="en">Rend</span>。</em></strong><em>近战攻击检定：</em>+5，触及5尺。<em>命中：</em>5（1d4+3）挥砍伤害外加7（2d6）光耀伤害。</p>
+<h6 class="sb-section" id="reactions-1">反应<span class="en" lang="en">Reactions</span></h6>
+<p class="sb-entry" id="p327-b004.sb18"><strong><em>灵光乍现<span class="en" lang="en">Burst of Ingenuity</span>（2/日）。</em></strong><em>触发：</em>斯芬克斯或其30尺内的另一名生物进行一次属性检定或豁免检定。<em>响应：</em>斯芬克斯使该次掷骰的结果增加2。</p>
+</section>
+<section class="statblock" id="p327-b005">
+<h5 class="sb-name" id="sphinx-of-lore"><span>晓谕斯芬克斯<span class="en" lang="en">Sphinx of Lore</span></span><a class="anchor" href="#sphinx-of-lore" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p327-b005.sb2">大型天族，守序中立</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p327-b005.sb3"><strong>AC</strong> 17</p>
+<p class="sb-prop" id="p327-b005.sb4"><strong>先攻</strong> +10（20）</p>
+</div>
+<p class="sb-prop" id="p327-b005.sb5"><strong>HP</strong> 170（20d10+60）</p>
+<p class="sb-prop" id="p327-b005.sb6"><strong>速度</strong> 40尺，飞行60尺</p>
+<table class="sb-abilities" id="p327-b005.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">15</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">16</span></th><td>+3</td><td>+3</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">18</span></th><td>+4</td><td>+4</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p327-b005.sb8"><strong>技能</strong> 奥秘+12，历史+12，察觉+8，宗教+12</p>
+<p class="sb-prop" id="p327-b005.sb9"><strong>抗性</strong> 黯蚀，光耀</p>
+<p class="sb-prop" id="p327-b005.sb10"><strong>免疫</strong> 心灵；魅惑，恐慌</p>
+<p class="sb-prop" id="p327-b005.sb11"><strong>感官</strong> 真实视觉120尺；被动察觉18</p>
+<p class="sb-prop" id="p327-b005.sb12"><strong>语言</strong> 天界语，通用语</p>
+<p class="sb-prop" id="p327-b005.sb13"><strong>CR</strong> 11（XP7,200，或巢穴内8,400；PB+4）</p>
+<h6 class="sb-section" id="traits-12">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p327-b005.sb15"><strong><em>神秘莫测<span class="en" lang="en">Inscrutable</span>。</em></strong>未经斯芬克斯允许，任何魔法都无法远程观察斯芬克斯或侦测其思想。为确定斯芬克斯的意图或诚意而进行的感知（洞悉）检定具有劣势。</p>
+<p class="sb-entry" id="p327-b005.sb16"><strong><em>传奇抗性<span class="en" lang="en">Legendary Resistance</span>（3/日，或巢穴内4/日）。</em></strong>斯芬克斯豁免失败时，可以将其改为豁免成功。</p>
+<h6 class="sb-section" id="actions-18">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p327-b005.sb18"><strong><em>多重攻击<span class="en" lang="en">Multiattack</span>。</em></strong>斯芬克斯发动三次爪击攻击。</p>
+<p class="sb-entry" id="p327-b005.sb19"><strong><em>爪击<span class="en" lang="en">Claw</span>。</em></strong><em>近战攻击检定：</em>+8，触及5尺。<em>命中：</em>14（3d6+4）挥砍伤害。</p>
+<p class="sb-entry" id="p327-b005.sb20"><strong><em>碎心咆哮<span class="en" lang="en">Mind-Rending Roar</span>（充能5~6）。</em></strong><em>感知豁免检定：</em>DC16，源自斯芬克斯的300尺光环区域内的每名敌人。<em>失败：</em>35（10d6）心灵伤害，且目标陷入失能状态直至斯芬克斯的下个回合开始。</p>
+<p class="sb-entry" id="p327-b005.sb21"><strong><em>施法<span class="en" lang="en">Spellcasting</span>。</em></strong>斯芬克斯施展以下一道法术，无需材料成分并使用智力作为施法属性（法术豁免DC16）：</p>
+<ul class="sb-text spells" id="p327-b005.sb22">
+<li><strong>随意施展：</strong><em>侦测魔法Detect Magic</em>，<em>鉴定术Identify</em>，<em>法师之手Mage Hand</em>，<em>次级幻象Minor Illusion</em>，<em>魔法伎俩Prestidigitation</em></li>
+<li><strong>每日各1次：</strong><em>解除魔法Dispel Magic</em>，<em>通晓传奇Legend Lore</em>，<em>物件定位术Locate Object</em>，<em>位面转移Plane Shift</em>，<em>移除诅咒Remove Curse</em>，<em>巧言术Tongues</em></li>
+</ul>
+<h6 class="sb-section" id="legendary-actions-3">传奇动作<span class="en" lang="en">Legendary Actions</span></h6>
+<p class="sb-text intro" id="p327-b005.sb24"><em>传奇动作次数：3（巢穴内4）。斯芬克斯可以在另一生物的回合后立即消耗一次传奇动作来执行以下一道动作。斯芬克斯在其回合开始时回复所有已消耗的传奇动作次数。</em></p>
+<p class="sb-entry" id="p327-b005.sb25"><strong><em>奥术潜步<span class="en" lang="en">Arcane Prowl</span>。</em></strong>斯芬克斯可以传送至多30尺至一处其可见的未占据空间，并发动一次爪击攻击。</p>
+<p class="sb-entry" id="p327-b005.sb26"><strong><em>岁月之重<span class="en" lang="en">Weight of Years</span>。</em></strong><em>体质豁免检定：</em>DC16，单一120尺内斯芬克斯可见的生物。<em>失败：</em>目标获得1级力竭。目标具有任意力竭等级期间，其容貌衰老3d10岁。<em>失败或成功：</em>斯芬克斯直至其下个回合开始都无法再执行此动作。</p>
+</section>
+<section class="statblock" id="p328-b001">
+<h5 class="sb-name" id="sphinx-of-valor"><span>勇气斯芬克斯<span class="en" lang="en">Sphinx of Valor</span></span><a class="anchor" href="#sphinx-of-valor" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p328-b001.sb2">大型天族，守序中立</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p328-b001.sb3"><strong>AC</strong> 17</p>
+<p class="sb-prop" id="p328-b001.sb4"><strong>先攻</strong> +12（22）</p>
+</div>
+<p class="sb-prop" id="p328-b001.sb5"><strong>HP</strong> 199（19d10+95）</p>
+<p class="sb-prop" id="p328-b001.sb6"><strong>速度</strong> 40尺，飞行60尺</p>
+<table class="sb-abilities" id="p328-b001.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">22</span></th><td>+6</td><td>+6</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">10</span></th><td>+0</td><td>+6</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">20</span></th><td>+5</td><td>+11</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">16</span></th><td>+3</td><td>+9</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">23</span></th><td>+6</td><td>+12</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">18</span></th><td>+4</td><td>+4</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p328-b001.sb8"><strong>技能</strong> 奥秘+9，察觉+12，宗教+15</p>
+<p class="sb-prop" id="p328-b001.sb9"><strong>抗性</strong> 黯蚀，光耀</p>
+<p class="sb-prop" id="p328-b001.sb10"><strong>免疫</strong> 心灵；魅惑，恐慌</p>
+<p class="sb-prop" id="p328-b001.sb11"><strong>感官</strong> 真实视觉120尺；被动察觉22</p>
+<p class="sb-prop" id="p328-b001.sb12"><strong>语言</strong> 天界语，通用语</p>
+<p class="sb-prop" id="p328-b001.sb13"><strong>CR</strong> 17（XP18,000，或巢穴内20,000；PB+6）</p>
+<h6 class="sb-section" id="traits-13">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p328-b001.sb15"><strong><em>神秘莫测<span class="en" lang="en">Inscrutable</span>。</em></strong>未经斯芬克斯允许，任何魔法都无法远程观察斯芬克斯或侦测其思想。为确定斯芬克斯的意图或诚意而进行的感知（洞悉）检定具有劣势。</p>
+<p class="sb-entry" id="p328-b001.sb16"><strong><em>传奇抗性<span class="en" lang="en">Legendary Resistance</span>（3/日，或巢穴内4/日）。</em></strong>斯芬克斯豁免失败时，可以将其改为豁免成功。</p>
+<h6 class="sb-section" id="actions-19">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p328-b001.sb18"><strong><em>多重攻击<span class="en" lang="en">Multiattack</span>。</em></strong>斯芬克斯发动两次爪击攻击，并使用咆哮。</p>
+<p class="sb-entry" id="p328-b001.sb19"><strong><em>爪击<span class="en" lang="en">Claw</span>。</em></strong><em>近战攻击检定：</em>+12，触及5尺。<em>命中：</em>20（4d6+6）挥砍伤害。</p>
+<p class="sb-entry" id="p328-b001.sb20"><strong><em>咆哮<span class="en" lang="en">Roar</span>（3/日）。</em></strong>斯芬克斯发出魔法咆哮。每当其咆哮时，咆哮都会产生不同的效应，详见下文（当斯芬克斯进行长休时，咆哮顺序重置）：</p>
+<p class="sb-text" id="p328-b001.sb21"><strong>第一吼<span class="en" lang="en">First Roar</span>。</strong><em>感知豁免检定：</em>DC20，源自斯芬克斯的500尺光环区域内的每名敌人。<em>失败：</em>目标陷入恐慌状态，持续1分钟。</p>
+<p class="sb-text" id="p328-b001.sb22"><strong>第二吼<span class="en" lang="en">Second Roar</span>。</strong><em>感知豁免检定：</em>DC20，源自斯芬克斯的500尺光环区域内的每名敌人。<em>失败：</em>目标陷入麻痹状态，并在其每个回合结束时重复豁免，成功则终止其身上的该效应。1分钟后，其豁免自动成功。</p>
+<p class="sb-text" id="p328-b001.sb23"><strong>第三吼<span class="en" lang="en">Third Roar</span>。</strong><em>体质豁免检定：</em>DC20，源自斯芬克斯的500尺光环区域内的每名敌人。<em>失败：</em>44（8d10）雷鸣伤害，且目标陷入倒地状态。<em>成功：</em>仅半伤。</p>
+<p class="sb-entry" id="p328-b001.sb24"><strong><em>施法<span class="en" lang="en">Spellcasting</span>。</em></strong>斯芬克斯施展以下一道法术，无需材料成分并使用感知作为施法属性（法术豁免DC20）：</p>
+<ul class="sb-text spells" id="p328-b001.sb25">
+<li><strong>随意施展：</strong><em>侦测善恶Detect Evil and Good</em>，<em>奇术Thaumaturgy</em></li>
+<li><strong>每日各1次：</strong><em>侦测魔法Detect Magic</em>，<em>解除魔法Dispel Magic</em>，<em>高等复原术Greater Restoration</em>，<em>英雄宴Heroes’ Feast</em>，<em>诚实之域Zone of Truth</em></li>
+</ul>
+<h6 class="sb-section" id="legendary-actions-4">传奇动作<span class="en" lang="en">Legendary Actions</span></h6>
+<p class="sb-text intro" id="p328-b001.sb27"><em>传奇动作次数：3（巢穴内4）。斯芬克斯可以在另一生物的回合后立即消耗一次传奇动作来执行以下一道动作。斯芬克斯在其回合开始时回复所有已消耗的传奇动作次数。</em></p>
+<p class="sb-entry" id="p328-b001.sb28"><strong><em>奥术潜步<span class="en" lang="en">Arcane Prowl</span>。</em></strong>斯芬克斯可以传送至多30尺至一处其可见的未占据空间，并发动一次爪击攻击。</p>
+<p class="sb-entry" id="p328-b001.sb29"><strong><em>岁月之重<span class="en" lang="en">Weight of Years</span>。</em></strong><em>体质豁免检定：</em>DC16，单一120尺内斯芬克斯可见的生物。<em>失败：</em>目标获得1级力竭。目标具有任意力竭等级期间，其容貌衰老3d10岁。<em>失败或成功：</em>斯芬克斯直至其下个回合开始都无法再执行此动作。</p>
+</section>
+<h2 id="spirit-naga">阴魂纳迦<span class="en" lang="en">Spirit Naga</span><a class="anchor" href="#spirit-naga" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p329-b002">
+<h5 class="sb-name" id="spirit-naga-1"><span>阴魂纳迦<span class="en" lang="en">Spirit Naga</span></span><a class="anchor" href="#spirit-naga-1" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p329-b002.sb2">大型邪魔，混乱邪恶</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p329-b002.sb3"><strong>AC</strong> 17</p>
+<p class="sb-prop" id="p329-b002.sb4"><strong>先攻</strong> +3（13）</p>
+</div>
+<p class="sb-prop" id="p329-b002.sb5"><strong>HP</strong> 135（18d10+36）</p>
+<p class="sb-prop" id="p329-b002.sb6"><strong>速度</strong> 40尺</p>
+<table class="sb-abilities" id="p329-b002.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">17</span></th><td>+3</td><td>+6</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">14</span></th><td>+2</td><td>+5</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">15</span></th><td>+2</td><td>+5</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">16</span></th><td>+3</td><td>+6</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p329-b002.sb8"><strong>免疫</strong> 毒素；魅惑，中毒</p>
+<p class="sb-prop" id="p329-b002.sb9"><strong>感官</strong> 黑暗视觉60尺；被动察觉12</p>
+<p class="sb-prop" id="p329-b002.sb10"><strong>语言</strong> 深渊语，通用语</p>
+<p class="sb-prop" id="p329-b002.sb11"><strong>CR</strong> 8（XP3,900；PB+3）</p>
+<h6 class="sb-section" id="traits-14">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p329-b002.sb13"><strong><em>邪魔复苏<span class="en" lang="en">Fiendish Restoration</span>。</em></strong>若纳迦死亡，则其会在1d6日后复活并恢复全部生命值。只有<em>祈愿术Wish</em>法术能阻止该特质生效。</p>
+<h6 class="sb-section" id="actions-20">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p329-b002.sb15"><strong><em>多重攻击<span class="en" lang="en">Multiattack</span>。</em></strong>纳迦使用啃咬或黯蚀射线发动共计三次攻击。</p>
+<p class="sb-entry" id="p329-b002.sb16"><strong><em>啃咬<span class="en" lang="en">Bite</span>。</em></strong><em>近战攻击检定：</em>+7，触及10尺。<em>命中：</em>7（1d6+4）穿刺伤害外加14（4d6）毒素伤害。</p>
+<p class="sb-entry" id="p329-b002.sb17"><strong><em>黯蚀射线<span class="en" lang="en">Necrotic Ray</span>。</em></strong><em>远程攻击检定：</em>+6，射程60尺。<em>命中：</em>21（6d6）黯蚀伤害。</p>
+<p class="sb-entry" id="p329-b002.sb18"><strong><em>施法<span class="en" lang="en">Spellcasting</span>。</em></strong>纳迦施展以下一道法术，无需姿势或材料成分并使用智力作为施法属性（法术豁免DC14）：</p>
+<ul class="sb-text spells" id="p329-b002.sb19">
+<li><strong>随意施展：</strong><em>侦测魔法Detect Magic</em>，<em>法师之手Mage Hand</em>，<em>次级幻象Minor Illusion</em>，<em>水下呼吸Water Breathing</em></li>
+<li><strong>每日各2次：</strong><em>侦测思想Detect Thoughts</em>，<em>任意门Dimension Door</em>，<em>定身类人Hold Person</em>（三环版本），<em>闪电束Lightning Bolt</em>（四环版本）</li>
+</ul>
+</section>
+<h2 id="sprite">小仙灵<span class="en" lang="en">Sprite</span><a class="anchor" href="#sprite" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p329-b004">
+<h5 class="sb-name" id="sprite-1"><span>小仙灵<span class="en" lang="en">Sprite</span></span><a class="anchor" href="#sprite-1" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p329-b004.sb2">微型妖精，中立善良</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p329-b004.sb3"><strong>AC</strong> 15</p>
+<p class="sb-prop" id="p329-b004.sb4"><strong>先攻</strong> +4（14）</p>
+</div>
+<p class="sb-prop" id="p329-b004.sb5"><strong>HP</strong> 10（4d4）</p>
+<p class="sb-prop" id="p329-b004.sb6"><strong>速度</strong> 10尺，飞行40尺</p>
+<table class="sb-abilities" id="p329-b004.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">3</span></th><td>-4</td><td>-4</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">10</span></th><td>+0</td><td>+0</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">13</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">11</span></th><td>+0</td><td>+0</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p329-b004.sb8"><strong>技能</strong> 察觉+3，隐匿+8</p>
+<p class="sb-prop" id="p329-b004.sb9"><strong>感官</strong> 被动察觉13</p>
+<p class="sb-prop" id="p329-b004.sb10"><strong>语言</strong> 通用语，精灵语，木族语</p>
+<p class="sb-prop" id="p329-b004.sb11"><strong>CR</strong> 1/4（XP50；PB+2）</p>
+<h6 class="sb-section" id="actions-21">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p329-b004.sb13"><strong><em>针剑<span class="en" lang="en">Needle Sword</span>。</em></strong><em>近战攻击检定：</em>+6，触及5尺。<em>命中：</em>6（1d4+4）穿刺伤害。</p>
+<p class="sb-entry" id="p329-b004.sb14"><strong><em>惑控之弓<span class="en" lang="en">Enchanting Bow</span>。</em></strong><em>远程攻击检定：</em>+6，射程40/160尺。<em>命中：</em>1穿刺伤害，且目标陷入魅惑状态直至小仙灵的下个回合开始。</p>
+<p class="sb-entry" id="p329-b004.sb15"><strong><em>真心视界<span class="en" lang="en">Heart Sight</span>。</em></strong><em>魅力豁免检定：</em>DC10，单一5尺内小仙灵可见的生物（天族、邪魔和亡灵的此次豁免自动失败）。<em>失败：</em>小仙灵获悉目标的情绪与阵营。</p>
+<p class="sb-entry" id="p329-b004.sb16"><strong><em>隐形<span class="en" lang="en">Invisibility</span>。</em></strong>小仙灵对自身施展<em>隐形术Invisibility</em>，无需法术成分并使用魅力作为施法属性。</p>
+</section>
+<h2 id="spy">间谍<span class="en" lang="en">Spy</span><a class="anchor" href="#spy" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p329-b006">
+<h5 class="sb-name" id="spy-1"><span>间谍<span class="en" lang="en">Spy</span></span><a class="anchor" href="#spy-1" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p329-b006.sb2">中型或小型类人，中立</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p329-b006.sb3"><strong>AC</strong> 12</p>
+<p class="sb-prop" id="p329-b006.sb4"><strong>先攻</strong> +4（14）</p>
+</div>
+<p class="sb-prop" id="p329-b006.sb5"><strong>HP</strong> 27（6d8）</p>
+<p class="sb-prop" id="p329-b006.sb6"><strong>速度</strong> 30尺，攀爬30尺</p>
+<table class="sb-abilities" id="p329-b006.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">15</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">10</span></th><td>+0</td><td>+0</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">16</span></th><td>+3</td><td>+3</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p329-b006.sb8"><strong>技能</strong> 欺瞒+5，洞悉+4，调查+5，察觉+6，巧手+4，隐匿+6</p>
+<p class="sb-prop" id="p329-b006.sb9"><strong>装备</strong> 手弩，短剑，盗贼工具</p>
+<p class="sb-prop" id="p329-b006.sb10"><strong>感官</strong> 被动察觉16</p>
+<p class="sb-prop" id="p329-b006.sb11"><strong>语言</strong> 通用语以及一门其他语言</p>
+<p class="sb-prop" id="p329-b006.sb12"><strong>CR</strong> 1（XP200；PB+2）</p>
+<h6 class="sb-section" id="actions-22">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p329-b006.sb14"><strong><em>短剑<span class="en" lang="en">Shortsword</span>。</em></strong><em>近战攻击检定：</em>+4，触及5尺。<em>命中：</em>5（1d6+2）穿刺伤害外加7（2d6）毒素伤害。</p>
+<p class="sb-entry" id="p329-b006.sb15"><strong><em>手弩<span class="en" lang="en">Hand Crossbow</span>。</em></strong><em>远程攻击检定：</em>+4，射程30/120尺。<em>命中：</em>5（1d6+2）穿刺伤害外加7（2d6）毒素伤害。</p>
+<h6 class="sb-section" id="bonus-actions-3">附赠动作<span class="en" lang="en">Bonus Actions</span></h6>
+<p class="sb-entry" id="p329-b006.sb17"><strong><em>灵巧动作<span class="en" lang="en">Cunning Action</span>。</em></strong>间谍执行疾走、撤离或躲藏动作。</p>
+</section>
+<h2 id="stirge">蚊蝠<span class="en" lang="en">Stirge</span><a class="anchor" href="#stirge" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p329-b008">
+<h5 class="sb-name" id="stirge-1"><span>蚊蝠<span class="en" lang="en">Stirge</span></span><a class="anchor" href="#stirge-1" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p329-b008.sb2">微型怪兽，无阵营</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p329-b008.sb3"><strong>AC</strong> 13</p>
+<p class="sb-prop" id="p329-b008.sb4"><strong>先攻</strong> +3（13）</p>
+</div>
+<p class="sb-prop" id="p329-b008.sb5"><strong>HP</strong> 5（2d4）</p>
+<p class="sb-prop" id="p329-b008.sb6"><strong>速度</strong> 10尺，飞行40尺</p>
+<table class="sb-abilities" id="p329-b008.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">4</span></th><td>-3</td><td>-3</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">11</span></th><td>+0</td><td>+0</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">2</span></th><td>-4</td><td>-4</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">8</span></th><td>-1</td><td>-1</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">6</span></th><td>-2</td><td>-2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p329-b008.sb8"><strong>感官</strong> 黑暗视觉60尺；被动察觉9</p>
+<p class="sb-prop" id="p329-b008.sb9"><strong>语言</strong> 无</p>
+<p class="sb-prop" id="p329-b008.sb10"><strong>CR</strong> 1/8（XP25；PB+2）</p>
+<h6 class="sb-section" id="actions-23">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p329-b008.sb12"><strong><em>刺喙<span class="en" lang="en">Proboscis</span>。</em></strong><em>近战攻击检定：</em>+5，触及5尺。<em>命中：</em>6（1d6+3）穿刺伤害，且蚊蝠会吸附在目标身上。吸附期间，蚊蝠无法发动刺喙攻击，且目标在蚊蝠的回合开始时受到5（2d4）黯蚀伤害。</p>
+<p class="sb-text" id="p329-b008.sb13">蚊蝠可以消耗5尺移动力解除吸附。目标或其5尺内的一名生物能够以一个动作解除蚊蝠的吸附。</p>
+</section>
+<h2 id="stone-giant">石巨人<span class="en" lang="en">Stone Giant</span><a class="anchor" href="#stone-giant" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p330-b002">
+<h5 class="sb-name" id="stone-giant-1"><span>石巨人<span class="en" lang="en">Stone Giant</span></span><a class="anchor" href="#stone-giant-1" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p330-b002.sb2">巨型巨人，中立</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p330-b002.sb3"><strong>AC</strong> 17</p>
+<p class="sb-prop" id="p330-b002.sb4"><strong>先攻</strong> +5（15）</p>
+</div>
+<p class="sb-prop" id="p330-b002.sb5"><strong>HP</strong> 126（11d12+55）</p>
+<p class="sb-prop" id="p330-b002.sb6"><strong>速度</strong> 40尺</p>
+<table class="sb-abilities" id="p330-b002.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">23</span></th><td>+6</td><td>+6</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">15</span></th><td>+2</td><td>+5</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">20</span></th><td>+5</td><td>+8</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">12</span></th><td>+1</td><td>+4</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">9</span></th><td>-1</td><td>-1</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p330-b002.sb8"><strong>技能</strong> 运动+12，察觉+4，隐匿+5</p>
+<p class="sb-prop" id="p330-b002.sb9"><strong>感官</strong> 黑暗视觉60尺；被动察觉14</p>
+<p class="sb-prop" id="p330-b002.sb10"><strong>语言</strong> 巨人语</p>
+<p class="sb-prop" id="p330-b002.sb11"><strong>CR</strong> 7（XP2,900；PB+3）</p>
+<h6 class="sb-section" id="actions-24">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p330-b002.sb13"><strong><em>多重攻击<span class="en" lang="en">Multiattack</span>。</em></strong>石巨人使用石棒或投石发动共计两次攻击。</p>
+<p class="sb-entry" id="p330-b002.sb14"><strong><em>石棒<span class="en" lang="en">Stone Club</span>。</em></strong><em>近战攻击检定：</em>+9，触及15尺。<em>命中：</em>22（3d10+6）钝击伤害。</p>
+<p class="sb-entry" id="p330-b002.sb15"><strong><em>投石<span class="en" lang="en">Boulder</span>。</em></strong><em>远程攻击检定：</em>+9，射程60/240尺。<em>命中：</em>15（2d8+6）钝击伤害。若目标生物体型不超过大型，则其陷入倒地状态。</p>
+<h6 class="sb-section" id="reactions-2">反应<span class="en" lang="en">Reactions</span></h6>
+<p class="sb-entry" id="p330-b002.sb17"><strong><em>偏转飞弹<span class="en" lang="en">Deflect Missile</span>（充能5~6）。</em></strong><em>触发：</em>石巨人被一次远程攻击检定命中，并因此受到钝击、穿刺或挥砍伤害。<em>响应：</em>石巨人将其受到的该次攻击的伤害减少11（1d10+6），若该伤害因此减至0，石巨人可以将该次攻击的部分力量重新导向。<em>敏捷豁免检定：</em>DC17，单一60尺内石巨人可见的生物。<em>失败：</em>11（1d10+6）力场伤害。</p>
+</section>
+<h2 id="stone-golem">石魔像<span class="en" lang="en">Stone Golem</span><a class="anchor" href="#stone-golem" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p330-b004">
+<h5 class="sb-name" id="stone-golem-1"><span>石魔像<span class="en" lang="en">Stone Golem</span></span><a class="anchor" href="#stone-golem-1" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p330-b004.sb2">大型构装，无阵营</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p330-b004.sb3"><strong>AC</strong> 18</p>
+<p class="sb-prop" id="p330-b004.sb4"><strong>先攻</strong> +3（13）</p>
+</div>
+<p class="sb-prop" id="p330-b004.sb5"><strong>HP</strong> 220（21d10+105）</p>
+<p class="sb-prop" id="p330-b004.sb6"><strong>速度</strong> 30尺</p>
+<table class="sb-abilities" id="p330-b004.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">22</span></th><td>+6</td><td>+6</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">9</span></th><td>-1</td><td>-1</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">20</span></th><td>+5</td><td>+5</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">3</span></th><td>-4</td><td>-4</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">11</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">1</span></th><td>-5</td><td>-5</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p330-b004.sb8"><strong>免疫</strong> 毒素，心灵；魅惑，力竭，恐慌，麻痹，石化，中毒</p>
+<p class="sb-prop" id="p330-b004.sb9"><strong>感官</strong> 黑暗视觉120尺；被动察觉10</p>
+<p class="sb-prop" id="p330-b004.sb10"><strong>语言</strong> 理解通用语以及两门其他语言，但不会说</p>
+<p class="sb-prop" id="p330-b004.sb11"><strong>CR</strong> 10（XP5,900；PB+4）</p>
+<h6 class="sb-section" id="traits-15">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p330-b004.sb13"><strong><em>不变形态<span class="en" lang="en">Immutable Form</span>。</em></strong>魔像无法变形。</p>
+<p class="sb-entry" id="p330-b004.sb14"><strong><em>魔法抗性<span class="en" lang="en">Magic Resistance</span>。</em></strong>魔像对抗法术和其他魔法效应时进行的豁免检定具有优势。</p>
+<h6 class="sb-section" id="actions-25">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p330-b004.sb16"><strong><em>多重攻击<span class="en" lang="en">Multiattack</span>。</em></strong>魔像使用猛击或力场箭发动共计两次攻击。</p>
+<p class="sb-entry" id="p330-b004.sb17"><strong><em>猛击<span class="en" lang="en">Slam</span>。</em></strong><em>近战攻击检定：</em>+10，触及5尺。<em>命中：</em>15（2d8+6）钝击伤害外加9（2d8）力场伤害。</p>
+<p class="sb-entry" id="p330-b004.sb18"><strong><em>力场箭<span class="en" lang="en">Force Bolt</span>。</em></strong><em>远程攻击检定：</em>+9，射程120尺。<em>命中：</em>22（4d10）力场伤害。</p>
+<h6 class="sb-section" id="bonus-actions-4">附赠动作<span class="en" lang="en">Bonus Actions</span></h6>
+<p class="sb-entry" id="p330-b004.sb20"><strong><em>缓慢<span class="en" lang="en">Slow</span>（充能5~6）。</em></strong>魔像施展<em>缓慢术Slow</em>法术，无需法术成分并使用体质作为施法属性（法术豁免DC17）。</p>
+</section>
+<h2 id="storm-giant">风暴巨人<span class="en" lang="en">Storm Giant</span><a class="anchor" href="#storm-giant" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p330-b006">
+<h5 class="sb-name" id="storm-giant-1"><span>风暴巨人<span class="en" lang="en">Storm Giant</span></span><a class="anchor" href="#storm-giant-1" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p330-b006.sb2">巨型巨人，混乱善良</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p330-b006.sb3"><strong>AC</strong> 16</p>
+<p class="sb-prop" id="p330-b006.sb4"><strong>先攻</strong> +7（17）</p>
+</div>
+<p class="sb-prop" id="p330-b006.sb5"><strong>HP</strong> 230（20d12+100）</p>
+<p class="sb-prop" id="p330-b006.sb6"><strong>速度</strong> 50尺，飞行25尺（悬浮），游泳50尺</p>
+<table class="sb-abilities" id="p330-b006.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">29</span></th><td>+9</td><td>+14</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">20</span></th><td>+5</td><td>+10</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">20</span></th><td>+5</td><td>+10</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">18</span></th><td>+4</td><td>+9</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p330-b006.sb8"><strong>技能</strong> 奥秘+8，运动+14，历史+8，察觉+10</p>
+<p class="sb-prop" id="p330-b006.sb9"><strong>抗性</strong> 寒冷</p>
+<p class="sb-prop" id="p330-b006.sb10"><strong>免疫</strong> 闪电，雷鸣</p>
+<p class="sb-prop" id="p330-b006.sb11"><strong>感官</strong> 黑暗视觉120尺，真实视觉30尺；被动察觉20</p>
+<p class="sb-prop" id="p330-b006.sb12"><strong>语言</strong> 通用语，巨人语</p>
+<p class="sb-prop" id="p330-b006.sb13"><strong>CR</strong> 13（XP10,000；PB+5）</p>
+<h6 class="sb-section" id="traits-16">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p330-b006.sb15"><strong><em>水陆两栖<span class="en" lang="en">Amphibious</span>。</em></strong>风暴巨人可以在空气和水中呼吸。</p>
+<h6 class="sb-section" id="actions-26">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p330-b006.sb17"><strong><em>多重攻击<span class="en" lang="en">Multiattack</span>。</em></strong>风暴巨人使用风暴之剑或雷霆轰击发动共计两次攻击。</p>
+<p class="sb-entry" id="p330-b006.sb18"><strong><em>风暴之剑<span class="en" lang="en">Storm Sword</span>。</em></strong><em>近战攻击检定：</em>+14，触及10尺。<em>命中：</em>23（4d6+9）挥砍伤害外加13（3d8）闪电伤害。</p>
+<p class="sb-entry" id="p330-b006.sb19"><strong><em>雷霆轰击<span class="en" lang="en">Thunderbolt</span>。</em></strong><em>远程攻击检定：</em>+14，射程500尺。<em>命中：</em>22（2d12+9）闪电伤害，且目标陷入目盲和耳聋状态直至风暴巨人的下个回合开始。</p>
+<p class="sb-entry" id="p330-b006.sb20"><strong><em>闪电风暴<span class="en" lang="en">Lightning Storm</span>（充能5~6）。</em></strong><em>敏捷豁免检定：</em>DC18，以500尺内风暴巨人可见的一点为源点、半径10尺、高40尺的柱状区域内的每名生物。<em>失败：</em>55（10d10）闪电伤害。<em>成功：</em>半伤。</p>
+<p class="sb-entry" id="p330-b006.sb21"><strong><em>施法<span class="en" lang="en">Spellcasting</span>。</em></strong>风暴巨人施展以下一道法术，无需材料成分并使用感知作为施法属性（法术豁免DC18）：</p>
+<ul class="sb-text spells" id="p330-b006.sb22">
+<li><strong>随意施展：</strong><em>侦测魔法Detect Magic</em>，<em>光亮术Light</em></li>
+<li><strong>每日1次：</strong><em>操控天气Control Weather</em></li>
+</ul>
+</section>
+<h2 id="succubus">魅魔<span class="en" lang="en">Succubus</span><a class="anchor" href="#succubus" aria-label="本节链接">#</a></h2>
+<section class="statblock" id="p331-b002">
+<h5 class="sb-name" id="succubus-1"><span>魅魔<span class="en" lang="en">Succubus</span></span><a class="anchor" href="#succubus-1" aria-label="本节链接">#</a></h5>
+<p class="sb-type" id="p331-b002.sb2">中型邪魔，中立邪恶</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p331-b002.sb3"><strong>AC</strong> 15</p>
+<p class="sb-prop" id="p331-b002.sb4"><strong>先攻</strong> +3（13）</p>
+</div>
+<p class="sb-prop" id="p331-b002.sb5"><strong>HP</strong> 71（13d8+13）</p>
+<p class="sb-prop" id="p331-b002.sb6"><strong>速度</strong> 30尺，飞行60尺</p>
+<table class="sb-abilities" id="p331-b002.sb7">
+<thead><tr><td></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th><td class="gs"></td><th scope="col">调整</th><th scope="col">豁免</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">力量</span> <span class="score">8</span></th><td>-1</td><td>-1</td><th scope="row" class="gs"><span class="ab">敏捷</span> <span class="score">17</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">体质</span> <span class="score">13</span></th><td>+1</td><td>+1</td></tr>
+<tr><th scope="row"><span class="ab">智力</span> <span class="score">15</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">感知</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">魅力</span> <span class="score">20</span></th><td>+5</td><td>+5</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p331-b002.sb8"><strong>技能</strong> 欺瞒+9，洞悉+5，察觉+5，游说+9，隐匿+7</p>
+<p class="sb-prop" id="p331-b002.sb9"><strong>抗性</strong> 寒冷，火焰，毒素，心灵</p>
+<p class="sb-prop" id="p331-b002.sb10"><strong>感官</strong> 黑暗视觉60尺；被动察觉15</p>
+<p class="sb-prop" id="p331-b002.sb11"><strong>语言</strong> 深渊语，通用语，炼狱语；心灵感应60尺</p>
+<p class="sb-prop" id="p331-b002.sb12"><strong>CR</strong> 4（XP1,100；PB+2）</p>
+<h6 class="sb-section" id="traits-17">特质<span class="en" lang="en">Traits</span></h6>
+<p class="sb-entry" id="p331-b002.sb14"><strong><em>化身梦魔<span class="en" lang="en">Incubus Form</span>。</em></strong>魅魔完成长休时，可以变形为<strong>梦魔</strong>，改用梦魔的数据卡代替本数据卡。</p>
+<h6 class="sb-section" id="actions-27">动作<span class="en" lang="en">Actions</span></h6>
+<p class="sb-entry" id="p331-b002.sb16"><strong><em>多重攻击<span class="en" lang="en">Multiattack</span>。</em></strong>魅魔发动一次魔性之触攻击，并使用魅惑或汲命之吻。</p>
+<p class="sb-entry" id="p331-b002.sb17"><strong><em>魔性之触<span class="en" lang="en">Fiendish Touch</span>。</em></strong><em>近战攻击检定：</em>+7，触及5尺。<em>命中：</em>16（2d10+5）心灵伤害。</p>
+<p class="sb-entry" id="p331-b002.sb18"><strong><em>魅惑<span class="en" lang="en">Charm</span>。</em></strong>魅魔施展<em>支配类人Dominate Person</em>（八环版本），无需法术成分并使用魅力作为施法属性（法术豁免DC15）。</p>
+<p class="sb-entry" id="p331-b002.sb19"><strong><em>汲命之吻<span class="en" lang="en">Draining Kiss</span>。</em></strong><em>体质豁免检定：</em>DC15，单一5尺内魅惑于魅魔的生物。<em>失败：</em>13（3d8）心灵伤害。<em>成功：</em>半伤。<em>失败或成功：</em>目标的生命值上限会降低，降低量等于其所受的伤害。</p>
+<h6 class="sb-section" id="bonus-actions-5">附赠动作<span class="en" lang="en">Bonus Actions</span></h6>
+<p class="sb-entry" id="p331-b002.sb21"><strong><em>变形<span class="en" lang="en">Shape-Shift</span>。</em></strong>魅魔变形为中型或小型类人，或变回其真实形态。除飞行速度仅在其真实形态下可用外，其游戏数据在各形态下均相同。其着装或携带的任何装备都不会随之变化。</p>
+</section>
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="r.html" rel="prev"><span class="pager-label">上一页</span><span class="pager-title">怪物 A–Z：R</span></a><a class="next" href="t.html" rel="next"><span class="pager-label">下一页</span><span class="pager-title">怪物 A–Z：T</span></a></nav>
+<footer class="site-footer"><p><span lang="en">This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd">https://www.dndbeyond.com/srd</a>. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</span> <span class="modification-notice">本站是SRD 5.2.1的非官方中文译本，由英文原文翻译并重新编排而成；译文按CC-BY-4.0发布。</span> <a href="../legal-information.html">法律信息</a> · <a href="../legal-information.html#font-licenses">字体许可证</a></p></footer>
+</main>
+<aside class="toc" aria-label="本页目录">
+<p class="toc-title">本页目录</p>
+<ul>
+<li class="lvl-0"><a href="#sahuagin">鲨华鱼人</a></li>
+<li class="lvl-1"><a href="#sahuagin-warrior">鲨华武者</a></li>
+<li class="lvl-0"><a href="#salamander">火蜥蜴</a></li>
+<li class="lvl-0"><a href="#satyr">半羊人</a></li>
+<li class="lvl-0"><a href="#scout">斥候</a></li>
+<li class="lvl-0"><a href="#sea-hag">海鬼婆</a></li>
+<li class="lvl-0"><a href="#shadow">幽影</a></li>
+<li class="lvl-0"><a href="#shambling-mound">蔓生怪</a></li>
+<li class="lvl-0"><a href="#shield-guardian">盾卫</a></li>
+<li class="lvl-0"><a href="#silver-dragons">银龙</a></li>
+<li class="lvl-1"><a href="#silver-dragon-wyrmling">银龙雏龙</a></li>
+<li class="lvl-1"><a href="#young-silver-dragon">青年银龙</a></li>
+<li class="lvl-1"><a href="#adult-silver-dragon">成年银龙</a></li>
+<li class="lvl-1"><a href="#ancient-silver-dragon">远古银龙</a></li>
+<li class="lvl-0"><a href="#skeletons">骷髅</a></li>
+<li class="lvl-1"><a href="#skeleton">骷髅</a></li>
+<li class="lvl-1"><a href="#warhorse-skeleton">战马骷髅</a></li>
+<li class="lvl-1"><a href="#minotaur-skeleton">牛头人骷髅</a></li>
+<li class="lvl-0"><a href="#solar">炽天神使</a></li>
+<li class="lvl-0"><a href="#specter">恶灵</a></li>
+<li class="lvl-0"><a href="#sphinxes">斯芬克斯</a></li>
+<li class="lvl-1"><a href="#sphinx-of-wonder">求索斯芬克斯</a></li>
+<li class="lvl-1"><a href="#sphinx-of-lore">晓谕斯芬克斯</a></li>
+<li class="lvl-1"><a href="#sphinx-of-valor">勇气斯芬克斯</a></li>
+<li class="lvl-0"><a href="#spirit-naga">阴魂纳迦</a></li>
+<li class="lvl-0"><a href="#sprite">小仙灵</a></li>
+<li class="lvl-0"><a href="#spy">间谍</a></li>
+<li class="lvl-0"><a href="#stirge">蚊蝠</a></li>
+<li class="lvl-0"><a href="#stone-giant">石巨人</a></li>
+<li class="lvl-0"><a href="#stone-golem">石魔像</a></li>
+<li class="lvl-0"><a href="#storm-giant">风暴巨人</a></li>
+<li class="lvl-0"><a href="#succubus">魅魔</a></li>
+</ul>
+</aside>
+</div>
+</body>
+</html>

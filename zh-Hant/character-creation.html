@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>創建角色 · 系統參考文件5.2.1</title>
+<script>if(location.search!=="?static"&&!!(window.MessageChannel&&window.ResizeObserver&&window.WeakRef&&window.CSS&&CSS.escape&&CSS.supports&&Element.prototype.replaceChildren)){location.replace("index.html#character-creation.html"+location.hash);document.write("<style>html{display:none}<\/style>")}</script>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/srd.css">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/shell.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar">
+<div class="topbar-inner">
+<button class="menu" type="button" aria-controls="sitenav" aria-expanded="false" aria-label="章節"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<a class="brand" href="index.html">系統參考文件5.2.1</a>
+<div class="search" id="site-search" role="search">
+<label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="search-input" type="search" placeholder="搜尋" aria-label="搜尋" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><kbd class="search-key">/</kbd></label>
+<div id="search-results" class="search-results" role="listbox"></div>
+</div>
+<button class="search-toggle" type="button" aria-controls="site-search" aria-expanded="false" aria-label="搜尋"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+</div>
+</header>
+<div class="layout">
+<nav id="sitenav" class="sitenav" aria-label="章節">
+<ul class="nav">
+<li class="chapter"><a href="playing-the-game.html">進行遊戲</a><details><summary aria-label="進行遊戲"></summary><ul><li><a href="playing-the-game.html#rhythm-of-play">遊戲節奏</a></li><li><a href="playing-the-game.html#the-six-abilities">六項屬性</a></li><li><a href="playing-the-game.html#d20-tests">D20檢定</a><details><summary aria-label="D20檢定"></summary><ul><li><a href="playing-the-game.html#ability-checks">屬性檢定</a></li><li><a href="playing-the-game.html#saving-throws">豁免檢定</a></li><li><a href="playing-the-game.html#attack-rolls">攻擊檢定</a></li><li><a href="playing-the-game.html#advantage-disadvantage">優勢/劣勢</a></li></ul></details></li><li><a href="playing-the-game.html#proficiency">熟練</a></li><li><a href="playing-the-game.html#actions">動作</a><details><summary aria-label="動作"></summary><ul><li><a href="playing-the-game.html#bonus-actions">附贈動作</a></li><li><a href="playing-the-game.html#reactions">反應</a></li></ul></details></li><li><a href="playing-the-game.html#social-interaction">交涉</a></li><li><a href="playing-the-game.html#exploration">探索</a><details><summary aria-label="探索"></summary><ul><li><a href="playing-the-game.html#vision-and-light">視野與光照</a></li><li><a href="playing-the-game.html#hiding">躲藏</a></li><li><a href="playing-the-game.html#interacting-with-objects">與物件交互</a></li><li><a href="playing-the-game.html#hazards">危害</a></li><li><a href="playing-the-game.html#travel">旅行</a></li></ul></details></li><li><a href="playing-the-game.html#combat">戰鬥</a><details><summary aria-label="戰鬥"></summary><ul><li><a href="playing-the-game.html#the-order-of-combat">戰鬥流程</a></li><li><a href="playing-the-game.html#movement-and-position">移動和位置</a></li><li><a href="playing-the-game.html#making-an-attack">發動攻擊</a></li><li><a href="playing-the-game.html#cover">掩護</a></li><li><a href="playing-the-game.html#ranged-attacks">遠程攻擊</a></li><li><a href="playing-the-game.html#melee-attacks">近戰攻擊</a></li><li><a href="playing-the-game.html#mounted-combat">騎乘戰鬥</a></li><li><a href="playing-the-game.html#underwater-combat">水下戰鬥</a></li></ul></details></li><li><a href="playing-the-game.html#damage-and-healing">傷害與治療</a><details><summary aria-label="傷害與治療"></summary><ul><li><a href="playing-the-game.html#hit-points">生命值</a></li><li><a href="playing-the-game.html#damage-rolls">傷害擲骰</a></li><li><a href="playing-the-game.html#critical-hits">重擊</a></li><li><a href="playing-the-game.html#saving-throws-and-damage">豁免檢定與傷害</a></li><li><a href="playing-the-game.html#damage-types">傷害類型</a></li><li><a href="playing-the-game.html#resistance-and-vulnerability">抗性和易傷</a></li><li><a href="playing-the-game.html#immunity">免疫</a></li><li><a href="playing-the-game.html#healing">治療</a></li><li><a href="playing-the-game.html#dropping-to-0-hit-points">生命值降至0點</a></li><li><a href="playing-the-game.html#temporary-hit-points">臨時生命值</a></li></ul></details></li></ul></details></li>
+<li class="chapter current"><a href="character-creation.html" aria-current="page">創建角色</a><details open><summary aria-label="創建角色"></summary><ul><li><a href="#choose-a-character-sheet">選擇一張角色卡</a></li><li><a href="#create-your-character">創建你的角色</a><details><summary aria-label="創建你的角色"></summary><ul><li><a href="#step-1-choose-class">第一步：選擇職業</a></li><li><a href="#step-2-character-origin">第二步：角色起源</a></li><li><a href="#step-3-ability-scores">第三步：屬性值</a></li><li><a href="#step-4-alignment">第四步：陣營</a></li><li><a href="#step-5-character-creation-details">第五步：創建角色細節</a></li></ul></details></li><li><a href="#level-advancement">等級提升</a></li><li><a href="#starting-at-higher-levels">以更高等級開始</a></li><li><a href="#multiclassing">兼職</a></li><li><a href="#trinkets">飾品</a></li></ul></details></li>
+<li class="chapter"><a href="classes.html">職業</a><details><summary aria-label="職業"></summary><ul><li><a href="classes/barbarian.html">野蠻人</a><details><summary aria-label="野蠻人"></summary><ul><li><a href="classes/barbarian.html#barbarian-subclass-path-of-the-berserker">野蠻人子職：狂戰士道途</a></li></ul></details></li><li><a href="classes/bard.html">吟遊詩人</a><details><summary aria-label="吟遊詩人"></summary><ul><li><a href="classes/bard.html#bard-spell-list">吟遊詩人法術列表</a></li><li><a href="classes/bard.html#bard-subclass-college-of-lore">吟遊詩人子職：逸聞學院</a></li></ul></details></li><li><a href="classes/cleric.html">牧師</a><details><summary aria-label="牧師"></summary><ul><li><a href="classes/cleric.html#cleric-spell-list">牧師法術列表</a></li><li><a href="classes/cleric.html#cleric-subclass-life-domain">牧師子職：生命領域</a></li></ul></details></li><li><a href="classes/druid.html">德魯伊</a><details><summary aria-label="德魯伊"></summary><ul><li><a href="classes/druid.html#druid-spell-list">德魯伊法術列表</a></li><li><a href="classes/druid.html#druid-subclass-circle-of-the-land">德魯伊子職：大地結社</a></li></ul></details></li><li><a href="classes/fighter.html">戰士</a><details><summary aria-label="戰士"></summary><ul><li><a href="classes/fighter.html#fighter-subclass-champion">戰士子職：勇士</a></li></ul></details></li><li><a href="classes/monk.html">武僧</a><details><summary aria-label="武僧"></summary><ul><li><a href="classes/monk.html#monk-subclass-warrior-of-the-open-hand">武僧子職：散打武者</a></li></ul></details></li><li><a href="classes/paladin.html">聖武士</a><details><summary aria-label="聖武士"></summary><ul><li><a href="classes/paladin.html#paladin-spell-list">聖武士法術列表</a></li><li><a href="classes/paladin.html#paladin-subclass-oath-of-devotion">聖武士子職：奉獻之誓</a></li></ul></details></li><li><a href="classes/ranger.html">遊俠</a><details><summary aria-label="遊俠"></summary><ul><li><a href="classes/ranger.html#ranger-spell-list">遊俠法術列表</a></li><li><a href="classes/ranger.html#ranger-subclass-hunter">遊俠子職：獵人</a></li></ul></details></li><li><a href="classes/rogue.html">遊蕩者</a><details><summary aria-label="遊蕩者"></summary><ul><li><a href="classes/rogue.html#rogue-subclass-thief">遊蕩者子職：盜賊</a></li></ul></details></li><li><a href="classes/sorcerer.html">術士</a><details><summary aria-label="術士"></summary><ul><li><a href="classes/sorcerer.html#metamagic-options">超魔法選項</a></li><li><a href="classes/sorcerer.html#sorcerer-spell-list">術士法術列表</a></li><li><a href="classes/sorcerer.html#sorcerer-subclass-draconic-sorcery">術士子職：龍族術法</a></li></ul></details></li><li><a href="classes/warlock.html">魔契師</a><details><summary aria-label="魔契師"></summary><ul><li><a href="classes/warlock.html#eldritch-invocation-options">魔能祈喚選項</a></li><li><a href="classes/warlock.html#warlock-spell-list">魔契師法術列表</a></li><li><a href="classes/warlock.html#warlock-subclass-fiend-patron">魔契師子職：邪魔宗主</a></li></ul></details></li><li><a href="classes/wizard.html">法師</a><details><summary aria-label="法師"></summary><ul><li><a href="classes/wizard.html#wizard-spell-list">法師法術列表</a></li><li><a href="classes/wizard.html#wizard-subclass-evoker">法師子職：塑能師</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="character-origins.html">角色起源</a><details><summary aria-label="角色起源"></summary><ul><li><a href="character-origins.html#character-backgrounds">角色背景</a><details><summary aria-label="角色背景"></summary><ul><li><a href="character-origins.html#acolyte">侍僧</a></li><li><a href="character-origins.html#criminal">罪犯</a></li><li><a href="character-origins.html#sage">智者</a></li><li><a href="character-origins.html#soldier">士兵</a></li></ul></details></li><li><a href="character-origins.html#character-species">角色種族</a><details><summary aria-label="角色種族"></summary><ul><li><a href="character-origins.html#dragonborn">龍裔</a></li><li><a href="character-origins.html#dwarf">矮人</a></li><li><a href="character-origins.html#elf">精靈</a></li><li><a href="character-origins.html#gnome">侏儒</a></li><li><a href="character-origins.html#goliath">歌利亞</a></li><li><a href="character-origins.html#halfling">半身人</a></li><li><a href="character-origins.html#human">人類</a></li><li><a href="character-origins.html#orc">獸人</a></li><li><a href="character-origins.html#tiefling">提夫林</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="feats.html">專長</a><details><summary aria-label="專長"></summary><ul><li><a href="feats.html#feat-descriptions">專長描述</a><details><summary aria-label="專長描述"></summary><ul><li><a href="feats.html#origin-feats">起源專長</a></li><li><a href="feats.html#general-feats">通用專長</a></li><li><a href="feats.html#fighting-style-feats">戰鬥風格專長</a></li><li><a href="feats.html#epic-boon-feats">傳奇恩惠專長</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="equipment.html">裝備</a><details><summary aria-label="裝備"></summary><ul><li><a href="equipment.html#coins">錢幣</a></li><li><a href="equipment.html#weapons">武器</a><details><summary aria-label="武器"></summary><ul><li><a href="equipment.html#properties">詞條</a></li><li><a href="equipment.html#mastery-properties">精通詞條</a></li></ul></details></li><li><a href="equipment.html#armor">護甲</a></li><li><a href="equipment.html#tools">工具</a></li><li><a href="equipment.html#adventuring-gear">冒險裝備</a></li><li><a href="equipment.html#mounts-and-vehicles">坐騎與載具</a></li><li><a href="equipment.html#lifestyle-expenses">生活開支</a></li><li><a href="equipment.html#food-drink-and-lodging">飲食與住宿</a></li><li><a href="equipment.html#hirelings">僱工</a></li><li><a href="equipment.html#spellcasting">施法</a></li><li><a href="equipment.html#magic-items">魔法物品</a></li><li><a href="equipment.html#crafting-nonmagical-items">製造非魔法物品</a></li><li><a href="equipment.html#brewing-potions-of-healing">釀造治療藥水</a></li><li><a href="equipment.html#scribing-spell-scrolls">抄錄法術卷軸</a></li></ul></details></li>
+<li class="chapter"><a href="spells.html">法術</a><details><summary aria-label="法術"></summary><ul><li><a href="spells.html#gaining-spells">獲得法術</a></li><li><a href="spells.html#casting-spells">施展法術</a></li><li><a href="spells.html#spell-descriptions">法術詳述</a><details><summary aria-label="法術詳述"></summary><ul><li><ul class="letters"><li class="browse"><a href="spells/list.html">法術一覽</a></li><li><a href="spells/a.html">A</a></li><li><a href="spells/b.html">B</a></li><li><a href="spells/c.html">C</a></li><li><a href="spells/d.html">D</a></li><li><a href="spells/e.html">E</a></li><li><a href="spells/f.html">F</a></li><li><a href="spells/g.html">G</a></li><li><a href="spells/h.html">H</a></li><li><a href="spells/i.html">I</a></li><li><a href="spells/j.html">J</a></li><li><a href="spells/k.html">K</a></li><li><a href="spells/l.html">L</a></li><li><a href="spells/m.html">M</a></li><li><a href="spells/n.html">N</a></li><li><a href="spells/p.html">P</a></li><li><a href="spells/r.html">R</a></li><li><a href="spells/s.html">S</a></li><li><a href="spells/t.html">T</a></li><li><a href="spells/u.html">U</a></li><li><a href="spells/v.html">V</a></li><li><a href="spells/w.html">W</a></li><li><a href="spells/z.html">Z</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="rules-glossary.html">術語彙編</a><details><summary aria-label="術語彙編"></summary><ul><li><ul class="letters"><li class="browse"><a href="rules-glossary/list.html">術語一覽</a></li><li><a href="rules-glossary/a.html">A</a></li><li><a href="rules-glossary/b.html">B</a></li><li><a href="rules-glossary/c.html">C</a></li><li><a href="rules-glossary/d.html">D</a></li><li><a href="rules-glossary/e.html">E</a></li><li><a href="rules-glossary/f.html">F</a></li><li><a href="rules-glossary/g.html">G</a></li><li><a href="rules-glossary/h.html">H</a></li><li><a href="rules-glossary/i.html">I</a></li><li><a href="rules-glossary/j.html">J</a></li><li><a href="rules-glossary/k.html">K</a></li><li><a href="rules-glossary/l.html">L</a></li><li><a href="rules-glossary/m.html">M</a></li><li><a href="rules-glossary/n.html">N</a></li><li><a href="rules-glossary/o.html">O</a></li><li><a href="rules-glossary/p.html">P</a></li><li><a href="rules-glossary/r.html">R</a></li><li><a href="rules-glossary/s.html">S</a></li><li><a href="rules-glossary/t.html">T</a></li><li><a href="rules-glossary/u.html">U</a></li><li><a href="rules-glossary/v.html">V</a></li><li><a href="rules-glossary/w.html">W</a></li></ul></li></ul></details></li>
+<li class="chapter"><a href="gameplay-toolbox.html">Gameplay 工具箱</a><details><summary aria-label="Gameplay 工具箱"></summary><ul><li><a href="gameplay-toolbox.html#travel-pace">旅行步調</a></li><li><a href="gameplay-toolbox.html#creating-a-background">創建背景</a></li><li><a href="gameplay-toolbox.html#curses-and-magical-contagions">詛咒與魔法疫病</a><details><summary aria-label="詛咒與魔法疫病"></summary><ul><li><a href="gameplay-toolbox.html#curses">詛咒</a></li><li><a href="gameplay-toolbox.html#magical-contagions">魔法疫病</a></li></ul></details></li><li><a href="gameplay-toolbox.html#environmental-effects">環境影響</a></li><li><a href="gameplay-toolbox.html#fear-and-mental-stress">恐懼與精神壓力</a><details><summary aria-label="恐懼與精神壓力"></summary><ul><li><a href="gameplay-toolbox.html#fear-effects">恐懼效應</a></li><li><a href="gameplay-toolbox.html#mental-stress-effects">精神壓力效應</a></li></ul></details></li><li><a href="gameplay-toolbox.html#poison">毒藥</a></li><li><a href="gameplay-toolbox.html#traps">陷阱</a></li><li><a href="gameplay-toolbox.html#combat-encounters">戰鬥遭遇</a></li></ul></details></li>
+<li class="chapter"><a href="magic-items.html">魔法物品</a><details><summary aria-label="魔法物品"></summary><ul><li><a href="magic-items.html#magic-item-categories">魔法物品的類別</a></li><li><a href="magic-items.html#magic-item-rarity">魔法物品的稀有度</a></li><li><a href="magic-items.html#activating-a-magic-item">激活魔法物品</a></li><li><a href="magic-items.html#the-next-dawn">「下個黎明」</a></li><li><a href="magic-items.html#cursed-items">被詛咒的物品</a></li><li><a href="magic-items.html#magic-item-resilience">魔法物品的耐久</a></li><li><a href="magic-items.html#crafting-magic-items">製造魔法物品</a></li><li><a href="magic-items.html#sentient-magic-items">智能魔法物品</a></li><li><a href="magic-items.html#magic-items-a-z">魔法物品詳述</a><details><summary aria-label="魔法物品詳述"></summary><ul><li><ul class="letters"><li class="browse"><a href="magic-items/list.html">魔法物品一覽</a></li><li><a href="magic-items/a.html">A</a></li><li><a href="magic-items/b.html">B</a></li><li><a href="magic-items/c.html">C</a></li><li><a href="magic-items/d.html">D</a></li><li><a href="magic-items/e.html">E</a></li><li><a href="magic-items/f.html">F</a></li><li><a href="magic-items/g.html">G</a></li><li><a href="magic-items/h.html">H</a></li><li><a href="magic-items/i.html">I</a></li><li><a href="magic-items/j.html">J</a></li><li><a href="magic-items/l.html">L</a></li><li><a href="magic-items/m.html">M</a></li><li><a href="magic-items/n.html">N</a></li><li><a href="magic-items/o.html">O</a></li><li><a href="magic-items/p.html">P</a></li><li><a href="magic-items/q.html">Q</a></li><li><a href="magic-items/r.html">R</a></li><li><a href="magic-items/s.html">S</a></li><li><a href="magic-items/t.html">T</a></li><li><a href="magic-items/u.html">U</a></li><li><a href="magic-items/v.html">V</a></li><li><a href="magic-items/w.html">W</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="monsters.html">怪物</a><details><summary aria-label="怪物"></summary><ul><li><a href="monsters.html#stat-block-overview">數據卡概覽</a></li><li><a href="monsters.html#parts-of-a-stat-block">數據卡的組成部分</a></li><li><a href="monsters.html#running-a-monster">運作怪物</a></li></ul></details></li>
+<li class="chapter"><a href="monsters-a-z.html">怪物 A–Z</a><details><summary aria-label="怪物 A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="index-of-stat-blocks.html#source=monsters">怪物一覽</a></li><li><a href="monsters-a-z/a.html">A</a></li><li><a href="monsters-a-z/b.html">B</a></li><li><a href="monsters-a-z/c.html">C</a></li><li><a href="monsters-a-z/d.html">D</a></li><li><a href="monsters-a-z/e.html">E</a></li><li><a href="monsters-a-z/f.html">F</a></li><li><a href="monsters-a-z/g.html">G</a></li><li><a href="monsters-a-z/h.html">H</a></li><li><a href="monsters-a-z/i.html">I</a></li><li><a href="monsters-a-z/k.html">K</a></li><li><a href="monsters-a-z/l.html">L</a></li><li><a href="monsters-a-z/m.html">M</a></li><li><a href="monsters-a-z/n.html">N</a></li><li><a href="monsters-a-z/o.html">O</a></li><li><a href="monsters-a-z/p.html">P</a></li><li><a href="monsters-a-z/q.html">Q</a></li><li><a href="monsters-a-z/r.html">R</a></li><li><a href="monsters-a-z/s.html">S</a></li><li><a href="monsters-a-z/t.html">T</a></li><li><a href="monsters-a-z/u.html">U</a></li><li><a href="monsters-a-z/v.html">V</a></li><li><a href="monsters-a-z/w.html">W</a></li><li><a href="monsters-a-z/x.html">X</a></li><li><a href="monsters-a-z/z.html">Z</a></li></ul></li><li><a href="monsters-a-z/a.html#aboleth">底棲魔魚</a></li><li><a href="monsters-a-z/a.html#air-elemental">氣元素</a></li><li><a href="monsters-a-z/a.html#animated-objects">活化物件</a><details><summary aria-label="活化物件"></summary><ul><li><a href="monsters-a-z/a.html#animated-armor">活化盔甲</a></li><li><a href="monsters-a-z/a.html#animated-flying-sword">活化凌空劍</a></li><li><a href="monsters-a-z/a.html#animated-rug-of-smothering">活化悶人毯</a></li></ul></details></li><li><a href="monsters-a-z/a.html#ankheg">掘地蟲</a></li><li><a href="monsters-a-z/a.html#assassin">刺客</a></li><li><a href="monsters-a-z/a.html#awakened-plants">啟蒙植物</a><details><summary aria-label="啟蒙植物"></summary><ul><li><a href="monsters-a-z/a.html#awakened-shrub">啟蒙灌木</a></li><li><a href="monsters-a-z/a.html#awakened-tree">啟蒙大樹</a></li></ul></details></li><li><a href="monsters-a-z/a.html#axe-beak">斧嘴鳥</a></li><li><a href="monsters-a-z/a.html#azer-sentinel">火矮人哨兵</a></li><li><a href="monsters-a-z/b.html#balor">炎魔</a></li><li><a href="monsters-a-z/b.html#bandits">匪徒</a><details><summary aria-label="匪徒"></summary><ul><li><a href="monsters-a-z/b.html#bandit">匪徒</a></li><li><a href="monsters-a-z/b.html#bandit-captain">匪幫隊長</a></li></ul></details></li><li><a href="monsters-a-z/b.html#barbed-devil">蝟魔</a></li><li><a href="monsters-a-z/b.html#basilisk">石化蜥蜴</a></li><li><a href="monsters-a-z/b.html#bearded-devil">鬚魔</a></li><li><a href="monsters-a-z/b.html#behir">青足龍蛇</a></li><li><a href="monsters-a-z/b.html#berserker">狂戰士</a></li><li><a href="monsters-a-z/b.html#black-dragons">黑龍</a><details><summary aria-label="黑龍"></summary><ul><li><a href="monsters-a-z/b.html#black-dragon-wyrmling">黑龍雛龍</a></li><li><a href="monsters-a-z/b.html#young-black-dragon">青年黑龍</a></li><li><a href="monsters-a-z/b.html#adult-black-dragon">成年黑龍</a></li><li><a href="monsters-a-z/b.html#ancient-black-dragon">遠古黑龍</a></li></ul></details></li><li><a href="monsters-a-z/b.html#black-pudding">黑布丁</a></li><li><a href="monsters-a-z/b.html#blink-dog">閃現犬</a></li><li><a href="monsters-a-z/b.html#blue-dragons">藍龍</a><details><summary aria-label="藍龍"></summary><ul><li><a href="monsters-a-z/b.html#blue-dragon-wyrmling">藍龍雛龍</a></li><li><a href="monsters-a-z/b.html#young-blue-dragon">青年藍龍</a></li><li><a href="monsters-a-z/b.html#adult-blue-dragon">成年藍龍</a></li><li><a href="monsters-a-z/b.html#ancient-blue-dragon">遠古藍龍</a></li></ul></details></li><li><a href="monsters-a-z/b.html#bone-devil">骨魔</a></li><li><a href="monsters-a-z/b.html#brass-dragons">黃銅龍</a><details><summary aria-label="黃銅龍"></summary><ul><li><a href="monsters-a-z/b.html#brass-dragon-wyrmling">黃銅龍雛龍</a></li><li><a href="monsters-a-z/b.html#young-brass-dragon">青年黃銅龍</a></li><li><a href="monsters-a-z/b.html#adult-brass-dragon">成年黃銅龍</a></li><li><a href="monsters-a-z/b.html#ancient-brass-dragon">遠古黃銅龍</a></li></ul></details></li><li><a href="monsters-a-z/b.html#bronze-dragons">青銅龍</a><details><summary aria-label="青銅龍"></summary><ul><li><a href="monsters-a-z/b.html#bronze-dragon-wyrmling">青銅龍雛龍</a></li><li><a href="monsters-a-z/b.html#young-bronze-dragon">青年青銅龍</a></li><li><a href="monsters-a-z/b.html#adult-bronze-dragon">成年青銅龍</a></li><li><a href="monsters-a-z/b.html#ancient-bronze-dragon">遠古青銅龍</a></li></ul></details></li><li><a href="monsters-a-z/b.html#bugbears">熊地精</a><details><summary aria-label="熊地精"></summary><ul><li><a href="monsters-a-z/b.html#bugbear-stalker">熊地精追獵者</a></li><li><a href="monsters-a-z/b.html#bugbear-warrior">熊地精武者</a></li></ul></details></li><li><a href="monsters-a-z/b.html#bulette">鯊蜥</a></li><li><a href="monsters-a-z/c.html#centaur-trooper">人馬驃騎</a></li><li><a href="monsters-a-z/c.html#chain-devil">鏈魔</a></li><li><a href="monsters-a-z/c.html#chimera">奇美拉</a></li><li><a href="monsters-a-z/c.html#chuul">甲伏怪</a></li><li><a href="monsters-a-z/c.html#clay-golem">黏土魔像</a></li><li><a href="monsters-a-z/c.html#cloaker">斗篷怪</a></li><li><a href="monsters-a-z/c.html#cloud-giant">雲巨人</a></li><li><a href="monsters-a-z/c.html#cockatrice">蛇雞</a></li><li><a href="monsters-a-z/c.html#commoner">平民</a></li><li><a href="monsters-a-z/c.html#copper-dragons">赤銅龍</a><details><summary aria-label="赤銅龍"></summary><ul><li><a href="monsters-a-z/c.html#copper-dragon-wyrmling">赤銅龍雛龍</a></li><li><a href="monsters-a-z/c.html#young-copper-dragon">青年赤銅龍</a></li><li><a href="monsters-a-z/c.html#adult-copper-dragon">成年赤銅龍</a></li><li><a href="monsters-a-z/c.html#ancient-copper-dragon">遠古赤銅龍</a></li></ul></details></li><li><a href="monsters-a-z/c.html#couatl">羽蛇</a></li><li><a href="monsters-a-z/c.html#swarm-of-crawling-claws">蠕行之爪集群</a></li><li><a href="monsters-a-z/c.html#cultists">邪教徒</a><details><summary aria-label="邪教徒"></summary><ul><li><a href="monsters-a-z/c.html#cultist">邪教徒</a></li><li><a href="monsters-a-z/c.html#cultist-fanatic">邪教狂信者</a></li></ul></details></li><li><a href="monsters-a-z/d.html#darkmantle">暗幕魔獸</a></li><li><a href="monsters-a-z/d.html#death-dog">亡命惡犬</a></li><li><a href="monsters-a-z/d.html#deva">天神使徒</a></li><li><a href="monsters-a-z/d.html#djinni">氣巨靈</a></li><li><a href="monsters-a-z/d.html#doppelganger">變形怪</a></li><li><a href="monsters-a-z/d.html#dragon-turtle">龍龜</a></li><li><a href="monsters-a-z/d.html#dretch">怯魔</a></li><li><a href="monsters-a-z/d.html#drider">蛛化卓爾</a></li><li><a href="monsters-a-z/d.html#druid">德魯伊</a></li><li><a href="monsters-a-z/d.html#dryad">樹精</a></li><li><a href="monsters-a-z/e.html#earth-elemental">土元素</a></li><li><a href="monsters-a-z/e.html#efreeti">火巨靈</a></li><li><a href="monsters-a-z/e.html#erinyes">罪魔</a></li><li><a href="monsters-a-z/e.html#ettercap">伊特怪</a></li><li><a href="monsters-a-z/e.html#ettin">雙頭巨人</a></li><li><a href="monsters-a-z/f.html#fire-elemental">火元素</a></li><li><a href="monsters-a-z/f.html#fire-giant">火巨人</a></li><li><a href="monsters-a-z/f.html#flesh-golem">血肉魔像</a></li><li><a href="monsters-a-z/f.html#frost-giant">霜巨人</a></li><li><a href="monsters-a-z/f.html#fungi">真菌</a><details><summary aria-label="真菌"></summary><ul><li><a href="monsters-a-z/f.html#shrieker-fungus">尖叫菌</a></li><li><a href="monsters-a-z/f.html#violet-fungus">紫腐菌</a></li></ul></details></li><li><a href="monsters-a-z/g.html#gargoyle">石像鬼</a></li><li><a href="monsters-a-z/g.html#gelatinous-cube">凝膠方塊</a></li><li><a href="monsters-a-z/g.html#ghast">妖鬼</a></li><li><a href="monsters-a-z/g.html#ghost">幽魂</a></li><li><a href="monsters-a-z/g.html#ghoul">食屍鬼</a></li><li><a href="monsters-a-z/g.html#gibbering-mouther">囈語之口</a></li><li><a href="monsters-a-z/g.html#glabrezu">迷誘魔</a></li><li><a href="monsters-a-z/g.html#gladiator">角鬥士</a></li><li><a href="monsters-a-z/g.html#gnoll-warrior">鬣狗人武者</a></li><li><a href="monsters-a-z/g.html#goblins">地精</a><details><summary aria-label="地精"></summary><ul><li><a href="monsters-a-z/g.html#goblin-minion">地精嘍囉</a></li><li><a href="monsters-a-z/g.html#goblin-warrior">地精武者</a></li><li><a href="monsters-a-z/g.html#goblin-boss">地精老大</a></li></ul></details></li><li><a href="monsters-a-z/g.html#gold-dragons">金龍</a><details><summary aria-label="金龍"></summary><ul><li><a href="monsters-a-z/g.html#gold-dragon-wyrmling">金龍雛龍</a></li><li><a href="monsters-a-z/g.html#young-gold-dragon">青年金龍</a></li><li><a href="monsters-a-z/g.html#adult-gold-dragon">成年金龍</a></li><li><a href="monsters-a-z/g.html#ancient-gold-dragon">遠古金龍</a></li></ul></details></li><li><a href="monsters-a-z/g.html#gorgon">石化鐵牛</a></li><li><a href="monsters-a-z/g.html#gray-ooze">灰泥怪</a></li><li><a href="monsters-a-z/g.html#green-dragons">綠龍</a><details><summary aria-label="綠龍"></summary><ul><li><a href="monsters-a-z/g.html#green-dragon-wyrmling">綠龍雛龍</a></li><li><a href="monsters-a-z/g.html#young-green-dragon">青年綠龍</a></li><li><a href="monsters-a-z/g.html#adult-green-dragon">成年綠龍</a></li><li><a href="monsters-a-z/g.html#ancient-green-dragon">遠古綠龍</a></li></ul></details></li><li><a href="monsters-a-z/g.html#green-hag">綠鬼婆</a></li><li><a href="monsters-a-z/g.html#grick">穴居攫怪</a></li><li><a href="monsters-a-z/g.html#griffon">獅鷲</a></li><li><a href="monsters-a-z/g.html#grimlock">幽邃盲族</a></li><li><a href="monsters-a-z/g.html#guardian-naga">守秘納迦</a></li><li><a href="monsters-a-z/g.html#guards">警衛</a><details><summary aria-label="警衛"></summary><ul><li><a href="monsters-a-z/g.html#guard">警衛</a></li><li><a href="monsters-a-z/g.html#guard-captain">警衛隊長</a></li></ul></details></li><li><a href="monsters-a-z/h.html#half-dragon">半龍</a></li><li><a href="monsters-a-z/h.html#harpy">鳥妖</a></li><li><a href="monsters-a-z/h.html#hell-hound">地獄犬</a></li><li><a href="monsters-a-z/h.html#hezrou">狂蟾魔</a></li><li><a href="monsters-a-z/h.html#hill-giant">山丘巨人</a></li><li><a href="monsters-a-z/h.html#hippogriff">駿鷹</a></li><li><a href="monsters-a-z/h.html#hobgoblins">大地精</a><details><summary aria-label="大地精"></summary><ul><li><a href="monsters-a-z/h.html#hobgoblin-warrior">大地精武者</a></li><li><a href="monsters-a-z/h.html#hobgoblin-captain">大地精長官</a></li></ul></details></li><li><a href="monsters-a-z/h.html#homunculus">人工生命體</a></li><li><a href="monsters-a-z/h.html#horned-devil">角魔</a></li><li><a href="monsters-a-z/h.html#hydra">多頭蛇</a></li><li><a href="monsters-a-z/i.html#ice-devil">冰魔</a></li><li><a href="monsters-a-z/i.html#imp">小魔鬼</a></li><li><a href="monsters-a-z/i.html#incubus">夢魔</a></li><li><a href="monsters-a-z/i.html#invisible-stalker">隱形追獵者</a></li><li><a href="monsters-a-z/i.html#iron-golem">鐵魔像</a></li><li><a href="monsters-a-z/k.html#knight">騎士</a></li><li><a href="monsters-a-z/k.html#kobold-warrior">狗頭人武者</a></li><li><a href="monsters-a-z/k.html#kraken">克拉肯</a></li><li><a href="monsters-a-z/l.html#lamia">拉迷亞</a></li><li><a href="monsters-a-z/l.html#lemure">劣魔</a></li><li><a href="monsters-a-z/l.html#lich">巫妖</a></li><li><a href="monsters-a-z/m.html#mages">魔法師</a><details><summary aria-label="魔法師"></summary><ul><li><a href="monsters-a-z/m.html#mage">魔法師</a></li><li><a href="monsters-a-z/m.html#archmage">大法師</a></li></ul></details></li><li><a href="monsters-a-z/m.html#magmin">火童</a></li><li><a href="monsters-a-z/m.html#manticore">刺尾獅</a></li><li><a href="monsters-a-z/m.html#marilith">六臂蛇魔</a></li><li><a href="monsters-a-z/m.html#medusa">美杜莎</a></li><li><a href="monsters-a-z/m.html#mephits">魔蝠</a><details><summary aria-label="魔蝠"></summary><ul><li><a href="monsters-a-z/m.html#dust-mephit">塵魔蝠</a></li><li><a href="monsters-a-z/m.html#ice-mephit">冰魔蝠</a></li><li><a href="monsters-a-z/m.html#magma-mephit">熔岩魔蝠</a></li><li><a href="monsters-a-z/m.html#steam-mephit">蒸汽魔蝠</a></li></ul></details></li><li><a href="monsters-a-z/m.html#merfolk-skirmisher">巡海人魚</a></li><li><a href="monsters-a-z/m.html#merrow">梅洛</a></li><li><a href="monsters-a-z/m.html#mimic">擬身怪</a></li><li><a href="monsters-a-z/m.html#minotaur-of-baphomet">巴弗滅的牛頭人</a></li><li><a href="monsters-a-z/m.html#mummies">木乃伊</a><details><summary aria-label="木乃伊"></summary><ul><li><a href="monsters-a-z/m.html#mummy">木乃伊</a></li><li><a href="monsters-a-z/m.html#mummy-lord">木乃伊領主</a></li></ul></details></li><li><a href="monsters-a-z/n.html#nalfeshnee">判魂魔</a></li><li><a href="monsters-a-z/n.html#night-hag">夜鬼婆</a></li><li><a href="monsters-a-z/n.html#nightmare">夢魘</a></li><li><a href="monsters-a-z/n.html#noble">貴族</a></li><li><a href="monsters-a-z/o.html#ochre-jelly">赭果凍</a></li><li><a href="monsters-a-z/o.html#ogre">食人魔</a></li><li><a href="monsters-a-z/o.html#oni">惡鬼</a></li><li><a href="monsters-a-z/o.html#otyugh">食腐獸</a></li><li><a href="monsters-a-z/o.html#owlbear">梟熊</a></li><li><a href="monsters-a-z/p.html#pegasus">天馬</a></li><li><a href="monsters-a-z/p.html#phase-spider">相位蜘蛛</a></li><li><a href="monsters-a-z/p.html#pirates">海盜</a><details><summary aria-label="海盜"></summary><ul><li><a href="monsters-a-z/p.html#pirate">海盜</a></li><li><a href="monsters-a-z/p.html#pirate-captain">海盜船長</a></li></ul></details></li><li><a href="monsters-a-z/p.html#pit-fiend">深獄煉魔</a></li><li><a href="monsters-a-z/p.html#planetar">星天神使</a></li><li><a href="monsters-a-z/p.html#priests">祭司</a><details><summary aria-label="祭司"></summary><ul><li><a href="monsters-a-z/p.html#priest-acolyte">侍祭僧侶</a></li><li><a href="monsters-a-z/p.html#priest">祭司</a></li></ul></details></li><li><a href="monsters-a-z/p.html#pseudodragon">偽龍</a></li><li><a href="monsters-a-z/p.html#purple-worm">紫蟲</a></li><li><a href="monsters-a-z/q.html#quasit">小惡魔</a></li><li><a href="monsters-a-z/r.html#rakshasa">羅剎</a></li><li><a href="monsters-a-z/r.html#red-dragons">紅龍</a><details><summary aria-label="紅龍"></summary><ul><li><a href="monsters-a-z/r.html#red-dragon-wyrmling">紅龍雛龍</a></li><li><a href="monsters-a-z/r.html#young-red-dragon">青年紅龍</a></li><li><a href="monsters-a-z/r.html#adult-red-dragon">成年紅龍</a></li><li><a href="monsters-a-z/r.html#ancient-red-dragon">遠古紅龍</a></li></ul></details></li><li><a href="monsters-a-z/r.html#remorhaz">百足魔獸</a></li><li><a href="monsters-a-z/r.html#roc">鵬鳥</a></li><li><a href="monsters-a-z/r.html#roper">石繩怪</a></li><li><a href="monsters-a-z/r.html#rust-monster">鏽蝕怪</a></li><li><a href="monsters-a-z/s.html#sahuagin-warrior">鯊華武者</a></li><li><a href="monsters-a-z/s.html#salamander">火蜥蜴</a></li><li><a href="monsters-a-z/s.html#satyr">半羊人</a></li><li><a href="monsters-a-z/s.html#scout">斥候</a></li><li><a href="monsters-a-z/s.html#sea-hag">海鬼婆</a></li><li><a href="monsters-a-z/s.html#shadow">幽影</a></li><li><a href="monsters-a-z/s.html#shambling-mound">蔓生怪</a></li><li><a href="monsters-a-z/s.html#shield-guardian">盾衛</a></li><li><a href="monsters-a-z/s.html#silver-dragons">銀龍</a><details><summary aria-label="銀龍"></summary><ul><li><a href="monsters-a-z/s.html#silver-dragon-wyrmling">銀龍雛龍</a></li><li><a href="monsters-a-z/s.html#young-silver-dragon">青年銀龍</a></li><li><a href="monsters-a-z/s.html#adult-silver-dragon">成年銀龍</a></li><li><a href="monsters-a-z/s.html#ancient-silver-dragon">遠古銀龍</a></li></ul></details></li><li><a href="monsters-a-z/s.html#skeletons">骷髏</a><details><summary aria-label="骷髏"></summary><ul><li><a href="monsters-a-z/s.html#skeleton">骷髏</a></li><li><a href="monsters-a-z/s.html#warhorse-skeleton">戰馬骷髏</a></li><li><a href="monsters-a-z/s.html#minotaur-skeleton">牛頭人骷髏</a></li></ul></details></li><li><a href="monsters-a-z/s.html#solar">熾天神使</a></li><li><a href="monsters-a-z/s.html#specter">惡靈</a></li><li><a href="monsters-a-z/s.html#sphinxes">斯芬克斯</a><details><summary aria-label="斯芬克斯"></summary><ul><li><a href="monsters-a-z/s.html#sphinx-of-wonder">求索斯芬克斯</a></li><li><a href="monsters-a-z/s.html#sphinx-of-lore">曉諭斯芬克斯</a></li><li><a href="monsters-a-z/s.html#sphinx-of-valor">勇氣斯芬克斯</a></li></ul></details></li><li><a href="monsters-a-z/s.html#spirit-naga">陰魂納迦</a></li><li><a href="monsters-a-z/s.html#sprite">小仙靈</a></li><li><a href="monsters-a-z/s.html#spy">間諜</a></li><li><a href="monsters-a-z/s.html#stirge">蚊蝠</a></li><li><a href="monsters-a-z/s.html#stone-giant">石巨人</a></li><li><a href="monsters-a-z/s.html#stone-golem">石魔像</a></li><li><a href="monsters-a-z/s.html#storm-giant">風暴巨人</a></li><li><a href="monsters-a-z/s.html#succubus">魅魔</a></li><li><a href="monsters-a-z/t.html#tarrasque">泰拉斯奎</a></li><li><a href="monsters-a-z/t.html#toughs">打手</a><details><summary aria-label="打手"></summary><ul><li><a href="monsters-a-z/t.html#tough">打手</a></li><li><a href="monsters-a-z/t.html#tough-boss">打手老大</a></li></ul></details></li><li><a href="monsters-a-z/t.html#treant">樹人</a></li><li><a href="monsters-a-z/t.html#troll">巨魔</a></li><li><a href="monsters-a-z/t.html#troll-limb">巨魔斷肢</a></li><li><a href="monsters-a-z/u.html#unicorn">獨角獸</a></li><li><a href="monsters-a-z/v.html#vampires">吸血鬼</a><details><summary aria-label="吸血鬼"></summary><ul><li><a href="monsters-a-z/v.html#vampire-familiar">血僕</a></li><li><a href="monsters-a-z/v.html#vampire-spawn">初生吸血鬼</a></li><li><a href="monsters-a-z/v.html#vampire">吸血鬼</a></li></ul></details></li><li><a href="monsters-a-z/v.html#vrock">鷲魔</a></li><li><a href="monsters-a-z/w.html#warriors">武者</a></li><li><a href="monsters-a-z/w.html#warrior-infantry">新晉武者</a></li><li><a href="monsters-a-z/w.html#warrior-veteran">歷戰武者</a></li><li><a href="monsters-a-z/w.html#water-elemental">水元素</a></li><li><a href="monsters-a-z/w.html#werebear">熊人</a></li><li><a href="monsters-a-z/w.html#wereboar">野豬人</a></li><li><a href="monsters-a-z/w.html#wererat">鼠人</a></li><li><a href="monsters-a-z/w.html#weretiger">虎人</a></li><li><a href="monsters-a-z/w.html#werewolf">狼人</a></li><li><a href="monsters-a-z/w.html#white-dragons">白龍</a><details><summary aria-label="白龍"></summary><ul><li><a href="monsters-a-z/w.html#white-dragon-wyrmling">白龍雛龍</a></li><li><a href="monsters-a-z/w.html#young-white-dragon">青年白龍</a></li><li><a href="monsters-a-z/w.html#adult-white-dragon">成年白龍</a></li><li><a href="monsters-a-z/w.html#ancient-white-dragon">遠古白龍</a></li></ul></details></li><li><a href="monsters-a-z/w.html#wight">屍妖</a></li><li><a href="monsters-a-z/w.html#will-o-wisp">鬼火</a></li><li><a href="monsters-a-z/w.html#winter-wolf">冬狼</a></li><li><a href="monsters-a-z/w.html#worg">座狼</a></li><li><a href="monsters-a-z/w.html#wraith">邪靈</a></li><li><a href="monsters-a-z/w.html#wyvern">飛龍</a></li><li><a href="monsters-a-z/x.html#xorn">石鼎獸</a></li><li><a href="monsters-a-z/z.html#zombies">喪屍</a><details><summary aria-label="喪屍"></summary><ul><li><a href="monsters-a-z/z.html#zombie">喪屍</a></li><li><a href="monsters-a-z/z.html#ogre-zombie">食人魔喪屍</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="animals.html">動物 A–Z</a><details><summary aria-label="動物 A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="index-of-stat-blocks.html#source=animals">動物一覽</a></li><li><a href="animals/a.html">A</a></li><li><a href="animals/b.html">B</a></li><li><a href="animals/c.html">C</a></li><li><a href="animals/d.html">D</a></li><li><a href="animals/e.html">E</a></li><li><a href="animals/f.html">F</a></li><li><a href="animals/g.html">G</a></li><li><a href="animals/h.html">H</a></li><li><a href="animals/j.html">J</a></li><li><a href="animals/k.html">K</a></li><li><a href="animals/l.html">L</a></li><li><a href="animals/m.html">M</a></li><li><a href="animals/o.html">O</a></li><li><a href="animals/p.html">P</a></li><li><a href="animals/r.html">R</a></li><li><a href="animals/s.html">S</a></li><li><a href="animals/t.html">T</a></li><li><a href="animals/v.html">V</a></li><li><a href="animals/w.html">W</a></li></ul></li><li><a href="animals/a.html#allosaurus">異特龍</a></li><li><a href="animals/a.html#ankylosaurus">甲龍</a></li><li><a href="animals/a.html#ape">猿</a></li><li><a href="animals/a.html#archelon">帝龜</a></li><li><a href="animals/b.html#baboon">狒狒</a></li><li><a href="animals/b.html#badger">獾</a></li><li><a href="animals/b.html#bat">蝙蝠</a></li><li><a href="animals/b.html#black-bear">黑熊</a></li><li><a href="animals/b.html#blood-hawk">血鷹</a></li><li><a href="animals/b.html#boar">野豬</a></li><li><a href="animals/b.html#brown-bear">棕熊</a></li><li><a href="animals/c.html#camel">駱駝</a></li><li><a href="animals/c.html#cat">貓</a></li><li><a href="animals/c.html#constrictor-snake">蟒蛇</a></li><li><a href="animals/c.html#crab">蟹</a></li><li><a href="animals/c.html#crocodile">鱷魚</a></li><li><a href="animals/d.html#deer">鹿</a></li><li><a href="animals/d.html#dire-wolf">恐狼</a></li><li><a href="animals/d.html#draft-horse">馱用馬</a></li><li><a href="animals/e.html#eagle">鷹</a></li><li><a href="animals/e.html#elephant">象</a></li><li><a href="animals/e.html#elk">赤鹿</a></li><li><a href="animals/f.html#flying-snake">飛蛇</a></li><li><a href="animals/f.html#frog">蛙</a></li><li><a href="animals/g.html#giant-ape">巨猿</a></li><li><a href="animals/g.html#giant-badger">巨獾</a></li><li><a href="animals/g.html#giant-bat">巨蝙蝠</a></li><li><a href="animals/g.html#giant-boar">巨野豬</a></li><li><a href="animals/g.html#giant-centipede">巨蜈蚣</a></li><li><a href="animals/g.html#giant-constrictor-snake">巨蟒蛇</a></li><li><a href="animals/g.html#giant-crab">巨蟹</a></li><li><a href="animals/g.html#giant-crocodile">巨鱷魚</a></li><li><a href="animals/g.html#giant-eagle">巨鷹</a></li><li><a href="animals/g.html#giant-elk">巨赤鹿</a></li><li><a href="animals/g.html#giant-fire-beetle">巨火甲蟲</a></li><li><a href="animals/g.html#giant-frog">巨蛙</a></li><li><a href="animals/g.html#giant-goat">巨山羊</a></li><li><a href="animals/g.html#giant-hyena">巨鬣狗</a></li><li><a href="animals/g.html#giant-lizard">巨蜥蜴</a></li><li><a href="animals/g.html#giant-octopus">巨章魚</a></li><li><a href="animals/g.html#giant-owl">巨貓頭鷹</a></li><li><a href="animals/g.html#giant-rat">巨鼠</a></li><li><a href="animals/g.html#giant-scorpion">巨蠍</a></li><li><a href="animals/g.html#giant-seahorse">巨海馬</a></li><li><a href="animals/g.html#giant-shark">巨鯊</a></li><li><a href="animals/g.html#giant-spider">巨蜘蛛</a></li><li><a href="animals/g.html#giant-toad">巨蟾蜍</a></li><li><a href="animals/g.html#giant-venomous-snake">巨毒蛇</a></li><li><a href="animals/g.html#giant-vulture">巨禿鷲</a></li><li><a href="animals/g.html#giant-wasp">巨黃蜂</a></li><li><a href="animals/g.html#giant-weasel">巨鼬</a></li><li><a href="animals/g.html#giant-wolf-spider">巨狼蛛</a></li><li><a href="animals/g.html#goat">山羊</a></li><li><a href="animals/h.html#hawk">隼</a></li><li><a href="animals/h.html#hippopotamus">河馬</a></li><li><a href="animals/h.html#hunter-shark">尋獵鯊</a></li><li><a href="animals/h.html#hyena">鬣狗</a></li><li><a href="animals/j.html#jackal">胡狼</a></li><li><a href="animals/k.html#killer-whale">虎鯨</a></li><li><a href="animals/l.html#lion">獅子</a></li><li><a href="animals/l.html#lizard">蜥蜴</a></li><li><a href="animals/m.html#mammoth">猛獁</a></li><li><a href="animals/m.html#mastiff">獒犬</a></li><li><a href="animals/m.html#mule">騾</a></li><li><a href="animals/o.html#octopus">章魚</a></li><li><a href="animals/o.html#owl">貓頭鷹</a></li><li><a href="animals/p.html#panther">豹</a></li><li><a href="animals/p.html#piranha">食人魚</a></li><li><a href="animals/p.html#plesiosaurus">蛇頸龍</a></li><li><a href="animals/p.html#polar-bear">白熊</a></li><li><a href="animals/p.html#pony">矮種馬</a></li><li><a href="animals/p.html#pteranodon">無齒翼龍</a></li><li><a href="animals/r.html#rat">鼠</a></li><li><a href="animals/r.html#raven">渡鴉</a></li><li><a href="animals/r.html#reef-shark">礁鯊</a></li><li><a href="animals/r.html#rhinoceros">犀牛</a></li><li><a href="animals/r.html#riding-horse">乘用馬</a></li><li><a href="animals/s.html#saber-toothed-tiger">劍齒虎</a></li><li><a href="animals/s.html#scorpion">蠍</a></li><li><a href="animals/s.html#seahorse">海馬</a></li><li><a href="animals/s.html#spider">蜘蛛</a></li><li><a href="animals/s.html#swarm-of-bats">蝙蝠集群</a></li><li><a href="animals/s.html#swarm-of-insects">昆蟲集群</a></li><li><a href="animals/s.html#swarm-of-piranhas">食人魚集群</a></li><li><a href="animals/s.html#swarm-of-rats">鼠集群</a></li><li><a href="animals/s.html#swarm-of-ravens">渡鴉集群</a></li><li><a href="animals/s.html#swarm-of-venomous-snakes">毒蛇集群</a></li><li><a href="animals/t.html#tiger">虎</a></li><li><a href="animals/t.html#triceratops">三角龍</a></li><li><a href="animals/t.html#tyrannosaurus-rex">霸王龍</a></li><li><a href="animals/v.html#venomous-snake">毒蛇</a></li><li><a href="animals/v.html#vulture">禿鷲</a></li><li><a href="animals/w.html#warhorse">戰馬</a></li><li><a href="animals/w.html#weasel">鼬</a></li><li><a href="animals/w.html#wolf">狼</a></li></ul></details></li>
+<li class="chapter"><a href="index-of-stat-blocks.html">數據卡一覽</a></li>
+</ul>
+</nav>
+<div class="scrim"></div>
+<main id="main" class="main">
+<article class="doc">
+<h1 class="chapter" id="character-creation">創建角色<span class="en" lang="en">Character Creation</span></h1>
+<details class="toc-inline">
+<summary>本頁目錄</summary>
+<ul>
+<li class="lvl-0"><a href="#choose-a-character-sheet">選擇一張角色卡</a></li>
+<li class="lvl-0"><a href="#create-your-character">創建你的角色</a></li>
+<li class="lvl-1"><a href="#step-1-choose-class">第一步：選擇職業</a></li>
+<li class="lvl-1"><a href="#step-2-character-origin">第二步：角色起源</a></li>
+<li class="lvl-1"><a href="#step-3-ability-scores">第三步：屬性值</a></li>
+<li class="lvl-1"><a href="#step-4-alignment">第四步：陣營</a></li>
+<li class="lvl-1"><a href="#step-5-character-creation-details">第五步：創建角色細節</a></li>
+<li class="lvl-0"><a href="#level-advancement">等級提升</a></li>
+<li class="lvl-1"><a href="#gaining-a-level">獲得新的等級</a></li>
+<li class="lvl-1"><a href="#tiers-of-play">遊戲階段</a></li>
+<li class="lvl-0"><a href="#starting-at-higher-levels">以更高等級開始</a></li>
+<li class="lvl-1"><a href="#creating-your-character">創建你的角色</a></li>
+<li class="lvl-1"><a href="#starting-equipment">起始裝備</a></li>
+<li class="lvl-0"><a href="#multiclassing">兼職</a></li>
+<li class="lvl-1"><a href="#prerequisites">先決</a></li>
+<li class="lvl-1"><a href="#experience-points">經驗值</a></li>
+<li class="lvl-1"><a href="#hit-points-and-hit-point-dice">生命值和生命值骰</a></li>
+<li class="lvl-1"><a href="#proficiency-bonus">熟練加值</a></li>
+<li class="lvl-1"><a href="#proficiencies">熟練</a></li>
+<li class="lvl-1"><a href="#class-features">職業特性</a></li>
+<li class="lvl-0"><a href="#trinkets">飾品</a></li>
+</ul>
+</details>
+<h2 id="choose-a-character-sheet">選擇一張角色卡<span class="en" lang="en">Choose a Character Sheet</span><a class="anchor" href="#choose-a-character-sheet" aria-label="本節連結">#</a></h2>
+<p id="p019-b003">你需要把你角色的主要細節記錄在一張角色卡上。在本章中，我們用「角色卡」一詞來指代你用來記錄角色細節的任何東西——不管這是打印出來的角色卡、數字角色卡還是一張白紙。選擇任何一種適合你的角色卡，然後著手創建角色吧！</p>
+<h2 id="create-your-character">創建你的角色<span class="en" lang="en">Create Your Character</span><a class="anchor" href="#create-your-character" aria-label="本節連結">#</a></h2>
+<p id="p019-b005">下面是創建角色的步驟，每一個步驟都有詳細介紹：</p>
+<ol class="numbered">
+<li id="p019-b006"><strong><span class="num">1：</span>選擇職業<span class="en" lang="en">Choose a Class</span>。</strong>每一個冒險者都是某個職業的一員。職業大致描述了角色的天職、特殊稟賦以及偏好戰術。</li>
+<li id="p019-b007"><strong><span class="num">2：</span>確定起源<span class="en" lang="en">Determine Origin</span>。</strong>角色的起源包含了兩個元素：背景和種族。你的角色如何度過投身冒險之前的年月？你角色的祖先是誰？你還可以選擇你角色的語言。</li>
+<li id="p019-b008"><strong><span class="num">3：</span>確定屬性值<span class="en" lang="en">Determine Ability Scores</span>。</strong>你角色在遊戲中所做的許多事情都取決於角色的六項屬性。</li>
+<li id="p019-b009"><strong><span class="num">4：</span>選擇陣營<span class="en" lang="en">Choose an Alignment</span>。</strong>陣營是對你角色道德取向的簡略表述。</li>
+<li id="p019-b010"><strong><span class="num">5：</span>豐富細節<span class="en" lang="en">Fill in Details</span>。</strong>使用你已做出的選擇，填寫你角色卡上剩餘的細節。</li>
+</ol>
+<h3 id="step-1-choose-class">第一步：選擇職業<span class="en" lang="en">Choose Class</span><a class="anchor" href="#step-1-choose-class" aria-label="本節連結">#</a></h3>
+<p id="p019-b012">選擇一個職業，把它寫在你的角色卡上。「職業簡介」表概括了這些職業。職業細節見「<a href="classes.html">職業</a>」。</p>
+<div class="t-wrap">
+<table class="t" id="p019-b014">
+<caption id="p019-b013">職業簡介<span class="en" lang="en">Class Overview</span></caption>
+<thead>
+<tr><th scope="col" id="p019-b014.r1c1">職業</th><th scope="col" id="p019-b014.r1c2">喜好…</th><th scope="col" id="p019-b014.r1c3">主要屬性</th><th scope="col" id="p019-b014.r1c4">複雜度</th></tr>
+</thead>
+<tbody>
+<tr><td id="p019-b014.r2c1">野蠻人</td><td id="p019-b014.r2c2">戰鬥</td><td id="p019-b014.r2c3">力量</td><td id="p019-b014.r2c4">中</td></tr>
+<tr><td id="p019-b014.r3c1">吟遊詩人</td><td id="p019-b014.r3c2">表演</td><td id="p019-b014.r3c3">魅力</td><td id="p019-b014.r3c4">高</td></tr>
+<tr><td id="p019-b014.r4c1">牧師</td><td id="p019-b014.r4c2">神祇</td><td id="p019-b014.r4c3">感知</td><td id="p019-b014.r4c4">中</td></tr>
+<tr><td id="p019-b014.r5c1">德魯伊</td><td id="p019-b014.r5c2">自然</td><td id="p019-b014.r5c3">感知</td><td id="p019-b014.r5c4">高</td></tr>
+<tr><td id="p019-b014.r6c1">戰士</td><td id="p019-b014.r6c2">武器</td><td id="p019-b014.r6c3">力量或敏捷</td><td id="p019-b014.r6c4">低</td></tr>
+<tr><td id="p019-b014.r7c1">武僧</td><td id="p019-b014.r7c2">徒手戰鬥</td><td id="p019-b014.r7c3">敏捷與感知</td><td id="p019-b014.r7c4">高</td></tr>
+<tr><td id="p019-b014.r8c1">聖武士</td><td id="p019-b014.r8c2">防禦</td><td id="p019-b014.r8c3">力量與魅力</td><td id="p019-b014.r8c4">中</td></tr>
+<tr><td id="p019-b014.r9c1">遊俠</td><td id="p019-b014.r9c2">求生</td><td id="p019-b014.r9c3">敏捷與感知</td><td id="p019-b014.r9c4">中</td></tr>
+<tr><td id="p019-b015.r2c1">遊蕩者</td><td id="p019-b015.r2c2">隱匿</td><td id="p019-b015.r2c3">敏捷</td><td id="p019-b015.r2c4">低</td></tr>
+<tr><td id="p019-b015.r3c1">術士</td><td id="p019-b015.r3c2">法力</td><td id="p019-b015.r3c3">魅力</td><td id="p019-b015.r3c4">高</td></tr>
+<tr><td id="p019-b015.r4c1">魔契師</td><td id="p019-b015.r4c2">秘傳學識</td><td id="p019-b015.r4c3">魅力</td><td id="p019-b015.r4c4">高</td></tr>
+<tr><td id="p019-b015.r5c1">法師</td><td id="p019-b015.r5c2">法術書</td><td id="p019-b015.r5c3">智力</td><td id="p019-b015.r5c4">中</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="write-your-level">寫下你的等級<span class="en" lang="en">Write Your Level</span><a class="anchor" href="#write-your-level" aria-label="本節連結">#</a></h4>
+<p id="p019-b017">把你角色的等級寫在角色卡上。通常來說，角色從1級開始，並通過冒險與獲得經驗值（XP）提升等級。</p>
+<p id="p019-b018"><strong><em>寫下你的XP <span class="en" lang="en">Write Your XP</span>。</em></strong>也記錄下你的經驗值。1級角色有0點XP。</p>
+<p id="p019-b019"><strong><em>以更高等級開始<span class="en" lang="en">Starting at a Higher Level</span>。</em></strong>你的GM可能會讓你從更高的等級開始遊戲。如果你從3級或更高等級開始，在角色卡上寫下你選擇的子職。更多資訊見「創建角色」後文的「<a href="#starting-at-higher-levels">以更高等級開始</a>」。</p>
+<h4 id="note-armor-training">記錄護甲受訓<span class="en" lang="en">Note Armor Training</span><a class="anchor" href="#note-armor-training" aria-label="本節連結">#</a></h4>
+<p id="p019-b021">你的職業可能會給予你特定護甲類別的受訓。在角色卡上記錄你的護甲受訓。對某種護甲類別的護甲受訓意味著你可以有效地著裝這種護甲，從中獲得防禦上的加值。護甲類別在「<a href="equipment.html">裝備</a>」中有所描述。</p>
+<h3 id="step-2-character-origin">第二步：角色起源<span class="en" lang="en">Character Origin</span><a class="anchor" href="#step-2-character-origin" aria-label="本節連結">#</a></h3>
+<p id="p019-b023">確定你角色的起源，這包括了選擇一個背景、一個種族以及兩門語言。</p>
+<p id="p019-b024">角色的背景體現了對角色影響最大的地點和工作。背景、種族和語言的組合則在你構思角色的早年生活時，為你的構想提供了豐饒的土壤。</p>
+<h4 id="choose-a-background">選擇一個背景<span class="en" lang="en">Choose a Background</span><a class="anchor" href="#choose-a-background" aria-label="本節連結">#</a></h4>
+<p id="p019-b026">選擇你角色的背景，把它寫在你的角色卡上。你可以選擇「<a href="character-origins.html">角色起源</a>」中詳述的任何一個背景，你的GM也可能會提供其他背景作為可選項。</p>
+<p id="p019-b027">在第三步確定你角色的屬性值時，你選擇的背景會產生影響。如果你難以做出選擇，「屬性值與背景」表列出了哪些背景會為哪些屬性值提供增益。在表裡找找你職業的主要屬性吧。</p>
+<div class="t-wrap">
+<table class="t" id="p019-b029">
+<caption id="p019-b028">屬性值與背景<span class="en" lang="en">Ability Scores and Backgrounds</span></caption>
+<thead>
+<tr><th scope="col" id="p019-b029.r1c1">屬性</th><th scope="col" id="p019-b029.r1c2">背景</th></tr>
+</thead>
+<tbody>
+<tr><td id="p019-b029.r2c1">力量</td><td id="p019-b029.r2c2">士兵</td></tr>
+<tr><td id="p019-b029.r3c1">敏捷</td><td id="p019-b029.r3c2">士兵</td></tr>
+<tr><td id="p019-b029.r4c1">體質</td><td id="p019-b029.r4c2">士兵</td></tr>
+<tr><td id="p019-b029.r5c1">智力</td><td id="p019-b029.r5c2">侍僧</td></tr>
+<tr><td id="p020-b001.r2c1">感知</td><td id="p020-b001.r2c2">侍僧</td></tr>
+<tr><td id="p020-b001.r3c1">魅力</td><td id="p020-b001.r3c2">侍僧</td></tr>
+</tbody>
+</table>
+</div>
+<p id="p020-b002"><strong><em>記錄你的專長<span class="en" lang="en">Record Your Feat</span>。</em></strong>背景會給予你一個專長，這個專長會為你的角色提供特定的能力。專長的詳細介紹見「<a href="feats.html">專長</a>」。把這個專長寫在你的角色卡上。</p>
+<p id="p020-b003"><strong><em>標記熟練<span class="en" lang="en">Note Proficiencies</span>。</em></strong>你的背景會給予你兩項技能與一項工具的熟練。把這些資訊記錄在你的角色卡上。</p>
+<p id="p020-b004">你的職業也提供了熟練。在「<a href="classes.html">職業</a>」中查閱你職業的描述，把有關的熟練標記在你的角色卡上。</p>
+<p id="p020-b005">你職業描述中的特性表顯示了你的熟練加值（在「<a href="playing-the-game.html">進行遊戲</a>」中有所描述），這個數值對1級角色而言是+2。把這個數字記錄在你的角色卡上。你會在第五步填寫與這些熟練相關的其他數字。</p>
+<h4 id="choose-starting-equipment">選擇起始裝備<span class="en" lang="en">Choose Starting Equipment</span><a class="anchor" href="#choose-starting-equipment" aria-label="本節連結">#</a></h4>
+<p id="p020-b007">你的背景和職業都提供了起始裝備。你在這一步驟中獲得的任何錢幣，都能立刻用於購買「<a href="equipment.html">裝備</a>」中列出的裝備。</p>
+<p id="p020-b008">將你選擇的裝備記錄在你的角色卡上。裝備在「<a href="equipment.html">裝備</a>」中有所描述，但現在你可以先把這些東西都寫下來，之後再到「<a href="equipment.html">裝備</a>」中查閱具體內容。記下你購買裝備之後剩餘的錢幣。</p>
+<h4 id="choose-a-species">選擇種族<span class="en" lang="en">Choose a Species</span><a class="anchor" href="#choose-a-species" aria-label="本節連結">#</a></h4>
+<p id="p020-b010">為你的角色選擇一個種族。下列種族選項在「<a href="character-origins.html">角色起源</a>」中有詳細介紹：龍裔、矮人、精靈、侏儒、歌利亞、半身人、人類、獸人和提夫林。選好種族之後，把它寫在你的角色卡上。然後記錄你種族的特質。</p>
+<p id="p020-b011">你角色的體型和速度是由角色的種族決定的；也把這些記錄在角色卡的適當位置（關於體型，你可以只寫首字母）。</p>
+<h4 id="imagine-your-past-and-present">想像你的過往和現在<span class="en" lang="en">Imagine Your Past and Present</span><a class="anchor" href="#imagine-your-past-and-present" aria-label="本節連結">#</a></h4>
+<p id="p020-b013">讓你角色的背景和種族激發你對其過往的想像吧。這份過往影響了角色的現在。考慮到這一點，以你角色的視角思考一下以下問題的答案：</p>
+<ul class="bullets">
+<li id="p020-b014">誰撫養了你？</li>
+<li id="p020-b015">你兒時最親密的朋友是誰？</li>
+<li id="p020-b016">你是和寵物一同長大的嗎？</li>
+<li id="p020-b017">你墜入過愛河嗎？如果是，你愛上了誰？</li>
+<li id="p020-b018">你加入過某個組織（比如某家公會或宗教）嗎？如果是，你現在仍是它的成員嗎？</li>
+<li id="p020-b019">你過去的哪些元素激發你踏上如今的冒險之路？</li>
+</ul>
+<h4 id="choose-languages">選擇語言<span class="en" lang="en">Choose Languages</span><a class="anchor" href="#choose-languages" aria-label="本節連結">#</a></h4>
+<p id="p020-b021">你的角色至少懂得三門語言：通用語，加上兩門你從「標準語言」表中擲骰決定或直接選取的語言。懂得一門語言意味著你的角色能以之交流、閱讀文字以及用其書寫。你的職業和其他特性也可能讓你懂得更多語言。</p>
+<p id="p020-b022">「標準語言」表列出了在設定中廣泛通行的語言。每個玩家角色都懂得通用語。其他標準語言源自設定中最突出的那些種族的初代成員，並已廣泛傳播開來。</p>
+<div class="t-wrap">
+<table class="t" id="p020-b024">
+<caption id="p020-b023">標準語言<span class="en" lang="en">Standard Languages</span></caption>
+<thead>
+<tr><th scope="col" class="c" id="p020-b024.r1c1">1d12</th><th scope="col" id="p020-b024.r1c2">語言</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p020-b024.r2c1">—</td><td id="p020-b024.r2c2">通用語</td></tr>
+<tr><td class="c" id="p020-b024.r3c1">1</td><td id="p020-b024.r3c2">通用手語</td></tr>
+<tr><td class="c" id="p020-b024.r4c1">2</td><td id="p020-b024.r4c2">龍語</td></tr>
+<tr><td class="c" id="p020-b024.r5c1">3-4</td><td id="p020-b024.r5c2">矮人語</td></tr>
+<tr><td class="c" id="p020-b024.r6c1">5-6</td><td id="p020-b024.r6c2">精靈語</td></tr>
+<tr><td class="c" id="p020-b024.r7c1">7</td><td id="p020-b024.r7c2">巨人語</td></tr>
+<tr><td class="c" id="p020-b024.r8c1">8</td><td id="p020-b024.r8c2">侏儒語</td></tr>
+<tr><td class="c" id="p020-b024.r9c1">9</td><td id="p020-b024.r9c2">哥布林語</td></tr>
+<tr><td class="c" id="p020-b024.r10c1">10-11</td><td id="p020-b024.r10c2">半身人語</td></tr>
+<tr><td class="c" id="p020-b024.r11c1">12</td><td id="p020-b024.r11c2">獸人語</td></tr>
+</tbody>
+</table>
+</div>
+<p id="p020-b025">「稀有語言」表列出的語言或是隱秘不宣，或是源自其他存在位面，因而在物質位面諸世界中流傳較少。某些特性能讓角色習得一門稀有語言。</p>
+<div class="t-wrap">
+<table class="t" id="p020-b027">
+<caption id="p020-b026">稀有語言<span class="en" lang="en">Rare Languages</span></caption>
+<thead>
+<tr><th scope="col" id="p020-b027.r1c1">語言</th></tr>
+</thead>
+<tbody>
+<tr><td id="p020-b027.r2c1">深淵語</td></tr>
+<tr><td id="p020-b027.r3c1">天界語</td></tr>
+<tr><td id="p020-b027.r4c1">深潛語</td></tr>
+<tr><td id="p020-b027.r5c1">德魯伊語</td></tr>
+<tr><td id="p020-b027.r6c1">煉獄語</td></tr>
+<tr><td id="p020-b027.r2c2">原初語*</td></tr>
+<tr><td id="p020-b027.r3c2">木族語</td></tr>
+<tr><td id="p020-b027.r4c2">盜賊黑話</td></tr>
+<tr><td id="p020-b027.r5c2">地底通用語</td></tr>
+</tbody>
+</table>
+</div>
+<p class="footnote" id="p020-b028">*原初語包括了水族語、氣族語、火族語和土族語幾種方言，懂得其中一種方言的生物可以和懂得另一種方言的生物交流。</p>
+<h3 id="step-3-ability-scores">第三步：屬性值<span class="en" lang="en">Ability Scores</span><a class="anchor" href="#step-3-ability-scores" aria-label="本節連結">#</a></h3>
+<p id="p020-b030">要確定你角色的屬性值，你需要先按照下列說明生成一組六個數字，然後將這些數字分配給你的六項屬性。「<a href="playing-the-game.html">進行遊戲</a>」解釋了每項屬性的含義。</p>
+<h4 id="generate-your-scores">生成你的數值<span class="en" lang="en">Generate Your Scores</span><a class="anchor" href="#generate-your-scores" aria-label="本節連結">#</a></h4>
+<p id="p021-b002">以下列三種方法之一確定你的屬性值。你的GM可能會偏好讓你使用其中某一種。</p>
+<p id="p021-b003"><strong><em>標準數列<span class="en" lang="en">Standard Array</span>。</em></strong>使用下面六個數值作為你的屬性值：15、14、13、12、10、8。</p>
+<p id="p021-b004"><strong><em>隨機生成<span class="en" lang="en">Random Generation</span>。</em></strong>投擲四個d6，將點數最高的三個骰子的總和記錄下來。再這樣做五次，這樣你就有六個數字了。</p>
+<p id="p021-b005"><strong><em>購點法<span class="en" lang="en">Point Cost</span>。</em></strong>你有27點可以花費在屬性值上。每個數值的花費見「屬性值點數花費」表。例如，14這個數值會用掉你27點中的7點。</p>
+<div class="t-wrap">
+<table class="t" id="p021-b007">
+<caption id="p021-b006">屬性值點數花費<span class="en" lang="en">Ability Score Point Costs</span></caption>
+<thead>
+<tr><th scope="col" class="c" id="p021-b007.r1c1">數值</th><th scope="col" class="c" id="p021-b007.r1c2">花費</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p021-b007.r2c1">8</td><td class="c" id="p021-b007.r2c2">0</td></tr>
+<tr><td class="c" id="p021-b007.r3c1">9</td><td class="c" id="p021-b007.r3c2">1</td></tr>
+<tr><td class="c" id="p021-b007.r4c1">10</td><td class="c" id="p021-b007.r4c2">2</td></tr>
+<tr><td class="c" id="p021-b007.r5c1">11</td><td class="c" id="p021-b007.r5c2">3</td></tr>
+<tr><td class="c" id="p021-b008.r2c1">12</td><td class="c" id="p021-b008.r2c2">4</td></tr>
+<tr><td class="c" id="p021-b008.r3c1">13</td><td class="c" id="p021-b008.r3c2">5</td></tr>
+<tr><td class="c" id="p021-b008.r4c1">14</td><td class="c" id="p021-b008.r4c2">7</td></tr>
+<tr><td class="c" id="p021-b008.r5c1">15</td><td class="c" id="p021-b008.r5c2">9</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="assign-ability-scores">分配屬性值<span class="en" lang="en">Assign Ability Scores</span><a class="anchor" href="#assign-ability-scores" aria-label="本節連結">#</a></h4>
+<p id="p021-b010">在你生成了六個數值之後，就把它們分配給力量、敏捷、體質、智力、感知和魅力六項屬性，別忘了你職業的主要屬性。也把屬性調整值填上。</p>
+<p id="p021-b011">如果你正使用標準數列選項，請查閱「按職業給出的標準數列」表，獲取關於你角色的職業應把哪個數值分配給哪項屬性的建議。這張表把最高的數值分配給了職業的主要屬性。如果你使用其他方法生成數值，你仍然可以用這張表來指導你分配最高和最低的數值。</p>
+<div class="t-wrap">
+<table class="t" id="p021-b013">
+<caption id="p021-b012">按職業給出的標準數列<span class="en" lang="en">Standard Array by Class</span></caption>
+<thead>
+<tr><th scope="col" id="p021-b013.r1c1">職業</th><th scope="col" class="c" id="p021-b013.r1c2">力量</th><th scope="col" class="c" id="p021-b013.r1c3">敏捷</th><th scope="col" class="c" id="p021-b013.r1c4">體質</th><th scope="col" class="c" id="p021-b013.r1c5">智力</th><th scope="col" class="c" id="p021-b013.r1c6">感知</th><th scope="col" class="c" id="p021-b013.r1c7">魅力</th></tr>
+</thead>
+<tbody>
+<tr><td id="p021-b013.r2c1">野蠻人</td><td class="c" id="p021-b013.r2c2">15</td><td class="c" id="p021-b013.r2c3">13</td><td class="c" id="p021-b013.r2c4">14</td><td class="c" id="p021-b013.r2c5">10</td><td class="c" id="p021-b013.r2c6">12</td><td class="c" id="p021-b013.r2c7">8</td></tr>
+<tr><td id="p021-b013.r3c1">吟遊詩人</td><td class="c" id="p021-b013.r3c2">8</td><td class="c" id="p021-b013.r3c3">14</td><td class="c" id="p021-b013.r3c4">12</td><td class="c" id="p021-b013.r3c5">13</td><td class="c" id="p021-b013.r3c6">10</td><td class="c" id="p021-b013.r3c7">15</td></tr>
+<tr><td id="p021-b013.r4c1">牧師</td><td class="c" id="p021-b013.r4c2">14</td><td class="c" id="p021-b013.r4c3">8</td><td class="c" id="p021-b013.r4c4">13</td><td class="c" id="p021-b013.r4c5">10</td><td class="c" id="p021-b013.r4c6">15</td><td class="c" id="p021-b013.r4c7">12</td></tr>
+<tr><td id="p021-b013.r5c1">德魯伊</td><td class="c" id="p021-b013.r5c2">8</td><td class="c" id="p021-b013.r5c3">12</td><td class="c" id="p021-b013.r5c4">14</td><td class="c" id="p021-b013.r5c5">13</td><td class="c" id="p021-b013.r5c6">15</td><td class="c" id="p021-b013.r5c7">10</td></tr>
+<tr><td id="p021-b013.r6c1">戰士</td><td class="c" id="p021-b013.r6c2">15</td><td class="c" id="p021-b013.r6c3">14</td><td class="c" id="p021-b013.r6c4">13</td><td class="c" id="p021-b013.r6c5">8</td><td class="c" id="p021-b013.r6c6">10</td><td class="c" id="p021-b013.r6c7">12</td></tr>
+<tr><td id="p021-b013.r7c1">武僧</td><td class="c" id="p021-b013.r7c2">12</td><td class="c" id="p021-b013.r7c3">15</td><td class="c" id="p021-b013.r7c4">13</td><td class="c" id="p021-b013.r7c5">10</td><td class="c" id="p021-b013.r7c6">14</td><td class="c" id="p021-b013.r7c7">8</td></tr>
+<tr><td id="p021-b013.r8c1">聖武士</td><td class="c" id="p021-b013.r8c2">15</td><td class="c" id="p021-b013.r8c3">10</td><td class="c" id="p021-b013.r8c4">13</td><td class="c" id="p021-b013.r8c5">8</td><td class="c" id="p021-b013.r8c6">12</td><td class="c" id="p021-b013.r8c7">14</td></tr>
+<tr><td id="p021-b013.r9c1">遊俠</td><td class="c" id="p021-b013.r9c2">12</td><td class="c" id="p021-b013.r9c3">15</td><td class="c" id="p021-b013.r9c4">13</td><td class="c" id="p021-b013.r9c5">8</td><td class="c" id="p021-b013.r9c6">14</td><td class="c" id="p021-b013.r9c7">10</td></tr>
+<tr><td id="p021-b013.r10c1">遊蕩者</td><td class="c" id="p021-b013.r10c2">12</td><td class="c" id="p021-b013.r10c3">15</td><td class="c" id="p021-b013.r10c4">13</td><td class="c" id="p021-b013.r10c5">14</td><td class="c" id="p021-b013.r10c6">10</td><td class="c" id="p021-b013.r10c7">8</td></tr>
+<tr><td id="p021-b013.r11c1">術士</td><td class="c" id="p021-b013.r11c2">10</td><td class="c" id="p021-b013.r11c3">13</td><td class="c" id="p021-b013.r11c4">14</td><td class="c" id="p021-b013.r11c5">8</td><td class="c" id="p021-b013.r11c6">12</td><td class="c" id="p021-b013.r11c7">15</td></tr>
+<tr><td id="p021-b013.r12c1">魔契師</td><td class="c" id="p021-b013.r12c2">8</td><td class="c" id="p021-b013.r12c3">14</td><td class="c" id="p021-b013.r12c4">13</td><td class="c" id="p021-b013.r12c5">12</td><td class="c" id="p021-b013.r12c6">10</td><td class="c" id="p021-b013.r12c7">15</td></tr>
+<tr><td id="p021-b013.r13c1">法師</td><td class="c" id="p021-b013.r13c2">8</td><td class="c" id="p021-b013.r13c3">12</td><td class="c" id="p021-b013.r13c4">13</td><td class="c" id="p021-b013.r13c5">15</td><td class="c" id="p021-b013.r13c6">14</td><td class="c" id="p021-b013.r13c7">10</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="adjust-ability-scores">修改屬性值<span class="en" lang="en">Adjust Ability Scores</span><a class="anchor" href="#adjust-ability-scores" aria-label="本節連結">#</a></h4>
+<p id="p021-b015">在你的屬性值分配完畢之後，根據你的背景來修改它們。你的背景列出了三項屬性：將其中一項屬性值提升2並將另一項提升1，或者令這三項屬性值各提升1。這些提升都無法使屬性值超過20。</p>
+<p id="p021-b016">某些玩家會喜歡提升他們職業的主要屬性，而其他一些玩家則會更傾向於提升某項較低的數值。</p>
+<h4 id="determine-ability-modifiers">確定屬性調整值<span class="en" lang="en">Determine Ability Modifiers</span><a class="anchor" href="#determine-ability-modifiers" aria-label="本節連結">#</a></h4>
+<p id="p021-b018">最後，使用「屬性值與調整值」表確定你的屬性調整值。把對應的調整值寫在你的每一個屬性值旁邊。</p>
+<div class="t-wrap">
+<table class="t" id="p021-b020">
+<caption id="p021-b019">屬性值與調整值<span class="en" lang="en">Ability Scores and Modifiers</span></caption>
+<thead>
+<tr><th scope="col" class="c" id="p021-b020.r1c1">數值</th><th scope="col" class="c" id="p021-b020.r1c2">調整值</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p021-b020.r2c1">3</td><td class="c" id="p021-b020.r2c2">-4</td></tr>
+<tr><td class="c" id="p021-b020.r3c1">4-5</td><td class="c" id="p021-b020.r3c2">-3</td></tr>
+<tr><td class="c" id="p021-b020.r4c1">6-7</td><td class="c" id="p021-b020.r4c2">-2</td></tr>
+<tr><td class="c" id="p021-b020.r5c1">8-9</td><td class="c" id="p021-b020.r5c2">-1</td></tr>
+<tr><td class="c" id="p021-b020.r6c1">10-11</td><td class="c" id="p021-b020.r6c2">+0</td></tr>
+<tr><td class="c" id="p021-b021.r2c1">12-13</td><td class="c" id="p021-b021.r2c2">+1</td></tr>
+<tr><td class="c" id="p021-b021.r3c1">14-15</td><td class="c" id="p021-b021.r3c2">+2</td></tr>
+<tr><td class="c" id="p021-b021.r4c1">16-17</td><td class="c" id="p021-b021.r4c2">+3</td></tr>
+<tr><td class="c" id="p021-b021.r5c1">18-19</td><td class="c" id="p021-b021.r5c2">+4</td></tr>
+<tr><td class="c" id="p021-b021.r6c1">20</td><td class="c" id="p021-b021.r6c2">+5</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="step-4-alignment">第四步：陣營<span class="en" lang="en">Alignment</span><a class="anchor" href="#step-4-alignment" aria-label="本節連結">#</a></h3>
+<p id="p021-b023">從下列選項中選擇你角色的陣營，將之標記在你的角色卡上。</p>
+<p id="p021-b024">本遊戲預設玩家角色不屬於邪惡陣營。在創建邪惡角色之前，請先與你的GM確認。</p>
+<h4 id="the-nine-alignments">九大陣營<span class="en" lang="en">The Nine Alignments</span><a class="anchor" href="#the-nine-alignments" aria-label="本節連結">#</a></h4>
+<p id="p021-b026">生物的陣營大致描述了其倫理傾向與理想。陣營由兩個因素組合而成：一個標明其道德觀念（善良、邪惡或中立），另一個描述其對秩序的態度（守序、混亂或中立）。</p>
+<p id="p021-b027">以下陣營概述展現了具有該陣營的生物的典型行為，但個體可能會與這種行為存在差異。</p>
+<p id="p021-b028"><strong><em>守序善良<span class="en" lang="en">Lawful Good (LG)</span>。</em></strong>守序善良的生物盡力做社會認為正確的事情。毫不猶豫地與不公作鬥爭、保護無辜者的人，可能是守序善良的。</p>
+<p id="p021-b029"><strong><em>中立善良<span class="en" lang="en">Neutral Good (NG)</span>。</em></strong>中立善良的生物盡其所能地行善，在規則限度內行事，但並不感覺被規則束縛。按照他人需求幫助他們的和善之人，可能是中立善良的。</p>
+<p id="p021-b030"><strong><em>混亂善良<span class="en" lang="en">Chaotic Good (CG)</span>。</em></strong>混亂善良的生物依照其良心行動，幾乎不在意他人的期望。攔路搶劫某個冷酷男爵的稅官、將贓款用於幫助窮人的反叛者，可能是混亂善良的。</p>
+<p id="p021-b031"><strong><em>守序中立<span class="en" lang="en">Lawful Neutral (LN)</span>。</em></strong>守序中立的個體依法律、傳統或個人信條辦事。遵守一套嚴格的行事準則，不為困頓者的請求或邪惡的誘惑所動的人，可能是守序中立的。</p>
+<p id="p021-b032"><strong><em>中立<span class="en" lang="en">Neutral (N)</span>。</em></strong>中立是那些寧可迴避道德問題、不願選邊站、按當時看來最好的做法行事之人的陣營。厭倦了道德思辨的人可能是中立的。</p>
+<aside class="sidebar" id="p022-b001">
+<h5 class="sidebar-title" id="unaligned-creatures">無陣營生物<span class="en" lang="en">Unaligned Creatures</span></h5>
+<p id="p022-b001.sd2">大多數缺乏理性思維能力的生物沒有陣營，它們是無陣營的。例如，鯊魚是兇猛的掠食者，但它們並不邪惡，而是無陣營的。</p>
+</aside>
+<p id="p022-b002"><strong><em>混亂中立<span class="en" lang="en">Chaotic Neutral (CN)</span>。</em></strong>混亂中立的生物按其一時奇想行事，認為個人自由比其他一切都重要。靠小聰明謀生、四處遊蕩的流氓，可能是混亂中立的。</p>
+<p id="p022-b003"><strong><em>守序邪惡<span class="en" lang="en">Lawful Evil (LE)</span>。</em></strong>守序邪惡的生物有條不紊地在傳統、忠誠或秩序準則的限度內獲取他們想要的東西。一邊剝削市民、一邊謀求權力的貴族，可能是守序邪惡的。</p>
+<p id="p022-b004"><strong><em>中立邪惡<span class="en" lang="en">Neutral Evil (NE)</span>。</em></strong>中立邪惡是那些在追逐自身慾望時毫不在意自己會造成何種傷害的人所屬的陣營。隨心所欲地搶劫殺人的罪犯，可能是中立邪惡的。</p>
+<p id="p022-b005"><strong><em>混亂邪惡<span class="en" lang="en">Chaotic Evil (CE)</span>。</em></strong>混亂邪惡的生物會隨意施暴，這種暴力受其憎恨或嗜血慾望的驅策。致力於復仇與破壞之陰謀的惡棍，可能是混亂邪惡的。</p>
+<h3 id="step-5-character-creation-details">第五步：創建角色細節<span class="en" lang="en">Character Creation Details</span><a class="anchor" href="#step-5-character-creation-details" aria-label="本節連結">#</a></h3>
+<p id="p022-b007">現在來填寫你角色卡的其餘部分。</p>
+<h4 id="record-class-features">記錄職業特性<span class="en" lang="en">Record Class Features</span><a class="anchor" href="#record-class-features" aria-label="本節連結">#</a></h4>
+<p id="p022-b009">查看「<a href="classes.html">職業</a>」中你職業的特性表，將1級特性抄下來。職業特性的詳細介紹也在那裡。</p>
+<p id="p022-b010">某些職業特性提供了選擇。務必讀完你的所有特性，並做出其中提供的所有選擇。</p>
+<h4 id="fill-in-numbers">填上數字<span class="en" lang="en">Fill In Numbers</span><a class="anchor" href="#fill-in-numbers" aria-label="本節連結">#</a></h4>
+<p id="p022-b012">在你的角色卡上記下這些數字。</p>
+<p id="p022-b013"><strong><em>豁免檢定<span class="en" lang="en">Saving Throws</span>。</em></strong>對於你具有熟練的豁免檢定，將你的熟練加值加到相應的屬性調整值上，記錄總值。某些玩家也喜歡把他們不熟練的豁免檢定的調整值記錄下來，該調整值就是相應的屬性調整值。</p>
+<p id="p022-b014"><strong><em>技能<span class="en" lang="en">Skills</span>。</em></strong>對於你具有熟練的技能，將你的熟練加值加到與該項技能聯用的屬性調整值上，記錄總值。你或許也想把你不熟練的技能的調整值記錄下來，該調整值就是相應的屬性調整值。</p>
+<p id="p022-b015"><strong><em>被動察覺<span class="en" lang="en">Passive Perception</span>。</em></strong>有時，你的GM會在不要求你進行感知（察覺）檢定的情況下，判定你的角色是否注意到了某些東西；此時GM會改用你的被動察覺。被動察覺是一項數值，反映了你在沒有主動尋找某些東西時對周圍環境的總體警覺。使用下列公式確定你的被動察覺值：</p>
+<p class="formula" id="p022-b016"><span class="lhs"><strong>被動察覺</strong>=</span><span class="rhs">10+感知（察覺）檢定的調整值</span></p>
+<p id="p022-b017">將適用於你感知（察覺）檢定的所有調整值都算上。例如，如果你的角色感知屬性值為15且具有察覺技能的熟練，你的被動察覺就是14（10+感知調整值2+熟練2）。</p>
+<p id="p022-b018"><strong><em>生命值<span class="en" lang="en">Hit Points</span>。</em></strong>你的職業和體質調整值決定了你在1級時的生命值上限，如「各職業1級生命值」表所示。</p>
+<div class="t-wrap">
+<table class="t" id="p022-b020">
+<caption id="p022-b019">各職業1級生命值<span class="en" lang="en">Level 1 Hit Points by Class</span></caption>
+<thead>
+<tr><th scope="col" class="w" id="p022-b020.r1c1">職業</th><th scope="col" id="p022-b020.r1c2">生命值上限</th></tr>
+</thead>
+<tbody>
+<tr><td class="w" id="p022-b020.r2c1">野蠻人</td><td id="p022-b020.r2c2">12+體質調整值</td></tr>
+<tr><td class="w" id="p022-b020.r3c1">戰士、聖武士或遊俠</td><td id="p022-b020.r3c2">10+體質調整值</td></tr>
+<tr><td class="w" id="p022-b020.r4c1">吟遊詩人、牧師、德魯伊、武僧、遊蕩者或魔契師</td><td id="p022-b020.r4c2">8+體質調整值</td></tr>
+<tr><td class="w" id="p022-b020.r5c1">術士或法師</td><td id="p022-b020.r5c2">6+體質調整值</td></tr>
+</tbody>
+</table>
+</div>
+<p id="p022-b021">角色卡預留了空間，用於在你受到傷害時記錄當前生命值，以及記錄你可能獲得的任何臨時生命值。卡上也有空間用於追蹤死亡豁免檢定。</p>
+<p id="p022-b022"><strong><em>生命值骰<span class="en" lang="en">Hit Point Dice</span>。</em></strong>你的職業描述中說明了你角色的生命值骰（簡稱生命骰）的骰子類型；將它寫在你的角色卡上。在1級時，你的角色有1個生命骰。你可以在短休期間消耗生命骰來恢復生命值。你的角色卡上還有空間用於記錄你已經消耗了多少生命骰。</p>
+<p id="p022-b023"><strong><em>先攻<span class="en" lang="en">Initiative</span>。</em></strong>在你的角色卡上的先攻欄寫下你的敏捷調整值。</p>
+<p id="p022-b024"><strong><em>護甲等級<span class="en" lang="en">Armor Class</span>。</em></strong>在沒有護甲和盾牌的情況下，你的基礎護甲等級是10加上你的敏捷調整值。如果你的起始裝備包含護甲或盾牌（或兩者皆有），使用「<a href="equipment.html">裝備</a>」中的規則計算你的AC。某項職業特性可能會為你提供不同的AC計算方式。</p>
+<p id="p022-b025"><strong><em>攻擊<span class="en" lang="en">Attacks</span>。</em></strong>在角色卡的「武器&amp;傷害戲法」欄中寫下你的起始武器。除非武器的詞條另有說明，你所熟練的武器的攻擊檢定加值為下列之一：</p>
+<p class="formula" id="p022-b026"><span class="lhs"><strong>近戰攻擊加值</strong>=</span><span class="rhs">力量調整值+熟練加值</span></p>
+<p class="formula" id="p022-b027"><span class="lhs"><strong>遠程攻擊加值</strong>=</span><span class="rhs">敏捷調整值+熟練加值</span></p>
+<p id="p022-b028">在「<a href="equipment.html">裝備</a>」中查閱你武器的傷害和詞條。你用某把武器進行攻擊時所用的屬性調整值，同樣要加到你用該武器進行的傷害擲骰上。</p>
+<p id="p022-b029"><strong><em>施法<span class="en" lang="en">Spellcasting</span>。</em></strong>使用以下公式，計算並記錄你法術的豁免DC，以及你用法術進行攻擊時的攻擊加值：</p>
+<p class="formula" id="p023-b001"><span class="lhs"><strong>法術豁免DC</strong>=</span><span class="rhs">8+施法屬性調整值+熟練加值</span></p>
+<p class="formula" id="p023-b002"><span class="lhs"><strong>法術攻擊加值</strong>=</span><span class="rhs">施法屬性調整值+熟練加值</span></p>
+<p id="p023-b003">對於某道法術，你的施法屬性調整值取決於讓你獲得施展該法術能力的特性。</p>
+<p id="p023-b004"><strong><em>法術位、戲法和準備法術<span class="en" lang="en">Spell Slots, Cantrips, and Prepared Spells</span>。</em></strong>如果你的職業給予你施法或契約魔法特性，你的職業特性表會顯示你可用的法術位數量、你已知的戲法數量以及你可以準備的法術數量。選擇你的戲法和準備法術，並把它們連同你的法術位數量一起記錄在你的角色卡上。</p>
+<h2 id="level-advancement">等級提升<span class="en" lang="en">Level Advancement</span><a class="anchor" href="#level-advancement" aria-label="本節連結">#</a></h2>
+<p id="p023-b006">在冒險中，你的角色會獲得經驗，這些經驗以經驗值（XP）表示。當角色獲得的總經驗值達到特定的數值時，其能力將得到提升，這種提升即為獲得新的等級。</p>
+<p id="p023-b007">「角色升級」表列出了你提升到某個等級所需的XP，以及該等級角色的熟練加值。當你的總XP大於等於經驗值欄中的某個數值時，你就達到對應的等級。</p>
+<div class="t-wrap">
+<table class="t" id="p023-b009">
+<caption id="p023-b008">角色升級<span class="en" lang="en">Character Advancement</span></caption>
+<thead>
+<tr><th scope="col" class="c" id="p023-b009.r1c1">等級</th><th scope="col" class="c" id="p023-b009.r1c2">經驗值</th><th scope="col" class="c" id="p023-b009.r1c3">熟練加值</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p023-b009.r2c1">1</td><td class="c" id="p023-b009.r2c2">0</td><td class="c" id="p023-b009.r2c3">+2</td></tr>
+<tr><td class="c" id="p023-b009.r3c1">2</td><td class="c" id="p023-b009.r3c2">300</td><td class="c" id="p023-b009.r3c3">+2</td></tr>
+<tr><td class="c" id="p023-b009.r4c1">3</td><td class="c" id="p023-b009.r4c2">900</td><td class="c" id="p023-b009.r4c3">+2</td></tr>
+<tr><td class="c" id="p023-b009.r5c1">4</td><td class="c" id="p023-b009.r5c2">2,700</td><td class="c" id="p023-b009.r5c3">+2</td></tr>
+<tr><td class="c" id="p023-b009.r6c1">5</td><td class="c" id="p023-b009.r6c2">6,500</td><td class="c" id="p023-b009.r6c3">+3</td></tr>
+<tr><td class="c" id="p023-b009.r7c1">6</td><td class="c" id="p023-b009.r7c2">14,000</td><td class="c" id="p023-b009.r7c3">+3</td></tr>
+<tr><td class="c" id="p023-b009.r8c1">7</td><td class="c" id="p023-b009.r8c2">23,000</td><td class="c" id="p023-b009.r8c3">+3</td></tr>
+<tr><td class="c" id="p023-b009.r9c1">8</td><td class="c" id="p023-b009.r9c2">34,000</td><td class="c" id="p023-b009.r9c3">+3</td></tr>
+<tr><td class="c" id="p023-b009.r10c1">9</td><td class="c" id="p023-b009.r10c2">48,000</td><td class="c" id="p023-b009.r10c3">+4</td></tr>
+<tr><td class="c" id="p023-b009.r11c1">10</td><td class="c" id="p023-b009.r11c2">64,000</td><td class="c" id="p023-b009.r11c3">+4</td></tr>
+<tr><td class="c" id="p023-b009.r12c1">11</td><td class="c" id="p023-b009.r12c2">85,000</td><td class="c" id="p023-b009.r12c3">+4</td></tr>
+<tr><td class="c" id="p023-b009.r13c1">12</td><td class="c" id="p023-b009.r13c2">100,000</td><td class="c" id="p023-b009.r13c3">+4</td></tr>
+<tr><td class="c" id="p023-b009.r14c1">13</td><td class="c" id="p023-b009.r14c2">120,000</td><td class="c" id="p023-b009.r14c3">+5</td></tr>
+<tr><td class="c" id="p023-b009.r15c1">14</td><td class="c" id="p023-b009.r15c2">140,000</td><td class="c" id="p023-b009.r15c3">+5</td></tr>
+<tr><td class="c" id="p023-b009.r16c1">15</td><td class="c" id="p023-b009.r16c2">165,000</td><td class="c" id="p023-b009.r16c3">+5</td></tr>
+<tr><td class="c" id="p023-b009.r17c1">16</td><td class="c" id="p023-b009.r17c2">195,000</td><td class="c" id="p023-b009.r17c3">+5</td></tr>
+<tr><td class="c" id="p023-b009.r18c1">17</td><td class="c" id="p023-b009.r18c2">225,000</td><td class="c" id="p023-b009.r18c3">+6</td></tr>
+<tr><td class="c" id="p023-b009.r19c1">18</td><td class="c" id="p023-b009.r19c2">265,000</td><td class="c" id="p023-b009.r19c3">+6</td></tr>
+<tr><td class="c" id="p023-b009.r20c1">19</td><td class="c" id="p023-b009.r20c2">305,000</td><td class="c" id="p023-b009.r20c3">+6</td></tr>
+<tr><td class="c" id="p023-b009.r21c1">20</td><td class="c" id="p023-b009.r21c2">355,000</td><td class="c" id="p023-b009.r21c3">+6</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="gaining-a-level">獲得新的等級<span class="en" lang="en">Gaining a Level</span><a class="anchor" href="#gaining-a-level" aria-label="本節連結">#</a></h3>
+<p id="p023-b011">當你獲得新的等級時，按照以下步驟進行：</p>
+<ol class="numbered">
+<li id="p023-b012"><strong><span class="num">1：</span>選擇職業<span class="en" lang="en">Choose a Class</span>。</strong>大多數角色會在同一個職業中升級。不過你也可以選擇使用「<a href="#multiclassing">兼職</a>」一節中的規則，在另一個職業中獲得等級。</li>
+<li id="p023-b013"><strong><span class="num">2：</span>修改生命值和生命值骰<span class="en" lang="en">Adjust Hit Points and Hit Point Dice</span>。</strong>每當你獲得一個新的等級時，你都會獲得一個額外的生命骰。投擲這個生命骰，在擲骰結果上加上你的體質調整值，然後將總和（至少為1）加到你的生命值上限中。你也可以不擲骰，而是使用「職業固定生命值」表中所示的固定值。</li>
+</ol>
+<div class="t-wrap">
+<table class="t" id="p023-b015">
+<caption id="p023-b014">職業固定生命值<span class="en" lang="en">Fixed Hit Points by Class</span></caption>
+<thead>
+<tr><th scope="col" class="w" id="p023-b015.r1c1">職業</th><th scope="col" id="p023-b015.r1c2">每級生命值</th></tr>
+</thead>
+<tbody>
+<tr><td class="w" id="p023-b015.r2c1">野蠻人</td><td id="p023-b015.r2c2">7+體質調整值</td></tr>
+<tr><td class="w" id="p023-b015.r3c1">戰士、聖武士或遊俠</td><td id="p023-b015.r3c2">6+體質調整值</td></tr>
+<tr><td class="w" id="p023-b015.r4c1">吟遊詩人、牧師、德魯伊、武僧、遊蕩者或魔契師</td><td id="p023-b015.r4c2">5+體質調整值</td></tr>
+<tr><td class="w" id="p023-b015.r5c1">術士或法師</td><td id="p023-b015.r5c2">4+體質調整值</td></tr>
+</tbody>
+</table>
+</div>
+<ol class="numbered">
+<li id="p023-b016"><strong><span class="num">3：</span>記錄新的職業特性<span class="en" lang="en">Record New Class Features</span>。</strong>查看「<a href="classes.html">職業</a>」中你的職業特性表，記下你在該職業的新等級獲得的特性。如果新特性提供了選擇，就做出你的選擇。</li>
+<li id="p023-b017"><strong><span class="num">4：</span>修改熟練加值<span class="en" lang="en">Adjust Proficiency Bonus</span>。</strong>一個角色的熟練加值會在特定等級提升，如「角色升級」表和「<a href="classes.html">職業</a>」中你的職業特性表所示。當你的熟練加值提升時，相應提升你的角色卡上所有包含你的熟練加值的數值。</li>
+<li id="p023-b018"><strong><span class="num">5：</span>修改屬性調整值<span class="en" lang="en">Adjust Ability Modifiers</span>。</strong>如果你選擇的專長提升了你的一項或多項屬性值，且新的屬性值為偶數，你的屬性調整值也會隨之變化。發生這種情況時，修改你角色卡上所有使用該屬性調整值的數值。當你的體質調整值提升1時，你已達到的每個等級都會使你的生命值上限提升1。例如，如果一名角色達到8級，並將其體質屬性值從17提升到18，其體質調整值就會提升到+4。此時，除了因達到8級而獲得的生命值外，該角色的生命值上限還會提升8。</li>
+</ol>
+<h3 id="tiers-of-play">遊戲階段<span class="en" lang="en">Tiers of Play</span><a class="anchor" href="#tiers-of-play" aria-label="本節連結">#</a></h3>
+<p id="p023-b020">每獲得一個新的等級，角色都會獲得新的能力，使他們能夠應對更大的挑戰。隨著角色等級提升，遊戲的基調也會改變，戰役的利害關係也會越來越重大。將角色（以及戰役）的弧光分為四個遊戲階段來思考會很有幫助，這四個階段描述了從剛開始冒險生涯的1級角色直至20級傳奇巔峰的歷程。這些階段沒有任何相關的規則；它們只是表明，隨著角色獲得等級，遊戲體驗也會隨之演變。</p>
+<h4 id="tier-1-levels-1-4">第一階段（1-4級）<span class="en" lang="en">Tier 1 (Levels 1–4)</span><a class="anchor" href="#tier-1-levels-1-4" aria-label="本節連結">#</a></h4>
+<p id="p024-b002">在第一階段，角色們還是新手冒險者，雖然他們已經憑藉自己出類拔萃的能力從平凡民眾裡嶄露頭角。他們會掌握自己最初的職業特性並選擇子職。他們面對的威脅通常會危及本地的農莊或村莊。</p>
+<h4 id="tier-2-levels-5-10">第二階段（5-10級）<span class="en" lang="en">Tier 2 (Levels 5–10)</span><a class="anchor" href="#tier-2-levels-5-10" aria-label="本節連結">#</a></h4>
+<p id="p024-b004">在第二階段，角色們已經成為了成熟的冒險者。施法者們會獲得<em>火球術Fireball</em>、<em>閃電束Lightning Bolt</em>和<em>死者復活Raise Dead</em>等標誌性法術。大多數專注於武器的職業會獲得在一輪中發動多次攻擊的能力。角色們現在要面對威脅城市與王國的危機。</p>
+<h4 id="tier-3-levels-11-16">第三階段（11-16級）<span class="en" lang="en">Tier 3 (Levels 11–16)</span><a class="anchor" href="#tier-3-levels-11-16" aria-label="本節連結">#</a></h4>
+<p id="p024-b006">在第三階段，角色們已經達到了讓他們在冒險者中出類拔萃的力量層次。在11級時，許多施法者會學會能改變現實的法術。其他角色則會獲得新的特性，讓他們能夠發動更多次攻擊，或藉助這些攻擊做出更驚人的事。這些冒險者常常要面對威脅整個地區的事物。</p>
+<h4 id="tier-4-levels-17-20">第四階段（17-20級）<span class="en" lang="en">Tier 4 (Levels 17–20)</span><a class="anchor" href="#tier-4-levels-17-20" aria-label="本節連結">#</a></h4>
+<p id="p024-b008">在第四階段，角色們達到了其職業特性的巔峰，成為英雄的典範。在他們的冒險中，世界的命運乃至多元宇宙的秩序都可能懸於一線。</p>
+<h2 id="starting-at-higher-levels">以更高等級開始<span class="en" lang="en">Starting at Higher Levels</span><a class="anchor" href="#starting-at-higher-levels" aria-label="本節連結">#</a></h2>
+<p id="p024-b010">你的GM可能會讓你們隊伍的角色從高於1級的等級開始冒險。如果你們的隊伍由經驗豐富的D&amp;D玩家組成，則特別推薦從3級開始。</p>
+<h3 id="creating-your-character">創建你的角色<span class="en" lang="en">Creating Your Character</span><a class="anchor" href="#creating-your-character" aria-label="本節連結">#</a></h3>
+<p id="p024-b012">創建高等級角色時，同樣使用本章所述的角色創建步驟，以及「<a href="#level-advancement">等級提升</a>」一節中提供的1級之後的升級規則<em>。</em>你開始遊戲時，擁有達到起始等級所需的最低XP。例如，如果GM讓你從10級開始，你就有64,000XP。</p>
+<aside class="sidebar" id="p024-b013">
+<h5 class="sidebar-title" id="bonus-feats-at-level-20">20級後的額外專長<span class="en" lang="en">Bonus Feats at Level 20</span></h5>
+<p id="p024-b013.sd2">GM可以在角色達到20級後將專長作為一種提升方式，讓已經無法再獲得等級的角色變得更強。採用這種方式時，角色在355,000XP之上每獲得30,000XP，就獲得一項自己選擇的專長。傳奇恩惠專長非常適合作為這些額外專長，但玩家可以為其20級角色選擇任何符合條件的專長。</p>
+</aside>
+<h3 id="starting-equipment">起始裝備<span class="en" lang="en">Starting Equipment</span><a class="anchor" href="#starting-equipment" aria-label="本節連結">#</a></h3>
+<p id="p024-b015">GM決定你的角色開始遊戲時是否擁有比1級角色的標準裝備更多的裝備，甚至可能擁有一件或幾件魔法物品。「高等級起始裝備」表是給GM的參考。</p>
+<div class="t-wrap wide">
+<table class="t" id="p024-b022">
+<caption id="p024-b021">高等級起始裝備<span class="en" lang="en">Starting Equipment at Higher Levels</span></caption>
+<thead>
+<tr><th scope="col" class="c" id="p024-b022.r1c1">起始等級</th><th scope="col" class="w" id="p024-b022.r1c2">裝備和資金</th><th scope="col" class="w" id="p024-b022.r1c3">魔法物品</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p024-b022.r2c1">2-4</td><td class="w" id="p024-b022.r2c2">正常起始裝備</td><td class="w" id="p024-b022.r2c3">1件普通</td></tr>
+<tr><td class="c" id="p024-b022.r3c1">5-10</td><td class="w" id="p024-b022.r3c2">500GP+1d10×25GP，外加正常起始裝備</td><td class="w" id="p024-b022.r3c3">1件普通、1件非普通</td></tr>
+<tr><td class="c" id="p024-b022.r4c1">11-16</td><td class="w" id="p024-b022.r4c2">5,000GP+1d10×250GP，外加正常起始裝備</td><td class="w" id="p024-b022.r4c3">2件普通、3件非普通、1件珍稀</td></tr>
+<tr><td class="c" id="p024-b022.r5c1">17-20</td><td class="w" id="p024-b022.r5c2">20,000GP+1d10×250GP，外加正常起始裝備</td><td class="w" id="p024-b022.r5c3">2件普通、4件非普通、3件珍稀、1件極珍稀</td></tr>
+</tbody>
+</table>
+</div>
+<p id="p024-b016">此外，向你的GM確認你可以用起始資金購買哪些裝備。例如，「<a href="equipment.html">裝備</a>」中所述的槍械對1級角色而言過於昂貴，但如果你的GM允許，它們也可能有售。</p>
+<h2 id="multiclassing">兼職<span class="en" lang="en">Multiclassing</span><a class="anchor" href="#multiclassing" aria-label="本節連結">#</a></h2>
+<p id="p024-b018">兼職規則讓你可以在多個職業中獲得等級。使用這條規則時，每當你等級提升，你都可以選擇在一個新職業中獲得等級，以代替在當前職業中獲得等級。這樣做能讓你融合這些職業的能力，實現單一職業可能無法體現的角色概念。</p>
+<h3 id="prerequisites">先決<span class="en" lang="en">Prerequisites</span><a class="anchor" href="#prerequisites" aria-label="本節連結">#</a></h3>
+<p id="p024-b020">要滿足新職業的兼職條件，你的新職業及當前各職業的主要屬性，其屬性值必須至少為13。例如，一名決定兼職德魯伊職業的野蠻人，其力量和感知屬性值都必須為13或更高，因為力量是野蠻人的主要屬性，而感知是德魯伊的主要屬性。</p>
+<h3 id="experience-points">經驗值<span class="en" lang="en">Experience Points</span><a class="anchor" href="#experience-points" aria-label="本節連結">#</a></h3>
+<p id="p025-b002">獲得一個等級所需的經驗值取決於你的角色總等級，而非你在某一特定職業中的等級，如「創建角色」中的「角色升級」表所示。例如，如果你是6級牧師/1級戰士，你必須獲得足以達到8級的XP，才能獲得你的第二個戰士等級或第七個牧師等級。</p>
+<h3 id="hit-points-and-hit-point-dice">生命值和生命值骰<span class="en" lang="en">Hit Points and Hit Point Dice</span><a class="anchor" href="#hit-points-and-hit-point-dice" aria-label="本節連結">#</a></h3>
+<p id="p025-b004">你按照新職業中1級之後各等級的描述獲得生命值。只有當你的角色總等級為1時，你才會獲得一個職業的1級生命值。</p>
+<p id="p025-b005">將你所有職業提供的生命骰加在一起，組成你的生命骰池。如果這些骰子屬於同一種類，你可以把它們合在一起。例如，戰士和聖武士的生命骰都是d10，所以如果你是5級戰士/5級聖武士，你就有十個d10生命骰。如果你的各職業給予你的生命骰種類不同，則分別記錄。例如，如果你是5級牧師/5級聖武士，你就有五個d8生命骰和五個d10生命骰。</p>
+<h3 id="proficiency-bonus">熟練加值<span class="en" lang="en">Proficiency Bonus</span><a class="anchor" href="#proficiency-bonus" aria-label="本節連結">#</a></h3>
+<p id="p025-b007">你的熟練加值取決於你的角色總等級，而非你在某一特定職業中的等級，如「角色升級」表所示。例如，如果你是3級戰士/2級遊蕩者，你就具有5級角色的熟練加值，即+3。</p>
+<h3 id="proficiencies">熟練<span class="en" lang="en">Proficiencies</span><a class="anchor" href="#proficiencies" aria-label="本節連結">#</a></h3>
+<p id="p025-b009">當你在起始職業以外的職業中獲得第一個等級時，你只會獲得新職業的部分起始熟練，詳見「<a href="classes.html">職業</a>」中各職業的描述。</p>
+<h3 id="class-features">職業特性<span class="en" lang="en">Class Features</span><a class="anchor" href="#class-features" aria-label="本節連結">#</a></h3>
+<p id="p025-b011">當你在某個職業中獲得一個新的等級時，你會獲得該職業在該等級的特性。少數特性在你兼職時有額外的規則。請查看你各職業描述中有關兼職的資訊。</p>
+<p id="p025-b012">額外攻擊、施法以及為你提供其他護甲等級計算方式的特性（例如無甲防禦）適用特殊規則。</p>
+<h4 id="armor-class">護甲等級<span class="en" lang="en">Armor Class</span><a class="anchor" href="#armor-class" aria-label="本節連結">#</a></h4>
+<p id="p025-b014">如果你有多種計算護甲等級的方式，你一次只能從其中一種中獲益。例如，一名具有武僧的無甲防禦特性與術士的龍族體魄特性的武僧/術士，必須從這兩項特性中只選擇一項，作為計算護甲等級的方式。</p>
+<h4 id="extra-attack">額外攻擊<span class="en" lang="en">Extra Attack</span><a class="anchor" href="#extra-attack" aria-label="本節連結">#</a></h4>
+<p id="p025-b016">如果你從多個職業獲得了額外攻擊特性，這些特性不會疊加。除非你擁有某項特性寫明你可以這樣做（例如戰士的額外攻擊（二）特性），否則你無法通過此特性發動超過兩次攻擊。</p>
+<p id="p025-b017">同樣，魔契師的飢渴魔刃祈喚會讓你在使用契約武器時獲得額外攻擊特性，但如果你同時擁有額外攻擊，該祈喚不會給予你額外的攻擊次數。</p>
+<h4 id="spellcasting">施法<span class="en" lang="en">Spellcasting</span><a class="anchor" href="#spellcasting" aria-label="本節連結">#</a></h4>
+<p id="p025-b019">你的施法能力一部分取決於你所有施法職業的等級總和，一部分取決於你在這些職業中各自的等級。一旦你從不止一個職業獲得施法特性，就使用以下規則。如果你兼職，但只從一個職業獲得施法特性，則遵循該職業的規則。</p>
+<p id="p025-b020"><strong><em>法術準備<span class="en" lang="en">Spells Prepared</span>。</em></strong>你為每個職業分別決定你可以準備哪些法術，就如同你是該職業的專職角色一樣。例如，如果你是4級遊俠/3級術士，你可以準備五道一環遊俠法術，還可以準備六道一環或二環的術士法術（以及四道術士戲法）。</p>
+<p id="p025-b021">你準備的每道法術都與你的某一個職業相關聯，施展該法術時，你使用該職業的施法屬性。</p>
+<p id="p025-b022"><strong><em>戲法<span class="en" lang="en">Cantrips</span>。</em></strong>如果你的某道戲法會在更高等級時增強威力，除非該法術另有說明，其增強取決於你的角色總等級，而非你在某一特定職業中的等級。</p>
+<p id="p025-b023"><strong><em>法術位<span class="en" lang="en">Spell Slots</span>。</em></strong>將以下各項相加，以確定你可用的法術位：</p>
+<ul class="bullets">
+<li id="p025-b024">你在吟遊詩人、牧師、德魯伊、術士和法師職業中的全部等級</li>
+<li id="p025-b025">你在聖武士和遊俠職業中等級的一半（向上取整）</li>
+</ul>
+<p id="p025-b026">然後在「兼職施法者」表的等級一欄中查找這個總等級。你使用該等級對應的法術位，施展你具有其施法特性的任一職業中環階合適的法術。</p>
+<p id="p025-b027">此表給予你的法術位，環階可能高於你準備的法術。你可以使用這些法術位，但只能用來施展你的低環法術。如果你施展的低環法術（例如<em>燃燒之手Burning Hands</em>）在升環施展時具有強化效應，你可以照常使用該強化效應。</p>
+<p id="p025-b028">例如，如果你是4級遊俠/3級術士，在確定法術位時，你計入全部術士等級和一半的遊俠等級，算作5級角色。如「兼職施法者」表所示，你擁有四個一環法術位、三個二環法術位和兩個三環法術位。但是，你無法準備任何三環法術，也無法準備任何二環遊俠法術。你可以使用這些環階的法術位來施展你所準備的法術——並可能強化它們的效應。</p>
+<p id="p026-b001"><strong><em>契約魔法<span class="en" lang="en">Pact Magic</span>。</em></strong>如果你既具有來自魔契師職業的契約魔法特性，又具有施法特性，你可以使用從契約魔法獲得的法術位，施展你從具有施法特性的職業中準備的法術；你也可以使用從施法特性獲得的法術位，施展你準備的魔契師法術。</p>
+<div class="t-wrap">
+<table class="t" id="p026-b003">
+<caption id="p026-b002">兼職施法者：每環階的法術位<span class="en" lang="en">Multiclass Spellcaster: Spell Slots per Spell Level</span></caption>
+<thead>
+<tr><th scope="col" class="c" id="p026-b003.r1c1">等級</th><th scope="col" class="c" id="p026-b003.r1c2">1</th><th scope="col" class="c" id="p026-b003.r1c3">2</th><th scope="col" class="c" id="p026-b003.r1c4">3</th><th scope="col" class="c" id="p026-b003.r1c5">4</th><th scope="col" class="c" id="p026-b003.r1c6">5</th><th scope="col" class="c" id="p026-b003.r1c7">6</th><th scope="col" class="c" id="p026-b003.r1c8">7</th><th scope="col" class="c" id="p026-b003.r1c9">8</th><th scope="col" class="c" id="p026-b003.r1c10">9</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p026-b003.r2c1">1</td><td class="c" id="p026-b003.r2c2">2</td><td class="c" id="p026-b003.r2c3">—</td><td class="c" id="p026-b003.r2c4">—</td><td class="c" id="p026-b003.r2c5">—</td><td class="c" id="p026-b003.r2c6">—</td><td class="c" id="p026-b003.r2c7">—</td><td class="c" id="p026-b003.r2c8">—</td><td class="c" id="p026-b003.r2c9">—</td><td class="c" id="p026-b003.r2c10">—</td></tr>
+<tr><td class="c" id="p026-b003.r3c1">2</td><td class="c" id="p026-b003.r3c2">3</td><td class="c" id="p026-b003.r3c3">—</td><td class="c" id="p026-b003.r3c4">—</td><td class="c" id="p026-b003.r3c5">—</td><td class="c" id="p026-b003.r3c6">—</td><td class="c" id="p026-b003.r3c7">—</td><td class="c" id="p026-b003.r3c8">—</td><td class="c" id="p026-b003.r3c9">—</td><td class="c" id="p026-b003.r3c10">—</td></tr>
+<tr><td class="c" id="p026-b003.r4c1">3</td><td class="c" id="p026-b003.r4c2">4</td><td class="c" id="p026-b003.r4c3">2</td><td class="c" id="p026-b003.r4c4">—</td><td class="c" id="p026-b003.r4c5">—</td><td class="c" id="p026-b003.r4c6">—</td><td class="c" id="p026-b003.r4c7">—</td><td class="c" id="p026-b003.r4c8">—</td><td class="c" id="p026-b003.r4c9">—</td><td class="c" id="p026-b003.r4c10">—</td></tr>
+<tr><td class="c" id="p026-b003.r5c1">4</td><td class="c" id="p026-b003.r5c2">4</td><td class="c" id="p026-b003.r5c3">3</td><td class="c" id="p026-b003.r5c4">—</td><td class="c" id="p026-b003.r5c5">—</td><td class="c" id="p026-b003.r5c6">—</td><td class="c" id="p026-b003.r5c7">—</td><td class="c" id="p026-b003.r5c8">—</td><td class="c" id="p026-b003.r5c9">—</td><td class="c" id="p026-b003.r5c10">—</td></tr>
+<tr><td class="c" id="p026-b003.r6c1">5</td><td class="c" id="p026-b003.r6c2">4</td><td class="c" id="p026-b003.r6c3">3</td><td class="c" id="p026-b003.r6c4">2</td><td class="c" id="p026-b003.r6c5">—</td><td class="c" id="p026-b003.r6c6">—</td><td class="c" id="p026-b003.r6c7">—</td><td class="c" id="p026-b003.r6c8">—</td><td class="c" id="p026-b003.r6c9">—</td><td class="c" id="p026-b003.r6c10">—</td></tr>
+<tr><td class="c" id="p026-b003.r7c1">6</td><td class="c" id="p026-b003.r7c2">4</td><td class="c" id="p026-b003.r7c3">3</td><td class="c" id="p026-b003.r7c4">3</td><td class="c" id="p026-b003.r7c5">—</td><td class="c" id="p026-b003.r7c6">—</td><td class="c" id="p026-b003.r7c7">—</td><td class="c" id="p026-b003.r7c8">—</td><td class="c" id="p026-b003.r7c9">—</td><td class="c" id="p026-b003.r7c10">—</td></tr>
+<tr><td class="c" id="p026-b003.r8c1">7</td><td class="c" id="p026-b003.r8c2">4</td><td class="c" id="p026-b003.r8c3">3</td><td class="c" id="p026-b003.r8c4">3</td><td class="c" id="p026-b003.r8c5">1</td><td class="c" id="p026-b003.r8c6">—</td><td class="c" id="p026-b003.r8c7">—</td><td class="c" id="p026-b003.r8c8">—</td><td class="c" id="p026-b003.r8c9">—</td><td class="c" id="p026-b003.r8c10">—</td></tr>
+<tr><td class="c" id="p026-b003.r9c1">8</td><td class="c" id="p026-b003.r9c2">4</td><td class="c" id="p026-b003.r9c3">3</td><td class="c" id="p026-b003.r9c4">3</td><td class="c" id="p026-b003.r9c5">2</td><td class="c" id="p026-b003.r9c6">—</td><td class="c" id="p026-b003.r9c7">—</td><td class="c" id="p026-b003.r9c8">—</td><td class="c" id="p026-b003.r9c9">—</td><td class="c" id="p026-b003.r9c10">—</td></tr>
+<tr><td class="c" id="p026-b003.r10c1">9</td><td class="c" id="p026-b003.r10c2">4</td><td class="c" id="p026-b003.r10c3">3</td><td class="c" id="p026-b003.r10c4">3</td><td class="c" id="p026-b003.r10c5">3</td><td class="c" id="p026-b003.r10c6">1</td><td class="c" id="p026-b003.r10c7">—</td><td class="c" id="p026-b003.r10c8">—</td><td class="c" id="p026-b003.r10c9">—</td><td class="c" id="p026-b003.r10c10">—</td></tr>
+<tr><td class="c" id="p026-b003.r11c1">10</td><td class="c" id="p026-b003.r11c2">4</td><td class="c" id="p026-b003.r11c3">3</td><td class="c" id="p026-b003.r11c4">3</td><td class="c" id="p026-b003.r11c5">3</td><td class="c" id="p026-b003.r11c6">2</td><td class="c" id="p026-b003.r11c7">—</td><td class="c" id="p026-b003.r11c8">—</td><td class="c" id="p026-b003.r11c9">—</td><td class="c" id="p026-b003.r11c10">—</td></tr>
+<tr><td class="c" id="p026-b003.r12c1">11</td><td class="c" id="p026-b003.r12c2">4</td><td class="c" id="p026-b003.r12c3">3</td><td class="c" id="p026-b003.r12c4">3</td><td class="c" id="p026-b003.r12c5">3</td><td class="c" id="p026-b003.r12c6">2</td><td class="c" id="p026-b003.r12c7">1</td><td class="c" id="p026-b003.r12c8">—</td><td class="c" id="p026-b003.r12c9">—</td><td class="c" id="p026-b003.r12c10">—</td></tr>
+<tr><td class="c" id="p026-b003.r13c1">12</td><td class="c" id="p026-b003.r13c2">4</td><td class="c" id="p026-b003.r13c3">3</td><td class="c" id="p026-b003.r13c4">3</td><td class="c" id="p026-b003.r13c5">3</td><td class="c" id="p026-b003.r13c6">2</td><td class="c" id="p026-b003.r13c7">1</td><td class="c" id="p026-b003.r13c8">—</td><td class="c" id="p026-b003.r13c9">—</td><td class="c" id="p026-b003.r13c10">—</td></tr>
+<tr><td class="c" id="p026-b003.r14c1">13</td><td class="c" id="p026-b003.r14c2">4</td><td class="c" id="p026-b003.r14c3">3</td><td class="c" id="p026-b003.r14c4">3</td><td class="c" id="p026-b003.r14c5">3</td><td class="c" id="p026-b003.r14c6">2</td><td class="c" id="p026-b003.r14c7">1</td><td class="c" id="p026-b003.r14c8">1</td><td class="c" id="p026-b003.r14c9">—</td><td class="c" id="p026-b003.r14c10">—</td></tr>
+<tr><td class="c" id="p026-b003.r15c1">14</td><td class="c" id="p026-b003.r15c2">4</td><td class="c" id="p026-b003.r15c3">3</td><td class="c" id="p026-b003.r15c4">3</td><td class="c" id="p026-b003.r15c5">3</td><td class="c" id="p026-b003.r15c6">2</td><td class="c" id="p026-b003.r15c7">1</td><td class="c" id="p026-b003.r15c8">1</td><td class="c" id="p026-b003.r15c9">—</td><td class="c" id="p026-b003.r15c10">—</td></tr>
+<tr><td class="c" id="p026-b003.r16c1">15</td><td class="c" id="p026-b003.r16c2">4</td><td class="c" id="p026-b003.r16c3">3</td><td class="c" id="p026-b003.r16c4">3</td><td class="c" id="p026-b003.r16c5">3</td><td class="c" id="p026-b003.r16c6">2</td><td class="c" id="p026-b003.r16c7">1</td><td class="c" id="p026-b003.r16c8">1</td><td class="c" id="p026-b003.r16c9">1</td><td class="c" id="p026-b003.r16c10">—</td></tr>
+<tr><td class="c" id="p026-b003.r17c1">16</td><td class="c" id="p026-b003.r17c2">4</td><td class="c" id="p026-b003.r17c3">3</td><td class="c" id="p026-b003.r17c4">3</td><td class="c" id="p026-b003.r17c5">3</td><td class="c" id="p026-b003.r17c6">2</td><td class="c" id="p026-b003.r17c7">1</td><td class="c" id="p026-b003.r17c8">1</td><td class="c" id="p026-b003.r17c9">1</td><td class="c" id="p026-b003.r17c10">—</td></tr>
+<tr><td class="c" id="p026-b003.r18c1">17</td><td class="c" id="p026-b003.r18c2">4</td><td class="c" id="p026-b003.r18c3">3</td><td class="c" id="p026-b003.r18c4">3</td><td class="c" id="p026-b003.r18c5">3</td><td class="c" id="p026-b003.r18c6">2</td><td class="c" id="p026-b003.r18c7">1</td><td class="c" id="p026-b003.r18c8">1</td><td class="c" id="p026-b003.r18c9">1</td><td class="c" id="p026-b003.r18c10">1</td></tr>
+<tr><td class="c" id="p026-b003.r19c1">18</td><td class="c" id="p026-b003.r19c2">4</td><td class="c" id="p026-b003.r19c3">3</td><td class="c" id="p026-b003.r19c4">3</td><td class="c" id="p026-b003.r19c5">3</td><td class="c" id="p026-b003.r19c6">3</td><td class="c" id="p026-b003.r19c7">1</td><td class="c" id="p026-b003.r19c8">1</td><td class="c" id="p026-b003.r19c9">1</td><td class="c" id="p026-b003.r19c10">1</td></tr>
+<tr><td class="c" id="p026-b003.r20c1">19</td><td class="c" id="p026-b003.r20c2">4</td><td class="c" id="p026-b003.r20c3">3</td><td class="c" id="p026-b003.r20c4">3</td><td class="c" id="p026-b003.r20c5">3</td><td class="c" id="p026-b003.r20c6">3</td><td class="c" id="p026-b003.r20c7">2</td><td class="c" id="p026-b003.r20c8">1</td><td class="c" id="p026-b003.r20c9">1</td><td class="c" id="p026-b003.r20c10">1</td></tr>
+<tr><td class="c" id="p026-b003.r21c1">20</td><td class="c" id="p026-b003.r21c2">4</td><td class="c" id="p026-b003.r21c3">3</td><td class="c" id="p026-b003.r21c4">3</td><td class="c" id="p026-b003.r21c5">3</td><td class="c" id="p026-b003.r21c6">3</td><td class="c" id="p026-b003.r21c7">2</td><td class="c" id="p026-b003.r21c8">2</td><td class="c" id="p026-b003.r21c9">1</td><td class="c" id="p026-b003.r21c10">1</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="trinkets">飾品<span class="en" lang="en">Trinkets</span><a class="anchor" href="#trinkets" aria-label="本節連結">#</a></h2>
+<p id="p026-b005">在創建角色時，你可以在「飾品」表中擲骰一次，獲得一件微型飾品——一件帶點神秘色彩的簡單物品。GM也可能使用此表，它可以用來點綴地下城的房間，或者填滿某個生物的口袋。</p>
+<div class="t-wrap">
+<table class="t" id="p026-b007">
+<caption id="p026-b006">飾品<span class="en" lang="en">Trinkets</span></caption>
+<thead>
+<tr><th scope="col" class="c" id="p026-b007.r1c1">1d100</th><th scope="col" class="w" id="p026-b007.r1c2">飾品</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p026-b007.r2c1">01</td><td class="w" id="p026-b007.r2c2">一隻風乾的地精手掌</td></tr>
+<tr><td class="c" id="p026-b007.r3c1">02</td><td class="w" id="p026-b007.r3c2">一塊在月光下微微發光的水晶</td></tr>
+<tr><td class="c" id="p026-b007.r4c1">03</td><td class="w" id="p026-b007.r4c2">一枚鑄造於不知名地區的金質硬幣</td></tr>
+<tr><td class="c" id="p026-b007.r5c1">04</td><td class="w" id="p026-b007.r5c2">一本用你不知道的語言編寫的日記</td></tr>
+<tr><td class="c" id="p026-b007.r6c1">05</td><td class="w" id="p026-b007.r6c2">一枚永遠不會失去光澤的黃銅戒指</td></tr>
+<tr><td class="c" id="p026-b007.r7c1">06</td><td class="w" id="p026-b007.r7c2">一枚用玻璃製成的老舊象棋棋子</td></tr>
+<tr><td class="c" id="p026-b007.r8c1">07</td><td class="w" id="p026-b007.r8c2">一對用指骨製成的骰子，每個骰子本該是六點的那一面都畫著骷髏頭的圖樣</td></tr>
+<tr><td class="c" id="p026-b007.r9c1">08</td><td class="w" id="p026-b007.r9c2">一尊描繪夢魘般生物的小神像，你在它附近睡覺時會做令人不安的夢</td></tr>
+<tr><td class="c" id="p026-b007.r10c1">09</td><td class="w" id="p026-b007.r10c2">一束某人的頭髮</td></tr>
+<tr><td class="c" id="p026-b007.r11c1">10</td><td class="w" id="p026-b007.r11c2">某個你所不知的國度裡一塊地皮的地契</td></tr>
+<tr><td class="c" id="p026-b007.r12c1">11</td><td class="w" id="p026-b007.r12c2">一塊1盎司重的方塊，材質不明</td></tr>
+<tr><td class="c" id="p026-b007.r13c1">12</td><td class="w" id="p026-b007.r13c2">一隻插滿針的小布偶</td></tr>
+<tr><td class="c" id="p026-b007.r14c1">13</td><td class="w" id="p026-b007.r14c2">一顆來自未知野獸的牙齒</td></tr>
+<tr><td class="c" id="p026-b007.r15c1">14</td><td class="w" id="p026-b007.r15c2">一片巨大的鱗片，可能來自於一條龍</td></tr>
+<tr><td class="c" id="p026-b007.r16c1">15</td><td class="w" id="p026-b007.r16c2">一根亮綠色的羽毛</td></tr>
+<tr><td class="c" id="p026-b007.r17c1">16</td><td class="w" id="p026-b007.r17c2">一張老舊的預言牌，其上的畫像跟你很像</td></tr>
+<tr><td class="c" id="p026-b007.r18c1">17</td><td class="w" id="p026-b007.r18c2">一個內部充斥著流動煙霧的玻璃球</td></tr>
+<tr><td class="c" id="p026-b007.r19c1">18</td><td class="w" id="p026-b007.r19c2">一枚1磅重、有著亮紅色外殼的蛋</td></tr>
+<tr><td class="c" id="p026-b007.r20c1">19</td><td class="w" id="p026-b007.r20c2">一根吹泡泡的管子</td></tr>
+<tr><td class="c" id="p026-b007.r21c1">20</td><td class="w" id="p026-b007.r21c2">一個玻璃罐，裡頭裝著一小塊浮在醃汁裡的肉</td></tr>
+<tr><td class="c" id="p026-b007.r22c1">21</td><td class="w" id="p026-b007.r22c2">一個侏儒製作的音樂盒，能放出一首你隱約記得兒時聽過的歌曲</td></tr>
+<tr><td class="c" id="p026-b007.r23c1">22</td><td class="w" id="p026-b007.r23c2">一尊洋洋得意的半身人小木雕</td></tr>
+<tr><td class="c" id="p026-b007.r24c1">23</td><td class="w" id="p026-b007.r24c2">一個銘刻著奇怪符文的黃銅球</td></tr>
+<tr><td class="c" id="p026-b007.r25c1">24</td><td class="w" id="p026-b007.r25c2">一個多彩的石碟</td></tr>
+<tr><td class="c" id="p026-b007.r26c1">25</td><td class="w" id="p026-b007.r26c2">一個銀質的渡鴉徽章</td></tr>
+<tr><td class="c" id="p026-b007.r27c1">26</td><td class="w" id="p026-b007.r27c2">一隻裝有四十七顆牙齒的袋子，其中一顆是爛牙</td></tr>
+<tr><td class="c" id="p026-b007.r28c1">27</td><td class="w" id="p026-b007.r28c2">一塊摸起來總是溫熱的黑曜石碎片</td></tr>
+<tr><td class="c" id="p026-b007.r29c1">28</td><td class="w" id="p026-b007.r29c2">一隻龍爪，串在一條皮質項鍊上</td></tr>
+<tr><td class="c" id="p026-b007.r30c1">29</td><td class="w" id="p026-b007.r30c2">一雙舊襪子</td></tr>
+<tr><td class="c" id="p026-b007.r31c1">30</td><td class="w" id="p026-b007.r31c2">一本空白的書，其書頁無法留下墨水、粉筆、石墨或任何其他痕跡</td></tr>
+<tr><td class="c" id="p026-b007.r32c1">31</td><td class="w" id="p026-b007.r32c2">一枚五角星形狀的銀徽章</td></tr>
+<tr><td class="c" id="p026-b007.r33c1">32</td><td class="w" id="p026-b007.r33c2">一把曾經屬於某位親屬的小刀</td></tr>
+<tr><td class="c" id="p026-b007.r34c1">33</td><td class="w" id="p026-b007.r34c2">一個裝滿指甲屑的玻璃小瓶</td></tr>
+<tr><td class="c" id="p026-b007.r35c1">34</td><td class="w" id="p026-b007.r35c2">一個長方形的金屬裝置，其中一端有兩個小金屬杯，弄溼時會冒出火花</td></tr>
+<tr><td class="c" id="p027-b001.r2c1">35</td><td class="w" id="p027-b001.r2c2">一隻適合人類尺寸、飾有亮片的白色手套</td></tr>
+<tr><td class="c" id="p027-b001.r3c1">36</td><td class="w" id="p027-b001.r3c2">一件有一百個小兜的背心</td></tr>
+<tr><td class="c" id="p027-b001.r4c1">37</td><td class="w" id="p027-b001.r4c2">一塊沒有重量的石頭</td></tr>
+<tr><td class="c" id="p027-b001.r5c1">38</td><td class="w" id="p027-b001.r5c2">一幅畫著一隻地精的素描</td></tr>
+<tr><td class="c" id="p027-b001.r6c1">39</td><td class="w" id="p027-b001.r6c2">一隻空的小玻璃瓶，聞起來有香水的味道</td></tr>
+<tr><td class="c" id="p027-b001.r7c1">40</td><td class="w" id="p027-b001.r7c2">一枚寶石，除你以外的任何人查看時，都會覺得它像一塊煤</td></tr>
+<tr><td class="c" id="p027-b001.r8c1">41</td><td class="w" id="p027-b001.r8c2">一小塊從一面老舊旗幟上撕下的布</td></tr>
+<tr><td class="c" id="p027-b001.r9c1">42</td><td class="w" id="p027-b001.r9c2">一枚屬於某個失蹤軍團士兵的軍銜徽章</td></tr>
+<tr><td class="c" id="p027-b001.r10c1">43</td><td class="w" id="p027-b001.r10c2">一隻沒有鈴舌的銀鈴</td></tr>
+<tr><td class="c" id="p027-b001.r11c1">44</td><td class="w" id="p027-b001.r11c2">一隻裝在燈裡的機械金絲雀</td></tr>
+<tr><td class="c" id="p027-b001.r12c1">45</td><td class="w" id="p027-b001.r12c2">一隻底部雕刻得好像長著許多隻腳的微型箱子</td></tr>
+<tr><td class="c" id="p027-b001.r13c1">46</td><td class="w" id="p027-b001.r13c2">一隻死去的小仙靈，裝在一個透明的玻璃瓶中</td></tr>
+<tr><td class="c" id="p027-b001.r14c1">47</td><td class="w" id="p027-b001.r14c2">一隻沒有開口的金屬罐，裡面聽起來像是裝滿了液體、沙子、蜘蛛或碎玻璃（由你選擇）</td></tr>
+<tr><td class="c" id="p027-b001.r15c1">48</td><td class="w" id="p027-b001.r15c2">一個充滿水的玻璃球，裡面有一隻發條金魚在游</td></tr>
+<tr><td class="c" id="p027-b001.r16c1">49</td><td class="w" id="p027-b001.r16c2">一把柄上刻有<em>M</em>字的銀湯勺</td></tr>
+<tr><td class="c" id="p027-b001.r17c1">50</td><td class="w" id="p027-b001.r17c2">一隻用金色木頭製成的哨子</td></tr>
+<tr><td class="c" id="p027-b001.r18c1">51</td><td class="w" id="p027-b001.r18c2">一隻跟你手差不多大的死聖甲蟲</td></tr>
+<tr><td class="c" id="p027-b001.r19c1">52</td><td class="w" id="p027-b001.r19c2">兩個玩具士兵，其中一個缺了頭</td></tr>
+<tr><td class="c" id="p027-b001.r20c1">53</td><td class="w" id="p027-b001.r20c2">一個裝滿各種大小紐扣的小盒子</td></tr>
+<tr><td class="c" id="p027-b001.r21c1">54</td><td class="w" id="p027-b001.r21c2">一根無法被點燃的蠟燭</td></tr>
+<tr><td class="c" id="p027-b001.r22c1">55</td><td class="w" id="p027-b001.r22c2">一隻沒有門的小籠子</td></tr>
+<tr><td class="c" id="p027-b001.r23c1">56</td><td class="w" id="p027-b001.r23c2">一把老舊的鑰匙</td></tr>
+<tr><td class="c" id="p027-b001.r24c1">57</td><td class="w" id="p027-b001.r24c2">一幅無法解讀的藏寶圖</td></tr>
+<tr><td class="c" id="p027-b001.r25c1">58</td><td class="w" id="p027-b001.r25c2">一把斷劍的劍柄</td></tr>
+<tr><td class="c" id="p027-b001.r26c1">59</td><td class="w" id="p027-b001.r26c2">一隻兔子腳</td></tr>
+<tr><td class="c" id="p027-b001.r27c1">60</td><td class="w" id="p027-b001.r27c2">一隻玻璃眼</td></tr>
+<tr><td class="c" id="p027-b001.r28c1">61</td><td class="w" id="p027-b001.r28c2">一枚刻有醜陋人像的浮雕寶石</td></tr>
+<tr><td class="c" id="p027-b001.r29c1">62</td><td class="w" id="p027-b001.r29c2">一個硬幣大小的銀骷髏頭</td></tr>
+<tr><td class="c" id="p027-b001.r30c1">63</td><td class="w" id="p027-b001.r30c2">一面雪花石膏面具</td></tr>
+<tr><td class="c" id="p027-b001.r31c1">64</td><td class="w" id="p027-b001.r31c2">一塊錐形的黏黏的黑色薰香，氣味十分難聞</td></tr>
+<tr><td class="c" id="p027-b001.r32c1">65</td><td class="w" id="p027-b001.r32c2">一頂睡帽，你戴著它時會做美夢</td></tr>
+<tr><td class="c" id="p027-b001.r33c1">66</td><td class="w" id="p027-b001.r33c2">一枚單獨的骨質蒺藜</td></tr>
+<tr><td class="c" id="p027-b001.r34c1">67</td><td class="w" id="p027-b001.r34c2">一副沒有鏡片的金質單片眼鏡框</td></tr>
+<tr><td class="c" id="p027-b001.r35c1">68</td><td class="w" id="p027-b001.r35c2">一個1寸大小的立方體，每面顏色各不相同</td></tr>
+<tr><td class="c" id="p027-b001.r36c1">69</td><td class="w" id="p027-b001.r36c2">一個水晶門把手</td></tr>
+<tr><td class="c" id="p027-b001.r37c1">70</td><td class="w" id="p027-b001.r37c2">一個裝滿粉色塵土的小袋子</td></tr>
+<tr><td class="c" id="p027-b001.r38c1">71</td><td class="w" id="p027-b001.r38c2">一首優美歌曲的片段，以音符寫在兩張羊皮紙上</td></tr>
+<tr><td class="c" id="p027-b001.r39c1">72</td><td class="w" id="p027-b001.r39c2">一枚包含一滴真淚珠的銀製淚滴耳環</td></tr>
+<tr><td class="c" id="p027-b002.r2c1">73</td><td class="w" id="p027-b002.r2c2">一隻蛋殼，其上以令人不安的細節繪有苦難場景</td></tr>
+<tr><td class="c" id="p027-b002.r3c1">74</td><td class="w" id="p027-b002.r3c2">一把打開時能看到一隻昏昏欲睡的貓的摺扇</td></tr>
+<tr><td class="c" id="p027-b002.r4c1">75</td><td class="w" id="p027-b002.r4c2">一套骨菸斗</td></tr>
+<tr><td class="c" id="p027-b002.r5c1">76</td><td class="w" id="p027-b002.r5c2">一根四葉草，壓在一本討論規矩和禮儀的書中</td></tr>
+<tr><td class="c" id="p027-b002.r6c1">77</td><td class="w" id="p027-b002.r6c2">一張繪有某種機械裝置的羊皮紙</td></tr>
+<tr><td class="c" id="p027-b002.r7c1">78</td><td class="w" id="p027-b002.r7c2">一把華麗的劍鞘，但你至今尚未找到任何能裝進去的劍</td></tr>
+<tr><td class="c" id="p027-b002.r8c1">79</td><td class="w" id="p027-b002.r8c2">一張邀請函，屬於某個曾經發生命案的聚會</td></tr>
+<tr><td class="c" id="p027-b002.r9c1">80</td><td class="w" id="p027-b002.r9c2">一枚青銅五角星，其中央蝕刻著一個老鼠頭</td></tr>
+<tr><td class="c" id="p027-b002.r10c1">81</td><td class="w" id="p027-b002.r10c2">一條紫色的方手帕，其上繡著一位大法師的名字</td></tr>
+<tr><td class="c" id="p027-b002.r11c1">82</td><td class="w" id="p027-b002.r11c2">一座廟宇、城堡或其他建築物的半張平面圖</td></tr>
+<tr><td class="c" id="p027-b002.r12c1">83</td><td class="w" id="p027-b002.r12c2">一塊疊起的布，展開時會變成一頂時髦的帽子</td></tr>
+<tr><td class="c" id="p027-b002.r13c1">84</td><td class="w" id="p027-b002.r13c2">一張存款收據，其屬於某家遙遠城市中的銀行</td></tr>
+<tr><td class="c" id="p027-b002.r14c1">85</td><td class="w" id="p027-b002.r14c2">一本丟失了七頁的日記</td></tr>
+<tr><td class="c" id="p027-b002.r15c1">86</td><td class="w" id="p027-b002.r15c2">一個空的銀質鼻菸盒，它的蓋子上刻著「夢」</td></tr>
+<tr><td class="c" id="p027-b002.r16c1">87</td><td class="w" id="p027-b002.r16c2">一枚屬於某位不明神祇的鐵質聖徽</td></tr>
+<tr><td class="c" id="p027-b002.r17c1">88</td><td class="w" id="p027-b002.r17c2">一本講述某個傳奇英雄興起衰落的故事書，其中最後的章節丟失了</td></tr>
+<tr><td class="c" id="p027-b002.r18c1">89</td><td class="w" id="p027-b002.r18c2">一小瓶龍血</td></tr>
+<tr><td class="c" id="p027-b002.r19c1">90</td><td class="w" id="p027-b002.r19c2">一支精靈設計的古箭</td></tr>
+<tr><td class="c" id="p027-b002.r20c1">91</td><td class="w" id="p027-b002.r20c2">一根永不會彎的針</td></tr>
+<tr><td class="c" id="p027-b002.r21c1">92</td><td class="w" id="p027-b002.r21c2">一枚矮人設計的華麗胸針</td></tr>
+<tr><td class="c" id="p027-b002.r22c1">93</td><td class="w" id="p027-b002.r22c2">一個空的葡萄酒瓶，其上有一枚漂亮的酒標，寫著：「美酒巫師莊園，紅龍汁，331422-W」</td></tr>
+<tr><td class="c" id="p027-b002.r23c1">94</td><td class="w" id="p027-b002.r23c2">一塊多彩釉質表面的馬賽克瓦</td></tr>
+<tr><td class="c" id="p027-b002.r24c1">95</td><td class="w" id="p027-b002.r24c2">一隻石化的老鼠</td></tr>
+<tr><td class="c" id="p027-b002.r25c1">96</td><td class="w" id="p027-b002.r25c2">一面裝飾著龍顱骨和交叉骨頭的黑色海盜旗</td></tr>
+<tr><td class="c" id="p027-b002.r26c1">97</td><td class="w" id="p027-b002.r26c2">一隻不被觀察時就會四處移動的微型機械螃蟹或蜘蛛</td></tr>
+<tr><td class="c" id="p027-b002.r27c1">98</td><td class="w" id="p027-b002.r27c2">一隻裝有葷油的玻璃罐，其標籤上寫著「獅鷲油」</td></tr>
+<tr><td class="c" id="p027-b002.r28c1">99</td><td class="w" id="p027-b002.r28c2">一隻陶底木盒，裡頭裝著一條兩頭都長著腦袋的活蠕蟲</td></tr>
+<tr><td class="c" id="p027-b002.r29c1">00</td><td class="w" id="p027-b002.r29c2">一隻裝有英雄骨灰的金屬甕</td></tr>
+</tbody>
+</table>
+</div>
+</article>
+<nav class="pager" aria-label="翻頁"><a class="prev" href="playing-the-game.html" rel="prev"><span class="pager-label">上一頁</span><span class="pager-title">進行遊戲</span></a><a class="next" href="classes.html" rel="next"><span class="pager-label">下一頁</span><span class="pager-title">職業</span></a></nav>
+<footer class="site-footer"><p><span lang="en">This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd">https://www.dndbeyond.com/srd</a>. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</span> <span class="modification-notice">本站是SRD 5.2.1的非官方中文譯本，由英文原文翻譯並重新編排為簡體本，再由簡體本轉換為繁體；譯文按CC-BY-4.0發佈。</span> <a href="legal-information.html">法律資訊</a> · <a href="legal-information.html#font-licenses">字型授權</a></p></footer>
+</main>
+<aside class="toc" aria-label="本頁目錄">
+<p class="toc-title">本頁目錄</p>
+<ul>
+<li class="lvl-0"><a href="#choose-a-character-sheet">選擇一張角色卡</a></li>
+<li class="lvl-0"><a href="#create-your-character">創建你的角色</a></li>
+<li class="lvl-1"><a href="#step-1-choose-class">第一步：選擇職業</a></li>
+<li class="lvl-1"><a href="#step-2-character-origin">第二步：角色起源</a></li>
+<li class="lvl-1"><a href="#step-3-ability-scores">第三步：屬性值</a></li>
+<li class="lvl-1"><a href="#step-4-alignment">第四步：陣營</a></li>
+<li class="lvl-1"><a href="#step-5-character-creation-details">第五步：創建角色細節</a></li>
+<li class="lvl-0"><a href="#level-advancement">等級提升</a></li>
+<li class="lvl-1"><a href="#gaining-a-level">獲得新的等級</a></li>
+<li class="lvl-1"><a href="#tiers-of-play">遊戲階段</a></li>
+<li class="lvl-0"><a href="#starting-at-higher-levels">以更高等級開始</a></li>
+<li class="lvl-1"><a href="#creating-your-character">創建你的角色</a></li>
+<li class="lvl-1"><a href="#starting-equipment">起始裝備</a></li>
+<li class="lvl-0"><a href="#multiclassing">兼職</a></li>
+<li class="lvl-1"><a href="#prerequisites">先決</a></li>
+<li class="lvl-1"><a href="#experience-points">經驗值</a></li>
+<li class="lvl-1"><a href="#hit-points-and-hit-point-dice">生命值和生命值骰</a></li>
+<li class="lvl-1"><a href="#proficiency-bonus">熟練加值</a></li>
+<li class="lvl-1"><a href="#proficiencies">熟練</a></li>
+<li class="lvl-1"><a href="#class-features">職業特性</a></li>
+<li class="lvl-0"><a href="#trinkets">飾品</a></li>
+</ul>
+</aside>
+</div>
+</body>
+</html>

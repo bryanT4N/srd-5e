@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魔法物品：B · 系統參考文件5.2.1</title>
+<script>if(location.search!=="?static"&&!!(window.MessageChannel&&window.ResizeObserver&&window.WeakRef&&window.CSS&&CSS.escape&&CSS.supports&&Element.prototype.replaceChildren)){location.replace("../index.html#magic-items/b.html"+location.hash);document.write("<style>html{display:none}<\/style>")}</script>
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/srd.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/shell.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar">
+<div class="topbar-inner">
+<button class="menu" type="button" aria-controls="sitenav" aria-expanded="false" aria-label="章節"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<a class="brand" href="../index.html">系統參考文件5.2.1</a>
+<div class="search" id="site-search" role="search">
+<label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="search-input" type="search" placeholder="搜尋" aria-label="搜尋" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><kbd class="search-key">/</kbd></label>
+<div id="search-results" class="search-results" role="listbox"></div>
+</div>
+<button class="search-toggle" type="button" aria-controls="site-search" aria-expanded="false" aria-label="搜尋"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+</div>
+</header>
+<div class="layout">
+<nav id="sitenav" class="sitenav" aria-label="章節">
+<ul class="nav">
+<li class="chapter"><a href="../playing-the-game.html">進行遊戲</a><details><summary aria-label="進行遊戲"></summary><ul><li><a href="../playing-the-game.html#rhythm-of-play">遊戲節奏</a></li><li><a href="../playing-the-game.html#the-six-abilities">六項屬性</a></li><li><a href="../playing-the-game.html#d20-tests">D20檢定</a><details><summary aria-label="D20檢定"></summary><ul><li><a href="../playing-the-game.html#ability-checks">屬性檢定</a></li><li><a href="../playing-the-game.html#saving-throws">豁免檢定</a></li><li><a href="../playing-the-game.html#attack-rolls">攻擊檢定</a></li><li><a href="../playing-the-game.html#advantage-disadvantage">優勢/劣勢</a></li></ul></details></li><li><a href="../playing-the-game.html#proficiency">熟練</a></li><li><a href="../playing-the-game.html#actions">動作</a><details><summary aria-label="動作"></summary><ul><li><a href="../playing-the-game.html#bonus-actions">附贈動作</a></li><li><a href="../playing-the-game.html#reactions">反應</a></li></ul></details></li><li><a href="../playing-the-game.html#social-interaction">交涉</a></li><li><a href="../playing-the-game.html#exploration">探索</a><details><summary aria-label="探索"></summary><ul><li><a href="../playing-the-game.html#vision-and-light">視野與光照</a></li><li><a href="../playing-the-game.html#hiding">躲藏</a></li><li><a href="../playing-the-game.html#interacting-with-objects">與物件交互</a></li><li><a href="../playing-the-game.html#hazards">危害</a></li><li><a href="../playing-the-game.html#travel">旅行</a></li></ul></details></li><li><a href="../playing-the-game.html#combat">戰鬥</a><details><summary aria-label="戰鬥"></summary><ul><li><a href="../playing-the-game.html#the-order-of-combat">戰鬥流程</a></li><li><a href="../playing-the-game.html#movement-and-position">移動和位置</a></li><li><a href="../playing-the-game.html#making-an-attack">發動攻擊</a></li><li><a href="../playing-the-game.html#cover">掩護</a></li><li><a href="../playing-the-game.html#ranged-attacks">遠程攻擊</a></li><li><a href="../playing-the-game.html#melee-attacks">近戰攻擊</a></li><li><a href="../playing-the-game.html#mounted-combat">騎乘戰鬥</a></li><li><a href="../playing-the-game.html#underwater-combat">水下戰鬥</a></li></ul></details></li><li><a href="../playing-the-game.html#damage-and-healing">傷害與治療</a><details><summary aria-label="傷害與治療"></summary><ul><li><a href="../playing-the-game.html#hit-points">生命值</a></li><li><a href="../playing-the-game.html#damage-rolls">傷害擲骰</a></li><li><a href="../playing-the-game.html#critical-hits">重擊</a></li><li><a href="../playing-the-game.html#saving-throws-and-damage">豁免檢定與傷害</a></li><li><a href="../playing-the-game.html#damage-types">傷害類型</a></li><li><a href="../playing-the-game.html#resistance-and-vulnerability">抗性和易傷</a></li><li><a href="../playing-the-game.html#immunity">免疫</a></li><li><a href="../playing-the-game.html#healing">治療</a></li><li><a href="../playing-the-game.html#dropping-to-0-hit-points">生命值降至0點</a></li><li><a href="../playing-the-game.html#temporary-hit-points">臨時生命值</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../character-creation.html">創建角色</a><details><summary aria-label="創建角色"></summary><ul><li><a href="../character-creation.html#choose-a-character-sheet">選擇一張角色卡</a></li><li><a href="../character-creation.html#create-your-character">創建你的角色</a><details><summary aria-label="創建你的角色"></summary><ul><li><a href="../character-creation.html#step-1-choose-class">第一步：選擇職業</a></li><li><a href="../character-creation.html#step-2-character-origin">第二步：角色起源</a></li><li><a href="../character-creation.html#step-3-ability-scores">第三步：屬性值</a></li><li><a href="../character-creation.html#step-4-alignment">第四步：陣營</a></li><li><a href="../character-creation.html#step-5-character-creation-details">第五步：創建角色細節</a></li></ul></details></li><li><a href="../character-creation.html#level-advancement">等級提升</a></li><li><a href="../character-creation.html#starting-at-higher-levels">以更高等級開始</a></li><li><a href="../character-creation.html#multiclassing">兼職</a></li><li><a href="../character-creation.html#trinkets">飾品</a></li></ul></details></li>
+<li class="chapter"><a href="../classes.html">職業</a><details><summary aria-label="職業"></summary><ul><li><a href="../classes/barbarian.html">野蠻人</a><details><summary aria-label="野蠻人"></summary><ul><li><a href="../classes/barbarian.html#barbarian-subclass-path-of-the-berserker">野蠻人子職：狂戰士道途</a></li></ul></details></li><li><a href="../classes/bard.html">吟遊詩人</a><details><summary aria-label="吟遊詩人"></summary><ul><li><a href="../classes/bard.html#bard-spell-list">吟遊詩人法術列表</a></li><li><a href="../classes/bard.html#bard-subclass-college-of-lore">吟遊詩人子職：逸聞學院</a></li></ul></details></li><li><a href="../classes/cleric.html">牧師</a><details><summary aria-label="牧師"></summary><ul><li><a href="../classes/cleric.html#cleric-spell-list">牧師法術列表</a></li><li><a href="../classes/cleric.html#cleric-subclass-life-domain">牧師子職：生命領域</a></li></ul></details></li><li><a href="../classes/druid.html">德魯伊</a><details><summary aria-label="德魯伊"></summary><ul><li><a href="../classes/druid.html#druid-spell-list">德魯伊法術列表</a></li><li><a href="../classes/druid.html#druid-subclass-circle-of-the-land">德魯伊子職：大地結社</a></li></ul></details></li><li><a href="../classes/fighter.html">戰士</a><details><summary aria-label="戰士"></summary><ul><li><a href="../classes/fighter.html#fighter-subclass-champion">戰士子職：勇士</a></li></ul></details></li><li><a href="../classes/monk.html">武僧</a><details><summary aria-label="武僧"></summary><ul><li><a href="../classes/monk.html#monk-subclass-warrior-of-the-open-hand">武僧子職：散打武者</a></li></ul></details></li><li><a href="../classes/paladin.html">聖武士</a><details><summary aria-label="聖武士"></summary><ul><li><a href="../classes/paladin.html#paladin-spell-list">聖武士法術列表</a></li><li><a href="../classes/paladin.html#paladin-subclass-oath-of-devotion">聖武士子職：奉獻之誓</a></li></ul></details></li><li><a href="../classes/ranger.html">遊俠</a><details><summary aria-label="遊俠"></summary><ul><li><a href="../classes/ranger.html#ranger-spell-list">遊俠法術列表</a></li><li><a href="../classes/ranger.html#ranger-subclass-hunter">遊俠子職：獵人</a></li></ul></details></li><li><a href="../classes/rogue.html">遊蕩者</a><details><summary aria-label="遊蕩者"></summary><ul><li><a href="../classes/rogue.html#rogue-subclass-thief">遊蕩者子職：盜賊</a></li></ul></details></li><li><a href="../classes/sorcerer.html">術士</a><details><summary aria-label="術士"></summary><ul><li><a href="../classes/sorcerer.html#metamagic-options">超魔法選項</a></li><li><a href="../classes/sorcerer.html#sorcerer-spell-list">術士法術列表</a></li><li><a href="../classes/sorcerer.html#sorcerer-subclass-draconic-sorcery">術士子職：龍族術法</a></li></ul></details></li><li><a href="../classes/warlock.html">魔契師</a><details><summary aria-label="魔契師"></summary><ul><li><a href="../classes/warlock.html#eldritch-invocation-options">魔能祈喚選項</a></li><li><a href="../classes/warlock.html#warlock-spell-list">魔契師法術列表</a></li><li><a href="../classes/warlock.html#warlock-subclass-fiend-patron">魔契師子職：邪魔宗主</a></li></ul></details></li><li><a href="../classes/wizard.html">法師</a><details><summary aria-label="法師"></summary><ul><li><a href="../classes/wizard.html#wizard-spell-list">法師法術列表</a></li><li><a href="../classes/wizard.html#wizard-subclass-evoker">法師子職：塑能師</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../character-origins.html">角色起源</a><details><summary aria-label="角色起源"></summary><ul><li><a href="../character-origins.html#character-backgrounds">角色背景</a><details><summary aria-label="角色背景"></summary><ul><li><a href="../character-origins.html#acolyte">侍僧</a></li><li><a href="../character-origins.html#criminal">罪犯</a></li><li><a href="../character-origins.html#sage">智者</a></li><li><a href="../character-origins.html#soldier">士兵</a></li></ul></details></li><li><a href="../character-origins.html#character-species">角色種族</a><details><summary aria-label="角色種族"></summary><ul><li><a href="../character-origins.html#dragonborn">龍裔</a></li><li><a href="../character-origins.html#dwarf">矮人</a></li><li><a href="../character-origins.html#elf">精靈</a></li><li><a href="../character-origins.html#gnome">侏儒</a></li><li><a href="../character-origins.html#goliath">歌利亞</a></li><li><a href="../character-origins.html#halfling">半身人</a></li><li><a href="../character-origins.html#human">人類</a></li><li><a href="../character-origins.html#orc">獸人</a></li><li><a href="../character-origins.html#tiefling">提夫林</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../feats.html">專長</a><details><summary aria-label="專長"></summary><ul><li><a href="../feats.html#feat-descriptions">專長描述</a><details><summary aria-label="專長描述"></summary><ul><li><a href="../feats.html#origin-feats">起源專長</a></li><li><a href="../feats.html#general-feats">通用專長</a></li><li><a href="../feats.html#fighting-style-feats">戰鬥風格專長</a></li><li><a href="../feats.html#epic-boon-feats">傳奇恩惠專長</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../equipment.html">裝備</a><details><summary aria-label="裝備"></summary><ul><li><a href="../equipment.html#coins">錢幣</a></li><li><a href="../equipment.html#weapons">武器</a><details><summary aria-label="武器"></summary><ul><li><a href="../equipment.html#properties">詞條</a></li><li><a href="../equipment.html#mastery-properties">精通詞條</a></li></ul></details></li><li><a href="../equipment.html#armor">護甲</a></li><li><a href="../equipment.html#tools">工具</a></li><li><a href="../equipment.html#adventuring-gear">冒險裝備</a></li><li><a href="../equipment.html#mounts-and-vehicles">坐騎與載具</a></li><li><a href="../equipment.html#lifestyle-expenses">生活開支</a></li><li><a href="../equipment.html#food-drink-and-lodging">飲食與住宿</a></li><li><a href="../equipment.html#hirelings">僱工</a></li><li><a href="../equipment.html#spellcasting">施法</a></li><li><a href="../equipment.html#magic-items">魔法物品</a></li><li><a href="../equipment.html#crafting-nonmagical-items">製造非魔法物品</a></li><li><a href="../equipment.html#brewing-potions-of-healing">釀造治療藥水</a></li><li><a href="../equipment.html#scribing-spell-scrolls">抄錄法術卷軸</a></li></ul></details></li>
+<li class="chapter"><a href="../spells.html">法術</a><details><summary aria-label="法術"></summary><ul><li><a href="../spells.html#gaining-spells">獲得法術</a></li><li><a href="../spells.html#casting-spells">施展法術</a></li><li><a href="../spells.html#spell-descriptions">法術詳述</a><details><summary aria-label="法術詳述"></summary><ul><li><ul class="letters"><li class="browse"><a href="../spells/list.html">法術一覽</a></li><li><a href="../spells/a.html">A</a></li><li><a href="../spells/b.html">B</a></li><li><a href="../spells/c.html">C</a></li><li><a href="../spells/d.html">D</a></li><li><a href="../spells/e.html">E</a></li><li><a href="../spells/f.html">F</a></li><li><a href="../spells/g.html">G</a></li><li><a href="../spells/h.html">H</a></li><li><a href="../spells/i.html">I</a></li><li><a href="../spells/j.html">J</a></li><li><a href="../spells/k.html">K</a></li><li><a href="../spells/l.html">L</a></li><li><a href="../spells/m.html">M</a></li><li><a href="../spells/n.html">N</a></li><li><a href="../spells/p.html">P</a></li><li><a href="../spells/r.html">R</a></li><li><a href="../spells/s.html">S</a></li><li><a href="../spells/t.html">T</a></li><li><a href="../spells/u.html">U</a></li><li><a href="../spells/v.html">V</a></li><li><a href="../spells/w.html">W</a></li><li><a href="../spells/z.html">Z</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../rules-glossary.html">術語彙編</a><details><summary aria-label="術語彙編"></summary><ul><li><ul class="letters"><li class="browse"><a href="../rules-glossary/list.html">術語一覽</a></li><li><a href="../rules-glossary/a.html">A</a></li><li><a href="../rules-glossary/b.html">B</a></li><li><a href="../rules-glossary/c.html">C</a></li><li><a href="../rules-glossary/d.html">D</a></li><li><a href="../rules-glossary/e.html">E</a></li><li><a href="../rules-glossary/f.html">F</a></li><li><a href="../rules-glossary/g.html">G</a></li><li><a href="../rules-glossary/h.html">H</a></li><li><a href="../rules-glossary/i.html">I</a></li><li><a href="../rules-glossary/j.html">J</a></li><li><a href="../rules-glossary/k.html">K</a></li><li><a href="../rules-glossary/l.html">L</a></li><li><a href="../rules-glossary/m.html">M</a></li><li><a href="../rules-glossary/n.html">N</a></li><li><a href="../rules-glossary/o.html">O</a></li><li><a href="../rules-glossary/p.html">P</a></li><li><a href="../rules-glossary/r.html">R</a></li><li><a href="../rules-glossary/s.html">S</a></li><li><a href="../rules-glossary/t.html">T</a></li><li><a href="../rules-glossary/u.html">U</a></li><li><a href="../rules-glossary/v.html">V</a></li><li><a href="../rules-glossary/w.html">W</a></li></ul></li></ul></details></li>
+<li class="chapter"><a href="../gameplay-toolbox.html">Gameplay 工具箱</a><details><summary aria-label="Gameplay 工具箱"></summary><ul><li><a href="../gameplay-toolbox.html#travel-pace">旅行步調</a></li><li><a href="../gameplay-toolbox.html#creating-a-background">創建背景</a></li><li><a href="../gameplay-toolbox.html#curses-and-magical-contagions">詛咒與魔法疫病</a><details><summary aria-label="詛咒與魔法疫病"></summary><ul><li><a href="../gameplay-toolbox.html#curses">詛咒</a></li><li><a href="../gameplay-toolbox.html#magical-contagions">魔法疫病</a></li></ul></details></li><li><a href="../gameplay-toolbox.html#environmental-effects">環境影響</a></li><li><a href="../gameplay-toolbox.html#fear-and-mental-stress">恐懼與精神壓力</a><details><summary aria-label="恐懼與精神壓力"></summary><ul><li><a href="../gameplay-toolbox.html#fear-effects">恐懼效應</a></li><li><a href="../gameplay-toolbox.html#mental-stress-effects">精神壓力效應</a></li></ul></details></li><li><a href="../gameplay-toolbox.html#poison">毒藥</a></li><li><a href="../gameplay-toolbox.html#traps">陷阱</a></li><li><a href="../gameplay-toolbox.html#combat-encounters">戰鬥遭遇</a></li></ul></details></li>
+<li class="chapter current"><a href="../magic-items.html">魔法物品</a><details open><summary aria-label="魔法物品"></summary><ul><li><a href="../magic-items.html#magic-item-categories">魔法物品的類別</a></li><li><a href="../magic-items.html#magic-item-rarity">魔法物品的稀有度</a></li><li><a href="../magic-items.html#activating-a-magic-item">激活魔法物品</a></li><li><a href="../magic-items.html#the-next-dawn">「下個黎明」</a></li><li><a href="../magic-items.html#cursed-items">被詛咒的物品</a></li><li><a href="../magic-items.html#magic-item-resilience">魔法物品的耐久</a></li><li><a href="../magic-items.html#crafting-magic-items">製造魔法物品</a></li><li><a href="../magic-items.html#sentient-magic-items">智能魔法物品</a></li><li><a href="../magic-items.html#magic-items-a-z">魔法物品詳述</a><details open><summary aria-label="魔法物品詳述"></summary><ul><li><ul class="letters"><li class="browse"><a href="list.html">魔法物品一覽</a></li><li><a href="a.html">A</a></li><li><a href="b.html" aria-current="page">B</a></li><li><a href="c.html">C</a></li><li><a href="d.html">D</a></li><li><a href="e.html">E</a></li><li><a href="f.html">F</a></li><li><a href="g.html">G</a></li><li><a href="h.html">H</a></li><li><a href="i.html">I</a></li><li><a href="j.html">J</a></li><li><a href="l.html">L</a></li><li><a href="m.html">M</a></li><li><a href="n.html">N</a></li><li><a href="o.html">O</a></li><li><a href="p.html">P</a></li><li><a href="q.html">Q</a></li><li><a href="r.html">R</a></li><li><a href="s.html">S</a></li><li><a href="t.html">T</a></li><li><a href="u.html">U</a></li><li><a href="v.html">V</a></li><li><a href="w.html">W</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../monsters.html">怪物</a><details><summary aria-label="怪物"></summary><ul><li><a href="../monsters.html#stat-block-overview">數據卡概覽</a></li><li><a href="../monsters.html#parts-of-a-stat-block">數據卡的組成部分</a></li><li><a href="../monsters.html#running-a-monster">運作怪物</a></li></ul></details></li>
+<li class="chapter"><a href="../monsters-a-z.html">怪物 A–Z</a><details><summary aria-label="怪物 A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="../index-of-stat-blocks.html#source=monsters">怪物一覽</a></li><li><a href="../monsters-a-z/a.html">A</a></li><li><a href="../monsters-a-z/b.html">B</a></li><li><a href="../monsters-a-z/c.html">C</a></li><li><a href="../monsters-a-z/d.html">D</a></li><li><a href="../monsters-a-z/e.html">E</a></li><li><a href="../monsters-a-z/f.html">F</a></li><li><a href="../monsters-a-z/g.html">G</a></li><li><a href="../monsters-a-z/h.html">H</a></li><li><a href="../monsters-a-z/i.html">I</a></li><li><a href="../monsters-a-z/k.html">K</a></li><li><a href="../monsters-a-z/l.html">L</a></li><li><a href="../monsters-a-z/m.html">M</a></li><li><a href="../monsters-a-z/n.html">N</a></li><li><a href="../monsters-a-z/o.html">O</a></li><li><a href="../monsters-a-z/p.html">P</a></li><li><a href="../monsters-a-z/q.html">Q</a></li><li><a href="../monsters-a-z/r.html">R</a></li><li><a href="../monsters-a-z/s.html">S</a></li><li><a href="../monsters-a-z/t.html">T</a></li><li><a href="../monsters-a-z/u.html">U</a></li><li><a href="../monsters-a-z/v.html">V</a></li><li><a href="../monsters-a-z/w.html">W</a></li><li><a href="../monsters-a-z/x.html">X</a></li><li><a href="../monsters-a-z/z.html">Z</a></li></ul></li><li><a href="../monsters-a-z/a.html#aboleth">底棲魔魚</a></li><li><a href="../monsters-a-z/a.html#air-elemental">氣元素</a></li><li><a href="../monsters-a-z/a.html#animated-objects">活化物件</a><details><summary aria-label="活化物件"></summary><ul><li><a href="../monsters-a-z/a.html#animated-armor">活化盔甲</a></li><li><a href="../monsters-a-z/a.html#animated-flying-sword">活化凌空劍</a></li><li><a href="../monsters-a-z/a.html#animated-rug-of-smothering">活化悶人毯</a></li></ul></details></li><li><a href="../monsters-a-z/a.html#ankheg">掘地蟲</a></li><li><a href="../monsters-a-z/a.html#assassin">刺客</a></li><li><a href="../monsters-a-z/a.html#awakened-plants">啟蒙植物</a><details><summary aria-label="啟蒙植物"></summary><ul><li><a href="../monsters-a-z/a.html#awakened-shrub">啟蒙灌木</a></li><li><a href="../monsters-a-z/a.html#awakened-tree">啟蒙大樹</a></li></ul></details></li><li><a href="../monsters-a-z/a.html#axe-beak">斧嘴鳥</a></li><li><a href="../monsters-a-z/a.html#azer-sentinel">火矮人哨兵</a></li><li><a href="../monsters-a-z/b.html#balor">炎魔</a></li><li><a href="../monsters-a-z/b.html#bandits">匪徒</a><details><summary aria-label="匪徒"></summary><ul><li><a href="../monsters-a-z/b.html#bandit">匪徒</a></li><li><a href="../monsters-a-z/b.html#bandit-captain">匪幫隊長</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#barbed-devil">蝟魔</a></li><li><a href="../monsters-a-z/b.html#basilisk">石化蜥蜴</a></li><li><a href="../monsters-a-z/b.html#bearded-devil">鬚魔</a></li><li><a href="../monsters-a-z/b.html#behir">青足龍蛇</a></li><li><a href="../monsters-a-z/b.html#berserker">狂戰士</a></li><li><a href="../monsters-a-z/b.html#black-dragons">黑龍</a><details><summary aria-label="黑龍"></summary><ul><li><a href="../monsters-a-z/b.html#black-dragon-wyrmling">黑龍雛龍</a></li><li><a href="../monsters-a-z/b.html#young-black-dragon">青年黑龍</a></li><li><a href="../monsters-a-z/b.html#adult-black-dragon">成年黑龍</a></li><li><a href="../monsters-a-z/b.html#ancient-black-dragon">遠古黑龍</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#black-pudding">黑布丁</a></li><li><a href="../monsters-a-z/b.html#blink-dog">閃現犬</a></li><li><a href="../monsters-a-z/b.html#blue-dragons">藍龍</a><details><summary aria-label="藍龍"></summary><ul><li><a href="../monsters-a-z/b.html#blue-dragon-wyrmling">藍龍雛龍</a></li><li><a href="../monsters-a-z/b.html#young-blue-dragon">青年藍龍</a></li><li><a href="../monsters-a-z/b.html#adult-blue-dragon">成年藍龍</a></li><li><a href="../monsters-a-z/b.html#ancient-blue-dragon">遠古藍龍</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#bone-devil">骨魔</a></li><li><a href="../monsters-a-z/b.html#brass-dragons">黃銅龍</a><details><summary aria-label="黃銅龍"></summary><ul><li><a href="../monsters-a-z/b.html#brass-dragon-wyrmling">黃銅龍雛龍</a></li><li><a href="../monsters-a-z/b.html#young-brass-dragon">青年黃銅龍</a></li><li><a href="../monsters-a-z/b.html#adult-brass-dragon">成年黃銅龍</a></li><li><a href="../monsters-a-z/b.html#ancient-brass-dragon">遠古黃銅龍</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#bronze-dragons">青銅龍</a><details><summary aria-label="青銅龍"></summary><ul><li><a href="../monsters-a-z/b.html#bronze-dragon-wyrmling">青銅龍雛龍</a></li><li><a href="../monsters-a-z/b.html#young-bronze-dragon">青年青銅龍</a></li><li><a href="../monsters-a-z/b.html#adult-bronze-dragon">成年青銅龍</a></li><li><a href="../monsters-a-z/b.html#ancient-bronze-dragon">遠古青銅龍</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#bugbears">熊地精</a><details><summary aria-label="熊地精"></summary><ul><li><a href="../monsters-a-z/b.html#bugbear-stalker">熊地精追獵者</a></li><li><a href="../monsters-a-z/b.html#bugbear-warrior">熊地精武者</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#bulette">鯊蜥</a></li><li><a href="../monsters-a-z/c.html#centaur-trooper">人馬驃騎</a></li><li><a href="../monsters-a-z/c.html#chain-devil">鏈魔</a></li><li><a href="../monsters-a-z/c.html#chimera">奇美拉</a></li><li><a href="../monsters-a-z/c.html#chuul">甲伏怪</a></li><li><a href="../monsters-a-z/c.html#clay-golem">黏土魔像</a></li><li><a href="../monsters-a-z/c.html#cloaker">斗篷怪</a></li><li><a href="../monsters-a-z/c.html#cloud-giant">雲巨人</a></li><li><a href="../monsters-a-z/c.html#cockatrice">蛇雞</a></li><li><a href="../monsters-a-z/c.html#commoner">平民</a></li><li><a href="../monsters-a-z/c.html#copper-dragons">赤銅龍</a><details><summary aria-label="赤銅龍"></summary><ul><li><a href="../monsters-a-z/c.html#copper-dragon-wyrmling">赤銅龍雛龍</a></li><li><a href="../monsters-a-z/c.html#young-copper-dragon">青年赤銅龍</a></li><li><a href="../monsters-a-z/c.html#adult-copper-dragon">成年赤銅龍</a></li><li><a href="../monsters-a-z/c.html#ancient-copper-dragon">遠古赤銅龍</a></li></ul></details></li><li><a href="../monsters-a-z/c.html#couatl">羽蛇</a></li><li><a href="../monsters-a-z/c.html#swarm-of-crawling-claws">蠕行之爪集群</a></li><li><a href="../monsters-a-z/c.html#cultists">邪教徒</a><details><summary aria-label="邪教徒"></summary><ul><li><a href="../monsters-a-z/c.html#cultist">邪教徒</a></li><li><a href="../monsters-a-z/c.html#cultist-fanatic">邪教狂信者</a></li></ul></details></li><li><a href="../monsters-a-z/d.html#darkmantle">暗幕魔獸</a></li><li><a href="../monsters-a-z/d.html#death-dog">亡命惡犬</a></li><li><a href="../monsters-a-z/d.html#deva">天神使徒</a></li><li><a href="../monsters-a-z/d.html#djinni">氣巨靈</a></li><li><a href="../monsters-a-z/d.html#doppelganger">變形怪</a></li><li><a href="../monsters-a-z/d.html#dragon-turtle">龍龜</a></li><li><a href="../monsters-a-z/d.html#dretch">怯魔</a></li><li><a href="../monsters-a-z/d.html#drider">蛛化卓爾</a></li><li><a href="../monsters-a-z/d.html#druid">德魯伊</a></li><li><a href="../monsters-a-z/d.html#dryad">樹精</a></li><li><a href="../monsters-a-z/e.html#earth-elemental">土元素</a></li><li><a href="../monsters-a-z/e.html#efreeti">火巨靈</a></li><li><a href="../monsters-a-z/e.html#erinyes">罪魔</a></li><li><a href="../monsters-a-z/e.html#ettercap">伊特怪</a></li><li><a href="../monsters-a-z/e.html#ettin">雙頭巨人</a></li><li><a href="../monsters-a-z/f.html#fire-elemental">火元素</a></li><li><a href="../monsters-a-z/f.html#fire-giant">火巨人</a></li><li><a href="../monsters-a-z/f.html#flesh-golem">血肉魔像</a></li><li><a href="../monsters-a-z/f.html#frost-giant">霜巨人</a></li><li><a href="../monsters-a-z/f.html#fungi">真菌</a><details><summary aria-label="真菌"></summary><ul><li><a href="../monsters-a-z/f.html#shrieker-fungus">尖叫菌</a></li><li><a href="../monsters-a-z/f.html#violet-fungus">紫腐菌</a></li></ul></details></li><li><a href="../monsters-a-z/g.html#gargoyle">石像鬼</a></li><li><a href="../monsters-a-z/g.html#gelatinous-cube">凝膠方塊</a></li><li><a href="../monsters-a-z/g.html#ghast">妖鬼</a></li><li><a href="../monsters-a-z/g.html#ghost">幽魂</a></li><li><a href="../monsters-a-z/g.html#ghoul">食屍鬼</a></li><li><a href="../monsters-a-z/g.html#gibbering-mouther">囈語之口</a></li><li><a href="../monsters-a-z/g.html#glabrezu">迷誘魔</a></li><li><a href="../monsters-a-z/g.html#gladiator">角鬥士</a></li><li><a href="../monsters-a-z/g.html#gnoll-warrior">鬣狗人武者</a></li><li><a href="../monsters-a-z/g.html#goblins">地精</a><details><summary aria-label="地精"></summary><ul><li><a href="../monsters-a-z/g.html#goblin-minion">地精嘍囉</a></li><li><a href="../monsters-a-z/g.html#goblin-warrior">地精武者</a></li><li><a href="../monsters-a-z/g.html#goblin-boss">地精老大</a></li></ul></details></li><li><a href="../monsters-a-z/g.html#gold-dragons">金龍</a><details><summary aria-label="金龍"></summary><ul><li><a href="../monsters-a-z/g.html#gold-dragon-wyrmling">金龍雛龍</a></li><li><a href="../monsters-a-z/g.html#young-gold-dragon">青年金龍</a></li><li><a href="../monsters-a-z/g.html#adult-gold-dragon">成年金龍</a></li><li><a href="../monsters-a-z/g.html#ancient-gold-dragon">遠古金龍</a></li></ul></details></li><li><a href="../monsters-a-z/g.html#gorgon">石化鐵牛</a></li><li><a href="../monsters-a-z/g.html#gray-ooze">灰泥怪</a></li><li><a href="../monsters-a-z/g.html#green-dragons">綠龍</a><details><summary aria-label="綠龍"></summary><ul><li><a href="../monsters-a-z/g.html#green-dragon-wyrmling">綠龍雛龍</a></li><li><a href="../monsters-a-z/g.html#young-green-dragon">青年綠龍</a></li><li><a href="../monsters-a-z/g.html#adult-green-dragon">成年綠龍</a></li><li><a href="../monsters-a-z/g.html#ancient-green-dragon">遠古綠龍</a></li></ul></details></li><li><a href="../monsters-a-z/g.html#green-hag">綠鬼婆</a></li><li><a href="../monsters-a-z/g.html#grick">穴居攫怪</a></li><li><a href="../monsters-a-z/g.html#griffon">獅鷲</a></li><li><a href="../monsters-a-z/g.html#grimlock">幽邃盲族</a></li><li><a href="../monsters-a-z/g.html#guardian-naga">守秘納迦</a></li><li><a href="../monsters-a-z/g.html#guards">警衛</a><details><summary aria-label="警衛"></summary><ul><li><a href="../monsters-a-z/g.html#guard">警衛</a></li><li><a href="../monsters-a-z/g.html#guard-captain">警衛隊長</a></li></ul></details></li><li><a href="../monsters-a-z/h.html#half-dragon">半龍</a></li><li><a href="../monsters-a-z/h.html#harpy">鳥妖</a></li><li><a href="../monsters-a-z/h.html#hell-hound">地獄犬</a></li><li><a href="../monsters-a-z/h.html#hezrou">狂蟾魔</a></li><li><a href="../monsters-a-z/h.html#hill-giant">山丘巨人</a></li><li><a href="../monsters-a-z/h.html#hippogriff">駿鷹</a></li><li><a href="../monsters-a-z/h.html#hobgoblins">大地精</a><details><summary aria-label="大地精"></summary><ul><li><a href="../monsters-a-z/h.html#hobgoblin-warrior">大地精武者</a></li><li><a href="../monsters-a-z/h.html#hobgoblin-captain">大地精長官</a></li></ul></details></li><li><a href="../monsters-a-z/h.html#homunculus">人工生命體</a></li><li><a href="../monsters-a-z/h.html#horned-devil">角魔</a></li><li><a href="../monsters-a-z/h.html#hydra">多頭蛇</a></li><li><a href="../monsters-a-z/i.html#ice-devil">冰魔</a></li><li><a href="../monsters-a-z/i.html#imp">小魔鬼</a></li><li><a href="../monsters-a-z/i.html#incubus">夢魔</a></li><li><a href="../monsters-a-z/i.html#invisible-stalker">隱形追獵者</a></li><li><a href="../monsters-a-z/i.html#iron-golem">鐵魔像</a></li><li><a href="../monsters-a-z/k.html#knight">騎士</a></li><li><a href="../monsters-a-z/k.html#kobold-warrior">狗頭人武者</a></li><li><a href="../monsters-a-z/k.html#kraken">克拉肯</a></li><li><a href="../monsters-a-z/l.html#lamia">拉迷亞</a></li><li><a href="../monsters-a-z/l.html#lemure">劣魔</a></li><li><a href="../monsters-a-z/l.html#lich">巫妖</a></li><li><a href="../monsters-a-z/m.html#mages">魔法師</a><details><summary aria-label="魔法師"></summary><ul><li><a href="../monsters-a-z/m.html#mage">魔法師</a></li><li><a href="../monsters-a-z/m.html#archmage">大法師</a></li></ul></details></li><li><a href="../monsters-a-z/m.html#magmin">火童</a></li><li><a href="../monsters-a-z/m.html#manticore">刺尾獅</a></li><li><a href="../monsters-a-z/m.html#marilith">六臂蛇魔</a></li><li><a href="../monsters-a-z/m.html#medusa">美杜莎</a></li><li><a href="../monsters-a-z/m.html#mephits">魔蝠</a><details><summary aria-label="魔蝠"></summary><ul><li><a href="../monsters-a-z/m.html#dust-mephit">塵魔蝠</a></li><li><a href="../monsters-a-z/m.html#ice-mephit">冰魔蝠</a></li><li><a href="../monsters-a-z/m.html#magma-mephit">熔岩魔蝠</a></li><li><a href="../monsters-a-z/m.html#steam-mephit">蒸汽魔蝠</a></li></ul></details></li><li><a href="../monsters-a-z/m.html#merfolk-skirmisher">巡海人魚</a></li><li><a href="../monsters-a-z/m.html#merrow">梅洛</a></li><li><a href="../monsters-a-z/m.html#mimic">擬身怪</a></li><li><a href="../monsters-a-z/m.html#minotaur-of-baphomet">巴弗滅的牛頭人</a></li><li><a href="../monsters-a-z/m.html#mummies">木乃伊</a><details><summary aria-label="木乃伊"></summary><ul><li><a href="../monsters-a-z/m.html#mummy">木乃伊</a></li><li><a href="../monsters-a-z/m.html#mummy-lord">木乃伊領主</a></li></ul></details></li><li><a href="../monsters-a-z/n.html#nalfeshnee">判魂魔</a></li><li><a href="../monsters-a-z/n.html#night-hag">夜鬼婆</a></li><li><a href="../monsters-a-z/n.html#nightmare">夢魘</a></li><li><a href="../monsters-a-z/n.html#noble">貴族</a></li><li><a href="../monsters-a-z/o.html#ochre-jelly">赭果凍</a></li><li><a href="../monsters-a-z/o.html#ogre">食人魔</a></li><li><a href="../monsters-a-z/o.html#oni">惡鬼</a></li><li><a href="../monsters-a-z/o.html#otyugh">食腐獸</a></li><li><a href="../monsters-a-z/o.html#owlbear">梟熊</a></li><li><a href="../monsters-a-z/p.html#pegasus">天馬</a></li><li><a href="../monsters-a-z/p.html#phase-spider">相位蜘蛛</a></li><li><a href="../monsters-a-z/p.html#pirates">海盜</a><details><summary aria-label="海盜"></summary><ul><li><a href="../monsters-a-z/p.html#pirate">海盜</a></li><li><a href="../monsters-a-z/p.html#pirate-captain">海盜船長</a></li></ul></details></li><li><a href="../monsters-a-z/p.html#pit-fiend">深獄煉魔</a></li><li><a href="../monsters-a-z/p.html#planetar">星天神使</a></li><li><a href="../monsters-a-z/p.html#priests">祭司</a><details><summary aria-label="祭司"></summary><ul><li><a href="../monsters-a-z/p.html#priest-acolyte">侍祭僧侶</a></li><li><a href="../monsters-a-z/p.html#priest">祭司</a></li></ul></details></li><li><a href="../monsters-a-z/p.html#pseudodragon">偽龍</a></li><li><a href="../monsters-a-z/p.html#purple-worm">紫蟲</a></li><li><a href="../monsters-a-z/q.html#quasit">小惡魔</a></li><li><a href="../monsters-a-z/r.html#rakshasa">羅剎</a></li><li><a href="../monsters-a-z/r.html#red-dragons">紅龍</a><details><summary aria-label="紅龍"></summary><ul><li><a href="../monsters-a-z/r.html#red-dragon-wyrmling">紅龍雛龍</a></li><li><a href="../monsters-a-z/r.html#young-red-dragon">青年紅龍</a></li><li><a href="../monsters-a-z/r.html#adult-red-dragon">成年紅龍</a></li><li><a href="../monsters-a-z/r.html#ancient-red-dragon">遠古紅龍</a></li></ul></details></li><li><a href="../monsters-a-z/r.html#remorhaz">百足魔獸</a></li><li><a href="../monsters-a-z/r.html#roc">鵬鳥</a></li><li><a href="../monsters-a-z/r.html#roper">石繩怪</a></li><li><a href="../monsters-a-z/r.html#rust-monster">鏽蝕怪</a></li><li><a href="../monsters-a-z/s.html#sahuagin-warrior">鯊華武者</a></li><li><a href="../monsters-a-z/s.html#salamander">火蜥蜴</a></li><li><a href="../monsters-a-z/s.html#satyr">半羊人</a></li><li><a href="../monsters-a-z/s.html#scout">斥候</a></li><li><a href="../monsters-a-z/s.html#sea-hag">海鬼婆</a></li><li><a href="../monsters-a-z/s.html#shadow">幽影</a></li><li><a href="../monsters-a-z/s.html#shambling-mound">蔓生怪</a></li><li><a href="../monsters-a-z/s.html#shield-guardian">盾衛</a></li><li><a href="../monsters-a-z/s.html#silver-dragons">銀龍</a><details><summary aria-label="銀龍"></summary><ul><li><a href="../monsters-a-z/s.html#silver-dragon-wyrmling">銀龍雛龍</a></li><li><a href="../monsters-a-z/s.html#young-silver-dragon">青年銀龍</a></li><li><a href="../monsters-a-z/s.html#adult-silver-dragon">成年銀龍</a></li><li><a href="../monsters-a-z/s.html#ancient-silver-dragon">遠古銀龍</a></li></ul></details></li><li><a href="../monsters-a-z/s.html#skeletons">骷髏</a><details><summary aria-label="骷髏"></summary><ul><li><a href="../monsters-a-z/s.html#skeleton">骷髏</a></li><li><a href="../monsters-a-z/s.html#warhorse-skeleton">戰馬骷髏</a></li><li><a href="../monsters-a-z/s.html#minotaur-skeleton">牛頭人骷髏</a></li></ul></details></li><li><a href="../monsters-a-z/s.html#solar">熾天神使</a></li><li><a href="../monsters-a-z/s.html#specter">惡靈</a></li><li><a href="../monsters-a-z/s.html#sphinxes">斯芬克斯</a><details><summary aria-label="斯芬克斯"></summary><ul><li><a href="../monsters-a-z/s.html#sphinx-of-wonder">求索斯芬克斯</a></li><li><a href="../monsters-a-z/s.html#sphinx-of-lore">曉諭斯芬克斯</a></li><li><a href="../monsters-a-z/s.html#sphinx-of-valor">勇氣斯芬克斯</a></li></ul></details></li><li><a href="../monsters-a-z/s.html#spirit-naga">陰魂納迦</a></li><li><a href="../monsters-a-z/s.html#sprite">小仙靈</a></li><li><a href="../monsters-a-z/s.html#spy">間諜</a></li><li><a href="../monsters-a-z/s.html#stirge">蚊蝠</a></li><li><a href="../monsters-a-z/s.html#stone-giant">石巨人</a></li><li><a href="../monsters-a-z/s.html#stone-golem">石魔像</a></li><li><a href="../monsters-a-z/s.html#storm-giant">風暴巨人</a></li><li><a href="../monsters-a-z/s.html#succubus">魅魔</a></li><li><a href="../monsters-a-z/t.html#tarrasque">泰拉斯奎</a></li><li><a href="../monsters-a-z/t.html#toughs">打手</a><details><summary aria-label="打手"></summary><ul><li><a href="../monsters-a-z/t.html#tough">打手</a></li><li><a href="../monsters-a-z/t.html#tough-boss">打手老大</a></li></ul></details></li><li><a href="../monsters-a-z/t.html#treant">樹人</a></li><li><a href="../monsters-a-z/t.html#troll">巨魔</a></li><li><a href="../monsters-a-z/t.html#troll-limb">巨魔斷肢</a></li><li><a href="../monsters-a-z/u.html#unicorn">獨角獸</a></li><li><a href="../monsters-a-z/v.html#vampires">吸血鬼</a><details><summary aria-label="吸血鬼"></summary><ul><li><a href="../monsters-a-z/v.html#vampire-familiar">血僕</a></li><li><a href="../monsters-a-z/v.html#vampire-spawn">初生吸血鬼</a></li><li><a href="../monsters-a-z/v.html#vampire">吸血鬼</a></li></ul></details></li><li><a href="../monsters-a-z/v.html#vrock">鷲魔</a></li><li><a href="../monsters-a-z/w.html#warriors">武者</a></li><li><a href="../monsters-a-z/w.html#warrior-infantry">新晉武者</a></li><li><a href="../monsters-a-z/w.html#warrior-veteran">歷戰武者</a></li><li><a href="../monsters-a-z/w.html#water-elemental">水元素</a></li><li><a href="../monsters-a-z/w.html#werebear">熊人</a></li><li><a href="../monsters-a-z/w.html#wereboar">野豬人</a></li><li><a href="../monsters-a-z/w.html#wererat">鼠人</a></li><li><a href="../monsters-a-z/w.html#weretiger">虎人</a></li><li><a href="../monsters-a-z/w.html#werewolf">狼人</a></li><li><a href="../monsters-a-z/w.html#white-dragons">白龍</a><details><summary aria-label="白龍"></summary><ul><li><a href="../monsters-a-z/w.html#white-dragon-wyrmling">白龍雛龍</a></li><li><a href="../monsters-a-z/w.html#young-white-dragon">青年白龍</a></li><li><a href="../monsters-a-z/w.html#adult-white-dragon">成年白龍</a></li><li><a href="../monsters-a-z/w.html#ancient-white-dragon">遠古白龍</a></li></ul></details></li><li><a href="../monsters-a-z/w.html#wight">屍妖</a></li><li><a href="../monsters-a-z/w.html#will-o-wisp">鬼火</a></li><li><a href="../monsters-a-z/w.html#winter-wolf">冬狼</a></li><li><a href="../monsters-a-z/w.html#worg">座狼</a></li><li><a href="../monsters-a-z/w.html#wraith">邪靈</a></li><li><a href="../monsters-a-z/w.html#wyvern">飛龍</a></li><li><a href="../monsters-a-z/x.html#xorn">石鼎獸</a></li><li><a href="../monsters-a-z/z.html#zombies">喪屍</a><details><summary aria-label="喪屍"></summary><ul><li><a href="../monsters-a-z/z.html#zombie">喪屍</a></li><li><a href="../monsters-a-z/z.html#ogre-zombie">食人魔喪屍</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../animals.html">動物 A–Z</a><details><summary aria-label="動物 A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="../index-of-stat-blocks.html#source=animals">動物一覽</a></li><li><a href="../animals/a.html">A</a></li><li><a href="../animals/b.html">B</a></li><li><a href="../animals/c.html">C</a></li><li><a href="../animals/d.html">D</a></li><li><a href="../animals/e.html">E</a></li><li><a href="../animals/f.html">F</a></li><li><a href="../animals/g.html">G</a></li><li><a href="../animals/h.html">H</a></li><li><a href="../animals/j.html">J</a></li><li><a href="../animals/k.html">K</a></li><li><a href="../animals/l.html">L</a></li><li><a href="../animals/m.html">M</a></li><li><a href="../animals/o.html">O</a></li><li><a href="../animals/p.html">P</a></li><li><a href="../animals/r.html">R</a></li><li><a href="../animals/s.html">S</a></li><li><a href="../animals/t.html">T</a></li><li><a href="../animals/v.html">V</a></li><li><a href="../animals/w.html">W</a></li></ul></li><li><a href="../animals/a.html#allosaurus">異特龍</a></li><li><a href="../animals/a.html#ankylosaurus">甲龍</a></li><li><a href="../animals/a.html#ape">猿</a></li><li><a href="../animals/a.html#archelon">帝龜</a></li><li><a href="../animals/b.html#baboon">狒狒</a></li><li><a href="../animals/b.html#badger">獾</a></li><li><a href="../animals/b.html#bat">蝙蝠</a></li><li><a href="../animals/b.html#black-bear">黑熊</a></li><li><a href="../animals/b.html#blood-hawk">血鷹</a></li><li><a href="../animals/b.html#boar">野豬</a></li><li><a href="../animals/b.html#brown-bear">棕熊</a></li><li><a href="../animals/c.html#camel">駱駝</a></li><li><a href="../animals/c.html#cat">貓</a></li><li><a href="../animals/c.html#constrictor-snake">蟒蛇</a></li><li><a href="../animals/c.html#crab">蟹</a></li><li><a href="../animals/c.html#crocodile">鱷魚</a></li><li><a href="../animals/d.html#deer">鹿</a></li><li><a href="../animals/d.html#dire-wolf">恐狼</a></li><li><a href="../animals/d.html#draft-horse">馱用馬</a></li><li><a href="../animals/e.html#eagle">鷹</a></li><li><a href="../animals/e.html#elephant">象</a></li><li><a href="../animals/e.html#elk">赤鹿</a></li><li><a href="../animals/f.html#flying-snake">飛蛇</a></li><li><a href="../animals/f.html#frog">蛙</a></li><li><a href="../animals/g.html#giant-ape">巨猿</a></li><li><a href="../animals/g.html#giant-badger">巨獾</a></li><li><a href="../animals/g.html#giant-bat">巨蝙蝠</a></li><li><a href="../animals/g.html#giant-boar">巨野豬</a></li><li><a href="../animals/g.html#giant-centipede">巨蜈蚣</a></li><li><a href="../animals/g.html#giant-constrictor-snake">巨蟒蛇</a></li><li><a href="../animals/g.html#giant-crab">巨蟹</a></li><li><a href="../animals/g.html#giant-crocodile">巨鱷魚</a></li><li><a href="../animals/g.html#giant-eagle">巨鷹</a></li><li><a href="../animals/g.html#giant-elk">巨赤鹿</a></li><li><a href="../animals/g.html#giant-fire-beetle">巨火甲蟲</a></li><li><a href="../animals/g.html#giant-frog">巨蛙</a></li><li><a href="../animals/g.html#giant-goat">巨山羊</a></li><li><a href="../animals/g.html#giant-hyena">巨鬣狗</a></li><li><a href="../animals/g.html#giant-lizard">巨蜥蜴</a></li><li><a href="../animals/g.html#giant-octopus">巨章魚</a></li><li><a href="../animals/g.html#giant-owl">巨貓頭鷹</a></li><li><a href="../animals/g.html#giant-rat">巨鼠</a></li><li><a href="../animals/g.html#giant-scorpion">巨蠍</a></li><li><a href="../animals/g.html#giant-seahorse">巨海馬</a></li><li><a href="../animals/g.html#giant-shark">巨鯊</a></li><li><a href="../animals/g.html#giant-spider">巨蜘蛛</a></li><li><a href="../animals/g.html#giant-toad">巨蟾蜍</a></li><li><a href="../animals/g.html#giant-venomous-snake">巨毒蛇</a></li><li><a href="../animals/g.html#giant-vulture">巨禿鷲</a></li><li><a href="../animals/g.html#giant-wasp">巨黃蜂</a></li><li><a href="../animals/g.html#giant-weasel">巨鼬</a></li><li><a href="../animals/g.html#giant-wolf-spider">巨狼蛛</a></li><li><a href="../animals/g.html#goat">山羊</a></li><li><a href="../animals/h.html#hawk">隼</a></li><li><a href="../animals/h.html#hippopotamus">河馬</a></li><li><a href="../animals/h.html#hunter-shark">尋獵鯊</a></li><li><a href="../animals/h.html#hyena">鬣狗</a></li><li><a href="../animals/j.html#jackal">胡狼</a></li><li><a href="../animals/k.html#killer-whale">虎鯨</a></li><li><a href="../animals/l.html#lion">獅子</a></li><li><a href="../animals/l.html#lizard">蜥蜴</a></li><li><a href="../animals/m.html#mammoth">猛獁</a></li><li><a href="../animals/m.html#mastiff">獒犬</a></li><li><a href="../animals/m.html#mule">騾</a></li><li><a href="../animals/o.html#octopus">章魚</a></li><li><a href="../animals/o.html#owl">貓頭鷹</a></li><li><a href="../animals/p.html#panther">豹</a></li><li><a href="../animals/p.html#piranha">食人魚</a></li><li><a href="../animals/p.html#plesiosaurus">蛇頸龍</a></li><li><a href="../animals/p.html#polar-bear">白熊</a></li><li><a href="../animals/p.html#pony">矮種馬</a></li><li><a href="../animals/p.html#pteranodon">無齒翼龍</a></li><li><a href="../animals/r.html#rat">鼠</a></li><li><a href="../animals/r.html#raven">渡鴉</a></li><li><a href="../animals/r.html#reef-shark">礁鯊</a></li><li><a href="../animals/r.html#rhinoceros">犀牛</a></li><li><a href="../animals/r.html#riding-horse">乘用馬</a></li><li><a href="../animals/s.html#saber-toothed-tiger">劍齒虎</a></li><li><a href="../animals/s.html#scorpion">蠍</a></li><li><a href="../animals/s.html#seahorse">海馬</a></li><li><a href="../animals/s.html#spider">蜘蛛</a></li><li><a href="../animals/s.html#swarm-of-bats">蝙蝠集群</a></li><li><a href="../animals/s.html#swarm-of-insects">昆蟲集群</a></li><li><a href="../animals/s.html#swarm-of-piranhas">食人魚集群</a></li><li><a href="../animals/s.html#swarm-of-rats">鼠集群</a></li><li><a href="../animals/s.html#swarm-of-ravens">渡鴉集群</a></li><li><a href="../animals/s.html#swarm-of-venomous-snakes">毒蛇集群</a></li><li><a href="../animals/t.html#tiger">虎</a></li><li><a href="../animals/t.html#triceratops">三角龍</a></li><li><a href="../animals/t.html#tyrannosaurus-rex">霸王龍</a></li><li><a href="../animals/v.html#venomous-snake">毒蛇</a></li><li><a href="../animals/v.html#vulture">禿鷲</a></li><li><a href="../animals/w.html#warhorse">戰馬</a></li><li><a href="../animals/w.html#weasel">鼬</a></li><li><a href="../animals/w.html#wolf">狼</a></li></ul></details></li>
+<li class="chapter"><a href="../index-of-stat-blocks.html">數據卡一覽</a></li>
+</ul>
+</nav>
+<div class="scrim"></div>
+<main id="main" class="main">
+<article class="doc">
+<p class="eyebrow"><a href="../magic-items.html">魔法物品</a></p>
+<h1 class="chapter" id="b">魔法物品：B</h1>
+<details class="toc-inline">
+<summary>本頁目錄</summary>
+<ul>
+<li class="lvl-0"><a href="#bag-of-beans">魔豆之袋</a></li>
+<li class="lvl-0"><a href="#bag-of-devouring">吞噬袋</a></li>
+<li class="lvl-0"><a href="#bag-of-holding">次元袋</a></li>
+<li class="lvl-0"><a href="#bag-of-tricks">魔術袋</a></li>
+<li class="lvl-0"><a href="#bead-of-force">力場珠</a></li>
+<li class="lvl-0"><a href="#bead-of-nourishment">營養珠</a></li>
+<li class="lvl-0"><a href="#belt-of-dwarvenkind">矮人腰帶</a></li>
+<li class="lvl-0"><a href="#belt-of-giant-strength">巨人之力腰帶</a></li>
+<li class="lvl-0"><a href="#berserker-axe">狂戰斧</a></li>
+<li class="lvl-0"><a href="#boots-of-elvenkind">精靈之靴</a></li>
+<li class="lvl-0"><a href="#boots-of-levitation">浮空之靴</a></li>
+<li class="lvl-0"><a href="#boots-of-speed">速度之靴</a></li>
+<li class="lvl-0"><a href="#boots-of-striding-and-springing">跳跑之靴</a></li>
+<li class="lvl-0"><a href="#boots-of-the-winterlands">雪地之靴</a></li>
+<li class="lvl-0"><a href="#bowl-of-commanding-water-elementals">命令水元素水缽</a></li>
+<li class="lvl-0"><a href="#bracers-of-archery">射手護腕</a></li>
+<li class="lvl-0"><a href="#bracers-of-defense">防禦護腕</a></li>
+<li class="lvl-0"><a href="#brazier-of-commanding-fire-elementals">命令火元素火盆</a></li>
+<li class="lvl-0"><a href="#brooch-of-shielding">護盾胸針</a></li>
+<li class="lvl-0"><a href="#broom-of-flying">飛天掃帚</a></li>
+</ul>
+</details>
+<section class="item">
+<h4 id="bag-of-beans">魔豆之袋<span class="en" lang="en">Bag of Beans</span><a class="anchor" href="#bag-of-beans" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p211-b010">奇物，珍稀</p>
+<p id="p211-b011">這個厚布袋被發現時裝有3d4顆乾豆。無論裝有多少顆豆子，布袋都重半磅；當袋中不再有任何豆子時，它會變為非魔法物品。</p>
+<p id="p211-b012">如果你從袋中倒出一顆或更多豆子，它們會在以自身為中心、半徑10尺的球形區域內爆炸。所有倒出的豆子都會在爆炸中被摧毀，該球形區域內的每名生物（包括你）進行一次DC15的敏捷豁免，豁免失敗者將受到5d4點力場傷害，豁免成功則傷害減半。</p>
+<p id="p211-b013">如果你從袋中取出一顆豆子，將其種在泥土或沙子中，然後澆水，1分鐘後，這顆豆子會消失，並從種下它的地面產生一種效應。GM可以從下表中選擇一種效應，或隨機決定。</p>
+<div class="t-wrap">
+<table class="t" id="p211-b014">
+<thead>
+<tr><th scope="col" class="c" id="p211-b014.r1c1">1d100</th><th scope="col" class="w" id="p211-b014.r1c2">效應</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p211-b014.r2c1">01</td><td class="w" id="p211-b014.r2c2">長出5d4個毒蕈。如果有生物吃下一個毒蕈，擲任意一個骰子。如果骰值為奇數，食用者必須成功通過一次DC15的體質豁免，否則受到5d6點毒素傷害並陷入中毒狀態，持續1小時。如果骰值為偶數，食用者獲得5d6點臨時生命值，持續1小時。</td></tr>
+<tr><td class="c" id="p211-b014.r3c1">02-10</td><td class="w" id="p211-b014.r3c2">一股間歇泉噴湧而出，將水、啤酒、蛋黃醬、茶、醋、葡萄酒或油（由GM選擇）噴向30尺高的空中，持續1d4分鐘。</td></tr>
+<tr><td class="c" id="p211-b015.r2c1">11-20</td><td class="w" id="p211-b015.r2c2">長出一個<strong>樹人</strong>。擲任意一個骰子。如果骰值為奇數，該樹人的陣營為混亂邪惡。如果骰值為偶數，該樹人的陣營為混亂善良。</td></tr>
+<tr><td class="c" id="p211-b015.r3c1">21-30</td><td class="w" id="p211-b015.r3c2">一座與你相貌相似的石像從地面升起，它已被活化但無法移動，並會出言威脅你。如果你離開它，而之後有其他人走近，它會把你描述成最卑劣的惡棍，並指使這些新來者去找到你並攻擊你。如果你與石像身處同一存在位面，它會知道你在哪裡。24小時後，石像不再活化。</td></tr>
+<tr><td class="c" id="p211-b015.r4c1">31-40</td><td class="w" id="p211-b015.r4c2">一堆燃著綠色火焰的篝火驟然出現，燃燒24小時，或直至被撲滅。</td></tr>
+<tr><td class="c" id="p211-b015.r5c1">41-50</td><td class="w" id="p211-b015.r5c2">長出三株<strong>尖叫菌</strong>。</td></tr>
+<tr><td class="c" id="p211-b015.r6c1">51-60</td><td class="w" id="p211-b015.r6c2">爬出1d4+4隻亮粉色的蟾蜍。每當一隻蟾蜍被觸碰，它就會變成一隻由GM選擇、體型不超過大型的怪物，該怪物會依其陣營與天性行動。該怪物存在1分鐘，然後在一股亮粉色的煙霧中消失。</td></tr>
+<tr><td class="c" id="p211-b015.r7c1">61-70</td><td class="w" id="p211-b015.r7c2">一隻飢餓的<strong>鯊蜥</strong>從地下鑽出並發動攻擊。</td></tr>
+<tr><td class="c" id="p211-b015.r8c1">71-80</td><td class="w" id="p211-b015.r8c2">長出一棵果樹。樹上結有1d10+20個果實，其中1d8個果實的作用相當於隨機決定的藥水。這棵樹會在1小時後消失。摘下的果實會留存下來，其中的魔法會保留30日。</td></tr>
+<tr><td class="c" id="p211-b015.r9c1">81-90</td><td class="w" id="p211-b015.r9c2">冒出一窩1d4+3顆彩虹色的蛋。任何吃下一顆蛋的生物進行一次DC20的體質豁免。豁免成功則該生物最低的一項屬性值永久提升1，如果有多項屬性值同為最低，則從中隨機選擇一項。豁免失敗則該生物受到體內爆炸造成的10d6點力場傷害。</td></tr>
+<tr><td class="c" id="p211-b015.r10c1">91-95</td><td class="w" id="p211-b015.r10c2">一座底面60尺見方的金字塔破土而出。金字塔內有一間墓室，其中有一隻<strong>木乃伊</strong>、一名<strong>木乃伊領主</strong>或其他由GM選擇的亡靈。其石棺內裝有由GM選擇的寶藏。</td></tr>
+<tr><td class="c" id="p211-b015.r11c1">96-00</td><td class="w" id="p211-b015.r11c2">一株巨大的豆莖破土而出，長到由GM選擇的高度。豆莖頂端通往GM選擇的地方，例如一處壯麗的景觀、一座雲巨人的城堡，或另一個存在位面。</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="item">
+<h4 id="bag-of-devouring">吞噬袋<span class="en" lang="en">Bag of Devouring</span><a class="anchor" href="#bag-of-devouring" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p212-b002">奇物，極珍稀</p>
+<p id="p212-b003">這個袋子形似<em>次元袋Bag of Holding</em>，但實際上是某個巨大的異次元生物的進食口。將袋子內外翻轉即可關閉進食口。</p>
+<p id="p212-b004">與袋子相連的異次元生物能夠感知到放入袋中的任何東西。完全放入袋中的動物或植物性物質會被吞噬，永遠消失。當活體生物身體的一部分被放入袋中時（例如有人把手伸進袋中），該生物有50%的機率被拖入袋中。袋中的生物可以執行一個動作嘗試逃脫，成功通過一次DC15的力量（運動）檢定即可逃出。另一名生物可以執行一個動作將手伸進袋中，把一名生物拉出來，成功通過一次DC20的力量（運動）檢定即可做到，前提是拉人者自己沒有先被拖入袋中。任何在袋中開始其回合的生物都會被吞噬，其軀體被摧毀。</p>
+<p id="p212-b005">袋中可以存放無生命的物件，袋子可容納一立方尺這類物品。然而，袋子每日會有一次將其中的所有物件吞下，並將它們吐到另一個存在位面。具體時間與位面由GM決定。</p>
+<p id="p212-b006">如果袋子被戳破或撕裂，它就會被摧毀，其中的所有東西都會被傳送到星光位面上的一處隨機地點。</p>
+</section>
+<section class="item">
+<h4 id="bag-of-holding">次元袋<span class="en" lang="en">Bag of Holding</span><a class="anchor" href="#bag-of-holding" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p212-b008">奇物，非普通</p>
+<p id="p212-b009">這個袋子的內部空間比其外部尺寸大得多——內部約2尺見方、4尺深。袋子至多可以容納500磅的物品，其體積不超過64立方尺。無論裝了什麼，袋子都重5磅。從袋中取出一件物品需要執行一次操作動作。</p>
+<p id="p212-b010">如果袋子超載、被戳破或撕裂，它就會被摧毀，其中的物品會散落到星光位面各處。如果袋子被內外翻轉，其中的物品會完好無損地掉落出來，但袋子必須先恢復原狀才能再次使用。袋內的空氣足夠呼吸10分鐘，這段時長需除以袋內正在呼吸的生物數量。</p>
+<p id="p212-b011">將<em>次元袋Bag of Holding</em>放入由<em>°便利袋Handy Haversack</em>、<em>次元洞Portable Hole</em>或類似物品創造的異次元空間中，會立即摧毀這兩件物品，並打開一扇通往星光位面的傳送門。傳送門出現在其中一件物品被放入另一件物品的位置。以傳送門為中心、半徑10尺球形區域內的任何生物都會被吸入傳送門，並被送往星光位面中的一個隨機地點。隨後傳送門關閉。傳送門是單向的，且無法被再次開啟。</p>
+</section>
+<section class="item">
+<h4 id="bag-of-tricks">魔術袋<span class="en" lang="en">Bag of Tricks</span><a class="anchor" href="#bag-of-tricks" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p212-b013">奇物，非普通</p>
+<p id="p212-b014">這個袋子由灰色、鐵鏽色或棕褐色的布料製成，看起來空無一物。然而，把手伸進袋中，就會摸到一個毛茸茸的小物件。</p>
+<p id="p212-b015">你能夠以一個魔法動作從袋中取出這個毛茸茸的物件，並將其扔出至多20尺遠。物件落地時會變成一名生物，具體是哪種生物，由你在與袋子顏色對應的表中擲骰決定。該生物的數據卡見「<a href="../monsters.html">怪物</a>」。該生物會在下個黎明或其生命值降至0時消失。</p>
+<p id="p212-b016">該生物對你和你的盟友態度友好，並按你的先攻值在你之後立即行動。你可以使用附贈動作，命令該生物在其下個回合中如何移動以及執行何種動作，例如攻擊一名敵人。如果沒有接到這樣的命令，該生物會以符合其天性的方式行動。</p>
+<p id="p212-b017">從袋中取出三個毛茸茸的物件後，直至下個黎明，此袋子都無法再次使用。</p>
+<div class="t-wrap">
+<table class="t" id="p212-b019">
+<caption id="p212-b018">灰色魔術袋<span class="en" lang="en">Gray Bag of Tricks</span></caption>
+<thead>
+<tr><th scope="col" class="c" id="p212-b019.r1c1">1d8</th><th scope="col" id="p212-b019.r1c2">生物</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p212-b019.r2c1">1</td><td id="p212-b019.r2c2">鼬</td></tr>
+<tr><td class="c" id="p212-b019.r3c1">2</td><td id="p212-b019.r3c2">巨鼠</td></tr>
+<tr><td class="c" id="p212-b019.r4c1">3</td><td id="p212-b019.r4c2">獾</td></tr>
+<tr><td class="c" id="p212-b019.r5c1">4</td><td id="p212-b019.r5c2">野豬</td></tr>
+<tr><td class="c" id="p212-b019.r2c4">5</td><td id="p212-b019.r2c5">豹</td></tr>
+<tr><td class="c" id="p212-b019.r3c4">6</td><td id="p212-b019.r3c5">巨獾</td></tr>
+<tr><td class="c" id="p212-b019.r4c4">7</td><td id="p212-b019.r4c5">恐狼</td></tr>
+<tr><td class="c" id="p212-b019.r5c4">8</td><td id="p212-b019.r5c5">巨赤鹿</td></tr>
+</tbody>
+</table>
+</div>
+<div class="t-wrap">
+<table class="t" id="p212-b021">
+<caption id="p212-b020">鐵鏽色魔術袋<span class="en" lang="en">Rust Bag of Tricks</span></caption>
+<thead>
+<tr><th scope="col" class="c" id="p212-b021.r1c1">1d8</th><th scope="col" id="p212-b021.r1c2">生物</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p212-b021.r2c1">1</td><td id="p212-b021.r2c2">鼠</td></tr>
+<tr><td class="c" id="p212-b021.r3c1">2</td><td id="p212-b021.r3c2">貓頭鷹</td></tr>
+<tr><td class="c" id="p212-b021.r4c1">3</td><td id="p212-b021.r4c2">獒犬</td></tr>
+<tr><td class="c" id="p212-b021.r5c1">4</td><td id="p212-b021.r5c2">山羊</td></tr>
+<tr><td class="c" id="p212-b021.r2c4">5</td><td id="p212-b021.r2c5">巨山羊</td></tr>
+<tr><td class="c" id="p212-b021.r3c4">6</td><td id="p212-b021.r3c5">巨野豬</td></tr>
+<tr><td class="c" id="p212-b021.r4c4">7</td><td id="p212-b021.r4c5">獅子</td></tr>
+<tr><td class="c" id="p212-b021.r5c4">8</td><td id="p212-b021.r5c5">棕熊</td></tr>
+</tbody>
+</table>
+</div>
+<div class="t-wrap">
+<table class="t" id="p212-b023">
+<caption id="p212-b022">棕褐色魔術袋<span class="en" lang="en">Tan Bag of Tricks</span></caption>
+<thead>
+<tr><th scope="col" class="c" id="p212-b023.r1c1">1d8</th><th scope="col" id="p212-b023.r1c2">生物</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p212-b023.r2c1">1</td><td id="p212-b023.r2c2">胡狼</td></tr>
+<tr><td class="c" id="p212-b023.r3c1">2</td><td id="p212-b023.r3c2">猿</td></tr>
+<tr><td class="c" id="p212-b023.r4c1">3</td><td id="p212-b023.r4c2">狒狒</td></tr>
+<tr><td class="c" id="p212-b023.r5c1">4</td><td id="p212-b023.r5c2">斧嘴鳥</td></tr>
+<tr><td class="c" id="p212-b023.r2c4">5</td><td id="p212-b023.r2c5">黑熊</td></tr>
+<tr><td class="c" id="p212-b023.r3c4">6</td><td id="p212-b023.r3c5">巨鼬</td></tr>
+<tr><td class="c" id="p212-b023.r4c4">7</td><td id="p212-b023.r4c5">巨鬣狗</td></tr>
+<tr><td class="c" id="p212-b023.r5c4">8</td><td id="p212-b023.r5c5">虎</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="item">
+<h4 id="bead-of-force">力場珠<span class="en" lang="en">Bead of Force</span><a class="anchor" href="#bead-of-force" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p212-b025">奇物，珍稀</p>
+<p id="p212-b026">這顆黑色小球直徑3/4寸，重一盎司。通常會有1d4+4顆<em>力場珠Beads of Force</em>一同被發現。</p>
+<p id="p212-b027">你能夠以一個魔法動作將珠子扔出至多60尺遠。珠子在撞擊時於半徑10尺的球形區域內爆炸，並隨之被摧毀。該球形區域內的每名生物都必須成功通過一次DC15的敏捷豁免，否則受到5d4點力場傷害。隨後，一個透明的力場球體會將該區域封閉1分鐘。任何豁免失敗且完全處於該區域內的生物都會被困在這個球體內。豁免成功或部分處於該區域內的生物會被推離球體中心，直至它們不再位於球體內。只有可供呼吸的空氣能夠穿過球體的壁面。任何攻擊或其他效應都無法穿過。</p>
+<p id="p213-b001">被困在球體內的生物可以執行操作動作推動球體的壁面，使球體移動至多等於該生物速度一半的距離。球體可以被拿起，其魔法使它無論內部生物有多重都只重1磅。</p>
+</section>
+<section class="item">
+<h4 id="bead-of-nourishment">營養珠<span class="en" lang="en">Bead of Nourishment</span><a class="anchor" href="#bead-of-nourishment" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p213-b003">奇物，普通</p>
+<p id="p213-b004">這顆無味的膠狀珠子會在你的舌頭上溶化，並提供相當於1日份口糧的營養。</p>
+</section>
+<section class="item">
+<h4 id="belt-of-dwarvenkind">矮人腰帶<span class="en" lang="en">Belt of Dwarvenkind</span><a class="anchor" href="#belt-of-dwarvenkind" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p213-b006">奇物，珍稀（需同調）</p>
+<p id="p213-b007">著裝此腰帶期間，你獲得以下增益：</p>
+<p class="hang" id="p213-b008"><strong>矮人語<span class="en" lang="en">Dwarvish</span>。</strong>你懂得矮人語。</p>
+<p class="hang" id="p213-b009"><strong>矮人之友<span class="en" lang="en">Friend of Dwarvenkind</span>。</strong>你為與矮人及灰矮人互動而進行的魅力（說服）檢定具有優勢。</p>
+<p class="hang" id="p213-b010"><strong>剛毅<span class="en" lang="en">Toughness</span>。</strong>你的體質提升2，至多提升至20。</p>
+<p id="p213-b011">此外，與此腰帶同調期間，你每日黎明時都有50%的機率長出鬍鬚：如果你能長鬍鬚，就會長出滿臉鬍鬚；如果你已經有鬍鬚，則會長出更濃密的鬍鬚。</p>
+<p id="p213-b012">如果你不是矮人或灰矮人，著裝此腰帶期間，你還會獲得以下額外增益：</p>
+<p class="hang" id="p213-b013"><strong>黑暗視覺<span class="en" lang="en">Darkvision</span>。</strong>你具有60尺黑暗視覺。</p>
+<p class="hang" id="p213-b014"><strong>體魄<span class="en" lang="en">Resilience</span>。</strong>你具有對毒素傷害的抗性。你為避免或結束中毒狀態而進行的豁免檢定也具有優勢。</p>
+</section>
+<section class="item">
+<h4 id="belt-of-giant-strength">巨人之力腰帶<span class="en" lang="en">Belt of Giant Strength</span><a class="anchor" href="#belt-of-giant-strength" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p213-b016">奇物，多種稀有度（需同調）</p>
+<p id="p213-b017">著裝此腰帶期間，你的力量變為腰帶賦予的數值。該數值由巨人的類型決定（見下表）。如果你未著裝此腰帶時的力量已等於或高於腰帶賦予的數值，此物品對你沒有效果。</p>
+<div class="t-wrap">
+<table class="t" id="p213-b018">
+<thead>
+<tr><th scope="col" class="w" id="p213-b018.r1c1">腰帶</th><th scope="col" class="c" id="p213-b018.r1c2">力量</th><th scope="col" id="p213-b018.r1c3">稀有度</th></tr>
+</thead>
+<tbody>
+<tr><td class="w" id="p213-b018.r2c1"><em>巨人之力腰帶Belt of Giant Strength</em>（山丘巨人）</td><td class="c" id="p213-b018.r2c2">21</td><td id="p213-b018.r2c3">珍稀</td></tr>
+<tr><td class="w" id="p213-b018.r3c1"><em>巨人之力腰帶Belt of Giant Strength</em>（霜巨人或石巨人）</td><td class="c" id="p213-b018.r3c2">23</td><td id="p213-b018.r3c3">極珍稀</td></tr>
+<tr><td class="w" id="p213-b018.r4c1"><em>巨人之力腰帶Belt of Giant Strength</em>（火巨人）</td><td class="c" id="p213-b018.r4c2">25</td><td id="p213-b018.r4c3">極珍稀</td></tr>
+<tr><td class="w" id="p213-b018.r5c1"><em>巨人之力腰帶Belt of Giant Strength</em>（雲巨人）</td><td class="c" id="p213-b018.r5c2">27</td><td id="p213-b018.r5c3">傳說</td></tr>
+<tr><td class="w" id="p213-b018.r6c1"><em>巨人之力腰帶Belt of Giant Strength</em>（風暴巨人）</td><td class="c" id="p213-b018.r6c2">29</td><td id="p213-b018.r6c3">傳說</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="item">
+<h4 id="berserker-axe">狂戰斧<span class="en" lang="en">Berserker Axe</span><a class="anchor" href="#berserker-axe" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p213-b020">武器（戰斧、巨斧或戟），珍稀（需同調）</p>
+<p id="p213-b021">你使用這把魔法武器進行的攻擊檢定和傷害擲骰獲得+1加值。此外，與這把武器同調期間，你已達到的每個等級都會使你的生命值上限提升1。</p>
+<p id="p213-b022"><strong><em>詛咒<span class="en" lang="en">Curse</span>。</em></strong>這把武器受到了詛咒，與之同調會使詛咒延及你身。只要你仍受詛咒，你就不願與這把武器分開，始終將它放在觸手可及之處。你使用這把武器以外的武器進行的攻擊檢定也具有劣勢。</p>
+<p id="p213-b023">在你持有這把武器期間，每當另一名生物對你造成傷害，你都必須成功通過一次DC15的感知豁免，否則陷入狂怒。當你的回合開始時，如果你60尺內沒有任何你能看見或聽見的生物，這種狂怒狀態就會結束。</p>
+<p id="p213-b024">狂怒期間，你會將離你最近的、你能看見或聽見的生物視為你的敵人。如果有多個符合條件的生物，隨機選擇其中一個。在你的每個回合中，你都必須儘可能靠近該生物，並執行攻擊動作，以該生物為目標。如果你無法靠近到足以用這把武器攻擊該生物的距離，你的回合會在你用盡所有可用的移動力後結束。如果該生物死亡，或你再也無法看見或聽見它，則下一個離你最近的、你能看見或聽見的生物會成為你的新目標。</p>
+</section>
+<section class="item">
+<h4 id="boots-of-elvenkind">精靈之靴<span class="en" lang="en">Boots of Elvenkind</span><a class="anchor" href="#boots-of-elvenkind" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p213-b026">奇物，非普通</p>
+<p id="p213-b027">著裝這雙靴子期間，無論你在何種表面上移動，你的腳步都不會發出聲音。你進行的敏捷（隱匿）檢定也具有優勢。</p>
+</section>
+<section class="item">
+<h4 id="boots-of-levitation">浮空之靴<span class="en" lang="en">Boots of Levitation</span><a class="anchor" href="#boots-of-levitation" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p213-b029">奇物，珍稀（需同調）</p>
+<p id="p213-b030">著裝這雙靴子期間，你可以對自己施展<em>浮空術Levitate</em>。</p>
+</section>
+<section class="item">
+<h4 id="boots-of-speed">速度之靴<span class="en" lang="en">Boots of Speed</span><a class="anchor" href="#boots-of-speed" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p214-b002">奇物，珍稀（需同調）</p>
+<p id="p214-b003">著裝這雙靴子期間，你可以使用附贈動作讓靴跟相互碰擊。如果你這樣做，靴子會使你的速度加倍，並且任何對你進行藉機攻擊的生物，其攻擊檢定都具有劣勢。如果你再次碰擊靴跟，就會結束此效應。</p>
+<p id="p214-b004">當你使用這雙靴子的詞條累計達10分鐘後，其魔法便不再對你起作用，直至你完成長休。</p>
+</section>
+<section class="item">
+<h4 id="boots-of-striding-and-springing">跳跑之靴<span class="en" lang="en">Boots of Striding and Springing</span><a class="anchor" href="#boots-of-striding-and-springing" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p214-b006">奇物，非普通（需同調）</p>
+<p id="p214-b007">著裝這雙靴子期間，你的速度變為30尺，除非你原本的速度更高；並且你的速度不會因你攜帶的重量超出載重或著裝重型護甲而降低。</p>
+<p id="p214-b008">每個你的回合一次，你可以只消耗10尺移動力來跳躍至多30尺。</p>
+</section>
+<section class="item">
+<h4 id="boots-of-the-winterlands">雪地之靴<span class="en" lang="en">Boots of the Winterlands</span><a class="anchor" href="#boots-of-the-winterlands" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p214-b010">奇物，非普通（需同調）</p>
+<p id="p214-b011">這雙加絨靴子合腳而溫暖。著裝這雙靴子期間，你獲得以下增益。</p>
+<p id="p214-b012"><strong><em>寒冷抗性<span class="en" lang="en">Cold Resistance</span>。</em></strong>你具有對寒冷傷害的抗性，並且無需任何額外防護就能耐受0華氏度或更低的氣溫。</p>
+<p id="p214-b013"><strong><em>冬行者<span class="en" lang="en">Winter Strider</span>。</em></strong>你無視由冰或雪造成的困難地形。</p>
+</section>
+<section class="item">
+<h4 id="bowl-of-commanding-water-elementals">命令水元素水缽<span class="en" lang="en">Bowl of Commanding Water Elementals</span><a class="anchor" href="#bowl-of-commanding-water-elementals" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p214-b015">奇物，珍稀</p>
+<p id="p214-b016">當這個水缽盛滿水且你位於其5尺內時，你能夠以一個魔法動作召喚一隻<strong>水元素</strong>。水元素出現在儘可能靠近水缽的一處未佔據空間中；它理解你的語言，服從你的命令，並使用你的先攻值，在你的回合之後立即進行其回合。該元素會在1小時後、其死亡時或你以一個附贈動作將其解散時消失。直至下個黎明，水缽都無法再以此方式使用。</p>
+<p id="p214-b017">水缽直徑約1尺，深約半尺，能盛裝約3加侖水。</p>
+</section>
+<section class="item">
+<h4 id="bracers-of-archery">射手護腕<span class="en" lang="en">Bracers of Archery</span><a class="anchor" href="#bracers-of-archery" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p214-b019">奇物，非普通（需同調）</p>
+<p id="p214-b020">著裝這對護腕期間，你具有長弓和短弓的熟練，並且你使用這兩種武器進行的傷害擲骰獲得+2加值。</p>
+</section>
+<section class="item">
+<h4 id="bracers-of-defense">防禦護腕<span class="en" lang="en">Bracers of Defense</span><a class="anchor" href="#bracers-of-defense" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p214-b022">奇物，珍稀（需同調）</p>
+<p id="p214-b023">著裝這對護腕期間，如果你未著裝護甲且未使用盾牌，你的護甲等級獲得+2加值。</p>
+</section>
+<section class="item">
+<h4 id="brazier-of-commanding-fire-elementals">命令火元素火盆<span class="en" lang="en">Brazier of Commanding Fire Elementals</span><a class="anchor" href="#brazier-of-commanding-fire-elementals" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p214-b025">奇物，珍稀</p>
+<p id="p214-b026">當你位於這個火盆5尺內時，你能夠以一個魔法動作召喚一隻<strong>火元素</strong>。火元素出現在儘可能靠近火盆的一處未佔據空間中；它理解你的語言，服從你的命令，並使用你的先攻值，在你的回合之後立即進行其回合。該元素會在1小時後、其死亡時或你以一個附贈動作將其解散時消失。直至下個黎明，火盆都無法再以此方式使用。</p>
+</section>
+<section class="item">
+<h4 id="brooch-of-shielding">護盾胸針<span class="en" lang="en">Brooch of Shielding</span><a class="anchor" href="#brooch-of-shielding" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p214-b028">奇物，非普通（需同調）</p>
+<p id="p214-b029">著裝此胸針期間，你具有對力場傷害的抗性，並且免疫<em>魔法飛彈Magic Missile</em>法術造成的傷害。</p>
+</section>
+<section class="item">
+<h4 id="broom-of-flying">飛天掃帚<span class="en" lang="en">Broom of Flying</span><a class="anchor" href="#broom-of-flying" aria-label="本節連結">#</a></h4>
+<p class="item-meta" id="p214-b031">奇物，非普通（需同調）</p>
+<p id="p214-b032">這把木製掃帚的作用與普通掃帚無異，直至你跨騎在它上面，並以一個魔法動作使其懸浮在你身下，此時便可騎著它在空中飛行。它具有50尺的飛行速度。它至多可以承載400磅，但承載超過200磅時，其飛行速度變為30尺。當你著陸或不再騎乘它時，掃帚停止懸浮。</p>
+<p id="p214-b033">以一個魔法動作，你可以令掃帚獨自前往你1里內的一處目的地，前提是你說出該地點的名稱且熟悉該地點。當你以一個魔法動作使用命令詞時，如果掃帚仍在你1里內，它就會回到你身邊。</p>
+</section>
+</article>
+<nav class="pager" aria-label="翻頁"><a class="prev" href="a.html" rel="prev"><span class="pager-label">上一頁</span><span class="pager-title">魔法物品：A</span></a><a class="next" href="c.html" rel="next"><span class="pager-label">下一頁</span><span class="pager-title">魔法物品：C</span></a></nav>
+<footer class="site-footer"><p><span lang="en">This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd">https://www.dndbeyond.com/srd</a>. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</span> <span class="modification-notice">本站是SRD 5.2.1的非官方中文譯本，由英文原文翻譯並重新編排為簡體本，再由簡體本轉換為繁體；譯文按CC-BY-4.0發佈。</span> <a href="../legal-information.html">法律資訊</a> · <a href="../legal-information.html#font-licenses">字型授權</a></p></footer>
+</main>
+<aside class="toc" aria-label="本頁目錄">
+<p class="toc-title">本頁目錄</p>
+<ul>
+<li class="lvl-0"><a href="#bag-of-beans">魔豆之袋</a></li>
+<li class="lvl-0"><a href="#bag-of-devouring">吞噬袋</a></li>
+<li class="lvl-0"><a href="#bag-of-holding">次元袋</a></li>
+<li class="lvl-0"><a href="#bag-of-tricks">魔術袋</a></li>
+<li class="lvl-0"><a href="#bead-of-force">力場珠</a></li>
+<li class="lvl-0"><a href="#bead-of-nourishment">營養珠</a></li>
+<li class="lvl-0"><a href="#belt-of-dwarvenkind">矮人腰帶</a></li>
+<li class="lvl-0"><a href="#belt-of-giant-strength">巨人之力腰帶</a></li>
+<li class="lvl-0"><a href="#berserker-axe">狂戰斧</a></li>
+<li class="lvl-0"><a href="#boots-of-elvenkind">精靈之靴</a></li>
+<li class="lvl-0"><a href="#boots-of-levitation">浮空之靴</a></li>
+<li class="lvl-0"><a href="#boots-of-speed">速度之靴</a></li>
+<li class="lvl-0"><a href="#boots-of-striding-and-springing">跳跑之靴</a></li>
+<li class="lvl-0"><a href="#boots-of-the-winterlands">雪地之靴</a></li>
+<li class="lvl-0"><a href="#bowl-of-commanding-water-elementals">命令水元素水缽</a></li>
+<li class="lvl-0"><a href="#bracers-of-archery">射手護腕</a></li>
+<li class="lvl-0"><a href="#bracers-of-defense">防禦護腕</a></li>
+<li class="lvl-0"><a href="#brazier-of-commanding-fire-elementals">命令火元素火盆</a></li>
+<li class="lvl-0"><a href="#brooch-of-shielding">護盾胸針</a></li>
+<li class="lvl-0"><a href="#broom-of-flying">飛天掃帚</a></li>
+</ul>
+</aside>
+</div>
+</body>
+</html>

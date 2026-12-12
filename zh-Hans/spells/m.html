@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>法术：M · 系统参考文档5.2.1</title>
+<script>if(location.search!=="?static"&&!!(window.MessageChannel&&window.ResizeObserver&&window.WeakRef&&window.CSS&&CSS.escape&&CSS.supports&&Element.prototype.replaceChildren)){location.replace("../index.html#spells/m.html"+location.hash);document.write("<style>html{display:none}<\/style>")}</script>
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/srd.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/shell.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar">
+<div class="topbar-inner">
+<button class="menu" type="button" aria-controls="sitenav" aria-expanded="false" aria-label="章节"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<a class="brand" href="../index.html">系统参考文档5.2.1</a>
+<div class="search" id="site-search" role="search">
+<label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="search-input" type="search" placeholder="搜索" aria-label="搜索" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><kbd class="search-key">/</kbd></label>
+<div id="search-results" class="search-results" role="listbox"></div>
+</div>
+<button class="search-toggle" type="button" aria-controls="site-search" aria-expanded="false" aria-label="搜索"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+</div>
+</header>
+<div class="layout">
+<nav id="sitenav" class="sitenav" aria-label="章节">
+<ul class="nav">
+<li class="chapter"><a href="../playing-the-game.html">进行游戏</a><details><summary aria-label="进行游戏"></summary><ul><li><a href="../playing-the-game.html#rhythm-of-play">游戏节奏</a></li><li><a href="../playing-the-game.html#the-six-abilities">六项属性</a></li><li><a href="../playing-the-game.html#d20-tests">D20检定</a><details><summary aria-label="D20检定"></summary><ul><li><a href="../playing-the-game.html#ability-checks">属性检定</a></li><li><a href="../playing-the-game.html#saving-throws">豁免检定</a></li><li><a href="../playing-the-game.html#attack-rolls">攻击检定</a></li><li><a href="../playing-the-game.html#advantage-disadvantage">优势/劣势</a></li></ul></details></li><li><a href="../playing-the-game.html#proficiency">熟练</a></li><li><a href="../playing-the-game.html#actions">动作</a><details><summary aria-label="动作"></summary><ul><li><a href="../playing-the-game.html#bonus-actions">附赠动作</a></li><li><a href="../playing-the-game.html#reactions">反应</a></li></ul></details></li><li><a href="../playing-the-game.html#social-interaction">交涉</a></li><li><a href="../playing-the-game.html#exploration">探索</a><details><summary aria-label="探索"></summary><ul><li><a href="../playing-the-game.html#vision-and-light">视野与光照</a></li><li><a href="../playing-the-game.html#hiding">躲藏</a></li><li><a href="../playing-the-game.html#interacting-with-objects">与物件交互</a></li><li><a href="../playing-the-game.html#hazards">危害</a></li><li><a href="../playing-the-game.html#travel">旅行</a></li></ul></details></li><li><a href="../playing-the-game.html#combat">战斗</a><details><summary aria-label="战斗"></summary><ul><li><a href="../playing-the-game.html#the-order-of-combat">战斗流程</a></li><li><a href="../playing-the-game.html#movement-and-position">移动和位置</a></li><li><a href="../playing-the-game.html#making-an-attack">发动攻击</a></li><li><a href="../playing-the-game.html#cover">掩护</a></li><li><a href="../playing-the-game.html#ranged-attacks">远程攻击</a></li><li><a href="../playing-the-game.html#melee-attacks">近战攻击</a></li><li><a href="../playing-the-game.html#mounted-combat">骑乘战斗</a></li><li><a href="../playing-the-game.html#underwater-combat">水下战斗</a></li></ul></details></li><li><a href="../playing-the-game.html#damage-and-healing">伤害与治疗</a><details><summary aria-label="伤害与治疗"></summary><ul><li><a href="../playing-the-game.html#hit-points">生命值</a></li><li><a href="../playing-the-game.html#damage-rolls">伤害掷骰</a></li><li><a href="../playing-the-game.html#critical-hits">重击</a></li><li><a href="../playing-the-game.html#saving-throws-and-damage">豁免检定与伤害</a></li><li><a href="../playing-the-game.html#damage-types">伤害类型</a></li><li><a href="../playing-the-game.html#resistance-and-vulnerability">抗性和易伤</a></li><li><a href="../playing-the-game.html#immunity">免疫</a></li><li><a href="../playing-the-game.html#healing">治疗</a></li><li><a href="../playing-the-game.html#dropping-to-0-hit-points">生命值降至0点</a></li><li><a href="../playing-the-game.html#temporary-hit-points">临时生命值</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../character-creation.html">创建角色</a><details><summary aria-label="创建角色"></summary><ul><li><a href="../character-creation.html#choose-a-character-sheet">选择一张角色卡</a></li><li><a href="../character-creation.html#create-your-character">创建你的角色</a><details><summary aria-label="创建你的角色"></summary><ul><li><a href="../character-creation.html#step-1-choose-class">第一步：选择职业</a></li><li><a href="../character-creation.html#step-2-character-origin">第二步：角色起源</a></li><li><a href="../character-creation.html#step-3-ability-scores">第三步：属性值</a></li><li><a href="../character-creation.html#step-4-alignment">第四步：阵营</a></li><li><a href="../character-creation.html#step-5-character-creation-details">第五步：创建角色细节</a></li></ul></details></li><li><a href="../character-creation.html#level-advancement">等级提升</a></li><li><a href="../character-creation.html#starting-at-higher-levels">以更高等级开始</a></li><li><a href="../character-creation.html#multiclassing">兼职</a></li><li><a href="../character-creation.html#trinkets">饰品</a></li></ul></details></li>
+<li class="chapter"><a href="../classes.html">职业</a><details><summary aria-label="职业"></summary><ul><li><a href="../classes/barbarian.html">野蛮人</a><details><summary aria-label="野蛮人"></summary><ul><li><a href="../classes/barbarian.html#barbarian-subclass-path-of-the-berserker">野蛮人子职：狂战士道途</a></li></ul></details></li><li><a href="../classes/bard.html">吟游诗人</a><details><summary aria-label="吟游诗人"></summary><ul><li><a href="../classes/bard.html#bard-spell-list">吟游诗人法术列表</a></li><li><a href="../classes/bard.html#bard-subclass-college-of-lore">吟游诗人子职：逸闻学院</a></li></ul></details></li><li><a href="../classes/cleric.html">牧师</a><details><summary aria-label="牧师"></summary><ul><li><a href="../classes/cleric.html#cleric-spell-list">牧师法术列表</a></li><li><a href="../classes/cleric.html#cleric-subclass-life-domain">牧师子职：生命领域</a></li></ul></details></li><li><a href="../classes/druid.html">德鲁伊</a><details><summary aria-label="德鲁伊"></summary><ul><li><a href="../classes/druid.html#druid-spell-list">德鲁伊法术列表</a></li><li><a href="../classes/druid.html#druid-subclass-circle-of-the-land">德鲁伊子职：大地结社</a></li></ul></details></li><li><a href="../classes/fighter.html">战士</a><details><summary aria-label="战士"></summary><ul><li><a href="../classes/fighter.html#fighter-subclass-champion">战士子职：勇士</a></li></ul></details></li><li><a href="../classes/monk.html">武僧</a><details><summary aria-label="武僧"></summary><ul><li><a href="../classes/monk.html#monk-subclass-warrior-of-the-open-hand">武僧子职：散打武者</a></li></ul></details></li><li><a href="../classes/paladin.html">圣武士</a><details><summary aria-label="圣武士"></summary><ul><li><a href="../classes/paladin.html#paladin-spell-list">圣武士法术列表</a></li><li><a href="../classes/paladin.html#paladin-subclass-oath-of-devotion">圣武士子职：奉献之誓</a></li></ul></details></li><li><a href="../classes/ranger.html">游侠</a><details><summary aria-label="游侠"></summary><ul><li><a href="../classes/ranger.html#ranger-spell-list">游侠法术列表</a></li><li><a href="../classes/ranger.html#ranger-subclass-hunter">游侠子职：猎人</a></li></ul></details></li><li><a href="../classes/rogue.html">游荡者</a><details><summary aria-label="游荡者"></summary><ul><li><a href="../classes/rogue.html#rogue-subclass-thief">游荡者子职：盗贼</a></li></ul></details></li><li><a href="../classes/sorcerer.html">术士</a><details><summary aria-label="术士"></summary><ul><li><a href="../classes/sorcerer.html#metamagic-options">超魔法选项</a></li><li><a href="../classes/sorcerer.html#sorcerer-spell-list">术士法术列表</a></li><li><a href="../classes/sorcerer.html#sorcerer-subclass-draconic-sorcery">术士子职：龙族术法</a></li></ul></details></li><li><a href="../classes/warlock.html">魔契师</a><details><summary aria-label="魔契师"></summary><ul><li><a href="../classes/warlock.html#eldritch-invocation-options">魔能祈唤选项</a></li><li><a href="../classes/warlock.html#warlock-spell-list">魔契师法术列表</a></li><li><a href="../classes/warlock.html#warlock-subclass-fiend-patron">魔契师子职：邪魔宗主</a></li></ul></details></li><li><a href="../classes/wizard.html">法师</a><details><summary aria-label="法师"></summary><ul><li><a href="../classes/wizard.html#wizard-spell-list">法师法术列表</a></li><li><a href="../classes/wizard.html#wizard-subclass-evoker">法师子职：塑能师</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../character-origins.html">角色起源</a><details><summary aria-label="角色起源"></summary><ul><li><a href="../character-origins.html#character-backgrounds">角色背景</a><details><summary aria-label="角色背景"></summary><ul><li><a href="../character-origins.html#acolyte">侍僧</a></li><li><a href="../character-origins.html#criminal">罪犯</a></li><li><a href="../character-origins.html#sage">智者</a></li><li><a href="../character-origins.html#soldier">士兵</a></li></ul></details></li><li><a href="../character-origins.html#character-species">角色种族</a><details><summary aria-label="角色种族"></summary><ul><li><a href="../character-origins.html#dragonborn">龙裔</a></li><li><a href="../character-origins.html#dwarf">矮人</a></li><li><a href="../character-origins.html#elf">精灵</a></li><li><a href="../character-origins.html#gnome">侏儒</a></li><li><a href="../character-origins.html#goliath">歌利亚</a></li><li><a href="../character-origins.html#halfling">半身人</a></li><li><a href="../character-origins.html#human">人类</a></li><li><a href="../character-origins.html#orc">兽人</a></li><li><a href="../character-origins.html#tiefling">提夫林</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../feats.html">专长</a><details><summary aria-label="专长"></summary><ul><li><a href="../feats.html#feat-descriptions">专长描述</a><details><summary aria-label="专长描述"></summary><ul><li><a href="../feats.html#origin-feats">起源专长</a></li><li><a href="../feats.html#general-feats">通用专长</a></li><li><a href="../feats.html#fighting-style-feats">战斗风格专长</a></li><li><a href="../feats.html#epic-boon-feats">传奇恩惠专长</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../equipment.html">装备</a><details><summary aria-label="装备"></summary><ul><li><a href="../equipment.html#coins">钱币</a></li><li><a href="../equipment.html#weapons">武器</a><details><summary aria-label="武器"></summary><ul><li><a href="../equipment.html#properties">词条</a></li><li><a href="../equipment.html#mastery-properties">精通词条</a></li></ul></details></li><li><a href="../equipment.html#armor">护甲</a></li><li><a href="../equipment.html#tools">工具</a></li><li><a href="../equipment.html#adventuring-gear">冒险装备</a></li><li><a href="../equipment.html#mounts-and-vehicles">坐骑与载具</a></li><li><a href="../equipment.html#lifestyle-expenses">生活开支</a></li><li><a href="../equipment.html#food-drink-and-lodging">饮食与住宿</a></li><li><a href="../equipment.html#hirelings">雇工</a></li><li><a href="../equipment.html#spellcasting">施法</a></li><li><a href="../equipment.html#magic-items">魔法物品</a></li><li><a href="../equipment.html#crafting-nonmagical-items">制造非魔法物品</a></li><li><a href="../equipment.html#brewing-potions-of-healing">酿造治疗药水</a></li><li><a href="../equipment.html#scribing-spell-scrolls">抄录法术卷轴</a></li></ul></details></li>
+<li class="chapter current"><a href="../spells.html">法术</a><details open><summary aria-label="法术"></summary><ul><li><a href="../spells.html#gaining-spells">获得法术</a></li><li><a href="../spells.html#casting-spells">施展法术</a></li><li><a href="../spells.html#spell-descriptions">法术详述</a><details open><summary aria-label="法术详述"></summary><ul><li><ul class="letters"><li class="browse"><a href="list.html">法术一览</a></li><li><a href="a.html">A</a></li><li><a href="b.html">B</a></li><li><a href="c.html">C</a></li><li><a href="d.html">D</a></li><li><a href="e.html">E</a></li><li><a href="f.html">F</a></li><li><a href="g.html">G</a></li><li><a href="h.html">H</a></li><li><a href="i.html">I</a></li><li><a href="j.html">J</a></li><li><a href="k.html">K</a></li><li><a href="l.html">L</a></li><li><a href="m.html" aria-current="page">M</a></li><li><a href="n.html">N</a></li><li><a href="p.html">P</a></li><li><a href="r.html">R</a></li><li><a href="s.html">S</a></li><li><a href="t.html">T</a></li><li><a href="u.html">U</a></li><li><a href="v.html">V</a></li><li><a href="w.html">W</a></li><li><a href="z.html">Z</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../rules-glossary.html">术语汇编</a><details><summary aria-label="术语汇编"></summary><ul><li><ul class="letters"><li class="browse"><a href="../rules-glossary/list.html">术语一览</a></li><li><a href="../rules-glossary/a.html">A</a></li><li><a href="../rules-glossary/b.html">B</a></li><li><a href="../rules-glossary/c.html">C</a></li><li><a href="../rules-glossary/d.html">D</a></li><li><a href="../rules-glossary/e.html">E</a></li><li><a href="../rules-glossary/f.html">F</a></li><li><a href="../rules-glossary/g.html">G</a></li><li><a href="../rules-glossary/h.html">H</a></li><li><a href="../rules-glossary/i.html">I</a></li><li><a href="../rules-glossary/j.html">J</a></li><li><a href="../rules-glossary/k.html">K</a></li><li><a href="../rules-glossary/l.html">L</a></li><li><a href="../rules-glossary/m.html">M</a></li><li><a href="../rules-glossary/n.html">N</a></li><li><a href="../rules-glossary/o.html">O</a></li><li><a href="../rules-glossary/p.html">P</a></li><li><a href="../rules-glossary/r.html">R</a></li><li><a href="../rules-glossary/s.html">S</a></li><li><a href="../rules-glossary/t.html">T</a></li><li><a href="../rules-glossary/u.html">U</a></li><li><a href="../rules-glossary/v.html">V</a></li><li><a href="../rules-glossary/w.html">W</a></li></ul></li></ul></details></li>
+<li class="chapter"><a href="../gameplay-toolbox.html">Gameplay 工具箱</a><details><summary aria-label="Gameplay 工具箱"></summary><ul><li><a href="../gameplay-toolbox.html#travel-pace">旅行步调</a></li><li><a href="../gameplay-toolbox.html#creating-a-background">创建背景</a></li><li><a href="../gameplay-toolbox.html#curses-and-magical-contagions">诅咒与魔法疫病</a><details><summary aria-label="诅咒与魔法疫病"></summary><ul><li><a href="../gameplay-toolbox.html#curses">诅咒</a></li><li><a href="../gameplay-toolbox.html#magical-contagions">魔法疫病</a></li></ul></details></li><li><a href="../gameplay-toolbox.html#environmental-effects">环境影响</a></li><li><a href="../gameplay-toolbox.html#fear-and-mental-stress">恐惧与精神压力</a><details><summary aria-label="恐惧与精神压力"></summary><ul><li><a href="../gameplay-toolbox.html#fear-effects">恐惧效应</a></li><li><a href="../gameplay-toolbox.html#mental-stress-effects">精神压力效应</a></li></ul></details></li><li><a href="../gameplay-toolbox.html#poison">毒药</a></li><li><a href="../gameplay-toolbox.html#traps">陷阱</a></li><li><a href="../gameplay-toolbox.html#combat-encounters">战斗遭遇</a></li></ul></details></li>
+<li class="chapter"><a href="../magic-items.html">魔法物品</a><details><summary aria-label="魔法物品"></summary><ul><li><a href="../magic-items.html#magic-item-categories">魔法物品的类别</a></li><li><a href="../magic-items.html#magic-item-rarity">魔法物品的稀有度</a></li><li><a href="../magic-items.html#activating-a-magic-item">激活魔法物品</a></li><li><a href="../magic-items.html#the-next-dawn">“下个黎明”</a></li><li><a href="../magic-items.html#cursed-items">被诅咒的物品</a></li><li><a href="../magic-items.html#magic-item-resilience">魔法物品的耐久</a></li><li><a href="../magic-items.html#crafting-magic-items">制造魔法物品</a></li><li><a href="../magic-items.html#sentient-magic-items">智能魔法物品</a></li><li><a href="../magic-items.html#magic-items-a-z">魔法物品详述</a><details><summary aria-label="魔法物品详述"></summary><ul><li><ul class="letters"><li class="browse"><a href="../magic-items/list.html">魔法物品一览</a></li><li><a href="../magic-items/a.html">A</a></li><li><a href="../magic-items/b.html">B</a></li><li><a href="../magic-items/c.html">C</a></li><li><a href="../magic-items/d.html">D</a></li><li><a href="../magic-items/e.html">E</a></li><li><a href="../magic-items/f.html">F</a></li><li><a href="../magic-items/g.html">G</a></li><li><a href="../magic-items/h.html">H</a></li><li><a href="../magic-items/i.html">I</a></li><li><a href="../magic-items/j.html">J</a></li><li><a href="../magic-items/l.html">L</a></li><li><a href="../magic-items/m.html">M</a></li><li><a href="../magic-items/n.html">N</a></li><li><a href="../magic-items/o.html">O</a></li><li><a href="../magic-items/p.html">P</a></li><li><a href="../magic-items/q.html">Q</a></li><li><a href="../magic-items/r.html">R</a></li><li><a href="../magic-items/s.html">S</a></li><li><a href="../magic-items/t.html">T</a></li><li><a href="../magic-items/u.html">U</a></li><li><a href="../magic-items/v.html">V</a></li><li><a href="../magic-items/w.html">W</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../monsters.html">怪物</a><details><summary aria-label="怪物"></summary><ul><li><a href="../monsters.html#stat-block-overview">数据卡概览</a></li><li><a href="../monsters.html#parts-of-a-stat-block">数据卡的组成部分</a></li><li><a href="../monsters.html#running-a-monster">运作怪物</a></li></ul></details></li>
+<li class="chapter"><a href="../monsters-a-z.html">怪物 A–Z</a><details><summary aria-label="怪物 A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="../index-of-stat-blocks.html#source=monsters">怪物一览</a></li><li><a href="../monsters-a-z/a.html">A</a></li><li><a href="../monsters-a-z/b.html">B</a></li><li><a href="../monsters-a-z/c.html">C</a></li><li><a href="../monsters-a-z/d.html">D</a></li><li><a href="../monsters-a-z/e.html">E</a></li><li><a href="../monsters-a-z/f.html">F</a></li><li><a href="../monsters-a-z/g.html">G</a></li><li><a href="../monsters-a-z/h.html">H</a></li><li><a href="../monsters-a-z/i.html">I</a></li><li><a href="../monsters-a-z/k.html">K</a></li><li><a href="../monsters-a-z/l.html">L</a></li><li><a href="../monsters-a-z/m.html">M</a></li><li><a href="../monsters-a-z/n.html">N</a></li><li><a href="../monsters-a-z/o.html">O</a></li><li><a href="../monsters-a-z/p.html">P</a></li><li><a href="../monsters-a-z/q.html">Q</a></li><li><a href="../monsters-a-z/r.html">R</a></li><li><a href="../monsters-a-z/s.html">S</a></li><li><a href="../monsters-a-z/t.html">T</a></li><li><a href="../monsters-a-z/u.html">U</a></li><li><a href="../monsters-a-z/v.html">V</a></li><li><a href="../monsters-a-z/w.html">W</a></li><li><a href="../monsters-a-z/x.html">X</a></li><li><a href="../monsters-a-z/z.html">Z</a></li></ul></li><li><a href="../monsters-a-z/a.html#aboleth">底栖魔鱼</a></li><li><a href="../monsters-a-z/a.html#air-elemental">气元素</a></li><li><a href="../monsters-a-z/a.html#animated-objects">活化物件</a><details><summary aria-label="活化物件"></summary><ul><li><a href="../monsters-a-z/a.html#animated-armor">活化盔甲</a></li><li><a href="../monsters-a-z/a.html#animated-flying-sword">活化凌空剑</a></li><li><a href="../monsters-a-z/a.html#animated-rug-of-smothering">活化闷人毯</a></li></ul></details></li><li><a href="../monsters-a-z/a.html#ankheg">掘地虫</a></li><li><a href="../monsters-a-z/a.html#assassin">刺客</a></li><li><a href="../monsters-a-z/a.html#awakened-plants">启蒙植物</a><details><summary aria-label="启蒙植物"></summary><ul><li><a href="../monsters-a-z/a.html#awakened-shrub">启蒙灌木</a></li><li><a href="../monsters-a-z/a.html#awakened-tree">启蒙大树</a></li></ul></details></li><li><a href="../monsters-a-z/a.html#axe-beak">斧嘴鸟</a></li><li><a href="../monsters-a-z/a.html#azer-sentinel">火矮人哨兵</a></li><li><a href="../monsters-a-z/b.html#balor">炎魔</a></li><li><a href="../monsters-a-z/b.html#bandits">匪徒</a><details><summary aria-label="匪徒"></summary><ul><li><a href="../monsters-a-z/b.html#bandit">匪徒</a></li><li><a href="../monsters-a-z/b.html#bandit-captain">匪帮队长</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#barbed-devil">猬魔</a></li><li><a href="../monsters-a-z/b.html#basilisk">石化蜥蜴</a></li><li><a href="../monsters-a-z/b.html#bearded-devil">须魔</a></li><li><a href="../monsters-a-z/b.html#behir">青足龙蛇</a></li><li><a href="../monsters-a-z/b.html#berserker">狂战士</a></li><li><a href="../monsters-a-z/b.html#black-dragons">黑龙</a><details><summary aria-label="黑龙"></summary><ul><li><a href="../monsters-a-z/b.html#black-dragon-wyrmling">黑龙雏龙</a></li><li><a href="../monsters-a-z/b.html#young-black-dragon">青年黑龙</a></li><li><a href="../monsters-a-z/b.html#adult-black-dragon">成年黑龙</a></li><li><a href="../monsters-a-z/b.html#ancient-black-dragon">远古黑龙</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#black-pudding">黑布丁</a></li><li><a href="../monsters-a-z/b.html#blink-dog">闪现犬</a></li><li><a href="../monsters-a-z/b.html#blue-dragons">蓝龙</a><details><summary aria-label="蓝龙"></summary><ul><li><a href="../monsters-a-z/b.html#blue-dragon-wyrmling">蓝龙雏龙</a></li><li><a href="../monsters-a-z/b.html#young-blue-dragon">青年蓝龙</a></li><li><a href="../monsters-a-z/b.html#adult-blue-dragon">成年蓝龙</a></li><li><a href="../monsters-a-z/b.html#ancient-blue-dragon">远古蓝龙</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#bone-devil">骨魔</a></li><li><a href="../monsters-a-z/b.html#brass-dragons">黄铜龙</a><details><summary aria-label="黄铜龙"></summary><ul><li><a href="../monsters-a-z/b.html#brass-dragon-wyrmling">黄铜龙雏龙</a></li><li><a href="../monsters-a-z/b.html#young-brass-dragon">青年黄铜龙</a></li><li><a href="../monsters-a-z/b.html#adult-brass-dragon">成年黄铜龙</a></li><li><a href="../monsters-a-z/b.html#ancient-brass-dragon">远古黄铜龙</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#bronze-dragons">青铜龙</a><details><summary aria-label="青铜龙"></summary><ul><li><a href="../monsters-a-z/b.html#bronze-dragon-wyrmling">青铜龙雏龙</a></li><li><a href="../monsters-a-z/b.html#young-bronze-dragon">青年青铜龙</a></li><li><a href="../monsters-a-z/b.html#adult-bronze-dragon">成年青铜龙</a></li><li><a href="../monsters-a-z/b.html#ancient-bronze-dragon">远古青铜龙</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#bugbears">熊地精</a><details><summary aria-label="熊地精"></summary><ul><li><a href="../monsters-a-z/b.html#bugbear-stalker">熊地精追猎者</a></li><li><a href="../monsters-a-z/b.html#bugbear-warrior">熊地精武者</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#bulette">鲨蜥</a></li><li><a href="../monsters-a-z/c.html#centaur-trooper">人马骠骑</a></li><li><a href="../monsters-a-z/c.html#chain-devil">链魔</a></li><li><a href="../monsters-a-z/c.html#chimera">奇美拉</a></li><li><a href="../monsters-a-z/c.html#chuul">甲伏怪</a></li><li><a href="../monsters-a-z/c.html#clay-golem">黏土魔像</a></li><li><a href="../monsters-a-z/c.html#cloaker">斗篷怪</a></li><li><a href="../monsters-a-z/c.html#cloud-giant">云巨人</a></li><li><a href="../monsters-a-z/c.html#cockatrice">蛇鸡</a></li><li><a href="../monsters-a-z/c.html#commoner">平民</a></li><li><a href="../monsters-a-z/c.html#copper-dragons">赤铜龙</a><details><summary aria-label="赤铜龙"></summary><ul><li><a href="../monsters-a-z/c.html#copper-dragon-wyrmling">赤铜龙雏龙</a></li><li><a href="../monsters-a-z/c.html#young-copper-dragon">青年赤铜龙</a></li><li><a href="../monsters-a-z/c.html#adult-copper-dragon">成年赤铜龙</a></li><li><a href="../monsters-a-z/c.html#ancient-copper-dragon">远古赤铜龙</a></li></ul></details></li><li><a href="../monsters-a-z/c.html#couatl">羽蛇</a></li><li><a href="../monsters-a-z/c.html#swarm-of-crawling-claws">蠕行之爪集群</a></li><li><a href="../monsters-a-z/c.html#cultists">邪教徒</a><details><summary aria-label="邪教徒"></summary><ul><li><a href="../monsters-a-z/c.html#cultist">邪教徒</a></li><li><a href="../monsters-a-z/c.html#cultist-fanatic">邪教狂信者</a></li></ul></details></li><li><a href="../monsters-a-z/d.html#darkmantle">暗幕魔兽</a></li><li><a href="../monsters-a-z/d.html#death-dog">亡命恶犬</a></li><li><a href="../monsters-a-z/d.html#deva">天神使徒</a></li><li><a href="../monsters-a-z/d.html#djinni">气巨灵</a></li><li><a href="../monsters-a-z/d.html#doppelganger">变形怪</a></li><li><a href="../monsters-a-z/d.html#dragon-turtle">龙龟</a></li><li><a href="../monsters-a-z/d.html#dretch">怯魔</a></li><li><a href="../monsters-a-z/d.html#drider">蛛化卓尔</a></li><li><a href="../monsters-a-z/d.html#druid">德鲁伊</a></li><li><a href="../monsters-a-z/d.html#dryad">树精</a></li><li><a href="../monsters-a-z/e.html#earth-elemental">土元素</a></li><li><a href="../monsters-a-z/e.html#efreeti">火巨灵</a></li><li><a href="../monsters-a-z/e.html#erinyes">罪魔</a></li><li><a href="../monsters-a-z/e.html#ettercap">伊特怪</a></li><li><a href="../monsters-a-z/e.html#ettin">双头巨人</a></li><li><a href="../monsters-a-z/f.html#fire-elemental">火元素</a></li><li><a href="../monsters-a-z/f.html#fire-giant">火巨人</a></li><li><a href="../monsters-a-z/f.html#flesh-golem">血肉魔像</a></li><li><a href="../monsters-a-z/f.html#frost-giant">霜巨人</a></li><li><a href="../monsters-a-z/f.html#fungi">真菌</a><details><summary aria-label="真菌"></summary><ul><li><a href="../monsters-a-z/f.html#shrieker-fungus">尖叫菌</a></li><li><a href="../monsters-a-z/f.html#violet-fungus">紫腐菌</a></li></ul></details></li><li><a href="../monsters-a-z/g.html#gargoyle">石像鬼</a></li><li><a href="../monsters-a-z/g.html#gelatinous-cube">凝胶方块</a></li><li><a href="../monsters-a-z/g.html#ghast">妖鬼</a></li><li><a href="../monsters-a-z/g.html#ghost">幽魂</a></li><li><a href="../monsters-a-z/g.html#ghoul">食尸鬼</a></li><li><a href="../monsters-a-z/g.html#gibbering-mouther">呓语之口</a></li><li><a href="../monsters-a-z/g.html#glabrezu">迷诱魔</a></li><li><a href="../monsters-a-z/g.html#gladiator">角斗士</a></li><li><a href="../monsters-a-z/g.html#gnoll-warrior">鬣狗人武者</a></li><li><a href="../monsters-a-z/g.html#goblins">地精</a><details><summary aria-label="地精"></summary><ul><li><a href="../monsters-a-z/g.html#goblin-minion">地精喽啰</a></li><li><a href="../monsters-a-z/g.html#goblin-warrior">地精武者</a></li><li><a href="../monsters-a-z/g.html#goblin-boss">地精老大</a></li></ul></details></li><li><a href="../monsters-a-z/g.html#gold-dragons">金龙</a><details><summary aria-label="金龙"></summary><ul><li><a href="../monsters-a-z/g.html#gold-dragon-wyrmling">金龙雏龙</a></li><li><a href="../monsters-a-z/g.html#young-gold-dragon">青年金龙</a></li><li><a href="../monsters-a-z/g.html#adult-gold-dragon">成年金龙</a></li><li><a href="../monsters-a-z/g.html#ancient-gold-dragon">远古金龙</a></li></ul></details></li><li><a href="../monsters-a-z/g.html#gorgon">石化铁牛</a></li><li><a href="../monsters-a-z/g.html#gray-ooze">灰泥怪</a></li><li><a href="../monsters-a-z/g.html#green-dragons">绿龙</a><details><summary aria-label="绿龙"></summary><ul><li><a href="../monsters-a-z/g.html#green-dragon-wyrmling">绿龙雏龙</a></li><li><a href="../monsters-a-z/g.html#young-green-dragon">青年绿龙</a></li><li><a href="../monsters-a-z/g.html#adult-green-dragon">成年绿龙</a></li><li><a href="../monsters-a-z/g.html#ancient-green-dragon">远古绿龙</a></li></ul></details></li><li><a href="../monsters-a-z/g.html#green-hag">绿鬼婆</a></li><li><a href="../monsters-a-z/g.html#grick">穴居攫怪</a></li><li><a href="../monsters-a-z/g.html#griffon">狮鹫</a></li><li><a href="../monsters-a-z/g.html#grimlock">幽邃盲族</a></li><li><a href="../monsters-a-z/g.html#guardian-naga">守秘纳迦</a></li><li><a href="../monsters-a-z/g.html#guards">警卫</a><details><summary aria-label="警卫"></summary><ul><li><a href="../monsters-a-z/g.html#guard">警卫</a></li><li><a href="../monsters-a-z/g.html#guard-captain">警卫队长</a></li></ul></details></li><li><a href="../monsters-a-z/h.html#half-dragon">半龙</a></li><li><a href="../monsters-a-z/h.html#harpy">鸟妖</a></li><li><a href="../monsters-a-z/h.html#hell-hound">地狱犬</a></li><li><a href="../monsters-a-z/h.html#hezrou">狂蟾魔</a></li><li><a href="../monsters-a-z/h.html#hill-giant">山丘巨人</a></li><li><a href="../monsters-a-z/h.html#hippogriff">骏鹰</a></li><li><a href="../monsters-a-z/h.html#hobgoblins">大地精</a><details><summary aria-label="大地精"></summary><ul><li><a href="../monsters-a-z/h.html#hobgoblin-warrior">大地精武者</a></li><li><a href="../monsters-a-z/h.html#hobgoblin-captain">大地精长官</a></li></ul></details></li><li><a href="../monsters-a-z/h.html#homunculus">人工生命体</a></li><li><a href="../monsters-a-z/h.html#horned-devil">角魔</a></li><li><a href="../monsters-a-z/h.html#hydra">多头蛇</a></li><li><a href="../monsters-a-z/i.html#ice-devil">冰魔</a></li><li><a href="../monsters-a-z/i.html#imp">小魔鬼</a></li><li><a href="../monsters-a-z/i.html#incubus">梦魔</a></li><li><a href="../monsters-a-z/i.html#invisible-stalker">隐形追猎者</a></li><li><a href="../monsters-a-z/i.html#iron-golem">铁魔像</a></li><li><a href="../monsters-a-z/k.html#knight">骑士</a></li><li><a href="../monsters-a-z/k.html#kobold-warrior">狗头人武者</a></li><li><a href="../monsters-a-z/k.html#kraken">克拉肯</a></li><li><a href="../monsters-a-z/l.html#lamia">拉迷亚</a></li><li><a href="../monsters-a-z/l.html#lemure">劣魔</a></li><li><a href="../monsters-a-z/l.html#lich">巫妖</a></li><li><a href="../monsters-a-z/m.html#mages">魔法师</a><details><summary aria-label="魔法师"></summary><ul><li><a href="../monsters-a-z/m.html#mage">魔法师</a></li><li><a href="../monsters-a-z/m.html#archmage">大法师</a></li></ul></details></li><li><a href="../monsters-a-z/m.html#magmin">火童</a></li><li><a href="../monsters-a-z/m.html#manticore">刺尾狮</a></li><li><a href="../monsters-a-z/m.html#marilith">六臂蛇魔</a></li><li><a href="../monsters-a-z/m.html#medusa">美杜莎</a></li><li><a href="../monsters-a-z/m.html#mephits">魔蝠</a><details><summary aria-label="魔蝠"></summary><ul><li><a href="../monsters-a-z/m.html#dust-mephit">尘魔蝠</a></li><li><a href="../monsters-a-z/m.html#ice-mephit">冰魔蝠</a></li><li><a href="../monsters-a-z/m.html#magma-mephit">熔岩魔蝠</a></li><li><a href="../monsters-a-z/m.html#steam-mephit">蒸汽魔蝠</a></li></ul></details></li><li><a href="../monsters-a-z/m.html#merfolk-skirmisher">巡海人鱼</a></li><li><a href="../monsters-a-z/m.html#merrow">梅洛</a></li><li><a href="../monsters-a-z/m.html#mimic">拟身怪</a></li><li><a href="../monsters-a-z/m.html#minotaur-of-baphomet">巴弗灭的牛头人</a></li><li><a href="../monsters-a-z/m.html#mummies">木乃伊</a><details><summary aria-label="木乃伊"></summary><ul><li><a href="../monsters-a-z/m.html#mummy">木乃伊</a></li><li><a href="../monsters-a-z/m.html#mummy-lord">木乃伊领主</a></li></ul></details></li><li><a href="../monsters-a-z/n.html#nalfeshnee">判魂魔</a></li><li><a href="../monsters-a-z/n.html#night-hag">夜鬼婆</a></li><li><a href="../monsters-a-z/n.html#nightmare">梦魇</a></li><li><a href="../monsters-a-z/n.html#noble">贵族</a></li><li><a href="../monsters-a-z/o.html#ochre-jelly">赭果冻</a></li><li><a href="../monsters-a-z/o.html#ogre">食人魔</a></li><li><a href="../monsters-a-z/o.html#oni">恶鬼</a></li><li><a href="../monsters-a-z/o.html#otyugh">食腐兽</a></li><li><a href="../monsters-a-z/o.html#owlbear">枭熊</a></li><li><a href="../monsters-a-z/p.html#pegasus">天马</a></li><li><a href="../monsters-a-z/p.html#phase-spider">相位蜘蛛</a></li><li><a href="../monsters-a-z/p.html#pirates">海盗</a><details><summary aria-label="海盗"></summary><ul><li><a href="../monsters-a-z/p.html#pirate">海盗</a></li><li><a href="../monsters-a-z/p.html#pirate-captain">海盗船长</a></li></ul></details></li><li><a href="../monsters-a-z/p.html#pit-fiend">深狱炼魔</a></li><li><a href="../monsters-a-z/p.html#planetar">星天神使</a></li><li><a href="../monsters-a-z/p.html#priests">祭司</a><details><summary aria-label="祭司"></summary><ul><li><a href="../monsters-a-z/p.html#priest-acolyte">侍祭僧侣</a></li><li><a href="../monsters-a-z/p.html#priest">祭司</a></li></ul></details></li><li><a href="../monsters-a-z/p.html#pseudodragon">伪龙</a></li><li><a href="../monsters-a-z/p.html#purple-worm">紫虫</a></li><li><a href="../monsters-a-z/q.html#quasit">小恶魔</a></li><li><a href="../monsters-a-z/r.html#rakshasa">罗刹</a></li><li><a href="../monsters-a-z/r.html#red-dragons">红龙</a><details><summary aria-label="红龙"></summary><ul><li><a href="../monsters-a-z/r.html#red-dragon-wyrmling">红龙雏龙</a></li><li><a href="../monsters-a-z/r.html#young-red-dragon">青年红龙</a></li><li><a href="../monsters-a-z/r.html#adult-red-dragon">成年红龙</a></li><li><a href="../monsters-a-z/r.html#ancient-red-dragon">远古红龙</a></li></ul></details></li><li><a href="../monsters-a-z/r.html#remorhaz">百足魔兽</a></li><li><a href="../monsters-a-z/r.html#roc">鹏鸟</a></li><li><a href="../monsters-a-z/r.html#roper">石绳怪</a></li><li><a href="../monsters-a-z/r.html#rust-monster">锈蚀怪</a></li><li><a href="../monsters-a-z/s.html#sahuagin-warrior">鲨华武者</a></li><li><a href="../monsters-a-z/s.html#salamander">火蜥蜴</a></li><li><a href="../monsters-a-z/s.html#satyr">半羊人</a></li><li><a href="../monsters-a-z/s.html#scout">斥候</a></li><li><a href="../monsters-a-z/s.html#sea-hag">海鬼婆</a></li><li><a href="../monsters-a-z/s.html#shadow">幽影</a></li><li><a href="../monsters-a-z/s.html#shambling-mound">蔓生怪</a></li><li><a href="../monsters-a-z/s.html#shield-guardian">盾卫</a></li><li><a href="../monsters-a-z/s.html#silver-dragons">银龙</a><details><summary aria-label="银龙"></summary><ul><li><a href="../monsters-a-z/s.html#silver-dragon-wyrmling">银龙雏龙</a></li><li><a href="../monsters-a-z/s.html#young-silver-dragon">青年银龙</a></li><li><a href="../monsters-a-z/s.html#adult-silver-dragon">成年银龙</a></li><li><a href="../monsters-a-z/s.html#ancient-silver-dragon">远古银龙</a></li></ul></details></li><li><a href="../monsters-a-z/s.html#skeletons">骷髅</a><details><summary aria-label="骷髅"></summary><ul><li><a href="../monsters-a-z/s.html#skeleton">骷髅</a></li><li><a href="../monsters-a-z/s.html#warhorse-skeleton">战马骷髅</a></li><li><a href="../monsters-a-z/s.html#minotaur-skeleton">牛头人骷髅</a></li></ul></details></li><li><a href="../monsters-a-z/s.html#solar">炽天神使</a></li><li><a href="../monsters-a-z/s.html#specter">恶灵</a></li><li><a href="../monsters-a-z/s.html#sphinxes">斯芬克斯</a><details><summary aria-label="斯芬克斯"></summary><ul><li><a href="../monsters-a-z/s.html#sphinx-of-wonder">求索斯芬克斯</a></li><li><a href="../monsters-a-z/s.html#sphinx-of-lore">晓谕斯芬克斯</a></li><li><a href="../monsters-a-z/s.html#sphinx-of-valor">勇气斯芬克斯</a></li></ul></details></li><li><a href="../monsters-a-z/s.html#spirit-naga">阴魂纳迦</a></li><li><a href="../monsters-a-z/s.html#sprite">小仙灵</a></li><li><a href="../monsters-a-z/s.html#spy">间谍</a></li><li><a href="../monsters-a-z/s.html#stirge">蚊蝠</a></li><li><a href="../monsters-a-z/s.html#stone-giant">石巨人</a></li><li><a href="../monsters-a-z/s.html#stone-golem">石魔像</a></li><li><a href="../monsters-a-z/s.html#storm-giant">风暴巨人</a></li><li><a href="../monsters-a-z/s.html#succubus">魅魔</a></li><li><a href="../monsters-a-z/t.html#tarrasque">泰拉斯奎</a></li><li><a href="../monsters-a-z/t.html#toughs">打手</a><details><summary aria-label="打手"></summary><ul><li><a href="../monsters-a-z/t.html#tough">打手</a></li><li><a href="../monsters-a-z/t.html#tough-boss">打手老大</a></li></ul></details></li><li><a href="../monsters-a-z/t.html#treant">树人</a></li><li><a href="../monsters-a-z/t.html#troll">巨魔</a></li><li><a href="../monsters-a-z/t.html#troll-limb">巨魔断肢</a></li><li><a href="../monsters-a-z/u.html#unicorn">独角兽</a></li><li><a href="../monsters-a-z/v.html#vampires">吸血鬼</a><details><summary aria-label="吸血鬼"></summary><ul><li><a href="../monsters-a-z/v.html#vampire-familiar">血仆</a></li><li><a href="../monsters-a-z/v.html#vampire-spawn">初生吸血鬼</a></li><li><a href="../monsters-a-z/v.html#vampire">吸血鬼</a></li></ul></details></li><li><a href="../monsters-a-z/v.html#vrock">鹫魔</a></li><li><a href="../monsters-a-z/w.html#warriors">武者</a></li><li><a href="../monsters-a-z/w.html#warrior-infantry">新晋武者</a></li><li><a href="../monsters-a-z/w.html#warrior-veteran">历战武者</a></li><li><a href="../monsters-a-z/w.html#water-elemental">水元素</a></li><li><a href="../monsters-a-z/w.html#werebear">熊人</a></li><li><a href="../monsters-a-z/w.html#wereboar">野猪人</a></li><li><a href="../monsters-a-z/w.html#wererat">鼠人</a></li><li><a href="../monsters-a-z/w.html#weretiger">虎人</a></li><li><a href="../monsters-a-z/w.html#werewolf">狼人</a></li><li><a href="../monsters-a-z/w.html#white-dragons">白龙</a><details><summary aria-label="白龙"></summary><ul><li><a href="../monsters-a-z/w.html#white-dragon-wyrmling">白龙雏龙</a></li><li><a href="../monsters-a-z/w.html#young-white-dragon">青年白龙</a></li><li><a href="../monsters-a-z/w.html#adult-white-dragon">成年白龙</a></li><li><a href="../monsters-a-z/w.html#ancient-white-dragon">远古白龙</a></li></ul></details></li><li><a href="../monsters-a-z/w.html#wight">尸妖</a></li><li><a href="../monsters-a-z/w.html#will-o-wisp">鬼火</a></li><li><a href="../monsters-a-z/w.html#winter-wolf">冬狼</a></li><li><a href="../monsters-a-z/w.html#worg">座狼</a></li><li><a href="../monsters-a-z/w.html#wraith">邪灵</a></li><li><a href="../monsters-a-z/w.html#wyvern">飞龙</a></li><li><a href="../monsters-a-z/x.html#xorn">石鼎兽</a></li><li><a href="../monsters-a-z/z.html#zombies">丧尸</a><details><summary aria-label="丧尸"></summary><ul><li><a href="../monsters-a-z/z.html#zombie">丧尸</a></li><li><a href="../monsters-a-z/z.html#ogre-zombie">食人魔丧尸</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../animals.html">动物 A–Z</a><details><summary aria-label="动物 A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="../index-of-stat-blocks.html#source=animals">动物一览</a></li><li><a href="../animals/a.html">A</a></li><li><a href="../animals/b.html">B</a></li><li><a href="../animals/c.html">C</a></li><li><a href="../animals/d.html">D</a></li><li><a href="../animals/e.html">E</a></li><li><a href="../animals/f.html">F</a></li><li><a href="../animals/g.html">G</a></li><li><a href="../animals/h.html">H</a></li><li><a href="../animals/j.html">J</a></li><li><a href="../animals/k.html">K</a></li><li><a href="../animals/l.html">L</a></li><li><a href="../animals/m.html">M</a></li><li><a href="../animals/o.html">O</a></li><li><a href="../animals/p.html">P</a></li><li><a href="../animals/r.html">R</a></li><li><a href="../animals/s.html">S</a></li><li><a href="../animals/t.html">T</a></li><li><a href="../animals/v.html">V</a></li><li><a href="../animals/w.html">W</a></li></ul></li><li><a href="../animals/a.html#allosaurus">异特龙</a></li><li><a href="../animals/a.html#ankylosaurus">甲龙</a></li><li><a href="../animals/a.html#ape">猿</a></li><li><a href="../animals/a.html#archelon">帝龟</a></li><li><a href="../animals/b.html#baboon">狒狒</a></li><li><a href="../animals/b.html#badger">獾</a></li><li><a href="../animals/b.html#bat">蝙蝠</a></li><li><a href="../animals/b.html#black-bear">黑熊</a></li><li><a href="../animals/b.html#blood-hawk">血鹰</a></li><li><a href="../animals/b.html#boar">野猪</a></li><li><a href="../animals/b.html#brown-bear">棕熊</a></li><li><a href="../animals/c.html#camel">骆驼</a></li><li><a href="../animals/c.html#cat">猫</a></li><li><a href="../animals/c.html#constrictor-snake">蟒蛇</a></li><li><a href="../animals/c.html#crab">蟹</a></li><li><a href="../animals/c.html#crocodile">鳄鱼</a></li><li><a href="../animals/d.html#deer">鹿</a></li><li><a href="../animals/d.html#dire-wolf">恐狼</a></li><li><a href="../animals/d.html#draft-horse">驮用马</a></li><li><a href="../animals/e.html#eagle">鹰</a></li><li><a href="../animals/e.html#elephant">象</a></li><li><a href="../animals/e.html#elk">赤鹿</a></li><li><a href="../animals/f.html#flying-snake">飞蛇</a></li><li><a href="../animals/f.html#frog">蛙</a></li><li><a href="../animals/g.html#giant-ape">巨猿</a></li><li><a href="../animals/g.html#giant-badger">巨獾</a></li><li><a href="../animals/g.html#giant-bat">巨蝙蝠</a></li><li><a href="../animals/g.html#giant-boar">巨野猪</a></li><li><a href="../animals/g.html#giant-centipede">巨蜈蚣</a></li><li><a href="../animals/g.html#giant-constrictor-snake">巨蟒蛇</a></li><li><a href="../animals/g.html#giant-crab">巨蟹</a></li><li><a href="../animals/g.html#giant-crocodile">巨鳄鱼</a></li><li><a href="../animals/g.html#giant-eagle">巨鹰</a></li><li><a href="../animals/g.html#giant-elk">巨赤鹿</a></li><li><a href="../animals/g.html#giant-fire-beetle">巨火甲虫</a></li><li><a href="../animals/g.html#giant-frog">巨蛙</a></li><li><a href="../animals/g.html#giant-goat">巨山羊</a></li><li><a href="../animals/g.html#giant-hyena">巨鬣狗</a></li><li><a href="../animals/g.html#giant-lizard">巨蜥蜴</a></li><li><a href="../animals/g.html#giant-octopus">巨章鱼</a></li><li><a href="../animals/g.html#giant-owl">巨猫头鹰</a></li><li><a href="../animals/g.html#giant-rat">巨鼠</a></li><li><a href="../animals/g.html#giant-scorpion">巨蝎</a></li><li><a href="../animals/g.html#giant-seahorse">巨海马</a></li><li><a href="../animals/g.html#giant-shark">巨鲨</a></li><li><a href="../animals/g.html#giant-spider">巨蜘蛛</a></li><li><a href="../animals/g.html#giant-toad">巨蟾蜍</a></li><li><a href="../animals/g.html#giant-venomous-snake">巨毒蛇</a></li><li><a href="../animals/g.html#giant-vulture">巨秃鹫</a></li><li><a href="../animals/g.html#giant-wasp">巨黄蜂</a></li><li><a href="../animals/g.html#giant-weasel">巨鼬</a></li><li><a href="../animals/g.html#giant-wolf-spider">巨狼蛛</a></li><li><a href="../animals/g.html#goat">山羊</a></li><li><a href="../animals/h.html#hawk">隼</a></li><li><a href="../animals/h.html#hippopotamus">河马</a></li><li><a href="../animals/h.html#hunter-shark">寻猎鲨</a></li><li><a href="../animals/h.html#hyena">鬣狗</a></li><li><a href="../animals/j.html#jackal">胡狼</a></li><li><a href="../animals/k.html#killer-whale">虎鲸</a></li><li><a href="../animals/l.html#lion">狮子</a></li><li><a href="../animals/l.html#lizard">蜥蜴</a></li><li><a href="../animals/m.html#mammoth">猛犸</a></li><li><a href="../animals/m.html#mastiff">獒犬</a></li><li><a href="../animals/m.html#mule">骡</a></li><li><a href="../animals/o.html#octopus">章鱼</a></li><li><a href="../animals/o.html#owl">猫头鹰</a></li><li><a href="../animals/p.html#panther">豹</a></li><li><a href="../animals/p.html#piranha">食人鱼</a></li><li><a href="../animals/p.html#plesiosaurus">蛇颈龙</a></li><li><a href="../animals/p.html#polar-bear">白熊</a></li><li><a href="../animals/p.html#pony">矮种马</a></li><li><a href="../animals/p.html#pteranodon">无齿翼龙</a></li><li><a href="../animals/r.html#rat">鼠</a></li><li><a href="../animals/r.html#raven">渡鸦</a></li><li><a href="../animals/r.html#reef-shark">礁鲨</a></li><li><a href="../animals/r.html#rhinoceros">犀牛</a></li><li><a href="../animals/r.html#riding-horse">乘用马</a></li><li><a href="../animals/s.html#saber-toothed-tiger">剑齿虎</a></li><li><a href="../animals/s.html#scorpion">蝎</a></li><li><a href="../animals/s.html#seahorse">海马</a></li><li><a href="../animals/s.html#spider">蜘蛛</a></li><li><a href="../animals/s.html#swarm-of-bats">蝙蝠集群</a></li><li><a href="../animals/s.html#swarm-of-insects">昆虫集群</a></li><li><a href="../animals/s.html#swarm-of-piranhas">食人鱼集群</a></li><li><a href="../animals/s.html#swarm-of-rats">鼠集群</a></li><li><a href="../animals/s.html#swarm-of-ravens">渡鸦集群</a></li><li><a href="../animals/s.html#swarm-of-venomous-snakes">毒蛇集群</a></li><li><a href="../animals/t.html#tiger">虎</a></li><li><a href="../animals/t.html#triceratops">三角龙</a></li><li><a href="../animals/t.html#tyrannosaurus-rex">霸王龙</a></li><li><a href="../animals/v.html#venomous-snake">毒蛇</a></li><li><a href="../animals/v.html#vulture">秃鹫</a></li><li><a href="../animals/w.html#warhorse">战马</a></li><li><a href="../animals/w.html#weasel">鼬</a></li><li><a href="../animals/w.html#wolf">狼</a></li></ul></details></li>
+<li class="chapter"><a href="../index-of-stat-blocks.html">数据卡一览</a></li>
+</ul>
+</nav>
+<div class="scrim"></div>
+<main id="main" class="main">
+<article class="doc">
+<p class="eyebrow"><a href="../spells.html">法术</a></p>
+<h1 class="chapter" id="m">法术：M</h1>
+<details class="toc-inline">
+<summary>本页目录</summary>
+<ul>
+<li class="lvl-0"><a href="#mage-armor">法师护甲</a></li>
+<li class="lvl-0"><a href="#mage-hand">法师之手</a></li>
+<li class="lvl-0"><a href="#magic-circle">防护法阵</a></li>
+<li class="lvl-0"><a href="#magic-jar">魔魂壶</a></li>
+<li class="lvl-0"><a href="#magic-missile">魔法飞弹</a></li>
+<li class="lvl-0"><a href="#magic-mouth">魔嘴术</a></li>
+<li class="lvl-0"><a href="#magic-weapon">魔化武器</a></li>
+<li class="lvl-0"><a href="#magnificent-mansion">°豪宅术</a></li>
+<li class="lvl-0"><a href="#major-image">高级幻影</a></li>
+<li class="lvl-0"><a href="#mass-cure-wounds">群体疗伤术</a></li>
+<li class="lvl-0"><a href="#mass-heal">群体医疗术</a></li>
+<li class="lvl-0"><a href="#mass-healing-word">群体治愈真言</a></li>
+<li class="lvl-0"><a href="#mass-suggestion">群体暗示术</a></li>
+<li class="lvl-0"><a href="#maze">迷宫术</a></li>
+<li class="lvl-0"><a href="#meld-into-stone">融身入石</a></li>
+<li class="lvl-0"><a href="#mending">修复术</a></li>
+<li class="lvl-0"><a href="#message">传讯术</a></li>
+<li class="lvl-0"><a href="#meteor-swarm">流星爆</a></li>
+<li class="lvl-0"><a href="#mind-blank">心灵屏障</a></li>
+<li class="lvl-0"><a href="#mind-spike">心灵尖刺</a></li>
+<li class="lvl-0"><a href="#minor-illusion">次级幻象</a></li>
+<li class="lvl-0"><a href="#mirage-arcane">海市蜃楼</a></li>
+<li class="lvl-0"><a href="#mirror-image">镜影术</a></li>
+<li class="lvl-0"><a href="#mislead">假象术</a></li>
+<li class="lvl-0"><a href="#misty-step">迷踪步</a></li>
+<li class="lvl-0"><a href="#modify-memory">篡改记忆</a></li>
+<li class="lvl-0"><a href="#moonbeam">月华之光</a></li>
+<li class="lvl-0"><a href="#move-earth">地动术</a></li>
+</ul>
+</details>
+<section class="spell">
+<h4 id="mage-armor">法师护甲<span class="en" lang="en">Mage Armor</span><a class="anchor" href="#mage-armor" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p145-b028">一环 防护（术士、法师）</p>
+<p class="spell-prop" id="p145-b029"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p145-b030"><strong>施法距离：</strong>触碰</p>
+<p class="spell-prop" id="p145-b031"><strong>法术成分：</strong>V、S、M（一块鞣制过的皮革）</p>
+<p class="spell-prop" id="p145-b032"><strong>持续时间：</strong>8小时</p>
+<p id="p145-b033">你触碰一名未着装护甲的自愿生物。直至法术结束，目标的基础AC变为13+其敏捷调整值。如果目标穿戴护甲，此法术提前结束。</p>
+</section>
+<section class="spell">
+<h4 id="mage-hand">法师之手<span class="en" lang="en">Mage Hand</span><a class="anchor" href="#mage-hand" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p145-b035">咒法 戏法（吟游诗人、术士、魔契师、法师）</p>
+<p class="spell-prop" id="p145-b036"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p145-b037"><strong>施法距离：</strong>30尺</p>
+<p class="spell-prop" id="p145-b038"><strong>法术成分：</strong>V、S</p>
+<p class="spell-prop" id="p145-b039"><strong>持续时间：</strong>1分钟</p>
+<p id="p145-b040">一只漂浮的幽灵之手出现在施法距离内你指定的一点。这只手在持续时间内一直存在。一旦这只手与你相距超过30尺，或者你再次施展此法术，这只手就会消失。</p>
+<p id="p145-b041">当你施展此法术时，你可以用这只手操控一个物件、打开一扇未上锁的门或一个未上锁的容器、将一件物品放入一个打开的容器或从中取出，或者将小瓶中的内容物倒出。</p>
+<p id="p145-b042">在你后续的回合中，你能够以一个魔法动作再次如此控制这只手。作为该动作的一部分，你可以使这只手移动至多30尺。</p>
+<p id="p145-b043">这只手无法发动攻击、激活魔法物品或携带超过10磅的重量。</p>
+</section>
+<section class="spell">
+<h4 id="magic-circle">防护法阵<span class="en" lang="en">Magic Circle</span><a class="anchor" href="#magic-circle" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p145-b045">三环 防护（牧师、圣武士、魔契师、法师）</p>
+<p class="spell-prop" id="p145-b046"><strong>施法时间：</strong>1分钟</p>
+<p class="spell-prop" id="p145-b047"><strong>施法距离：</strong>10尺</p>
+<p class="spell-prop" id="p145-b048"><strong>法术成分：</strong>V、S、M（价值100GP+的盐和银粉，作为法术耗材）</p>
+<p class="spell-prop" id="p145-b049"><strong>持续时间：</strong>1小时</p>
+<p id="p145-b050">你以施法距离内地面上你可见的一点为中心，创造出一个由魔法能量构成、半径10尺、高20尺的柱状区域。柱状区域与地面或其他表面相交之处，都会浮现出发光的符文。</p>
+<p id="p145-b051">从下列生物类型中选择一种或多种：天族、元素、妖精、邪魔或亡灵。法阵以下列方式影响所选类型的生物：</p>
+<ul class="bullets">
+<li id="p145-b052">该生物无法以非魔法手段自愿进入柱状区域。如果该生物试图通过传送或跨位面旅行进入柱状区域，它必须先成功通过一次魅力豁免。</li>
+<li id="p145-b053">该生物对柱状区域内的目标进行的攻击检定具有劣势。</li>
+<li id="p146-b001">柱状区域内的目标不会被该生物附身，也不会因该生物而陷入魅惑或恐慌状态。</li>
+</ul>
+<p id="p146-b002">每次施展此法术时，你都可以使其魔法反向运作，阻止指定类型的生物离开柱状区域，并保护柱状区域外的目标。</p>
+<p id="p146-b003"><strong><em>升环施法。</em></strong>使用的法术位每比三环高一环，此法术的持续时间就增加1小时。</p>
+</section>
+<section class="spell">
+<h4 id="magic-jar">魔魂壶<span class="en" lang="en">Magic Jar</span><a class="anchor" href="#magic-jar" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p146-b005">六环 死灵（法师）</p>
+<p class="spell-prop" id="p146-b006"><strong>施法时间：</strong>1分钟</p>
+<p class="spell-prop" id="p146-b007"><strong>施法距离：</strong>自身</p>
+<p class="spell-prop" id="p146-b008"><strong>法术成分：</strong>V、S、M（一件价值500GP+的宝石、水晶或圣物匣）</p>
+<p class="spell-prop" id="p146-b009"><strong>持续时间：</strong>直至被解除</p>
+<p id="p146-b010">当你的灵魂离开身体，进入你用作此法术材料成分的容器时，你的身体变得僵直失神。你的灵魂栖身于容器期间，你可以如同身处容器所在空间一般察觉周遭的环境。你无法移动，也无法执行反应。你唯一能执行的动作是将你的灵魂投射到容器外至多100尺处，以返回你仍活着的身体（并结束此法术），或尝试附身于一名类人的身体。</p>
+<p id="p146-b011">你可以尝试附身于你100尺内任意一名你可见的类人（受<em>防护善恶Protection from Evil and Good</em>或<em>防护法阵Magic Circle</em>法术守护的生物无法被附身）。目标进行一次魅力豁免。豁免失败则你的灵魂进入目标的身体，目标的灵魂则被困在容器中。豁免成功则目标抵抗住你附身的企图，并且你在24小时内无法再次尝试附身于它。</p>
+<p id="p146-b012">一旦你附身于一名生物的身体，你就控制了它。你的生命值、生命值骰、力量、敏捷、体质、速度和感官都替换为该生物的对应项。除此之外，你保留自己的游戏数据。</p>
+<p id="p146-b013">与此同时，被附身生物的灵魂可以用其自身的感官从容器内感知外界，但它无法移动，并且处于失能状态。</p>
+<p id="p146-b014">附身于一具身体期间，如果容器位于你100尺内，你能够以一个魔法动作从宿主身体返回容器，并让宿主生物的灵魂回到其身体中。如果宿主的身体在你栖身其中时死亡，则该生物死亡，并且你要进行一次对抗你自己法术豁免DC的魅力豁免。豁免成功且容器位于你100尺内时，你返回容器。否则，你死亡。</p>
+<p id="p146-b015">如果容器被摧毁或法术结束，你的灵魂会返回你的身体。如果你的身体与你相距超过100尺，或者你的身体已经死亡，你就会死亡。如果容器被摧毁时另一名生物的灵魂在其中，则当该生物的身体仍然活着且位于100尺内时，其灵魂会返回其身体。否则，该生物死亡。</p>
+<p id="p146-b016">法术结束时，容器被摧毁。</p>
+</section>
+<section class="spell">
+<h4 id="magic-missile">魔法飞弹<span class="en" lang="en">Magic Missile</span><a class="anchor" href="#magic-missile" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p146-b018">一环 塑能（术士、法师）</p>
+<p class="spell-prop" id="p146-b019"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p146-b020"><strong>施法距离：</strong>120尺</p>
+<p class="spell-prop" id="p146-b021"><strong>法术成分：</strong>V、S</p>
+<p class="spell-prop" id="p146-b022"><strong>持续时间：</strong>立即</p>
+<p id="p146-b023">你创造三枚由魔法力场形成的闪光飞镖。每枚飞镖都会击中施法距离内一名由你选择的可见生物。每枚飞镖对其目标造成1d4+1点力场伤害。所有飞镖同时击中目标，你可以指定它们击中同一名生物或分别击中几名生物。</p>
+<p id="p146-b024"><strong><em>升环施法。</em></strong>使用的法术位每比一环高一环，此法术就多创造一枚飞镖。</p>
+</section>
+<section class="spell">
+<h4 id="magic-mouth">魔嘴术<span class="en" lang="en">Magic Mouth</span><a class="anchor" href="#magic-mouth" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p146-b026">二环 幻术（吟游诗人、法师）</p>
+<p class="spell-prop" id="p146-b027"><strong>施法时间：</strong>1分钟或仪式</p>
+<p class="spell-prop" id="p146-b028"><strong>施法距离：</strong>30尺</p>
+<p class="spell-prop" id="p146-b029"><strong>法术成分：</strong>V、S、M（价值10GP+的玉粉，作为法术耗材）</p>
+<p class="spell-prop" id="p146-b030"><strong>持续时间：</strong>直至被解除</p>
+<p id="p146-b031">你将一段信息植入施法距离内的一个物件中——这段信息会在满足触发条件时被说出。选择一个你可见且未被其他生物着装或携带的物件。然后说出这段信息，信息必须不超过25个单词，但可以在长达10分钟的时间内传达完毕。最后，确定会触发此法术传达你信息的情形。</p>
+<p id="p146-b032">该触发条件发生时，一张魔法嘴会出现在该物件上，以你的声音和你说话时的音量复述这段信息。如果你所选的物件有嘴或看起来像嘴的部位（例如雕像的嘴），魔法嘴就会出现在那里，使这些话语看起来像是从该物件的嘴里说出的。当你施展此法术时，你可以让此法术在传达信息后结束，也可以让它持续存在，并在每次触发条件发生时重复其信息。</p>
+<p id="p146-b033">触发条件可以宽泛也可以详细，由你决定，但它必须基于发生在该物件30尺内的视觉或听觉状况。例如，你可以命令魔法嘴在任何生物移动到该物件30尺内时说话，或在其30尺内有银铃响起时说话。</p>
+</section>
+<section class="spell">
+<h4 id="magic-weapon">魔化武器<span class="en" lang="en">Magic Weapon</span><a class="anchor" href="#magic-weapon" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p146-b035">二环 变化（圣武士、游侠、术士、法师）</p>
+<p class="spell-prop" id="p146-b036"><strong>施法时间：</strong>附赠动作</p>
+<p class="spell-prop" id="p146-b037"><strong>施法距离：</strong>触碰</p>
+<p class="spell-prop" id="p147-b001"><strong>法术成分：</strong>V、S</p>
+<p class="spell-prop" id="p147-b002"><strong>持续时间：</strong>1小时</p>
+<p id="p147-b003">你触碰一把非魔法武器。直至法术结束，该武器成为一把魔法武器，使用它进行的攻击检定和伤害掷骰具有+1加值。如果你再次施展此法术，此法术会提前结束。</p>
+<p id="p147-b004"><strong><em>升环施法。</em></strong>使用三环至五环法术位时，加值提升至+2。使用六环或更高环阶的法术位时，加值提升至+3。</p>
+</section>
+<section class="spell">
+<h4 id="magnificent-mansion">°豪宅术<span class="en" lang="en">Magnificent Mansion</span><a class="anchor" href="#magnificent-mansion" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p147-b006">七环 咒法（吟游诗人、法师）</p>
+<p class="spell-prop" id="p147-b007"><strong>施法时间：</strong>1分钟</p>
+<p class="spell-prop" id="p147-b008"><strong>施法距离：</strong>300尺</p>
+<p class="spell-prop" id="p147-b009"><strong>法术成分：</strong>V、S、M（一扇价值15GP+的微缩模型门）</p>
+<p class="spell-prop" id="p147-b010"><strong>持续时间：</strong>24小时</p>
+<p id="p147-b011">你在施法距离内咒唤出一扇微光闪烁的门，该门在持续时间内一直存在。该门通往一处异次元居所，宽5尺，高10尺。只要该门保持开启，你和你施展此法术时指定的任何生物都可以进入该异次元居所。如果你位于该门30尺内，你可以开启或关闭该门（无需动作）。该门关闭时无法被察觉。</p>
+<p id="p147-b012">门的另一侧是一座华丽的门厅，其后连接着众多房间。整个居所的空气洁净、清新而温暖。</p>
+<p id="p147-b013">你可以为该居所设计任何你喜欢的平面布局，但居所不得超过50个相连的10尺立方。居所内依你的选择配置家具与装饰。其中储备的食物足以举办一场供至多100人享用的九道菜宴席。由此法术创造的家具和其他物件如果被移出居所，就会化作烟雾消散。</p>
+<p id="p147-b014">一组共100名近乎透明的仆从会侍奉所有进入居所的人。这些仆从的外貌与衣着由你决定。它们不受伤害，并服从你的命令。每名仆从都能完成人类能完成的工作，但它们无法发动攻击，也无法采取任何会直接伤害其他生物的行动。因此，仆从可以取送物品、清扫、修补、叠衣服、生火、上菜、斟酒等等。仆从无法离开该居所。</p>
+<p id="p147-b015">法术结束时，任何仍留在该异次元空间内的生物或物件都会被逐出，出现在距入口最近的未占据空间中。</p>
+</section>
+<section class="spell">
+<h4 id="major-image">高级幻影<span class="en" lang="en">Major Image</span><a class="anchor" href="#major-image" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p147-b017">三环 幻术（吟游诗人、术士、魔契师、法师）</p>
+<p class="spell-prop" id="p147-b018"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p147-b019"><strong>施法距离：</strong>120尺</p>
+<p class="spell-prop" id="p147-b020"><strong>法术成分：</strong>V、S、M（少量羊毛）</p>
+<p class="spell-prop" id="p147-b021"><strong>持续时间：</strong>专注，至多10分钟</p>
+<p id="p147-b022">你创造出一个物件、一名生物或其他某种可见现象的影像，其大小不超过一个20尺立方区域。影像出现在施法距离内一处你可见的位置，并在持续时间内一直存在。它看起来十分真实，包括与所描绘事物相符的声音、气味和温度，但它无法造成伤害，也无法使生物陷入任何状态。</p>
+<p id="p147-b023">如果你与该幻象的距离在施法距离之内，你能够以一个魔法动作使影像移动到施法距离内的任何其他位置。影像改变位置时，你可以改变其外观，使影像的移动显得自然。例如，如果你创造了一名生物的影像并移动它，你可以改变影像，使它看起来像是在行走。同样，你也可以让幻象在不同的时间发出不同的声音，例如，你甚至可以让它进行一场对话。</p>
+<p id="p147-b024">由于物体可以穿过影像，与影像的物理互动会揭示出它是幻象。执行研究动作检视该影像的生物成功通过一次对抗你法术豁免DC的智力（调查）检定后，就能判断出它是幻象。如果一名生物识破了该幻象，该生物就能看穿影像，并且影像的其他感官特性对该生物而言会变得微弱。</p>
+<p id="p147-b025"><strong><em>升环施法。</em></strong>如果使用四环或更高环阶的法术位施展此法术，此法术将持续直至被解除，且不需要专注。</p>
+</section>
+<section class="spell">
+<h4 id="mass-cure-wounds">群体疗伤术<span class="en" lang="en">Mass Cure Wounds</span><a class="anchor" href="#mass-cure-wounds" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p147-b027">五环 防护（吟游诗人、牧师、德鲁伊）</p>
+<p class="spell-prop" id="p147-b028"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p147-b029"><strong>施法距离：</strong>60尺</p>
+<p class="spell-prop" id="p147-b030"><strong>法术成分：</strong>V、S</p>
+<p class="spell-prop" id="p147-b031"><strong>持续时间：</strong>立即</p>
+<p id="p147-b032">一道治愈能量从施法距离内你可见的一点涌出。选择以该点为中心、半径30尺球状区域内的至多六名生物。每个目标恢复等于5d8+你的施法属性调整值的生命值。</p>
+<p id="p147-b033"><strong><em>升环施法。</em></strong>使用的法术位每比五环高一环，此法术的治疗量就增加1d8。</p>
+</section>
+<section class="spell">
+<h4 id="mass-heal">群体医疗术<span class="en" lang="en">Mass Heal</span><a class="anchor" href="#mass-heal" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p147-b035">九环 防护（牧师）</p>
+<p class="spell-prop" id="p147-b036"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p147-b037"><strong>施法距离：</strong>60尺</p>
+<p class="spell-prop" id="p147-b038"><strong>法术成分：</strong>V、S</p>
+<p class="spell-prop" id="p147-b039"><strong>持续时间：</strong>立即</p>
+<p id="p147-b040">如泉涌般的治愈能量从你身上流向你周围的生物。你为施法距离内任意数量你可见的生物恢复总计至多700点生命值，如何分配由你选择。受此法术治疗的生物身上的目盲、耳聋和中毒状态也会被移除。</p>
+</section>
+<section class="spell">
+<h4 id="mass-healing-word">群体治愈真言<span class="en" lang="en">Mass Healing Word</span><a class="anchor" href="#mass-healing-word" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p148-b002">三环 防护（吟游诗人、牧师）</p>
+<p class="spell-prop" id="p148-b003"><strong>施法时间：</strong>附赠动作</p>
+<p class="spell-prop" id="p148-b004"><strong>施法距离：</strong>60尺</p>
+<p class="spell-prop" id="p148-b005"><strong>法术成分：</strong>V</p>
+<p class="spell-prop" id="p148-b006"><strong>持续时间：</strong>立即</p>
+<p id="p148-b007">施法距离内至多六名由你选择的可见生物恢复等于2d4+你的施法属性调整值的生命值。</p>
+<p id="p148-b008"><strong><em>升环施法。</em></strong>使用的法术位每比三环高一环，此法术的治疗量就增加1d4。</p>
+</section>
+<section class="spell">
+<h4 id="mass-suggestion">群体暗示术<span class="en" lang="en">Mass Suggestion</span><a class="anchor" href="#mass-suggestion" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p148-b010">六环 惑控（吟游诗人、术士、法师）</p>
+<p class="spell-prop" id="p148-b011"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p148-b012"><strong>施法距离：</strong>60尺</p>
+<p class="spell-prop" id="p148-b013"><strong>法术成分：</strong>V、M（一条蛇的舌头）</p>
+<p class="spell-prop" id="p148-b014"><strong>持续时间：</strong>24小时</p>
+<p id="p148-b015">你对施法距离内至多十二名能听到并理解你话语的可见生物施以某种行动暗示（描述不超过25个单词）。暗示必须听起来可行，并且不能涉及任何明显会对任一目标或其盟友造成伤害的内容。例如，你可以说：“沿着那条路走到村子里，帮那里的村民收割庄稼，直至日落。”或者你可以说：“现在不是动武的时候。放下你们的武器，跳舞吧！一小时后停下。”</p>
+<p id="p148-b016">每个目标都必须成功通过一次感知豁免，否则陷入魅惑状态直至持续时间结束，或直至你或你的盟友对该目标造成伤害。每个处于魅惑状态的目标都会尽其所能地执行该暗示。所暗示的活动可以持续整个持续时间；但如果所暗示的活动能在更短的时间内完成，则目标完成该活动时，法术对其结束。</p>
+<p id="p148-b017"><strong><em>升环施法。</em></strong>使用更高环阶的法术位施展时，持续时间更长：七环为10日，八环为30日，九环为366日。</p>
+</section>
+<section class="spell">
+<h4 id="maze">迷宫术<span class="en" lang="en">Maze</span><a class="anchor" href="#maze" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p148-b019">八环 咒法（法师）</p>
+<p class="spell-prop" id="p148-b020"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p148-b021"><strong>施法距离：</strong>60尺</p>
+<p class="spell-prop" id="p148-b022"><strong>法术成分：</strong>V、S</p>
+<p class="spell-prop" id="p148-b023"><strong>持续时间：</strong>专注，至多10分钟</p>
+<p id="p148-b024">你将施法距离内你可见的一名生物放逐到一个迷宫般错综复杂的半位面中。目标会一直留在那里，直至持续时间结束，或直至它逃出迷宫。</p>
+<p id="p148-b025">目标可以执行研究动作尝试逃脱。当它这样做时，它进行一次DC20的智力（调查）检定。检定成功则它逃出迷宫，法术结束。</p>
+<p id="p148-b026">法术结束时，目标重新出现在其离开的空间中；如果该空间已被占据，则出现在最近的未占据空间中。</p>
+</section>
+<section class="spell">
+<h4 id="meld-into-stone">融身入石<span class="en" lang="en">Meld into Stone</span><a class="anchor" href="#meld-into-stone" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p148-b028">三环 变化（牧师、德鲁伊、游侠）</p>
+<p class="spell-prop" id="p148-b029"><strong>施法时间：</strong>动作或仪式</p>
+<p class="spell-prop" id="p148-b030"><strong>施法距离：</strong>触碰</p>
+<p class="spell-prop" id="p148-b031"><strong>法术成分：</strong>V、S</p>
+<p class="spell-prop" id="p148-b032"><strong>持续时间：</strong>8小时</p>
+<p id="p148-b033">你步入一个大小足以完全容纳你身体的石质物件或石质表面，使你自己和你的装备在持续时间内与石头融为一体。你必须触碰该石头才能这样做。你存在的任何迹象都不会被非魔法感官看见或以其他方式察觉。</p>
+<p id="p148-b034">与石头融为一体期间，你无法看见石头外发生的事情，并且你为聆听石头外的声音而进行的任何感知（察觉）检定都具有劣势。与石头融为一体期间，你仍能察觉时间的流逝，并且可以对自己施展法术。你可以消耗5尺移动力，从你进入石头的位置离开石头，这会使法术结束。除此之外，你无法移动。</p>
+<p id="p148-b035">石头所受的轻微物理损伤不会伤害到你，但石头部分损毁或形状改变（改变到你无法再容身其中的程度）会将你排出，并对你造成6d6点力场伤害。石头完全损毁（或被转化为另一种物质）会将你排出，并对你造成50点力场伤害。如果你被排出，你会移动到距你最初进入处最近的一处未占据空间，并陷入倒地状态。</p>
+</section>
+<section class="spell">
+<h4 id="mending">修复术<span class="en" lang="en">Mending</span><a class="anchor" href="#mending" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p148-b037">变化 戏法（吟游诗人、牧师、德鲁伊、术士、法师）</p>
+<p class="spell-prop" id="p148-b038"><strong>施法时间：</strong>1分钟</p>
+<p class="spell-prop" id="p148-b039"><strong>施法距离：</strong>触碰</p>
+<p class="spell-prop" id="p148-b040"><strong>法术成分：</strong>V、S、M（两块天然磁石）</p>
+<p class="spell-prop" id="p148-b041"><strong>持续时间：</strong>立即</p>
+<p id="p148-b042">此法术修复你触碰的一个物件上的单处破损或裂口，例如一节断开的链环、一把断成两半的钥匙、一件撕破的斗篷或一个漏水的酒囊。只要该破损或裂口在任何方向上都不超过1尺，你便会将其修复，且不留下先前损坏的任何痕迹。</p>
+<p id="p148-b043">此法术可以物理性地修复一件魔法物品，但无法为此类物件恢复魔法。</p>
+</section>
+<section class="spell">
+<h4 id="message">传讯术<span class="en" lang="en">Message</span><a class="anchor" href="#message" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p148-b045">变化 戏法（吟游诗人、德鲁伊、术士、法师）</p>
+<p class="spell-prop" id="p148-b046"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p148-b047"><strong>施法距离：</strong>120尺</p>
+<p class="spell-prop" id="p148-b048"><strong>法术成分：</strong>S、M（一段铜线）</p>
+<p class="spell-prop" id="p148-b049"><strong>持续时间：</strong>1轮</p>
+<p id="p149-b001">你指向施法距离内的一名生物，并低声说出一段信息。目标（且只有目标）会听到这段信息，并且可以用只有你能听见的低语回复你。</p>
+<p id="p149-b002">如果你熟悉目标并且知道它位于屏障之后，你就可以隔着固体物件施展此法术。魔法性的沉默，1尺厚的石头、金属或木头，或一片薄铅，都会阻挡此法术。</p>
+</section>
+<section class="spell">
+<h4 id="meteor-swarm">流星爆<span class="en" lang="en">Meteor Swarm</span><a class="anchor" href="#meteor-swarm" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p149-b004">九环 塑能（术士、法师）</p>
+<p class="spell-prop" id="p149-b005"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p149-b006"><strong>施法距离：</strong>1里</p>
+<p class="spell-prop" id="p149-b007"><strong>法术成分：</strong>V、S</p>
+<p class="spell-prop" id="p149-b008"><strong>持续时间：</strong>立即</p>
+<p id="p149-b009">炽热的焰球坠向地面，落在施法距离内四个你可见的不同地点。以其中每个点为中心、半径40尺球状区域内的每名生物进行一次敏捷豁免。豁免失败者将受到20d6点火焰伤害和20d6点钝击伤害，豁免成功则伤害减半。处于多个火焰球状区域内的生物只会受到一次影响。</p>
+<p id="p149-b010">位于法术区域内且未被着装或携带的非魔法物件也会受到该伤害，并且如果该物件可燃，它就会开始燃烧。</p>
+</section>
+<section class="spell">
+<h4 id="mind-blank">心灵屏障<span class="en" lang="en">Mind Blank</span><a class="anchor" href="#mind-blank" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p149-b012">八环 防护（吟游诗人、法师）</p>
+<p class="spell-prop" id="p149-b013"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p149-b014"><strong>施法距离：</strong>触碰</p>
+<p class="spell-prop" id="p149-b015"><strong>法术成分：</strong>V、S</p>
+<p class="spell-prop" id="p149-b016"><strong>持续时间：</strong>24小时</p>
+<p id="p149-b017">直至法术结束，你触碰的一名自愿生物具有对心灵伤害和魅惑状态的免疫。目标也不受任何会感知其情绪或阵营、读取其思想或以魔法侦测其位置的事物影响，并且任何法术——即使是<em>祈愿术Wish</em>——都无法收集关于该目标的信息、远程观察它或控制其心智。</p>
+</section>
+<section class="spell">
+<h4 id="mind-spike">心灵尖刺<span class="en" lang="en">Mind Spike</span><a class="anchor" href="#mind-spike" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p149-b019">二环 预言（术士、魔契师、法师）</p>
+<p class="spell-prop" id="p149-b020"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p149-b021"><strong>施法距离：</strong>120尺</p>
+<p class="spell-prop" id="p149-b022"><strong>法术成分：</strong>S</p>
+<p class="spell-prop" id="p149-b023"><strong>持续时间：</strong>专注，至多1小时</p>
+<p id="p149-b024">你将一道心灵能量构成的尖刺刺入施法距离内你可见的一名生物的心智。目标进行一次感知豁免，豁免失败者将受到3d8点心灵伤害，豁免成功则伤害减半。豁免失败则直至法术结束，你还会始终知道目标的位置，但仅限于你们两者位于同一存在位面期间。在你掌握此信息期间，目标无法对你躲藏，并且如果它处于隐形状态，它在对抗你时也无法从该状态中获益。</p>
+<p id="p149-b025"><strong><em>升环施法。</em></strong>使用的法术位每比二环高一环，此法术的伤害就增加1d8。</p>
+</section>
+<section class="spell">
+<h4 id="minor-illusion">次级幻象<span class="en" lang="en">Minor Illusion</span><a class="anchor" href="#minor-illusion" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p149-b027">幻术 戏法（吟游诗人、术士、魔契师、法师）</p>
+<p class="spell-prop" id="p149-b028"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p149-b029"><strong>施法距离：</strong>30尺</p>
+<p class="spell-prop" id="p149-b030"><strong>法术成分：</strong>S、M（少量羊毛）</p>
+<p class="spell-prop" id="p149-b031"><strong>持续时间：</strong>1分钟</p>
+<p id="p149-b032">你在施法距离内创造一段声响或一个物件的影像，它在持续时间内一直存在。两者各自的效应见下文描述。如果你再次施展此法术，该幻象就会结束。</p>
+<p id="p149-b033">如果一名生物执行研究动作检视该声响或影像，该生物成功通过一次对抗你法术豁免DC的智力（调查）检定后，就能判断出它是幻象。如果一名生物识破了该幻象，该幻象对该生物而言会变得微弱。</p>
+<p id="p149-b034"><strong><em>声响<span class="en" lang="en">Sound</span>。</em></strong>如果你创造一段声响，其音量可以从低声耳语到高声尖叫不等。它可以是你的嗓音、其他人的嗓音、狮子的咆哮、一阵擂鼓声，或任何其他由你选择的声响。该声响会在整个持续时间内持续不减，你也可以在法术结束前的不同时间发出几段分散的声响。</p>
+<p id="p149-b035"><strong><em>影像<span class="en" lang="en">Image</span>。</em></strong>如果你创造一个物件的影像——例如一把椅子、一串泥泞的脚印或一个小箱子——其大小必须不超过一个5尺立方区域。该影像无法产生声音、光亮、气味或任何其他感官效应。由于物体可以穿过影像，与影像的物理互动会揭示出它是幻象。</p>
+</section>
+<section class="spell">
+<h4 id="mirage-arcane">海市蜃楼<span class="en" lang="en">Mirage Arcane</span><a class="anchor" href="#mirage-arcane" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p149-b037">七环 幻术（吟游诗人、德鲁伊、法师）</p>
+<p class="spell-prop" id="p149-b038"><strong>施法时间：</strong>10分钟</p>
+<p class="spell-prop" id="p149-b039"><strong>施法距离：</strong>视野</p>
+<p class="spell-prop" id="p149-b040"><strong>法术成分：</strong>V、S</p>
+<p class="spell-prop" id="p149-b041"><strong>持续时间：</strong>10日</p>
+<p id="p149-b042">你使一片至多1里见方区域内的地形在视觉、听觉、嗅觉甚至触觉上都像是某种其他的地形。开阔的田野或一条道路可以变得像沼泽、山丘、裂谷或其他崎岖或无法通行的地形。池塘可以变得像一片长满青草的草地，悬崖像一道平缓的斜坡，满是乱石的沟壑则像一条宽阔平坦的大路。</p>
+<p id="p149-b043">同样，你可以改变建筑物的外观，或在没有建筑物的地方添上建筑物。此法术不会伪装、隐藏或添加生物。</p>
+<p id="p149-b044">该幻象包含听觉、视觉、触觉和嗅觉要素，因此它可以把畅通的地面变成困难地形（反之亦然），或以其他方式阻碍穿过该区域的移动。幻象地形的任何部分（例如一块石头或一根树枝）被移出法术区域后都会立即消失。</p>
+<p id="p150-b001">具有真实视觉的生物可以看穿幻象，看到地形的真实形态；然而，幻象的所有其他要素依然存在，因此即使该生物意识到幻象的存在，它仍可以与幻象进行物理互动。</p>
+</section>
+<section class="spell">
+<h4 id="mirror-image">镜影术<span class="en" lang="en">Mirror Image</span><a class="anchor" href="#mirror-image" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p150-b003">二环 幻术（吟游诗人、术士、魔契师、法师）</p>
+<p class="spell-prop" id="p150-b004"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p150-b005"><strong>施法距离：</strong>自身</p>
+<p class="spell-prop" id="p150-b006"><strong>法术成分：</strong>V、S</p>
+<p class="spell-prop" id="p150-b007"><strong>持续时间：</strong>1分钟</p>
+<p id="p150-b008">你自身的三个幻象分身出现在你所在的空间中。直至法术结束，分身都会随你移动并模仿你的动作，同时不断变换位置，使人无法追踪哪一个影像才是真身。</p>
+<p id="p150-b009">在此法术的持续时间内，每当一名生物以攻击检定命中你时，为你剩余的每个分身各投掷一个d6。如果其中任意一个d6掷出3或更高，则被命中的不是你，而是其中一个分身，该分身随之被摧毁。除此之外，分身无视所有其他伤害和效应。当三个分身全部被摧毁时，法术结束。</p>
+<p id="p150-b010">如果一名生物处于目盲状态，或具有盲视或真实视觉，则它不受此法术影响。</p>
+</section>
+<section class="spell">
+<h4 id="mislead">假象术<span class="en" lang="en">Mislead</span><a class="anchor" href="#mislead" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p150-b012">五环 幻术（吟游诗人、魔契师、法师）</p>
+<p class="spell-prop" id="p150-b013"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p150-b014"><strong>施法距离：</strong>自身</p>
+<p class="spell-prop" id="p150-b015"><strong>法术成分：</strong>S</p>
+<p class="spell-prop" id="p150-b016"><strong>持续时间：</strong>专注，至多1小时</p>
+<p id="p150-b017">你陷入隐形状态，与此同时，你的一个幻象分身出现在你所站的位置。分身在持续时间内一直存在，但在你进行攻击检定、造成伤害或施展法术后，隐形会立即结束。</p>
+<p id="p150-b018">以一个魔法动作，你可以使幻象分身移动至多等于你速度两倍的距离，并使其以你选择的任何方式做手势、说话和行动。分身无形且不受伤害。</p>
+<p id="p150-b019">你可以通过分身的眼睛视物，通过它的耳朵聆听，如同你身处它所在的位置一样。</p>
+</section>
+<section class="spell">
+<h4 id="misty-step">迷踪步<span class="en" lang="en">Misty Step</span><a class="anchor" href="#misty-step" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p150-b021">二环 咒法（术士、魔契师、法师）</p>
+<p class="spell-prop" id="p150-b022"><strong>施法时间：</strong>附赠动作</p>
+<p class="spell-prop" id="p150-b023"><strong>施法距离：</strong>自身</p>
+<p class="spell-prop" id="p150-b024"><strong>法术成分：</strong>V</p>
+<p class="spell-prop" id="p150-b025"><strong>持续时间：</strong>立即</p>
+<p id="p150-b026">你短暂地被银白色的雾气所笼罩，传送至多30尺，到达一处你可见的未占据空间。</p>
+</section>
+<section class="spell">
+<h4 id="modify-memory">篡改记忆<span class="en" lang="en">Modify Memory</span><a class="anchor" href="#modify-memory" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p150-b028">五环 惑控（吟游诗人、法师）</p>
+<p class="spell-prop" id="p150-b029"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p150-b030"><strong>施法距离：</strong>30尺</p>
+<p class="spell-prop" id="p150-b031"><strong>法术成分：</strong>V、S</p>
+<p class="spell-prop" id="p150-b032"><strong>持续时间：</strong>专注，至多1分钟</p>
+<p id="p150-b033">你尝试重塑另一名生物的记忆。施法距离内你可见的一名生物进行一次感知豁免。如果你正在与该生物战斗，它进行此豁免时具有优势。豁免失败则目标在持续时间内陷入魅惑状态。以此法处于魅惑状态期间，目标也处于失能状态，并且对周遭环境毫无察觉，但它仍能听到你的声音。如果它受到任何伤害或成为另一道法术的目标，此法术就会结束，并且不会有任何记忆被篡改。</p>
+<p id="p150-b034">在此魅惑持续期间，你可以影响目标对某一事件的记忆，该事件须为它在过去24小时内经历、且持续不超过10分钟的事件。你可以永久消除关于该事件的所有记忆，可以让目标完美清晰地回忆起该事件，可以改变它对该事件细节的记忆，也可以创造一段关于其他某个事件的记忆。</p>
+<p id="p150-b035">你必须对目标说话，描述其记忆受到何种影响，并且目标必须能够理解你的语言，被篡改的记忆才能扎根。目标的心智会填补你描述中细节上的任何空白。如果法术在你描述完被篡改的记忆之前结束，该生物的记忆就不会被改变。否则，被篡改的记忆会在法术结束时根植于其心中。</p>
+<p id="p150-b036">被篡改的记忆不一定会影响生物的行为方式，特别是当该记忆与该生物的天性、阵营或信念相抵触时。不合逻辑的篡改记忆，例如一段关于该生物曾多么享受在强酸中游泳的虚假记忆，会被当作一场噩梦而遭到摒弃。GM可能会判定某段被篡改的记忆过于荒谬，无法影响生物。</p>
+<p id="p150-b037">对目标施展的<em>移除诅咒Remove Curse</em>或<em>高等复原术Greater Restoration</em>法术会恢复该生物真实的记忆。</p>
+<p id="p150-b038"><strong><em>升环施法。</em></strong>你可以改变目标对过去7日内（六环法术位）、30日内（七环法术位）、365日内（八环法术位）或其过去任何时间（九环法术位）所发生事件的记忆。</p>
+</section>
+<section class="spell">
+<h4 id="moonbeam">月华之光<span class="en" lang="en">Moonbeam</span><a class="anchor" href="#moonbeam" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p150-b040">二环 塑能（德鲁伊）</p>
+<p class="spell-prop" id="p150-b041"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p150-b042"><strong>施法距离：</strong>120尺</p>
+<p class="spell-prop" id="p150-b043"><strong>法术成分：</strong>V、S、M（一片月籽藤叶）</p>
+<p class="spell-prop" id="p150-b044"><strong>持续时间：</strong>专注，至多1分钟</p>
+<p id="p151-b001">一束淡淡的银光向下照耀在以施法距离内一点为中心、半径5尺、高40尺的柱状区域中。直至法术结束，微光光照充满该柱状区域，并且在之后的回合中，你能够以一个魔法动作将柱状区域移动至多60尺。</p>
+<p id="p151-b002">柱状区域出现时，其中的每名生物进行一次体质豁免。豁免失败则该生物受到2d10点光耀伤害，并且如果该生物已经变形（例如因<em>变形术Polymorph</em>法术而变形），它会变回其真实形态，并且在离开柱状区域之前无法变形。豁免成功则该生物只受到一半伤害。当法术区域移入一名生物所在的空间时，以及当该生物进入法术区域或在其中结束其回合时，该生物也要进行此豁免。一名生物每回合只进行一次此豁免。</p>
+<p id="p151-b003"><strong><em>升环施法。</em></strong>使用的法术位每比二环高一环，此法术的伤害就增加1d10。</p>
+</section>
+<section class="spell">
+<h4 id="move-earth">地动术<span class="en" lang="en">Move Earth</span><a class="anchor" href="#move-earth" aria-label="本节链接">#</a></h4>
+<p class="spell-meta" id="p151-b005">六环 变化（德鲁伊、术士、法师）</p>
+<p class="spell-prop" id="p151-b006"><strong>施法时间：</strong>动作</p>
+<p class="spell-prop" id="p151-b007"><strong>施法距离：</strong>120尺</p>
+<p class="spell-prop" id="p151-b008"><strong>法术成分：</strong>V、S、M（一把微缩模型铲子）</p>
+<p class="spell-prop" id="p151-b009"><strong>持续时间：</strong>专注，至多2小时</p>
+<p id="p151-b010">选择施法距离内一片边长不超过40尺的地形区域。在持续时间内，你可以按你选择的任何方式重塑该区域内的泥土、沙子或黏土。你可以升高或降低该区域的地面高度，挖出或填平一道沟渠，竖起或推平一道墙，或形成一根立柱。任何此类改变的幅度都不能超过该区域最大边长的一半。例如，如果你影响的是一片40尺见方的区域，你可以造出一根至多20尺高的立柱，将该区域的地面升高或降低至多20尺，挖出一道至多20尺深的沟渠，等等。这些改变需要10分钟才能完成。由于地形的变化进行得很缓慢，区域内的生物通常不会被地面的移动困住或伤到。</p>
+<p id="p151-b011">你每为此法术维持专注满10分钟，都可以选择施法距离内一片新的地形区域施加影响。</p>
+<p id="p151-b012">此法术无法操纵天然岩石或石制建筑。岩石和建筑会随之移位，以适应新的地形。如果你塑造地形的方式会使某个建筑变得不稳固，它可能会倒塌。</p>
+<p id="p151-b013">同样，此法术不会直接影响植物生长。被移动的泥土会连同其上的所有植物一起移动。</p>
+</section>
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="l.html" rel="prev"><span class="pager-label">上一页</span><span class="pager-title">法术：L</span></a><a class="next" href="n.html" rel="next"><span class="pager-label">下一页</span><span class="pager-title">法术：N</span></a></nav>
+<footer class="site-footer"><p><span lang="en">This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd">https://www.dndbeyond.com/srd</a>. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</span> <span class="modification-notice">本站是SRD 5.2.1的非官方中文译本，由英文原文翻译并重新编排而成；译文按CC-BY-4.0发布。</span> <a href="../legal-information.html">法律信息</a> · <a href="../legal-information.html#font-licenses">字体许可证</a></p></footer>
+</main>
+<aside class="toc" aria-label="本页目录">
+<p class="toc-title">本页目录</p>
+<ul>
+<li class="lvl-0"><a href="#mage-armor">法师护甲</a></li>
+<li class="lvl-0"><a href="#mage-hand">法师之手</a></li>
+<li class="lvl-0"><a href="#magic-circle">防护法阵</a></li>
+<li class="lvl-0"><a href="#magic-jar">魔魂壶</a></li>
+<li class="lvl-0"><a href="#magic-missile">魔法飞弹</a></li>
+<li class="lvl-0"><a href="#magic-mouth">魔嘴术</a></li>
+<li class="lvl-0"><a href="#magic-weapon">魔化武器</a></li>
+<li class="lvl-0"><a href="#magnificent-mansion">°豪宅术</a></li>
+<li class="lvl-0"><a href="#major-image">高级幻影</a></li>
+<li class="lvl-0"><a href="#mass-cure-wounds">群体疗伤术</a></li>
+<li class="lvl-0"><a href="#mass-heal">群体医疗术</a></li>
+<li class="lvl-0"><a href="#mass-healing-word">群体治愈真言</a></li>
+<li class="lvl-0"><a href="#mass-suggestion">群体暗示术</a></li>
+<li class="lvl-0"><a href="#maze">迷宫术</a></li>
+<li class="lvl-0"><a href="#meld-into-stone">融身入石</a></li>
+<li class="lvl-0"><a href="#mending">修复术</a></li>
+<li class="lvl-0"><a href="#message">传讯术</a></li>
+<li class="lvl-0"><a href="#meteor-swarm">流星爆</a></li>
+<li class="lvl-0"><a href="#mind-blank">心灵屏障</a></li>
+<li class="lvl-0"><a href="#mind-spike">心灵尖刺</a></li>
+<li class="lvl-0"><a href="#minor-illusion">次级幻象</a></li>
+<li class="lvl-0"><a href="#mirage-arcane">海市蜃楼</a></li>
+<li class="lvl-0"><a href="#mirror-image">镜影术</a></li>
+<li class="lvl-0"><a href="#mislead">假象术</a></li>
+<li class="lvl-0"><a href="#misty-step">迷踪步</a></li>
+<li class="lvl-0"><a href="#modify-memory">篡改记忆</a></li>
+<li class="lvl-0"><a href="#moonbeam">月华之光</a></li>
+<li class="lvl-0"><a href="#move-earth">地动术</a></li>
+</ul>
+</aside>
+</div>
+</body>
+</html>

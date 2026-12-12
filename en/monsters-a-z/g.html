@@ -1,0 +1,982 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monsters A–Z: G · System Reference Document 5.2.1</title>
+<script>if(location.search!=="?static"&&!!(window.MessageChannel&&window.ResizeObserver&&window.WeakRef&&window.CSS&&CSS.escape&&CSS.supports&&Element.prototype.replaceChildren)){location.replace("../index.html#monsters-a-z/g.html"+location.hash);document.write("<style>html{display:none}<\/style>")}</script>
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/srd.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/shell.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+<div class="topbar-inner">
+<button class="menu" type="button" aria-controls="sitenav" aria-expanded="false" aria-label="Chapters"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<a class="brand" href="../index.html">System Reference Document 5.2.1</a>
+<div class="search" id="site-search" role="search">
+<label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="search-input" type="search" placeholder="Search" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><kbd class="search-key">/</kbd></label>
+<div id="search-results" class="search-results" role="listbox"></div>
+</div>
+<button class="search-toggle" type="button" aria-controls="site-search" aria-expanded="false" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+</div>
+</header>
+<div class="layout">
+<nav id="sitenav" class="sitenav" aria-label="Chapters">
+<ul class="nav">
+<li class="chapter"><a href="../playing-the-game.html">Playing the Game</a><details><summary aria-label="Playing the Game"></summary><ul><li><a href="../playing-the-game.html#rhythm-of-play">Rhythm of Play</a></li><li><a href="../playing-the-game.html#the-six-abilities">The Six Abilities</a></li><li><a href="../playing-the-game.html#d20-tests">D20 Tests</a><details><summary aria-label="D20 Tests"></summary><ul><li><a href="../playing-the-game.html#ability-checks">Ability Checks</a></li><li><a href="../playing-the-game.html#saving-throws">Saving Throws</a></li><li><a href="../playing-the-game.html#attack-rolls">Attack Rolls</a></li><li><a href="../playing-the-game.html#advantage-disadvantage">Advantage/Disadvantage</a></li></ul></details></li><li><a href="../playing-the-game.html#proficiency">Proficiency</a></li><li><a href="../playing-the-game.html#actions">Actions</a><details><summary aria-label="Actions"></summary><ul><li><a href="../playing-the-game.html#bonus-actions">Bonus Actions</a></li><li><a href="../playing-the-game.html#reactions">Reactions</a></li></ul></details></li><li><a href="../playing-the-game.html#social-interaction">Social Interaction</a></li><li><a href="../playing-the-game.html#exploration">Exploration</a><details><summary aria-label="Exploration"></summary><ul><li><a href="../playing-the-game.html#vision-and-light">Vision and Light</a></li><li><a href="../playing-the-game.html#hiding">Hiding</a></li><li><a href="../playing-the-game.html#interacting-with-objects">Interacting with Objects</a></li><li><a href="../playing-the-game.html#hazards">Hazards</a></li><li><a href="../playing-the-game.html#travel">Travel</a></li></ul></details></li><li><a href="../playing-the-game.html#combat">Combat</a><details><summary aria-label="Combat"></summary><ul><li><a href="../playing-the-game.html#the-order-of-combat">The Order of Combat</a></li><li><a href="../playing-the-game.html#movement-and-position">Movement and Position</a></li><li><a href="../playing-the-game.html#making-an-attack">Making an Attack</a></li><li><a href="../playing-the-game.html#cover">Cover</a></li><li><a href="../playing-the-game.html#ranged-attacks">Ranged Attacks</a></li><li><a href="../playing-the-game.html#melee-attacks">Melee Attacks</a></li><li><a href="../playing-the-game.html#mounted-combat">Mounted Combat</a></li><li><a href="../playing-the-game.html#underwater-combat">Underwater Combat</a></li></ul></details></li><li><a href="../playing-the-game.html#damage-and-healing">Damage and Healing</a><details><summary aria-label="Damage and Healing"></summary><ul><li><a href="../playing-the-game.html#hit-points">Hit Points</a></li><li><a href="../playing-the-game.html#damage-rolls">Damage Rolls</a></li><li><a href="../playing-the-game.html#critical-hits">Critical Hits</a></li><li><a href="../playing-the-game.html#saving-throws-and-damage">Saving Throws and Damage</a></li><li><a href="../playing-the-game.html#damage-types">Damage Types</a></li><li><a href="../playing-the-game.html#resistance-and-vulnerability">Resistance and Vulnerability</a></li><li><a href="../playing-the-game.html#immunity">Immunity</a></li><li><a href="../playing-the-game.html#healing">Healing</a></li><li><a href="../playing-the-game.html#dropping-to-0-hit-points">Dropping to 0 Hit Points</a></li><li><a href="../playing-the-game.html#temporary-hit-points">Temporary Hit Points</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../character-creation.html">Character Creation</a><details><summary aria-label="Character Creation"></summary><ul><li><a href="../character-creation.html#choose-a-character-sheet">Choose a Character Sheet</a></li><li><a href="../character-creation.html#create-your-character">Create Your Character</a><details><summary aria-label="Create Your Character"></summary><ul><li><a href="../character-creation.html#step-1-choose-class">Step 1: Choose Class</a></li><li><a href="../character-creation.html#step-2-character-origin">Step 2: Character Origin</a></li><li><a href="../character-creation.html#step-3-ability-scores">Step 3: Ability Scores</a></li><li><a href="../character-creation.html#step-4-alignment">Step 4: Alignment</a></li><li><a href="../character-creation.html#step-5-character-creation-details">Step 5: Character Creation Details</a></li></ul></details></li><li><a href="../character-creation.html#level-advancement">Level Advancement</a></li><li><a href="../character-creation.html#starting-at-higher-levels">Starting at Higher Levels</a></li><li><a href="../character-creation.html#multiclassing">Multiclassing</a></li><li><a href="../character-creation.html#trinkets">Trinkets</a></li></ul></details></li>
+<li class="chapter"><a href="../classes.html">Classes</a><details><summary aria-label="Classes"></summary><ul><li><a href="../classes/barbarian.html">Barbarian</a><details><summary aria-label="Barbarian"></summary><ul><li><a href="../classes/barbarian.html#barbarian-subclass-path-of-the-berserker">Barbarian Subclass: Path of the Berserker</a></li></ul></details></li><li><a href="../classes/bard.html">Bard</a><details><summary aria-label="Bard"></summary><ul><li><a href="../classes/bard.html#bard-spell-list">Bard Spell List</a></li><li><a href="../classes/bard.html#bard-subclass-college-of-lore">Bard Subclass: College of Lore</a></li></ul></details></li><li><a href="../classes/cleric.html">Cleric</a><details><summary aria-label="Cleric"></summary><ul><li><a href="../classes/cleric.html#cleric-spell-list">Cleric Spell List</a></li><li><a href="../classes/cleric.html#cleric-subclass-life-domain">Cleric Subclass: Life Domain</a></li></ul></details></li><li><a href="../classes/druid.html">Druid</a><details><summary aria-label="Druid"></summary><ul><li><a href="../classes/druid.html#druid-spell-list">Druid Spell List</a></li><li><a href="../classes/druid.html#druid-subclass-circle-of-the-land">Druid Subclass: Circle of the Land</a></li></ul></details></li><li><a href="../classes/fighter.html">Fighter</a><details><summary aria-label="Fighter"></summary><ul><li><a href="../classes/fighter.html#fighter-subclass-champion">Fighter Subclass: Champion</a></li></ul></details></li><li><a href="../classes/monk.html">Monk</a><details><summary aria-label="Monk"></summary><ul><li><a href="../classes/monk.html#monk-subclass-warrior-of-the-open-hand">Monk Subclass: Warrior of the Open Hand</a></li></ul></details></li><li><a href="../classes/paladin.html">Paladin</a><details><summary aria-label="Paladin"></summary><ul><li><a href="../classes/paladin.html#paladin-spell-list">Paladin Spell List</a></li><li><a href="../classes/paladin.html#paladin-subclass-oath-of-devotion">Paladin Subclass: Oath of Devotion</a></li></ul></details></li><li><a href="../classes/ranger.html">Ranger</a><details><summary aria-label="Ranger"></summary><ul><li><a href="../classes/ranger.html#ranger-spell-list">Ranger Spell List</a></li><li><a href="../classes/ranger.html#ranger-subclass-hunter">Ranger Subclass: Hunter</a></li></ul></details></li><li><a href="../classes/rogue.html">Rogue</a><details><summary aria-label="Rogue"></summary><ul><li><a href="../classes/rogue.html#rogue-subclass-thief">Rogue Subclass: Thief</a></li></ul></details></li><li><a href="../classes/sorcerer.html">Sorcerer</a><details><summary aria-label="Sorcerer"></summary><ul><li><a href="../classes/sorcerer.html#metamagic-options">Metamagic Options</a></li><li><a href="../classes/sorcerer.html#sorcerer-spell-list">Sorcerer Spell List</a></li><li><a href="../classes/sorcerer.html#sorcerer-subclass-draconic-sorcery">Sorcerer Subclass: Draconic Sorcery</a></li></ul></details></li><li><a href="../classes/warlock.html">Warlock</a><details><summary aria-label="Warlock"></summary><ul><li><a href="../classes/warlock.html#eldritch-invocation-options">Eldritch Invocation Options</a></li><li><a href="../classes/warlock.html#warlock-spell-list">Warlock Spell List</a></li><li><a href="../classes/warlock.html#warlock-subclass-fiend-patron">Warlock Subclass: Fiend Patron</a></li></ul></details></li><li><a href="../classes/wizard.html">Wizard</a><details><summary aria-label="Wizard"></summary><ul><li><a href="../classes/wizard.html#wizard-spell-list">Wizard Spell List</a></li><li><a href="../classes/wizard.html#wizard-subclass-evoker">Wizard Subclass: Evoker</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../character-origins.html">Character Origins</a><details><summary aria-label="Character Origins"></summary><ul><li><a href="../character-origins.html#character-backgrounds">Character Backgrounds</a><details><summary aria-label="Character Backgrounds"></summary><ul><li><a href="../character-origins.html#acolyte">Acolyte</a></li><li><a href="../character-origins.html#criminal">Criminal</a></li><li><a href="../character-origins.html#sage">Sage</a></li><li><a href="../character-origins.html#soldier">Soldier</a></li></ul></details></li><li><a href="../character-origins.html#character-species">Character Species</a><details><summary aria-label="Character Species"></summary><ul><li><a href="../character-origins.html#dragonborn">Dragonborn</a></li><li><a href="../character-origins.html#dwarf">Dwarf</a></li><li><a href="../character-origins.html#elf">Elf</a></li><li><a href="../character-origins.html#gnome">Gnome</a></li><li><a href="../character-origins.html#goliath">Goliath</a></li><li><a href="../character-origins.html#halfling">Halfling</a></li><li><a href="../character-origins.html#human">Human</a></li><li><a href="../character-origins.html#orc">Orc</a></li><li><a href="../character-origins.html#tiefling">Tiefling</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../feats.html">Feats</a><details><summary aria-label="Feats"></summary><ul><li><a href="../feats.html#feat-descriptions">Feat Descriptions</a><details><summary aria-label="Feat Descriptions"></summary><ul><li><a href="../feats.html#origin-feats">Origin Feats</a></li><li><a href="../feats.html#general-feats">General Feats</a></li><li><a href="../feats.html#fighting-style-feats">Fighting Style Feats</a></li><li><a href="../feats.html#epic-boon-feats">Epic Boon Feats</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../equipment.html">Equipment</a><details><summary aria-label="Equipment"></summary><ul><li><a href="../equipment.html#coins">Coins</a></li><li><a href="../equipment.html#weapons">Weapons</a><details><summary aria-label="Weapons"></summary><ul><li><a href="../equipment.html#properties">Properties</a></li><li><a href="../equipment.html#mastery-properties">Mastery Properties</a></li></ul></details></li><li><a href="../equipment.html#armor">Armor</a></li><li><a href="../equipment.html#tools">Tools</a></li><li><a href="../equipment.html#adventuring-gear">Adventuring Gear</a></li><li><a href="../equipment.html#mounts-and-vehicles">Mounts and Vehicles</a></li><li><a href="../equipment.html#lifestyle-expenses">Lifestyle Expenses</a></li><li><a href="../equipment.html#food-drink-and-lodging">Food, Drink, and Lodging</a></li><li><a href="../equipment.html#hirelings">Hirelings</a></li><li><a href="../equipment.html#spellcasting">Spellcasting</a></li><li><a href="../equipment.html#magic-items">Magic Items</a></li><li><a href="../equipment.html#crafting-nonmagical-items">Crafting Nonmagical Items</a></li><li><a href="../equipment.html#brewing-potions-of-healing">Brewing Potions of Healing</a></li><li><a href="../equipment.html#scribing-spell-scrolls">Scribing Spell Scrolls</a></li></ul></details></li>
+<li class="chapter"><a href="../spells.html">Spells</a><details><summary aria-label="Spells"></summary><ul><li><a href="../spells.html#gaining-spells">Gaining Spells</a></li><li><a href="../spells.html#casting-spells">Casting Spells</a></li><li><a href="../spells.html#spell-descriptions">Spell Descriptions</a><details><summary aria-label="Spell Descriptions"></summary><ul><li><ul class="letters"><li class="browse"><a href="../spells/list.html">Browse Spells</a></li><li><a href="../spells/a.html">A</a></li><li><a href="../spells/b.html">B</a></li><li><a href="../spells/c.html">C</a></li><li><a href="../spells/d.html">D</a></li><li><a href="../spells/e.html">E</a></li><li><a href="../spells/f.html">F</a></li><li><a href="../spells/g.html">G</a></li><li><a href="../spells/h.html">H</a></li><li><a href="../spells/i.html">I</a></li><li><a href="../spells/j.html">J</a></li><li><a href="../spells/k.html">K</a></li><li><a href="../spells/l.html">L</a></li><li><a href="../spells/m.html">M</a></li><li><a href="../spells/n.html">N</a></li><li><a href="../spells/p.html">P</a></li><li><a href="../spells/r.html">R</a></li><li><a href="../spells/s.html">S</a></li><li><a href="../spells/t.html">T</a></li><li><a href="../spells/u.html">U</a></li><li><a href="../spells/v.html">V</a></li><li><a href="../spells/w.html">W</a></li><li><a href="../spells/z.html">Z</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../rules-glossary.html">Rules Glossary</a><details><summary aria-label="Rules Glossary"></summary><ul><li><ul class="letters"><li class="browse"><a href="../rules-glossary/list.html">Browse Rules Glossary</a></li><li><a href="../rules-glossary/a.html">A</a></li><li><a href="../rules-glossary/b.html">B</a></li><li><a href="../rules-glossary/c.html">C</a></li><li><a href="../rules-glossary/d.html">D</a></li><li><a href="../rules-glossary/e.html">E</a></li><li><a href="../rules-glossary/f.html">F</a></li><li><a href="../rules-glossary/g.html">G</a></li><li><a href="../rules-glossary/h.html">H</a></li><li><a href="../rules-glossary/i.html">I</a></li><li><a href="../rules-glossary/j.html">J</a></li><li><a href="../rules-glossary/k.html">K</a></li><li><a href="../rules-glossary/l.html">L</a></li><li><a href="../rules-glossary/m.html">M</a></li><li><a href="../rules-glossary/n.html">N</a></li><li><a href="../rules-glossary/o.html">O</a></li><li><a href="../rules-glossary/p.html">P</a></li><li><a href="../rules-glossary/r.html">R</a></li><li><a href="../rules-glossary/s.html">S</a></li><li><a href="../rules-glossary/t.html">T</a></li><li><a href="../rules-glossary/u.html">U</a></li><li><a href="../rules-glossary/v.html">V</a></li><li><a href="../rules-glossary/w.html">W</a></li></ul></li></ul></details></li>
+<li class="chapter"><a href="../gameplay-toolbox.html">Gameplay Toolbox</a><details><summary aria-label="Gameplay Toolbox"></summary><ul><li><a href="../gameplay-toolbox.html#travel-pace">Travel Pace</a></li><li><a href="../gameplay-toolbox.html#creating-a-background">Creating a Background</a></li><li><a href="../gameplay-toolbox.html#curses-and-magical-contagions">Curses and Magical Contagions</a><details><summary aria-label="Curses and Magical Contagions"></summary><ul><li><a href="../gameplay-toolbox.html#curses">Curses</a></li><li><a href="../gameplay-toolbox.html#magical-contagions">Magical Contagions</a></li></ul></details></li><li><a href="../gameplay-toolbox.html#environmental-effects">Environmental Effects</a></li><li><a href="../gameplay-toolbox.html#fear-and-mental-stress">Fear and Mental Stress</a><details><summary aria-label="Fear and Mental Stress"></summary><ul><li><a href="../gameplay-toolbox.html#fear-effects">Fear Effects</a></li><li><a href="../gameplay-toolbox.html#mental-stress-effects">Mental Stress Effects</a></li></ul></details></li><li><a href="../gameplay-toolbox.html#poison">Poison</a></li><li><a href="../gameplay-toolbox.html#traps">Traps</a></li><li><a href="../gameplay-toolbox.html#combat-encounters">Combat Encounters</a></li></ul></details></li>
+<li class="chapter"><a href="../magic-items.html">Magic Items</a><details><summary aria-label="Magic Items"></summary><ul><li><a href="../magic-items.html#magic-item-categories">Magic Item Categories</a></li><li><a href="../magic-items.html#magic-item-rarity">Magic Item Rarity</a></li><li><a href="../magic-items.html#activating-a-magic-item">Activating a Magic Item</a></li><li><a href="../magic-items.html#the-next-dawn">“The Next Dawn”</a></li><li><a href="../magic-items.html#cursed-items">Cursed Items</a></li><li><a href="../magic-items.html#magic-item-resilience">Magic Item Resilience</a></li><li><a href="../magic-items.html#crafting-magic-items">Crafting Magic Items</a></li><li><a href="../magic-items.html#sentient-magic-items">Sentient Magic Items</a></li><li><a href="../magic-items.html#magic-items-a-z">Magic Items A–Z</a><details><summary aria-label="Magic Items A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="../magic-items/list.html">Browse Magic Items</a></li><li><a href="../magic-items/a.html">A</a></li><li><a href="../magic-items/b.html">B</a></li><li><a href="../magic-items/c.html">C</a></li><li><a href="../magic-items/d.html">D</a></li><li><a href="../magic-items/e.html">E</a></li><li><a href="../magic-items/f.html">F</a></li><li><a href="../magic-items/g.html">G</a></li><li><a href="../magic-items/h.html">H</a></li><li><a href="../magic-items/i.html">I</a></li><li><a href="../magic-items/j.html">J</a></li><li><a href="../magic-items/l.html">L</a></li><li><a href="../magic-items/m.html">M</a></li><li><a href="../magic-items/n.html">N</a></li><li><a href="../magic-items/o.html">O</a></li><li><a href="../magic-items/p.html">P</a></li><li><a href="../magic-items/q.html">Q</a></li><li><a href="../magic-items/r.html">R</a></li><li><a href="../magic-items/s.html">S</a></li><li><a href="../magic-items/t.html">T</a></li><li><a href="../magic-items/u.html">U</a></li><li><a href="../magic-items/v.html">V</a></li><li><a href="../magic-items/w.html">W</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../monsters.html">Monsters</a><details><summary aria-label="Monsters"></summary><ul><li><a href="../monsters.html#stat-block-overview">Stat Block Overview</a></li><li><a href="../monsters.html#parts-of-a-stat-block">Parts of a Stat Block</a></li><li><a href="../monsters.html#running-a-monster">Running a Monster</a></li></ul></details></li>
+<li class="chapter current"><a href="../monsters-a-z.html">Monsters A–Z</a><details open><summary aria-label="Monsters A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="../index-of-stat-blocks.html#source=monsters">Browse Monsters</a></li><li><a href="a.html">A</a></li><li><a href="b.html">B</a></li><li><a href="c.html">C</a></li><li><a href="d.html">D</a></li><li><a href="e.html">E</a></li><li><a href="f.html">F</a></li><li><a href="g.html" aria-current="page">G</a></li><li><a href="h.html">H</a></li><li><a href="i.html">I</a></li><li><a href="k.html">K</a></li><li><a href="l.html">L</a></li><li><a href="m.html">M</a></li><li><a href="n.html">N</a></li><li><a href="o.html">O</a></li><li><a href="p.html">P</a></li><li><a href="q.html">Q</a></li><li><a href="r.html">R</a></li><li><a href="s.html">S</a></li><li><a href="t.html">T</a></li><li><a href="u.html">U</a></li><li><a href="v.html">V</a></li><li><a href="w.html">W</a></li><li><a href="x.html">X</a></li><li><a href="z.html">Z</a></li></ul></li><li><a href="a.html#aboleth">Aboleth</a></li><li><a href="a.html#air-elemental">Air Elemental</a></li><li><a href="a.html#animated-objects">Animated Objects</a><details><summary aria-label="Animated Objects"></summary><ul><li><a href="a.html#animated-armor">Animated Armor</a></li><li><a href="a.html#animated-flying-sword">Animated Flying Sword</a></li><li><a href="a.html#animated-rug-of-smothering">Animated Rug of Smothering</a></li></ul></details></li><li><a href="a.html#ankheg">Ankheg</a></li><li><a href="a.html#assassin">Assassin</a></li><li><a href="a.html#awakened-plants">Awakened Plants</a><details><summary aria-label="Awakened Plants"></summary><ul><li><a href="a.html#awakened-shrub">Awakened Shrub</a></li><li><a href="a.html#awakened-tree">Awakened Tree</a></li></ul></details></li><li><a href="a.html#axe-beak">Axe Beak</a></li><li><a href="a.html#azer-sentinel">Azer Sentinel</a></li><li><a href="b.html#balor">Balor</a></li><li><a href="b.html#bandits">Bandits</a><details><summary aria-label="Bandits"></summary><ul><li><a href="b.html#bandit">Bandit</a></li><li><a href="b.html#bandit-captain">Bandit Captain</a></li></ul></details></li><li><a href="b.html#barbed-devil">Barbed Devil</a></li><li><a href="b.html#basilisk">Basilisk</a></li><li><a href="b.html#bearded-devil">Bearded Devil</a></li><li><a href="b.html#behir">Behir</a></li><li><a href="b.html#berserker">Berserker</a></li><li><a href="b.html#black-dragons">Black Dragons</a><details><summary aria-label="Black Dragons"></summary><ul><li><a href="b.html#black-dragon-wyrmling">Black Dragon Wyrmling</a></li><li><a href="b.html#young-black-dragon">Young Black Dragon</a></li><li><a href="b.html#adult-black-dragon">Adult Black Dragon</a></li><li><a href="b.html#ancient-black-dragon">Ancient Black Dragon</a></li></ul></details></li><li><a href="b.html#black-pudding">Black Pudding</a></li><li><a href="b.html#blink-dog">Blink Dog</a></li><li><a href="b.html#blue-dragons">Blue Dragons</a><details><summary aria-label="Blue Dragons"></summary><ul><li><a href="b.html#blue-dragon-wyrmling">Blue Dragon Wyrmling</a></li><li><a href="b.html#young-blue-dragon">Young Blue Dragon</a></li><li><a href="b.html#adult-blue-dragon">Adult Blue Dragon</a></li><li><a href="b.html#ancient-blue-dragon">Ancient Blue Dragon</a></li></ul></details></li><li><a href="b.html#bone-devil">Bone Devil</a></li><li><a href="b.html#brass-dragons">Brass Dragons</a><details><summary aria-label="Brass Dragons"></summary><ul><li><a href="b.html#brass-dragon-wyrmling">Brass Dragon Wyrmling</a></li><li><a href="b.html#young-brass-dragon">Young Brass Dragon</a></li><li><a href="b.html#adult-brass-dragon">Adult Brass Dragon</a></li><li><a href="b.html#ancient-brass-dragon">Ancient Brass Dragon</a></li></ul></details></li><li><a href="b.html#bronze-dragons">Bronze Dragons</a><details><summary aria-label="Bronze Dragons"></summary><ul><li><a href="b.html#bronze-dragon-wyrmling">Bronze Dragon Wyrmling</a></li><li><a href="b.html#young-bronze-dragon">Young Bronze Dragon</a></li><li><a href="b.html#adult-bronze-dragon">Adult Bronze Dragon</a></li><li><a href="b.html#ancient-bronze-dragon">Ancient Bronze Dragon</a></li></ul></details></li><li><a href="b.html#bugbears">Bugbears</a><details><summary aria-label="Bugbears"></summary><ul><li><a href="b.html#bugbear-stalker">Bugbear Stalker</a></li><li><a href="b.html#bugbear-warrior">Bugbear Warrior</a></li></ul></details></li><li><a href="b.html#bulette">Bulette</a></li><li><a href="c.html#centaur-trooper">Centaur Trooper</a></li><li><a href="c.html#chain-devil">Chain Devil</a></li><li><a href="c.html#chimera">Chimera</a></li><li><a href="c.html#chuul">Chuul</a></li><li><a href="c.html#clay-golem">Clay Golem</a></li><li><a href="c.html#cloaker">Cloaker</a></li><li><a href="c.html#cloud-giant">Cloud Giant</a></li><li><a href="c.html#cockatrice">Cockatrice</a></li><li><a href="c.html#commoner">Commoner</a></li><li><a href="c.html#copper-dragons">Copper Dragons</a><details><summary aria-label="Copper Dragons"></summary><ul><li><a href="c.html#copper-dragon-wyrmling">Copper Dragon Wyrmling</a></li><li><a href="c.html#young-copper-dragon">Young Copper Dragon</a></li><li><a href="c.html#adult-copper-dragon">Adult Copper Dragon</a></li><li><a href="c.html#ancient-copper-dragon">Ancient Copper Dragon</a></li></ul></details></li><li><a href="c.html#couatl">Couatl</a></li><li><a href="c.html#swarm-of-crawling-claws">Swarm of Crawling Claws</a></li><li><a href="c.html#cultists">Cultists</a><details><summary aria-label="Cultists"></summary><ul><li><a href="c.html#cultist">Cultist</a></li><li><a href="c.html#cultist-fanatic">Cultist Fanatic</a></li></ul></details></li><li><a href="d.html#darkmantle">Darkmantle</a></li><li><a href="d.html#death-dog">Death Dog</a></li><li><a href="d.html#deva">Deva</a></li><li><a href="d.html#djinni">Djinni</a></li><li><a href="d.html#doppelganger">Doppelganger</a></li><li><a href="d.html#dragon-turtle">Dragon Turtle</a></li><li><a href="d.html#dretch">Dretch</a></li><li><a href="d.html#drider">Drider</a></li><li><a href="d.html#druid">Druid</a></li><li><a href="d.html#dryad">Dryad</a></li><li><a href="e.html#earth-elemental">Earth Elemental</a></li><li><a href="e.html#efreeti">Efreeti</a></li><li><a href="e.html#erinyes">Erinyes</a></li><li><a href="e.html#ettercap">Ettercap</a></li><li><a href="e.html#ettin">Ettin</a></li><li><a href="f.html#fire-elemental">Fire Elemental</a></li><li><a href="f.html#fire-giant">Fire Giant</a></li><li><a href="f.html#flesh-golem">Flesh Golem</a></li><li><a href="f.html#frost-giant">Frost Giant</a></li><li><a href="f.html#fungi">Fungi</a><details><summary aria-label="Fungi"></summary><ul><li><a href="f.html#shrieker-fungus">Shrieker Fungus</a></li><li><a href="f.html#violet-fungus">Violet Fungus</a></li></ul></details></li><li><a href="#gargoyle">Gargoyle</a></li><li><a href="#gelatinous-cube">Gelatinous Cube</a></li><li><a href="#ghast">Ghast</a></li><li><a href="#ghost">Ghost</a></li><li><a href="#ghoul">Ghoul</a></li><li><a href="#gibbering-mouther">Gibbering Mouther</a></li><li><a href="#glabrezu">Glabrezu</a></li><li><a href="#gladiator">Gladiator</a></li><li><a href="#gnoll-warrior">Gnoll Warrior</a></li><li><a href="#goblins">Goblins</a><details><summary aria-label="Goblins"></summary><ul><li><a href="#goblin-minion">Goblin Minion</a></li><li><a href="#goblin-warrior">Goblin Warrior</a></li><li><a href="#goblin-boss">Goblin Boss</a></li></ul></details></li><li><a href="#gold-dragons">Gold Dragons</a><details><summary aria-label="Gold Dragons"></summary><ul><li><a href="#gold-dragon-wyrmling">Gold Dragon Wyrmling</a></li><li><a href="#young-gold-dragon">Young Gold Dragon</a></li><li><a href="#adult-gold-dragon">Adult Gold Dragon</a></li><li><a href="#ancient-gold-dragon">Ancient Gold Dragon</a></li></ul></details></li><li><a href="#gorgon">Gorgon</a></li><li><a href="#gray-ooze">Gray Ooze</a></li><li><a href="#green-dragons">Green Dragons</a><details><summary aria-label="Green Dragons"></summary><ul><li><a href="#green-dragon-wyrmling">Green Dragon Wyrmling</a></li><li><a href="#young-green-dragon">Young Green Dragon</a></li><li><a href="#adult-green-dragon">Adult Green Dragon</a></li><li><a href="#ancient-green-dragon">Ancient Green Dragon</a></li></ul></details></li><li><a href="#green-hag">Green Hag</a></li><li><a href="#grick">Grick</a></li><li><a href="#griffon">Griffon</a></li><li><a href="#grimlock">Grimlock</a></li><li><a href="#guardian-naga">Guardian Naga</a></li><li><a href="#guards">Guards</a><details><summary aria-label="Guards"></summary><ul><li><a href="#guard">Guard</a></li><li><a href="#guard-captain">Guard Captain</a></li></ul></details></li><li><a href="h.html#half-dragon">Half-Dragon</a></li><li><a href="h.html#harpy">Harpy</a></li><li><a href="h.html#hell-hound">Hell Hound</a></li><li><a href="h.html#hezrou">Hezrou</a></li><li><a href="h.html#hill-giant">Hill Giant</a></li><li><a href="h.html#hippogriff">Hippogriff</a></li><li><a href="h.html#hobgoblins">Hobgoblins</a><details><summary aria-label="Hobgoblins"></summary><ul><li><a href="h.html#hobgoblin-warrior">Hobgoblin Warrior</a></li><li><a href="h.html#hobgoblin-captain">Hobgoblin Captain</a></li></ul></details></li><li><a href="h.html#homunculus">Homunculus</a></li><li><a href="h.html#horned-devil">Horned Devil</a></li><li><a href="h.html#hydra">Hydra</a></li><li><a href="i.html#ice-devil">Ice Devil</a></li><li><a href="i.html#imp">Imp</a></li><li><a href="i.html#incubus">Incubus</a></li><li><a href="i.html#invisible-stalker">Invisible Stalker</a></li><li><a href="i.html#iron-golem">Iron Golem</a></li><li><a href="k.html#knight">Knight</a></li><li><a href="k.html#kobold-warrior">Kobold Warrior</a></li><li><a href="k.html#kraken">Kraken</a></li><li><a href="l.html#lamia">Lamia</a></li><li><a href="l.html#lemure">Lemure</a></li><li><a href="l.html#lich">Lich</a></li><li><a href="m.html#mages">Mages</a><details><summary aria-label="Mages"></summary><ul><li><a href="m.html#mage">Mage</a></li><li><a href="m.html#archmage">Archmage</a></li></ul></details></li><li><a href="m.html#magmin">Magmin</a></li><li><a href="m.html#manticore">Manticore</a></li><li><a href="m.html#marilith">Marilith</a></li><li><a href="m.html#medusa">Medusa</a></li><li><a href="m.html#mephits">Mephits</a><details><summary aria-label="Mephits"></summary><ul><li><a href="m.html#dust-mephit">Dust Mephit</a></li><li><a href="m.html#ice-mephit">Ice Mephit</a></li><li><a href="m.html#magma-mephit">Magma Mephit</a></li><li><a href="m.html#steam-mephit">Steam Mephit</a></li></ul></details></li><li><a href="m.html#merfolk-skirmisher">Merfolk Skirmisher</a></li><li><a href="m.html#merrow">Merrow</a></li><li><a href="m.html#mimic">Mimic</a></li><li><a href="m.html#minotaur-of-baphomet">Minotaur of Baphomet</a></li><li><a href="m.html#mummies">Mummies</a><details><summary aria-label="Mummies"></summary><ul><li><a href="m.html#mummy">Mummy</a></li><li><a href="m.html#mummy-lord">Mummy Lord</a></li></ul></details></li><li><a href="n.html#nalfeshnee">Nalfeshnee</a></li><li><a href="n.html#night-hag">Night Hag</a></li><li><a href="n.html#nightmare">Nightmare</a></li><li><a href="n.html#noble">Noble</a></li><li><a href="o.html#ochre-jelly">Ochre Jelly</a></li><li><a href="o.html#ogre">Ogre</a></li><li><a href="o.html#oni">Oni</a></li><li><a href="o.html#otyugh">Otyugh</a></li><li><a href="o.html#owlbear">Owlbear</a></li><li><a href="p.html#pegasus">Pegasus</a></li><li><a href="p.html#phase-spider">Phase Spider</a></li><li><a href="p.html#pirates">Pirates</a><details><summary aria-label="Pirates"></summary><ul><li><a href="p.html#pirate">Pirate</a></li><li><a href="p.html#pirate-captain">Pirate Captain</a></li></ul></details></li><li><a href="p.html#pit-fiend">Pit Fiend</a></li><li><a href="p.html#planetar">Planetar</a></li><li><a href="p.html#priests">Priests</a><details><summary aria-label="Priests"></summary><ul><li><a href="p.html#priest-acolyte">Priest Acolyte</a></li><li><a href="p.html#priest">Priest</a></li></ul></details></li><li><a href="p.html#pseudodragon">Pseudodragon</a></li><li><a href="p.html#purple-worm">Purple Worm</a></li><li><a href="q.html#quasit">Quasit</a></li><li><a href="r.html#rakshasa">Rakshasa</a></li><li><a href="r.html#red-dragons">Red Dragons</a><details><summary aria-label="Red Dragons"></summary><ul><li><a href="r.html#red-dragon-wyrmling">Red Dragon Wyrmling</a></li><li><a href="r.html#young-red-dragon">Young Red Dragon</a></li><li><a href="r.html#adult-red-dragon">Adult Red Dragon</a></li><li><a href="r.html#ancient-red-dragon">Ancient Red Dragon</a></li></ul></details></li><li><a href="r.html#remorhaz">Remorhaz</a></li><li><a href="r.html#roc">Roc</a></li><li><a href="r.html#roper">Roper</a></li><li><a href="r.html#rust-monster">Rust Monster</a></li><li><a href="s.html#sahuagin-warrior">Sahuagin Warrior</a></li><li><a href="s.html#salamander">Salamander</a></li><li><a href="s.html#satyr">Satyr</a></li><li><a href="s.html#scout">Scout</a></li><li><a href="s.html#sea-hag">Sea Hag</a></li><li><a href="s.html#shadow">Shadow</a></li><li><a href="s.html#shambling-mound">Shambling Mound</a></li><li><a href="s.html#shield-guardian">Shield Guardian</a></li><li><a href="s.html#silver-dragons">Silver Dragons</a><details><summary aria-label="Silver Dragons"></summary><ul><li><a href="s.html#silver-dragon-wyrmling">Silver Dragon Wyrmling</a></li><li><a href="s.html#young-silver-dragon">Young Silver Dragon</a></li><li><a href="s.html#adult-silver-dragon">Adult Silver Dragon</a></li><li><a href="s.html#ancient-silver-dragon">Ancient Silver Dragon</a></li></ul></details></li><li><a href="s.html#skeletons">Skeletons</a><details><summary aria-label="Skeletons"></summary><ul><li><a href="s.html#skeleton">Skeleton</a></li><li><a href="s.html#warhorse-skeleton">Warhorse Skeleton</a></li><li><a href="s.html#minotaur-skeleton">Minotaur Skeleton</a></li></ul></details></li><li><a href="s.html#solar">Solar</a></li><li><a href="s.html#specter">Specter</a></li><li><a href="s.html#sphinxes">Sphinxes</a><details><summary aria-label="Sphinxes"></summary><ul><li><a href="s.html#sphinx-of-wonder">Sphinx of Wonder</a></li><li><a href="s.html#sphinx-of-lore">Sphinx of Lore</a></li><li><a href="s.html#sphinx-of-valor">Sphinx of Valor</a></li></ul></details></li><li><a href="s.html#spirit-naga">Spirit Naga</a></li><li><a href="s.html#sprite">Sprite</a></li><li><a href="s.html#spy">Spy</a></li><li><a href="s.html#stirge">Stirge</a></li><li><a href="s.html#stone-giant">Stone Giant</a></li><li><a href="s.html#stone-golem">Stone Golem</a></li><li><a href="s.html#storm-giant">Storm Giant</a></li><li><a href="s.html#succubus">Succubus</a></li><li><a href="t.html#tarrasque">Tarrasque</a></li><li><a href="t.html#toughs">Toughs</a><details><summary aria-label="Toughs"></summary><ul><li><a href="t.html#tough">Tough</a></li><li><a href="t.html#tough-boss">Tough Boss</a></li></ul></details></li><li><a href="t.html#treant">Treant</a></li><li><a href="t.html#troll">Troll</a></li><li><a href="t.html#troll-limb">Troll Limb</a></li><li><a href="u.html#unicorn">Unicorn</a></li><li><a href="v.html#vampires">Vampires</a><details><summary aria-label="Vampires"></summary><ul><li><a href="v.html#vampire-familiar">Vampire Familiar</a></li><li><a href="v.html#vampire-spawn">Vampire Spawn</a></li><li><a href="v.html#vampire">Vampire</a></li></ul></details></li><li><a href="v.html#vrock">Vrock</a></li><li><a href="w.html#warriors">Warriors</a></li><li><a href="w.html#warrior-infantry">Warrior Infantry</a></li><li><a href="w.html#warrior-veteran">Warrior Veteran</a></li><li><a href="w.html#water-elemental">Water Elemental</a></li><li><a href="w.html#werebear">Werebear</a></li><li><a href="w.html#wereboar">Wereboar</a></li><li><a href="w.html#wererat">Wererat</a></li><li><a href="w.html#weretiger">Weretiger</a></li><li><a href="w.html#werewolf">Werewolf</a></li><li><a href="w.html#white-dragons">White Dragons</a><details><summary aria-label="White Dragons"></summary><ul><li><a href="w.html#white-dragon-wyrmling">White Dragon Wyrmling</a></li><li><a href="w.html#young-white-dragon">Young White Dragon</a></li><li><a href="w.html#adult-white-dragon">Adult White Dragon</a></li><li><a href="w.html#ancient-white-dragon">Ancient White Dragon</a></li></ul></details></li><li><a href="w.html#wight">Wight</a></li><li><a href="w.html#will-o-wisp">Will-o’-Wisp</a></li><li><a href="w.html#winter-wolf">Winter Wolf</a></li><li><a href="w.html#worg">Worg</a></li><li><a href="w.html#wraith">Wraith</a></li><li><a href="w.html#wyvern">Wyvern</a></li><li><a href="x.html#xorn">Xorn</a></li><li><a href="z.html#zombies">Zombies</a><details><summary aria-label="Zombies"></summary><ul><li><a href="z.html#zombie">Zombie</a></li><li><a href="z.html#ogre-zombie">Ogre Zombie</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../animals.html">Animals</a><details><summary aria-label="Animals"></summary><ul><li><ul class="letters"><li class="browse"><a href="../index-of-stat-blocks.html#source=animals">Browse Animals</a></li><li><a href="../animals/a.html">A</a></li><li><a href="../animals/b.html">B</a></li><li><a href="../animals/c.html">C</a></li><li><a href="../animals/d.html">D</a></li><li><a href="../animals/e.html">E</a></li><li><a href="../animals/f.html">F</a></li><li><a href="../animals/g.html">G</a></li><li><a href="../animals/h.html">H</a></li><li><a href="../animals/j.html">J</a></li><li><a href="../animals/k.html">K</a></li><li><a href="../animals/l.html">L</a></li><li><a href="../animals/m.html">M</a></li><li><a href="../animals/o.html">O</a></li><li><a href="../animals/p.html">P</a></li><li><a href="../animals/r.html">R</a></li><li><a href="../animals/s.html">S</a></li><li><a href="../animals/t.html">T</a></li><li><a href="../animals/v.html">V</a></li><li><a href="../animals/w.html">W</a></li></ul></li><li><a href="../animals/a.html#allosaurus">Allosaurus</a></li><li><a href="../animals/a.html#ankylosaurus">Ankylosaurus</a></li><li><a href="../animals/a.html#ape">Ape</a></li><li><a href="../animals/a.html#archelon">Archelon</a></li><li><a href="../animals/b.html#baboon">Baboon</a></li><li><a href="../animals/b.html#badger">Badger</a></li><li><a href="../animals/b.html#bat">Bat</a></li><li><a href="../animals/b.html#black-bear">Black Bear</a></li><li><a href="../animals/b.html#blood-hawk">Blood Hawk</a></li><li><a href="../animals/b.html#boar">Boar</a></li><li><a href="../animals/b.html#brown-bear">Brown Bear</a></li><li><a href="../animals/c.html#camel">Camel</a></li><li><a href="../animals/c.html#cat">Cat</a></li><li><a href="../animals/c.html#constrictor-snake">Constrictor Snake</a></li><li><a href="../animals/c.html#crab">Crab</a></li><li><a href="../animals/c.html#crocodile">Crocodile</a></li><li><a href="../animals/d.html#deer">Deer</a></li><li><a href="../animals/d.html#dire-wolf">Dire Wolf</a></li><li><a href="../animals/d.html#draft-horse">Draft Horse</a></li><li><a href="../animals/e.html#eagle">Eagle</a></li><li><a href="../animals/e.html#elephant">Elephant</a></li><li><a href="../animals/e.html#elk">Elk</a></li><li><a href="../animals/f.html#flying-snake">Flying Snake</a></li><li><a href="../animals/f.html#frog">Frog</a></li><li><a href="../animals/g.html#giant-ape">Giant Ape</a></li><li><a href="../animals/g.html#giant-badger">Giant Badger</a></li><li><a href="../animals/g.html#giant-bat">Giant Bat</a></li><li><a href="../animals/g.html#giant-boar">Giant Boar</a></li><li><a href="../animals/g.html#giant-centipede">Giant Centipede</a></li><li><a href="../animals/g.html#giant-constrictor-snake">Giant Constrictor Snake</a></li><li><a href="../animals/g.html#giant-crab">Giant Crab</a></li><li><a href="../animals/g.html#giant-crocodile">Giant Crocodile</a></li><li><a href="../animals/g.html#giant-eagle">Giant Eagle</a></li><li><a href="../animals/g.html#giant-elk">Giant Elk</a></li><li><a href="../animals/g.html#giant-fire-beetle">Giant Fire Beetle</a></li><li><a href="../animals/g.html#giant-frog">Giant Frog</a></li><li><a href="../animals/g.html#giant-goat">Giant Goat</a></li><li><a href="../animals/g.html#giant-hyena">Giant Hyena</a></li><li><a href="../animals/g.html#giant-lizard">Giant Lizard</a></li><li><a href="../animals/g.html#giant-octopus">Giant Octopus</a></li><li><a href="../animals/g.html#giant-owl">Giant Owl</a></li><li><a href="../animals/g.html#giant-rat">Giant Rat</a></li><li><a href="../animals/g.html#giant-scorpion">Giant Scorpion</a></li><li><a href="../animals/g.html#giant-seahorse">Giant Seahorse</a></li><li><a href="../animals/g.html#giant-shark">Giant Shark</a></li><li><a href="../animals/g.html#giant-spider">Giant Spider</a></li><li><a href="../animals/g.html#giant-toad">Giant Toad</a></li><li><a href="../animals/g.html#giant-venomous-snake">Giant Venomous Snake</a></li><li><a href="../animals/g.html#giant-vulture">Giant Vulture</a></li><li><a href="../animals/g.html#giant-wasp">Giant Wasp</a></li><li><a href="../animals/g.html#giant-weasel">Giant Weasel</a></li><li><a href="../animals/g.html#giant-wolf-spider">Giant Wolf Spider</a></li><li><a href="../animals/g.html#goat">Goat</a></li><li><a href="../animals/h.html#hawk">Hawk</a></li><li><a href="../animals/h.html#hippopotamus">Hippopotamus</a></li><li><a href="../animals/h.html#hunter-shark">Hunter Shark</a></li><li><a href="../animals/h.html#hyena">Hyena</a></li><li><a href="../animals/j.html#jackal">Jackal</a></li><li><a href="../animals/k.html#killer-whale">Killer Whale</a></li><li><a href="../animals/l.html#lion">Lion</a></li><li><a href="../animals/l.html#lizard">Lizard</a></li><li><a href="../animals/m.html#mammoth">Mammoth</a></li><li><a href="../animals/m.html#mastiff">Mastiff</a></li><li><a href="../animals/m.html#mule">Mule</a></li><li><a href="../animals/o.html#octopus">Octopus</a></li><li><a href="../animals/o.html#owl">Owl</a></li><li><a href="../animals/p.html#panther">Panther</a></li><li><a href="../animals/p.html#piranha">Piranha</a></li><li><a href="../animals/p.html#plesiosaurus">Plesiosaurus</a></li><li><a href="../animals/p.html#polar-bear">Polar Bear</a></li><li><a href="../animals/p.html#pony">Pony</a></li><li><a href="../animals/p.html#pteranodon">Pteranodon</a></li><li><a href="../animals/r.html#rat">Rat</a></li><li><a href="../animals/r.html#raven">Raven</a></li><li><a href="../animals/r.html#reef-shark">Reef Shark</a></li><li><a href="../animals/r.html#rhinoceros">Rhinoceros</a></li><li><a href="../animals/r.html#riding-horse">Riding Horse</a></li><li><a href="../animals/s.html#saber-toothed-tiger">Saber-Toothed Tiger</a></li><li><a href="../animals/s.html#scorpion">Scorpion</a></li><li><a href="../animals/s.html#seahorse">Seahorse</a></li><li><a href="../animals/s.html#spider">Spider</a></li><li><a href="../animals/s.html#swarm-of-bats">Swarm of Bats</a></li><li><a href="../animals/s.html#swarm-of-insects">Swarm of Insects</a></li><li><a href="../animals/s.html#swarm-of-piranhas">Swarm of Piranhas</a></li><li><a href="../animals/s.html#swarm-of-rats">Swarm of Rats</a></li><li><a href="../animals/s.html#swarm-of-ravens">Swarm of Ravens</a></li><li><a href="../animals/s.html#swarm-of-venomous-snakes">Swarm of Venomous Snakes</a></li><li><a href="../animals/t.html#tiger">Tiger</a></li><li><a href="../animals/t.html#triceratops">Triceratops</a></li><li><a href="../animals/t.html#tyrannosaurus-rex">Tyrannosaurus Rex</a></li><li><a href="../animals/v.html#venomous-snake">Venomous Snake</a></li><li><a href="../animals/v.html#vulture">Vulture</a></li><li><a href="../animals/w.html#warhorse">Warhorse</a></li><li><a href="../animals/w.html#weasel">Weasel</a></li><li><a href="../animals/w.html#wolf">Wolf</a></li></ul></details></li>
+<li class="chapter"><a href="../index-of-stat-blocks.html">Index of Stat Blocks</a></li>
+</ul>
+</nav>
+<div class="scrim"></div>
+<main id="main" class="main">
+<article class="doc">
+<p class="eyebrow"><a href="../monsters-a-z.html">Monsters A–Z</a></p>
+<h1 class="chapter" id="g">Monsters A–Z: G</h1>
+<details class="toc-inline">
+<summary>On This Page</summary>
+<ul>
+<li class="lvl-0"><a href="#gargoyle">Gargoyle</a></li>
+<li class="lvl-0"><a href="#gelatinous-cube">Gelatinous Cube</a></li>
+<li class="lvl-0"><a href="#ghast">Ghast</a></li>
+<li class="lvl-0"><a href="#ghost">Ghost</a></li>
+<li class="lvl-0"><a href="#ghoul">Ghoul</a></li>
+<li class="lvl-0"><a href="#gibbering-mouther">Gibbering Mouther</a></li>
+<li class="lvl-0"><a href="#glabrezu">Glabrezu</a></li>
+<li class="lvl-0"><a href="#gladiator">Gladiator</a></li>
+<li class="lvl-0"><a href="#gnoll">Gnoll</a></li>
+<li class="lvl-1"><a href="#gnoll-warrior">Gnoll Warrior</a></li>
+<li class="lvl-0"><a href="#goblins">Goblins</a></li>
+<li class="lvl-1"><a href="#goblin-minion">Goblin Minion</a></li>
+<li class="lvl-1"><a href="#goblin-warrior">Goblin Warrior</a></li>
+<li class="lvl-1"><a href="#goblin-boss">Goblin Boss</a></li>
+<li class="lvl-0"><a href="#gold-dragons">Gold Dragons</a></li>
+<li class="lvl-1"><a href="#gold-dragon-wyrmling">Gold Dragon Wyrmling</a></li>
+<li class="lvl-1"><a href="#young-gold-dragon">Young Gold Dragon</a></li>
+<li class="lvl-1"><a href="#adult-gold-dragon">Adult Gold Dragon</a></li>
+<li class="lvl-1"><a href="#ancient-gold-dragon">Ancient Gold Dragon</a></li>
+<li class="lvl-0"><a href="#gorgon">Gorgon</a></li>
+<li class="lvl-0"><a href="#gray-ooze">Gray Ooze</a></li>
+<li class="lvl-0"><a href="#green-dragons">Green Dragons</a></li>
+<li class="lvl-1"><a href="#green-dragon-wyrmling">Green Dragon Wyrmling</a></li>
+<li class="lvl-1"><a href="#young-green-dragon">Young Green Dragon</a></li>
+<li class="lvl-1"><a href="#adult-green-dragon">Adult Green Dragon</a></li>
+<li class="lvl-1"><a href="#ancient-green-dragon">Ancient Green Dragon</a></li>
+<li class="lvl-0"><a href="#green-hag">Green Hag</a></li>
+<li class="lvl-0"><a href="#grick">Grick</a></li>
+<li class="lvl-0"><a href="#griffon">Griffon</a></li>
+<li class="lvl-0"><a href="#grimlock">Grimlock</a></li>
+<li class="lvl-0"><a href="#guardian-naga">Guardian Naga</a></li>
+<li class="lvl-0"><a href="#guards">Guards</a></li>
+<li class="lvl-1"><a href="#guard">Guard</a></li>
+<li class="lvl-1"><a href="#guard-captain">Guard Captain</a></li>
+</ul>
+</details>
+<h2 id="gargoyle">Gargoyle<a class="anchor" href="#gargoyle" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p286-b005">
+<h5 class="sb-name" id="gargoyle-1"><span>Gargoyle</span><a class="anchor" href="#gargoyle-1" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p286-b005.sb2">Medium Elemental, Chaotic Evil</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p286-b005.sb3"><strong>AC</strong> 15</p>
+<p class="sb-prop" id="p286-b005.sb4"><strong>Initiative</strong> +2 (12)</p>
+</div>
+<p class="sb-prop" id="p286-b005.sb5"><strong>HP</strong> 67 (9d8 + 27)</p>
+<p class="sb-prop" id="p286-b005.sb6"><strong>Speed</strong> 30 ft., Fly 60 ft.</p>
+<table class="sb-abilities" id="p286-b005.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">15</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">11</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">16</span></th><td>+3</td><td>+3</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">6</span></th><td>−2</td><td>−2</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">11</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">7</span></th><td>−2</td><td>−2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p286-b005.sb8"><strong>Skills</strong> Stealth +4</p>
+<p class="sb-prop" id="p286-b005.sb9"><strong>Immunities</strong> Poison; Exhaustion, Petrified, Poisoned</p>
+<p class="sb-prop" id="p286-b005.sb10"><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 10</p>
+<p class="sb-prop" id="p286-b005.sb11"><strong>Languages</strong> Primordial (Terran)</p>
+<p class="sb-prop" id="p286-b005.sb12"><strong>CR</strong> 2 (XP 450; PB +2)</p>
+<h6 class="sb-section" id="traits">Traits</h6>
+<p class="sb-entry" id="p286-b005.sb14"><strong><em>Flyby.</em></strong> The gargoyle doesn’t provoke an Opportunity Attack when it flies out of an enemy’s reach.</p>
+<h6 class="sb-section" id="actions">Actions</h6>
+<p class="sb-entry" id="p286-b005.sb16"><strong><em>Multiattack.</em></strong> The gargoyle makes two Claw attacks.</p>
+<p class="sb-entry" id="p286-b005.sb17"><strong><em>Claw.</em></strong> <em>Melee Attack Roll:</em> +4, reach 5 ft. <em>Hit:</em> 7 (2d4 + 2) Slashing damage.</p>
+</section>
+<h2 id="gelatinous-cube">Gelatinous Cube<a class="anchor" href="#gelatinous-cube" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p286-b007">
+<h5 class="sb-name" id="gelatinous-cube-1"><span>Gelatinous Cube</span><a class="anchor" href="#gelatinous-cube-1" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p286-b007.sb2">Large Ooze, Unaligned</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p286-b007.sb3"><strong>AC</strong> 6</p>
+<p class="sb-prop" id="p286-b007.sb4"><strong>Initiative</strong> −4 (6)</p>
+</div>
+<p class="sb-prop" id="p286-b007.sb5"><strong>HP</strong> 63 (6d10 + 30)</p>
+<p class="sb-prop" id="p286-b007.sb6"><strong>Speed</strong> 15 ft.</p>
+<table class="sb-abilities" id="p286-b007.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">3</span></th><td>−4</td><td>−4</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">20</span></th><td>+5</td><td>+5</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">1</span></th><td>−5</td><td>−5</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">6</span></th><td>−2</td><td>−2</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">1</span></th><td>−5</td><td>−5</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p286-b007.sb8"><strong>Immunities</strong> Acid; Blinded, Charmed, Deafened, Exhaustion, Frightened, Prone</p>
+<p class="sb-prop" id="p286-b007.sb9"><strong>Senses</strong> Blindsight 60 ft.; Passive Perception 8</p>
+<p class="sb-prop" id="p286-b007.sb10"><strong>Languages</strong> None</p>
+<p class="sb-prop" id="p286-b007.sb11"><strong>CR</strong> 2 (XP 450; PB +2)</p>
+<h6 class="sb-section" id="traits-1">Traits</h6>
+<p class="sb-entry" id="p286-b007.sb13"><strong><em>Ooze Cube.</em></strong> The cube fills its entire space and is transparent. Other creatures can enter that space, but a creature that does so is subjected to the cube’s Engulf and has Disadvantage on the saving throw.</p>
+<p class="sb-text" id="p286-b007.sb14">Creatures inside the cube have Total Cover, and the cube can hold one Large creature or up to four Medium or Small creatures inside itself at a time.</p>
+<p class="sb-text" id="p286-b007.sb15">As an action, a creature within 5 feet of the cube can pull a creature or an object out of the cube by succeeding on a DC 12 Strength (Athletics) check, and the puller takes 10 (3d6) Acid damage.</p>
+<p class="sb-entry" id="p286-b007.sb16"><strong><em>Transparent.</em></strong> Even when the cube is in plain sight, a creature must succeed on a DC 15 Wisdom (Perception) check to notice the cube if the creature hasn’t witnessed the cube move or otherwise act.</p>
+<h6 class="sb-section" id="actions-1">Actions</h6>
+<p class="sb-entry" id="p286-b007.sb18"><strong><em>Pseudopod.</em></strong> <em>Melee Attack Roll:</em> +4, reach 5 ft. <em>Hit:</em> 12 (3d6 + 2) Acid damage.</p>
+<p class="sb-entry" id="p286-b007.sb19"><strong><em>Engulf.</em></strong> The cube moves up to its Speed without provoking Opportunity Attacks. The cube can move through the spaces of Large or smaller creatures if it has room inside itself to contain them (see the Ooze Cube trait). <em>Dexterity Saving Throw:</em> DC 12, each creature whose space the cube enters for the first time during this move. <em>Failure:</em> 10 (3d6) Acid damage, and the target is engulfed. An engulfed target is suffocating, can’t cast spells with a Verbal component, has the Restrained condition, and takes 10 (3d6) Acid damage at the start of each of the cube’s turns. When the cube moves, the engulfed target moves with it. An engulfed target can try to escape by taking an action to make a DC 12 Strength (Athletics) check. On a successful check, the target escapes and enters the nearest unoccupied space. <em>Success:</em> Half damage, and the target moves to an unoccupied space within 5 feet of the cube. If there is no unoccupied space, the target fails the save instead.</p>
+</section>
+<h2 id="ghast">Ghast<a class="anchor" href="#ghast" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p287-b002">
+<h5 class="sb-name" id="ghast-1"><span>Ghast</span><a class="anchor" href="#ghast-1" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p287-b002.sb2">Medium Undead, Chaotic Evil</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p287-b002.sb3"><strong>AC</strong> 13</p>
+<p class="sb-prop" id="p287-b002.sb4"><strong>Initiative</strong> +3 (13)</p>
+</div>
+<p class="sb-prop" id="p287-b002.sb5"><strong>HP</strong> 36 (8d8)</p>
+<p class="sb-prop" id="p287-b002.sb6"><strong>Speed</strong> 30 ft.</p>
+<table class="sb-abilities" id="p287-b002.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">17</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">10</span></th><td>+0</td><td>+0</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">11</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">10</span></th><td>+0</td><td>+2</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">8</span></th><td>−1</td><td>−1</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p287-b002.sb8"><strong>Resistances</strong> Necrotic</p>
+<p class="sb-prop" id="p287-b002.sb9"><strong>Immunities</strong> Poison; Charmed, Exhaustion, Poisoned</p>
+<p class="sb-prop" id="p287-b002.sb10"><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 10</p>
+<p class="sb-prop" id="p287-b002.sb11"><strong>Languages</strong> Common</p>
+<p class="sb-prop" id="p287-b002.sb12"><strong>CR</strong> 2 (XP 450; PB +2)</p>
+<h6 class="sb-section" id="traits-2">Traits</h6>
+<p class="sb-entry" id="p287-b002.sb14"><strong><em>Stench.</em></strong> <em>Constitution Saving Throw:</em> DC 10, any creature that starts its turn in a 5-foot Emanation originating from the ghast. <em>Failure:</em> The target has the Poisoned condition until the start of its next turn. <em>Success:</em> The target is immune to this ghast’s Stench for 24 hours.</p>
+<h6 class="sb-section" id="actions-2">Actions</h6>
+<p class="sb-entry" id="p287-b002.sb16"><strong><em>Bite.</em></strong> <em>Melee Attack Roll:</em> +5, reach 5 ft. <em>Hit:</em> 7 (1d8 + 3) Piercing damage plus 9 (2d8) Necrotic damage.</p>
+<p class="sb-entry" id="p287-b002.sb17"><strong><em>Claw.</em></strong> <em>Melee Attack Roll:</em> +5, reach 5 ft. <em>Hit:</em> 10 (2d6 + 3) Slashing damage. If the target is a non-Undead creature, it is subjected to the following effect. <em>Constitution Saving Throw:</em> DC 10. <em>Failure:</em> The target has the Paralyzed condition until the end of its next turn.</p>
+</section>
+<h2 id="ghost">Ghost<a class="anchor" href="#ghost" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p287-b004">
+<h5 class="sb-name" id="ghost-1"><span>Ghost</span><a class="anchor" href="#ghost-1" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p287-b004.sb2">Medium Undead, Neutral</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p287-b004.sb3"><strong>AC</strong> 11</p>
+<p class="sb-prop" id="p287-b004.sb4"><strong>Initiative</strong> +1 (11)</p>
+</div>
+<p class="sb-prop" id="p287-b004.sb5"><strong>HP</strong> 45 (10d8)</p>
+<p class="sb-prop" id="p287-b004.sb6"><strong>Speed</strong> 5 ft., Fly 40 ft. (hover)</p>
+<table class="sb-abilities" id="p287-b004.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">7</span></th><td>−2</td><td>−2</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">13</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">10</span></th><td>+0</td><td>+0</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">17</span></th><td>+3</td><td>+3</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p287-b004.sb8"><strong>Resistances</strong> Acid, Bludgeoning, Cold, Fire, Lightning, Piercing, Slashing, Thunder</p>
+<p class="sb-prop" id="p287-b004.sb9"><strong>Immunities</strong> Necrotic, Poison; Charmed, Exhaustion, Frightened, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained</p>
+<p class="sb-prop" id="p287-b004.sb10"><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 11</p>
+<p class="sb-prop" id="p287-b004.sb11"><strong>Languages</strong> Common plus one other language</p>
+<p class="sb-prop" id="p287-b004.sb12"><strong>CR</strong> 4 (XP 1,100; PB +2)</p>
+<h6 class="sb-section" id="traits-3">Traits</h6>
+<p class="sb-entry" id="p287-b004.sb14"><strong><em>Ethereal Sight.</em></strong> The ghost can see 60 feet into the Ethereal Plane when it is on the Material Plane.</p>
+<p class="sb-entry" id="p287-b004.sb15"><strong><em>Incorporeal Movement.</em></strong> The ghost can move through other creatures and objects as if they were Difficult Terrain. It takes 5 (1d10) Force damage if it ends its turn inside an object.</p>
+<h6 class="sb-section" id="actions-3">Actions</h6>
+<p class="sb-entry" id="p287-b004.sb17"><strong><em>Multiattack.</em></strong> The ghost makes two Withering Touch attacks.</p>
+<p class="sb-entry" id="p287-b004.sb18"><strong><em>Withering Touch.</em></strong> <em>Melee Attack Roll:</em> +5, reach 5 ft. <em>Hit:</em> 19 (3d10 + 3) Necrotic damage.</p>
+<p class="sb-entry" id="p287-b004.sb19"><strong><em>Etherealness.</em></strong> The ghost casts the <em>Etherealness</em> spell, requiring no spell components and using Charisma as the spellcasting ability. The ghost is visible on the Material Plane while on the Border Ethereal and vice versa, but it can’t affect or be affected by anything on the other plane.</p>
+<p class="sb-entry" id="p287-b004.sb20"><strong><em>Horrific Visage.</em></strong> <em>Wisdom Saving Throw:</em> DC 13, each creature in a 60-foot Cone that can see the ghost and isn’t an Undead. <em>Failure:</em> 10 (2d6 + 3) Psychic damage, and the target has the Frightened condition until the start of the ghost’s next turn. <em>Success:</em> The target is immune to this ghost’s Horrific Visage for 24 hours.</p>
+<p class="sb-entry" id="p287-b004.sb21"><strong><em>Possession (Recharge 6).</em></strong> <em>Charisma Saving Throw:</em> DC 13, one Humanoid the ghost can see within 5 feet. <em>Failure:</em> The target is possessed by the ghost; the ghost disappears, and the target has the Incapacitated condition and loses control of its body. The ghost now controls the body, but the target retains awareness. The ghost can’t be targeted by any attack, spell, or other effect, except ones that specifically target Undead. The ghost’s game statistics are the same, except it uses the possessed target’s Speed, as well as the target’s Strength, Dexterity, and Constitution modifiers.</p>
+<p class="sb-text" id="p287-b004.sb22">The possession lasts until the body drops to 0 Hit Points or the ghost leaves as a Bonus Action. When the possession ends, the ghost appears in an unoccupied space within 5 feet of the target, and the target is immune to this ghost’s Possession for 24 hours.</p>
+<p class="sb-text" id="p287-b004.sb23"><em>Success:</em> The target is immune to this ghost’s Possession for 24 hours.</p>
+</section>
+<h2 id="ghoul">Ghoul<a class="anchor" href="#ghoul" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p288-b002">
+<h5 class="sb-name" id="ghoul-1"><span>Ghoul</span><a class="anchor" href="#ghoul-1" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p288-b002.sb2">Medium Undead, Chaotic Evil</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p288-b002.sb3"><strong>AC</strong> 12</p>
+<p class="sb-prop" id="p288-b002.sb4"><strong>Initiative</strong> +2 (12)</p>
+</div>
+<p class="sb-prop" id="p288-b002.sb5"><strong>HP</strong> 22 (5d8)</p>
+<p class="sb-prop" id="p288-b002.sb6"><strong>Speed</strong> 30 ft.</p>
+<table class="sb-abilities" id="p288-b002.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">13</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">15</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">10</span></th><td>+0</td><td>+0</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">7</span></th><td>−2</td><td>−2</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">6</span></th><td>−2</td><td>−2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p288-b002.sb8"><strong>Immunities</strong> Poison; Charmed, Exhaustion, Poisoned</p>
+<p class="sb-prop" id="p288-b002.sb9"><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 10</p>
+<p class="sb-prop" id="p288-b002.sb10"><strong>Languages</strong> Common</p>
+<p class="sb-prop" id="p288-b002.sb11"><strong>CR</strong> 1 (XP 200; PB +2)</p>
+<h6 class="sb-section" id="actions-4">Actions</h6>
+<p class="sb-entry" id="p288-b002.sb13"><strong><em>Multiattack.</em></strong> The ghoul makes two Bite attacks.</p>
+<p class="sb-entry" id="p288-b002.sb14"><strong><em>Bite.</em></strong> <em>Melee Attack Roll:</em> +4, reach 5 ft. <em>Hit:</em> 5 (1d6 + 2) Piercing damage plus 3 (1d6) Necrotic damage.</p>
+<p class="sb-entry" id="p288-b002.sb15"><strong><em>Claw.</em></strong> <em>Melee Attack Roll:</em> +4, reach 5 ft. <em>Hit:</em> 4 (1d4 + 2) Slashing damage. If the target is a creature that isn’t an Undead or elf, it is subjected to the following effect. <em>Constitution Saving Throw:</em> DC 10. <em>Failure:</em> The target has the Paralyzed condition until the end of its next turn.</p>
+</section>
+<h2 id="gibbering-mouther">Gibbering Mouther<a class="anchor" href="#gibbering-mouther" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p288-b004">
+<h5 class="sb-name" id="gibbering-mouther-1"><span>Gibbering Mouther</span><a class="anchor" href="#gibbering-mouther-1" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p288-b004.sb2">Medium Aberration, Chaotic Neutral</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p288-b004.sb3"><strong>AC</strong> 9</p>
+<p class="sb-prop" id="p288-b004.sb4"><strong>Initiative</strong> −1 (9)</p>
+</div>
+<p class="sb-prop" id="p288-b004.sb5"><strong>HP</strong> 52 (7d8 + 21)</p>
+<p class="sb-prop" id="p288-b004.sb6"><strong>Speed</strong> 20 ft., Swim 20 ft.</p>
+<table class="sb-abilities" id="p288-b004.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">8</span></th><td>−1</td><td>−1</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">16</span></th><td>+3</td><td>+3</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">3</span></th><td>−4</td><td>−4</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">6</span></th><td>−2</td><td>−2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p288-b004.sb8"><strong>Immunities</strong> Prone</p>
+<p class="sb-prop" id="p288-b004.sb9"><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 10</p>
+<p class="sb-prop" id="p288-b004.sb10"><strong>Languages</strong> None</p>
+<p class="sb-prop" id="p288-b004.sb11"><strong>CR</strong> 2 (XP 450; PB +2)</p>
+<h6 class="sb-section" id="traits-4">Traits</h6>
+<p class="sb-entry" id="p288-b004.sb13"><strong><em>Aberrant Ground.</em></strong> The ground in a 10-foot Emanation originating from the mouther is Difficult Terrain.</p>
+<p class="sb-entry" id="p288-b004.sb14"><strong><em>Gibbering.</em></strong> The mouther babbles incoherently while it doesn’t have the Incapacitated condition. <em>Wisdom Saving Throw:</em> DC 10, any creature that starts its turn within 20 feet of the mouther while it is babbling. <em>Failure:</em> The target rolls 1d8 to determine what it does during the current turn:</p>
+<p class="sb-text" id="p288-b004.sb15"><strong>1–4.</strong> The target does nothing.</p>
+<p class="sb-text" id="p288-b004.sb16"><strong>5–6.</strong> The target takes no action or Bonus Action and uses all its movement to move in a random direction.</p>
+<p class="sb-text" id="p288-b004.sb17"><strong>7–8.</strong> The target makes a melee attack against a randomly determined creature within its reach or does nothing if it can’t make such an attack.</p>
+<h6 class="sb-section" id="actions-5">Actions</h6>
+<p class="sb-entry" id="p288-b004.sb19"><strong><em>Bite.</em></strong> <em>Melee Attack Roll:</em> +2, reach 5 ft. <em>Hit:</em> 7 (2d6) Piercing damage. If the target is a Medium or smaller creature, it has the Prone condition. The target dies if it is reduced to 0 Hit Points by this attack. Its body is then absorbed into the mouther, leaving only equipment behind.</p>
+<p class="sb-entry" id="p288-b004.sb20"><strong><em>Blinding Spittle (Recharge 5–6).</em></strong> <em>Dexterity Saving Throw:</em> DC 10, each creature in a 10-foot-radius Sphere centered on a point within 30 feet. <em>Failure:</em> 7 (2d6) Radiant damage, and the target has the Blinded condition until the end of the mouther’s next turn.</p>
+</section>
+<h2 id="glabrezu">Glabrezu<a class="anchor" href="#glabrezu" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p289-b002">
+<h5 class="sb-name" id="glabrezu-1"><span>Glabrezu</span><a class="anchor" href="#glabrezu-1" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p289-b002.sb2">Large Fiend (Demon), Chaotic Evil</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p289-b002.sb3"><strong>AC</strong> 17</p>
+<p class="sb-prop" id="p289-b002.sb4"><strong>Initiative</strong> +6 (16)</p>
+</div>
+<p class="sb-prop" id="p289-b002.sb5"><strong>HP</strong> 189 (18d10 + 90)</p>
+<p class="sb-prop" id="p289-b002.sb6"><strong>Speed</strong> 40 ft.</p>
+<table class="sb-abilities" id="p289-b002.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">20</span></th><td>+5</td><td>+9</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">15</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">21</span></th><td>+5</td><td>+9</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">19</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">17</span></th><td>+3</td><td>+7</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">16</span></th><td>+3</td><td>+7</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p289-b002.sb8"><strong>Skills</strong> Deception +7, Perception +7</p>
+<p class="sb-prop" id="p289-b002.sb9"><strong>Resistances</strong> Cold, Fire, Lightning</p>
+<p class="sb-prop" id="p289-b002.sb10"><strong>Immunities</strong> Poison; Poisoned</p>
+<p class="sb-prop" id="p289-b002.sb11"><strong>Senses</strong> Truesight 120 ft.; Passive Perception 17</p>
+<p class="sb-prop" id="p289-b002.sb12"><strong>Languages</strong> Abyssal; telepathy 120 ft.</p>
+<p class="sb-prop" id="p289-b002.sb13"><strong>CR</strong> 9 (XP 5,000; PB +4)</p>
+<h6 class="sb-section" id="traits-5">Traits</h6>
+<p class="sb-entry" id="p289-b002.sb15"><strong><em>Demonic Restoration.</em></strong> If the glabrezu dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss.</p>
+<p class="sb-entry" id="p289-b002.sb16"><strong><em>Magic Resistance.</em></strong> The glabrezu has Advantage on saving throws against spells and other magical effects.</p>
+<h6 class="sb-section" id="actions-6">Actions</h6>
+<p class="sb-entry" id="p289-b002.sb18"><strong><em>Multiattack.</em></strong> The glabrezu makes two Pincer attacks and uses Pummel or Spellcasting.</p>
+<p class="sb-entry" id="p289-b002.sb19"><strong><em>Pincer.</em></strong> <em>Melee Attack Roll:</em> +9, reach 10 ft. <em>Hit:</em> 16 (2d10 + 5) Slashing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 15) from one of two pincers.</p>
+<p class="sb-entry" id="p289-b002.sb20"><strong><em>Pummel.</em></strong> <em>Dexterity Saving Throw:</em> DC 17, one creature Grappled by the glabrezu. <em>Failure:</em> 15 (3d6 + 5) Bludgeoning damage. <em>Success:</em> Half damage.</p>
+<p class="sb-entry" id="p289-b002.sb21"><strong><em>Spellcasting.</em></strong> The glabrezu casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 16):</p>
+<ul class="sb-text spells" id="p289-b002.sb22">
+<li><strong>At Will:</strong> <em>Darkness</em>, <em>Detect Magic</em>, <em>Dispel Magic</em></li>
+<li><strong>1/Day Each:</strong> <em>Confusion</em>, <em>Fly</em>, <em>Power Word Stun</em></li>
+</ul>
+</section>
+<h2 id="gladiator">Gladiator<a class="anchor" href="#gladiator" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p289-b004">
+<h5 class="sb-name" id="gladiator-1"><span>Gladiator</span><a class="anchor" href="#gladiator-1" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p289-b004.sb2">Medium or Small Humanoid, Neutral</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p289-b004.sb3"><strong>AC</strong> 16</p>
+<p class="sb-prop" id="p289-b004.sb4"><strong>Initiative</strong> +5 (15)</p>
+</div>
+<p class="sb-prop" id="p289-b004.sb5"><strong>HP</strong> 112 (15d8 + 45)</p>
+<p class="sb-prop" id="p289-b004.sb6"><strong>Speed</strong> 30 ft.</p>
+<table class="sb-abilities" id="p289-b004.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">18</span></th><td>+4</td><td>+7</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">15</span></th><td>+2</td><td>+5</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">16</span></th><td>+3</td><td>+6</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">12</span></th><td>+1</td><td>+4</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">15</span></th><td>+2</td><td>+2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p289-b004.sb8"><strong>Skills</strong> Athletics +10, Performance +5</p>
+<p class="sb-prop" id="p289-b004.sb9"><strong>Gear</strong> Shield, Spears (3), Studded Leather Armor</p>
+<p class="sb-prop" id="p289-b004.sb10"><strong>Senses</strong> Passive Perception 11</p>
+<p class="sb-prop" id="p289-b004.sb11"><strong>Languages</strong> Common</p>
+<p class="sb-prop" id="p289-b004.sb12"><strong>CR</strong> 5 (XP 1,800; PB +3)</p>
+<h6 class="sb-section" id="actions-7">Actions</h6>
+<p class="sb-entry" id="p289-b004.sb14"><strong><em>Multiattack.</em></strong> The gladiator makes three Spear attacks. It can replace one attack with a use of Shield Bash.</p>
+<p class="sb-entry" id="p289-b004.sb15"><strong><em>Spear.</em></strong> <em>Melee or Ranged Attack Roll:</em> +7, reach 5 ft. or range 20/60 ft. <em>Hit:</em> 11 (2d6 + 4) Piercing damage.</p>
+<p class="sb-entry" id="p289-b004.sb16"><strong><em>Shield Bash.</em></strong> <em>Strength Saving Throw:</em> DC 15, one creature within 5 feet that the gladiator can see. <em>Failure:</em> 9 (2d4 + 4) Bludgeoning damage. If the target is a Medium or smaller creature, it has the Prone condition.</p>
+<h6 class="sb-section" id="reactions">Reactions</h6>
+<p class="sb-entry" id="p289-b004.sb18"><strong><em>Parry.</em></strong> <em>Trigger:</em> The gladiator is hit by a melee attack roll while holding a weapon. <em>Response:</em> The gladiator adds 3 to its AC against that attack, possibly causing it to miss.</p>
+</section>
+<h2 id="gnoll">Gnoll<a class="anchor" href="#gnoll" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p289-b006">
+<h5 class="sb-name" id="gnoll-warrior"><span>Gnoll Warrior</span><a class="anchor" href="#gnoll-warrior" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p289-b006.sb2">Medium Fiend, Chaotic Evil</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p289-b006.sb3"><strong>AC</strong> 15</p>
+<p class="sb-prop" id="p289-b006.sb4"><strong>Initiative</strong> +1 (11)</p>
+</div>
+<p class="sb-prop" id="p289-b006.sb5"><strong>HP</strong> 27 (6d8)</p>
+<p class="sb-prop" id="p289-b006.sb6"><strong>Speed</strong> 30 ft.</p>
+<table class="sb-abilities" id="p289-b006.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">11</span></th><td>+0</td><td>+0</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">6</span></th><td>−2</td><td>−2</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">7</span></th><td>−2</td><td>−2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p289-b006.sb8"><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 10</p>
+<p class="sb-prop" id="p289-b006.sb9"><strong>Languages</strong> Gnoll</p>
+<p class="sb-prop" id="p289-b006.sb10"><strong>CR</strong> 1/2 (XP 100; PB +2)</p>
+<h6 class="sb-section" id="actions-8">Actions</h6>
+<p class="sb-entry" id="p289-b006.sb12"><strong><em>Rend.</em></strong> <em>Melee Attack Roll:</em> +4, reach 5 ft. <em>Hit:</em> 5 (1d6 + 2) Piercing damage.</p>
+<p class="sb-entry" id="p289-b006.sb13"><strong><em>Bone Bow.</em></strong> <em>Ranged Attack Roll:</em> +3, range 150/600 ft. <em>Hit:</em> 6 (1d10 + 1) Piercing damage.</p>
+<h6 class="sb-section" id="bonus-actions">Bonus Actions</h6>
+<p class="sb-entry" id="p289-b006.sb15"><strong><em>Rampage (1/Day).</em></strong> Immediately after dealing damage to a creature that is already Bloodied, the gnoll moves up to half its Speed, and it makes one Rend attack.</p>
+</section>
+<h2 id="goblins">Goblins<a class="anchor" href="#goblins" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p290-b002">
+<h5 class="sb-name" id="goblin-minion"><span>Goblin Minion</span><a class="anchor" href="#goblin-minion" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p290-b002.sb2">Small Fey (Goblinoid), Chaotic Neutral</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p290-b002.sb3"><strong>AC</strong> 12</p>
+<p class="sb-prop" id="p290-b002.sb4"><strong>Initiative</strong> +2 (12)</p>
+</div>
+<p class="sb-prop" id="p290-b002.sb5"><strong>HP</strong> 7 (2d6)</p>
+<p class="sb-prop" id="p290-b002.sb6"><strong>Speed</strong> 30 ft.</p>
+<table class="sb-abilities" id="p290-b002.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">8</span></th><td>−1</td><td>−1</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">15</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">10</span></th><td>+0</td><td>+0</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">8</span></th><td>−1</td><td>−1</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">8</span></th><td>−1</td><td>−1</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p290-b002.sb8"><strong>Skills</strong> Stealth +6</p>
+<p class="sb-prop" id="p290-b002.sb9"><strong>Gear</strong> Daggers (3)</p>
+<p class="sb-prop" id="p290-b002.sb10"><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 9</p>
+<p class="sb-prop" id="p290-b002.sb11"><strong>Languages</strong> Common, Goblin</p>
+<p class="sb-prop" id="p290-b002.sb12"><strong>CR</strong> 1/8 (XP 25; PB +2)</p>
+<h6 class="sb-section" id="actions-9">Actions</h6>
+<p class="sb-entry" id="p290-b002.sb14"><strong><em>Dagger.</em></strong> <em>Melee or Ranged Attack Roll:</em> +4, reach 5 ft. or range 20/60 ft. <em>Hit:</em> 4 (1d4 + 2) Piercing damage.</p>
+<h6 class="sb-section" id="bonus-actions-1">Bonus Actions</h6>
+<p class="sb-entry" id="p290-b002.sb16"><strong><em>Nimble Escape.</em></strong> The goblin takes the Disengage or Hide action.</p>
+</section>
+<section class="statblock" id="p290-b003">
+<h5 class="sb-name" id="goblin-warrior"><span>Goblin Warrior</span><a class="anchor" href="#goblin-warrior" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p290-b003.sb2">Small Fey (Goblinoid), Chaotic Neutral</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p290-b003.sb3"><strong>AC</strong> 15</p>
+<p class="sb-prop" id="p290-b003.sb4"><strong>Initiative</strong> +2 (12)</p>
+</div>
+<p class="sb-prop" id="p290-b003.sb5"><strong>HP</strong> 10 (3d6)</p>
+<p class="sb-prop" id="p290-b003.sb6"><strong>Speed</strong> 30 ft.</p>
+<table class="sb-abilities" id="p290-b003.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">8</span></th><td>−1</td><td>−1</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">15</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">10</span></th><td>+0</td><td>+0</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">8</span></th><td>−1</td><td>−1</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">8</span></th><td>−1</td><td>−1</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p290-b003.sb8"><strong>Skills</strong> Stealth +6</p>
+<p class="sb-prop" id="p290-b003.sb9"><strong>Gear</strong> Leather Armor, Scimitar, Shield, Shortbow</p>
+<p class="sb-prop" id="p290-b003.sb10"><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 9</p>
+<p class="sb-prop" id="p290-b003.sb11"><strong>Languages</strong> Common, Goblin</p>
+<p class="sb-prop" id="p290-b003.sb12"><strong>CR</strong> 1/4 (XP 50; PB +2)</p>
+<h6 class="sb-section" id="actions-10">Actions</h6>
+<p class="sb-entry" id="p290-b003.sb14"><strong><em>Scimitar.</em></strong> <em>Melee Attack Roll:</em> +4, reach 5 ft. <em>Hit:</em> 5 (1d6 + 2) Slashing damage, plus 2 (1d4) Slashing damage if the attack roll had Advantage.</p>
+<p class="sb-entry" id="p290-b003.sb15"><strong><em>Shortbow.</em></strong> <em>Ranged Attack Roll:</em> +4, range 80/320 ft. <em>Hit:</em> 5 (1d6 + 2) Piercing damage, plus 2 (1d4) Piercing damage if the attack roll had Advantage.</p>
+<h6 class="sb-section" id="bonus-actions-2">Bonus Actions</h6>
+<p class="sb-entry" id="p290-b003.sb17"><strong><em>Nimble Escape.</em></strong> The goblin takes the Disengage or Hide action.</p>
+</section>
+<section class="statblock" id="p290-b004">
+<h5 class="sb-name" id="goblin-boss"><span>Goblin Boss</span><a class="anchor" href="#goblin-boss" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p290-b004.sb2">Small Fey (Goblinoid), Chaotic Neutral</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p290-b004.sb3"><strong>AC</strong> 17</p>
+<p class="sb-prop" id="p290-b004.sb4"><strong>Initiative</strong> +2 (12)</p>
+</div>
+<p class="sb-prop" id="p290-b004.sb5"><strong>HP</strong> 21 (6d6)</p>
+<p class="sb-prop" id="p290-b004.sb6"><strong>Speed</strong> 30 ft.</p>
+<table class="sb-abilities" id="p290-b004.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">15</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">10</span></th><td>+0</td><td>+0</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">8</span></th><td>−1</td><td>−1</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">10</span></th><td>+0</td><td>+0</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p290-b004.sb8"><strong>Skills</strong> Stealth +6</p>
+<p class="sb-prop" id="p290-b004.sb9"><strong>Gear</strong> Chain Shirt, Scimitar, Shield, Shortbow</p>
+<p class="sb-prop" id="p290-b004.sb10"><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 9</p>
+<p class="sb-prop" id="p290-b004.sb11"><strong>Languages</strong> Common, Goblin</p>
+<p class="sb-prop" id="p290-b004.sb12"><strong>CR</strong> 1 (XP 200; PB +2)</p>
+<h6 class="sb-section" id="actions-11">Actions</h6>
+<p class="sb-entry" id="p290-b004.sb14"><strong><em>Multiattack.</em></strong> The goblin makes two attacks, using Scimitar or Shortbow in any combination.</p>
+<p class="sb-entry" id="p290-b004.sb15"><strong><em>Scimitar.</em></strong> <em>Melee Attack Roll:</em> +4, reach 5 ft. <em>Hit:</em> 5 (1d6 + 2) Slashing damage, plus 2 (1d4) Slashing damage if the attack roll had Advantage.</p>
+<p class="sb-entry" id="p290-b004.sb16"><strong><em>Shortbow.</em></strong> <em>Ranged Attack Roll:</em> +4, range 80/320 ft. <em>Hit:</em> 5 (1d6 + 2) Piercing damage, plus 2 (1d4) Piercing damage if the attack roll had Advantage.</p>
+<h6 class="sb-section" id="bonus-actions-3">Bonus Actions</h6>
+<p class="sb-entry" id="p290-b004.sb18"><strong><em>Nimble Escape.</em></strong> The goblin takes the Disengage or Hide action.</p>
+<h6 class="sb-section" id="reactions-1">Reactions</h6>
+<p class="sb-entry" id="p290-b004.sb20"><strong><em>Redirect Attack.</em></strong> <em>Trigger:</em> A creature the goblin can see makes an attack roll against it. <em>Response:</em> The goblin chooses a Small or Medium ally within 5 feet of itself. The goblin and that ally swap places, and the ally becomes the target of the attack instead.</p>
+</section>
+<h2 id="gold-dragons">Gold Dragons<a class="anchor" href="#gold-dragons" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p290-b006">
+<h5 class="sb-name" id="gold-dragon-wyrmling"><span>Gold Dragon Wyrmling</span><a class="anchor" href="#gold-dragon-wyrmling" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p290-b006.sb2">Medium Dragon (Metallic), Lawful Good</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p290-b006.sb3"><strong>AC</strong> 17</p>
+<p class="sb-prop" id="p290-b006.sb4"><strong>Initiative</strong> +4 (14)</p>
+</div>
+<p class="sb-prop" id="p290-b006.sb5"><strong>HP</strong> 60 (8d8 + 24)</p>
+<p class="sb-prop" id="p290-b006.sb6"><strong>Speed</strong> 30 ft., Fly 60 ft., Swim 30 ft.</p>
+<table class="sb-abilities" id="p290-b006.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">19</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">14</span></th><td>+2</td><td>+4</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">17</span></th><td>+3</td><td>+3</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">11</span></th><td>+0</td><td>+2</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">16</span></th><td>+3</td><td>+3</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p290-b006.sb8"><strong>Skills</strong> Perception +4, Stealth +4</p>
+<p class="sb-prop" id="p290-b006.sb9"><strong>Immunities</strong> Fire</p>
+<p class="sb-prop" id="p290-b006.sb10"><strong>Senses</strong> Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 14</p>
+<p class="sb-prop" id="p290-b006.sb11"><strong>Languages</strong> Draconic</p>
+<p class="sb-prop" id="p290-b006.sb12"><strong>CR</strong> 3 (700 XP; PB +2)</p>
+<h6 class="sb-section" id="traits-6">Traits</h6>
+<p class="sb-entry" id="p290-b006.sb14"><strong><em>Amphibious.</em></strong> The dragon can breathe air and water.</p>
+<h6 class="sb-section" id="actions-12">Actions</h6>
+<p class="sb-entry" id="p290-b006.sb16"><strong><em>Multiattack.</em></strong> The dragon makes two Rend attacks.</p>
+<p class="sb-entry" id="p290-b006.sb17"><strong><em>Rend.</em></strong> <em>Melee Attack Roll:</em> +6, reach 5 ft. <em>Hit:</em> 9 (1d10 + 4) Slashing damage.</p>
+<p class="sb-entry" id="p290-b006.sb18"><strong><em>Fire Breath (Recharge 5–6)</em></strong><strong>.</strong> <em>Dexterity Saving Throw:</em> DC 13, each creature in a 15-foot Cone. <em>Failure:</em> 22 (4d10) Fire damage. <em>Success:</em> Half damage.</p>
+<p class="sb-entry" id="p290-b006.sb19"><strong><em>Weakening Breath.</em></strong> <em>Strength Saving Throw:</em> DC 13, each creature that isn’t currently affected by this breath in a 15-foot Cone. <em>Failure:</em> The target has Disadvantage on Strength-based D20 Tests and subtracts 2 (1d4) from its damage rolls. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.</p>
+</section>
+<section class="statblock" id="p291-b001">
+<h5 class="sb-name" id="young-gold-dragon"><span>Young Gold Dragon</span><a class="anchor" href="#young-gold-dragon" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p291-b001.sb2">Large Dragon (Metallic), Lawful Good</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p291-b001.sb3"><strong>AC</strong> 18</p>
+<p class="sb-prop" id="p291-b001.sb4"><strong>Initiative</strong> +6 (16)</p>
+</div>
+<p class="sb-prop" id="p291-b001.sb5"><strong>HP</strong> 178 (17d10 + 85)</p>
+<p class="sb-prop" id="p291-b001.sb6"><strong>Speed</strong> 40 ft., Fly 80 ft., Swim 40 ft.</p>
+<table class="sb-abilities" id="p291-b001.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">23</span></th><td>+6</td><td>+6</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">14</span></th><td>+2</td><td>+6</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">21</span></th><td>+5</td><td>+5</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">13</span></th><td>+1</td><td>+5</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">20</span></th><td>+5</td><td>+5</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p291-b001.sb8"><strong>Skills</strong> Insight +5, Perception +9, Persuasion +9, Stealth +6</p>
+<p class="sb-prop" id="p291-b001.sb9"><strong>Immunities</strong> Fire</p>
+<p class="sb-prop" id="p291-b001.sb10"><strong>Senses</strong> Blindsight 30 ft., Darkvision 120 ft.; Passive Perception 19</p>
+<p class="sb-prop" id="p291-b001.sb11"><strong>Languages</strong> Common, Draconic</p>
+<p class="sb-prop" id="p291-b001.sb12"><strong>CR</strong> 10 (XP 5,900; PB +4)</p>
+<h6 class="sb-section" id="traits-7">Traits</h6>
+<p class="sb-entry" id="p291-b001.sb14"><strong><em>Amphibious.</em></strong> The dragon can breathe air and water.</p>
+<h6 class="sb-section" id="actions-13">Actions</h6>
+<p class="sb-entry" id="p291-b001.sb16"><strong><em>Multiattack.</em></strong> The dragon makes three Rend attacks. It can replace one attack with a use of Weakening Breath.</p>
+<p class="sb-entry" id="p291-b001.sb17"><strong><em>Rend.</em></strong> <em>Melee Attack Roll:</em> +10, reach 10 ft. <em>Hit:</em> 17 (2d10 + 6) Slashing damage.</p>
+<p class="sb-entry" id="p291-b001.sb18"><strong><em>Fire Breath (Recharge 5–6)</em></strong><strong>.</strong> <em>Dexterity Saving Throw:</em> DC 17, each creature in a 30-foot Cone. <em>Failure:</em> 55 (10d10) Fire damage. <em>Success:</em> Half damage.</p>
+<p class="sb-entry" id="p291-b001.sb19"><strong><em>Weakening Breath.</em></strong> <em>Strength Saving Throw:</em> DC 17, each creature that isn’t currently affected by this breath in a 30-foot Cone. <em>Failure:</em> The target has Disadvantage on Strength-based D20 Tests and subtracts 3 (1d6) from its damage rolls. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.</p>
+</section>
+<section class="statblock" id="p291-b002">
+<h5 class="sb-name" id="adult-gold-dragon"><span>Adult Gold Dragon</span><a class="anchor" href="#adult-gold-dragon" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p291-b002.sb2">Huge Dragon (Metallic), Lawful Good</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p291-b002.sb3"><strong>AC</strong> 19</p>
+<p class="sb-prop" id="p291-b002.sb4"><strong>Initiative</strong> +14 (24)</p>
+</div>
+<p class="sb-prop" id="p291-b002.sb5"><strong>HP</strong> 243 (18d12 + 126)</p>
+<p class="sb-prop" id="p291-b002.sb6"><strong>Speed</strong> 40 ft., Fly 80 ft., Swim 40 ft.</p>
+<table class="sb-abilities" id="p291-b002.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">27</span></th><td>+8</td><td>+8</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">14</span></th><td>+2</td><td>+8</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">25</span></th><td>+7</td><td>+7</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">15</span></th><td>+2</td><td>+8</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">24</span></th><td>+7</td><td>+7</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p291-b002.sb8"><strong>Skills</strong> Insight +8, Perception +14, Persuasion +13, Stealth +8</p>
+<p class="sb-prop" id="p291-b002.sb9"><strong>Immunities</strong> Fire</p>
+<p class="sb-prop" id="p291-b002.sb10"><strong>Senses</strong> Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 24</p>
+<p class="sb-prop" id="p291-b002.sb11"><strong>Languages</strong> Common, Draconic</p>
+<p class="sb-prop" id="p291-b002.sb12"><strong>CR</strong> 17 (XP 18,000, or 20,000 in lair; PB +6)</p>
+<h6 class="sb-section" id="traits-8">Traits</h6>
+<p class="sb-entry" id="p291-b002.sb14"><strong><em>Amphibious.</em></strong> The dragon can breathe air and water.</p>
+<p class="sb-entry" id="p291-b002.sb15"><strong><em>Legendary Resistance (3/Day, or 4/Day in Lair).</em></strong> If the dragon fails a saving throw, it can choose to succeed instead.</p>
+<h6 class="sb-section" id="actions-14">Actions</h6>
+<p class="sb-entry" id="p291-b002.sb17"><strong><em>Multiattack.</em></strong> The dragon makes three Rend attacks. It can replace one attack with a use of (A) Spellcasting to cast <em>Guiding Bolt</em> (level 2 version) or (B) Weakening Breath.</p>
+<p class="sb-entry" id="p291-b002.sb18"><strong><em>Rend.</em></strong> <em>Melee Attack Roll:</em> +14, reach 10 ft. <em>Hit:</em> 17 (2d8 + 8) Slashing damage plus 4 (1d8) Fire damage.</p>
+<p class="sb-entry" id="p291-b002.sb19"><strong><em>Fire Breath (Recharge 5–6)</em></strong><strong>.</strong> <em>Dexterity Saving Throw:</em> DC 21, each creature in a 60-foot Cone. <em>Failure:</em> 66 (12d10) Fire damage. <em>Success:</em> Half damage.</p>
+<p class="sb-entry" id="p291-b002.sb20"><strong><em>Spellcasting.</em></strong> The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 21, +13 to hit with spell attacks):</p>
+<ul class="sb-text spells" id="p291-b002.sb21">
+<li><strong>At Will:</strong> <em>Detect Magic</em>, <em>Guiding Bolt</em> (level 2 version), <em>Shapechange</em> (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)</li>
+<li><strong>1/Day Each:</strong> <em>Flame Strike</em>, <em>Zone of Truth</em></li>
+</ul>
+<p class="sb-entry"><strong><em>Weakening Breath.</em></strong> <em>Strength Saving Throw:</em> DC 21, each creature that isn’t currently affected by this breath in a 60-foot Cone. <em>Failure:</em> The target has Disadvantage on Strength-based D20 Tests and subtracts 3 (1d6) from its damage rolls. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.</p>
+<h6 class="sb-section" id="legendary-actions">Legendary Actions</h6>
+<p class="sb-text intro" id="p291-b002.sb23"><em>Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns.</em></p>
+<p class="sb-entry" id="p291-b002.sb24"><strong><em>Banish.</em></strong> <em>Charisma Saving Throw:</em> DC 21, one creature the dragon can see within 120 feet. <em>Failure:</em> 10 (3d6) Force damage, and the target has the Incapacitated condition and is transported to a harmless demiplane until the start of the dragon’s next turn, at which point it reappears in an unoccupied space of the dragon’s choice within 120 feet of the dragon. <em>Failure or Success:</em> The dragon can’t take this action again until the start of its next turn.</p>
+<p class="sb-entry" id="p291-b002.sb25"><strong><em>Guiding Light.</em></strong> The dragon uses Spellcasting to cast <em>Guiding Bolt</em> (level 2 version).</p>
+<p class="sb-entry" id="p291-b002.sb26"><strong><em>Pounce.</em></strong> The dragon moves up to half its Speed, and it makes one Rend attack.</p>
+</section>
+<section class="statblock" id="p292-b001">
+<h5 class="sb-name" id="ancient-gold-dragon"><span>Ancient Gold Dragon</span><a class="anchor" href="#ancient-gold-dragon" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p292-b001.sb2">Gargantuan Dragon (Metallic), Lawful Good</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p292-b001.sb3"><strong>AC</strong> 22</p>
+<p class="sb-prop" id="p292-b001.sb4"><strong>Initiative</strong> +16 (26)</p>
+</div>
+<p class="sb-prop" id="p292-b001.sb5"><strong>HP</strong> 546 (28d20 + 252)</p>
+<p class="sb-prop" id="p292-b001.sb6"><strong>Speed</strong> 40 ft., Fly 80 ft., Swim 40 ft.</p>
+<table class="sb-abilities" id="p292-b001.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">30</span></th><td>+10</td><td>+10</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">14</span></th><td>+2</td><td>+9</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">29</span></th><td>+9</td><td>+9</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">17</span></th><td>+3</td><td>+10</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">28</span></th><td>+9</td><td>+9</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p292-b001.sb8"><strong>Skills</strong> Insight +10, Perception +17, Persuasion +16, Stealth +9</p>
+<p class="sb-prop" id="p292-b001.sb9"><strong>Immunities</strong> Fire</p>
+<p class="sb-prop" id="p292-b001.sb10"><strong>Senses</strong> Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 27</p>
+<p class="sb-prop" id="p292-b001.sb11"><strong>Languages</strong> Common, Draconic</p>
+<p class="sb-prop" id="p292-b001.sb12"><strong>CR</strong> 24 (XP 62,000, or 75,000 in lair; PB +7)</p>
+<h6 class="sb-section" id="traits-9">Traits</h6>
+<p class="sb-entry" id="p292-b001.sb14"><strong><em>Amphibious.</em></strong> The dragon can breathe air and water.</p>
+<p class="sb-entry" id="p292-b001.sb15"><strong><em>Legendary Resistance (4/Day, or 5/Day in Lair).</em></strong> If the dragon fails a saving throw, it can choose to succeed instead.</p>
+<h6 class="sb-section" id="actions-15">Actions</h6>
+<p class="sb-entry" id="p292-b001.sb17"><strong><em>Multiattack.</em></strong> The dragon makes three Rend attacks. It can replace one attack with a use of (A) Spellcasting to cast <em>Guiding Bolt</em> (level 4 version) or (B) Weakening Breath.</p>
+<p class="sb-entry" id="p292-b001.sb18"><strong><em>Rend.</em></strong> <em>Melee Attack Roll:</em> +17 to hit, reach 15 ft. <em>Hit:</em> 19 (2d8 + 10) Slashing damage plus 9 (2d8) Fire damage.</p>
+<p class="sb-entry" id="p292-b001.sb19"><strong><em>Fire Breath (Recharge 5–6)</em></strong><strong>.</strong> <em>Dexterity Saving Throw:</em> DC 24, each creature in a 90-foot Cone. <em>Failure:</em> 71 (13d10) Fire damage. <em>Success:</em> Half damage.</p>
+<p class="sb-entry" id="p292-b001.sb20"><strong><em>Spellcasting.</em></strong> The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 24, +16 to hit with spell attacks):</p>
+<ul class="sb-text spells" id="p292-b001.sb21">
+<li><strong>At Will:</strong> <em>Detect Magic</em>, <em>Guiding Bolt</em> (level 4 version), <em>Shapechange</em> (Beast or Humanoid form only, no Temporary Hit Points gained from the spell, and no Concentration or Temporary Hit Points required to maintain the spell)</li>
+<li><strong>1/Day Each:</strong> <em>Flame Strike</em> (level 6 version), <em>Word of Recall</em>, <em>Zone of Truth</em></li>
+</ul>
+<p class="sb-entry"><strong><em>Weakening Breath.</em></strong> <em>Strength Saving Throw:</em> DC 24, each creature that isn’t currently affected by this breath in a 90-foot Cone. <em>Failure:</em> The target has Disadvantage on Strength-based D20 Tests and subtracts 5 (1d10) from its damage rolls. It repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.</p>
+<h6 class="sb-section" id="legendary-actions-1">Legendary Actions</h6>
+<p class="sb-text intro" id="p292-b001.sb23"><em>Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns.</em></p>
+<p class="sb-entry" id="p292-b001.sb24"><strong><em>Banish.</em></strong> <em>Charisma Saving Throw:</em> DC 24, one creature the dragon can see within 120 feet. <em>Failure:</em> 24 (7d6) Force damage, and the target has the Incapacitated condition and is transported to a harmless demiplane until the start of the dragon’s next turn, at which point it reappears in an unoccupied space of the dragon’s choice within 120 feet of the dragon. <em>Failure or Success:</em> The dragon can’t take this action again until the start of its next turn.</p>
+<p class="sb-entry" id="p292-b001.sb25"><strong><em>Guiding Light.</em></strong> The dragon uses Spellcasting to cast <em>Guiding Bolt</em> (level 4 version).</p>
+<p class="sb-entry" id="p292-b001.sb26"><strong><em>Pounce.</em></strong> The dragon moves up to half its Speed, and it makes one Rend attack.</p>
+</section>
+<h2 id="gorgon">Gorgon<a class="anchor" href="#gorgon" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p292-b003">
+<h5 class="sb-name" id="gorgon-1"><span>Gorgon</span><a class="anchor" href="#gorgon-1" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p292-b003.sb2">Large Construct, Unaligned</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p292-b003.sb3"><strong>AC</strong> 19</p>
+<p class="sb-prop" id="p292-b003.sb4"><strong>Initiative</strong> +0 (10)</p>
+</div>
+<p class="sb-prop" id="p292-b003.sb5"><strong>HP</strong> 114 (12d10 + 48)</p>
+<p class="sb-prop" id="p292-b003.sb6"><strong>Speed</strong> 40 ft.</p>
+<table class="sb-abilities" id="p292-b003.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">20</span></th><td>+5</td><td>+5</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">11</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">18</span></th><td>+4</td><td>+4</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">2</span></th><td>−4</td><td>−4</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">7</span></th><td>−2</td><td>−2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p292-b003.sb8"><strong>Skills</strong> Perception +7</p>
+<p class="sb-prop" id="p292-b003.sb9"><strong>Immunities</strong> Exhaustion, Petrified</p>
+<p class="sb-prop" id="p292-b003.sb10"><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 17</p>
+<p class="sb-prop" id="p292-b003.sb11"><strong>Languages</strong> None</p>
+<p class="sb-prop" id="p292-b003.sb12"><strong>CR</strong> 5 (XP 1,800; PB +3)</p>
+<h6 class="sb-section" id="actions-16">Actions</h6>
+<p class="sb-entry" id="p292-b003.sb14"><strong><em>Gore.</em></strong> <em>Melee Attack Roll:</em> +8, reach 5 ft. <em>Hit:</em> 18 (2d12 + 5) Piercing damage. If the target is a Large or smaller creature and the gorgon moved 20+ feet straight toward it immediately before the hit, the target has the Prone condition.</p>
+<p class="sb-entry" id="p292-b003.sb15"><strong><em>Petrifying Breath (Recharge 5–6).</em></strong> <em>Constitution Saving Throw:</em> DC 15, each creature in a 30-foot Cone. <em>First Failure:</em> The target has the Restrained condition and repeats the save at the end of its next turn if it is still Restrained, ending the effect on itself on a success. <em>Second Failure:</em> The target has the Petrified condition instead of the Restrained condition.</p>
+<h6 class="sb-section" id="bonus-actions-4">Bonus Actions</h6>
+<p class="sb-entry" id="p292-b003.sb17"><strong><em>Trample.</em></strong> <em>Dexterity Saving Throw:</em> DC 16, one creature within 5 feet that has the Prone condition. <em>Failure:</em> 16 (2d10 + 5) Bludgeoning damage. <em>Success:</em> Half damage.</p>
+</section>
+<h2 id="gray-ooze">Gray Ooze<a class="anchor" href="#gray-ooze" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p293-b002">
+<h5 class="sb-name" id="gray-ooze-1"><span>Gray Ooze</span><a class="anchor" href="#gray-ooze-1" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p293-b002.sb2">Medium Ooze, Unaligned</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p293-b002.sb3"><strong>AC</strong> 9</p>
+<p class="sb-prop" id="p293-b002.sb4"><strong>Initiative</strong> −2 (13)</p>
+</div>
+<p class="sb-prop" id="p293-b002.sb5"><strong>HP</strong> 22 (3d8 + 9)</p>
+<p class="sb-prop" id="p293-b002.sb6"><strong>Speed</strong> 10 ft., Climb 10 ft.</p>
+<table class="sb-abilities" id="p293-b002.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">6</span></th><td>−2</td><td>−2</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">16</span></th><td>+3</td><td>+3</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">1</span></th><td>−5</td><td>−5</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">6</span></th><td>−2</td><td>−2</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">2</span></th><td>−4</td><td>−4</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p293-b002.sb8"><strong>Skills</strong> Stealth +2</p>
+<p class="sb-prop" id="p293-b002.sb9"><strong>Resistances</strong> Acid, Cold, Fire</p>
+<p class="sb-prop" id="p293-b002.sb10"><strong>Immunities</strong> Blinded, Charmed, Deafened, Exhaustion, Frightened, Grappled, Prone, Restrained</p>
+<p class="sb-prop" id="p293-b002.sb11"><strong>Senses</strong> Blindsight 60 ft.; Passive Perception 8</p>
+<p class="sb-prop" id="p293-b002.sb12"><strong>Languages</strong> None</p>
+<p class="sb-prop" id="p293-b002.sb13"><strong>CR</strong> 1/2 (XP 100; PB +2)</p>
+<h6 class="sb-section" id="traits-10">Traits</h6>
+<p class="sb-entry" id="p293-b002.sb15"><strong><em>Amorphous.</em></strong> The ooze can move through a space as narrow as 1 inch without expending extra movement to do so.</p>
+<p class="sb-entry" id="p293-b002.sb16"><strong><em>Corrosive Form.</em></strong> Nonmagical ammunition is destroyed immediately after hitting the ooze and dealing any damage. Any nonmagical weapon takes a cumulative −1 penalty to attack rolls immediately after dealing damage to the ooze and coming into contact with it. The weapon is destroyed if the penalty reaches −5. The penalty can be removed by casting the <em>Mending</em> spell on the weapon.</p>
+<p class="sb-text" id="p293-b002.sb17">The ooze can eat through 2-inch-thick, nonmagical metal or wood in 1 round.</p>
+<h6 class="sb-section" id="actions-17">Actions</h6>
+<p class="sb-entry" id="p293-b002.sb19"><strong><em>Pseudopod.</em></strong> <em>Melee Attack Roll:</em> +3, reach 5 ft. <em>Hit:</em> 10 (2d8 + 1) Acid damage. Nonmagical armor worn by the target takes a −1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10. The penalty can be removed by casting the <em>Mending</em> spell on the armor.</p>
+</section>
+<h2 id="green-dragons">Green Dragons<a class="anchor" href="#green-dragons" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p293-b004">
+<h5 class="sb-name" id="green-dragon-wyrmling"><span>Green Dragon Wyrmling</span><a class="anchor" href="#green-dragon-wyrmling" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p293-b004.sb2">Medium Dragon (Chromatic), Lawful Evil</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p293-b004.sb3"><strong>AC</strong> 17</p>
+<p class="sb-prop" id="p293-b004.sb4"><strong>Initiative</strong> +3 (13)</p>
+</div>
+<p class="sb-prop" id="p293-b004.sb5"><strong>HP</strong> 38 (7d8 + 7)</p>
+<p class="sb-prop" id="p293-b004.sb6"><strong>Speed</strong> 30 ft., Fly 60 ft., Swim 30 ft.</p>
+<table class="sb-abilities" id="p293-b004.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">15</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">12</span></th><td>+1</td><td>+3</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">13</span></th><td>+1</td><td>+1</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">11</span></th><td>+0</td><td>+2</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">13</span></th><td>+1</td><td>+1</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p293-b004.sb8"><strong>Skills</strong> Perception +4, Stealth +3</p>
+<p class="sb-prop" id="p293-b004.sb9"><strong>Immunities</strong> Poison; Poisoned</p>
+<p class="sb-prop" id="p293-b004.sb10"><strong>Senses</strong> Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 14</p>
+<p class="sb-prop" id="p293-b004.sb11"><strong>Languages</strong> Draconic</p>
+<p class="sb-prop" id="p293-b004.sb12"><strong>CR</strong> 2 (XP 450; PB +2)</p>
+<h6 class="sb-section" id="traits-11">Traits</h6>
+<p class="sb-entry" id="p293-b004.sb14"><strong><em>Amphibious.</em></strong> The dragon can breathe air and water.</p>
+<h6 class="sb-section" id="actions-18">Actions</h6>
+<p class="sb-entry" id="p293-b004.sb16"><strong><em>Multiattack.</em></strong> The dragon makes two Rend attacks.</p>
+<p class="sb-entry" id="p293-b004.sb17"><strong><em>Rend.</em></strong> <em>Melee Attack Roll:</em> +4, reach 5 ft. <em>Hit:</em> 7 (1d10 + 2) Slashing damage plus 3 (1d6) Poison damage.</p>
+<p class="sb-entry" id="p293-b004.sb18"><strong><em>Poison Breath (Recharge 5–6).</em></strong> <em>Constitution Saving Throw:</em> DC 11, each creature in a 15-foot Cone. <em>Failure:</em> 21 (6d6) Poison damage. <em>Success:</em> Half damage.</p>
+</section>
+<section class="statblock" id="p293-b005">
+<h5 class="sb-name" id="young-green-dragon"><span>Young Green Dragon</span><a class="anchor" href="#young-green-dragon" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p293-b005.sb2">Large Dragon (Chromatic), Lawful Evil</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p293-b005.sb3"><strong>AC</strong> 18</p>
+<p class="sb-prop" id="p293-b005.sb4"><strong>Initiative</strong> +4 (14)</p>
+</div>
+<p class="sb-prop" id="p293-b005.sb5"><strong>HP</strong> 136 (16d10 + 48)</p>
+<p class="sb-prop" id="p293-b005.sb6"><strong>Speed</strong> 40 ft., Fly 80 ft., Swim 40 ft.</p>
+<table class="sb-abilities" id="p293-b005.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">19</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">12</span></th><td>+1</td><td>+4</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">17</span></th><td>+3</td><td>+3</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">13</span></th><td>+1</td><td>+4</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">15</span></th><td>+2</td><td>+2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p293-b005.sb8"><strong>Skills</strong> Deception +5, Perception +7, Stealth +4</p>
+<p class="sb-prop" id="p293-b005.sb9"><strong>Immunities</strong> Poison; Poisoned</p>
+<p class="sb-prop" id="p293-b005.sb10"><strong>Senses</strong> Blindsight 30 ft., Darkvision 120 ft.; Passive Perception 17</p>
+<p class="sb-prop" id="p293-b005.sb11"><strong>Languages</strong> Common, Draconic</p>
+<p class="sb-prop" id="p293-b005.sb12"><strong>CR</strong> 8 (XP 3,900; PB +3)</p>
+<h6 class="sb-section" id="traits-12">Traits</h6>
+<p class="sb-entry" id="p293-b005.sb14"><strong><em>Amphibious.</em></strong> The dragon can breathe air and water.</p>
+<h6 class="sb-section" id="actions-19">Actions</h6>
+<p class="sb-entry" id="p293-b005.sb16"><strong><em>Multiattack.</em></strong> The dragon makes three Rend attacks.</p>
+<p class="sb-entry" id="p293-b005.sb17"><strong><em>Rend.</em></strong> <em>Melee Attack Roll:</em> +7, reach 10 ft. <em>Hit:</em> 11 (2d6 + 4) Slashing damage plus 7 (2d6) Poison damage.</p>
+<p class="sb-entry" id="p293-b005.sb18"><strong><em>Poison Breath (Recharge 5–6).</em></strong> <em>Constitution Saving Throw:</em> DC 14, each creature in a 30-foot Cone. <em>Failure:</em> 42 (12d6) Poison damage. <em>Success:</em> Half damage.</p>
+</section>
+<section class="statblock" id="p294-b001">
+<h5 class="sb-name" id="adult-green-dragon"><span>Adult Green Dragon</span><a class="anchor" href="#adult-green-dragon" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p294-b001.sb2">Huge Dragon (Chromatic), Lawful Evil</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p294-b001.sb3"><strong>AC</strong> 19</p>
+<p class="sb-prop" id="p294-b001.sb4"><strong>Initiative</strong> +11 (21)</p>
+</div>
+<p class="sb-prop" id="p294-b001.sb5"><strong>HP</strong> 207 (18d12 + 90)</p>
+<p class="sb-prop" id="p294-b001.sb6"><strong>Speed</strong> 40 ft., Fly 80 ft., Swim 40 ft.</p>
+<table class="sb-abilities" id="p294-b001.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">23</span></th><td>+6</td><td>+6</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">12</span></th><td>+1</td><td>+6</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">21</span></th><td>+5</td><td>+5</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">15</span></th><td>+2</td><td>+7</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">18</span></th><td>+4</td><td>+4</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p294-b001.sb8"><strong>Skills</strong> Deception +9, Perception +12, Persuasion +9, Stealth +6</p>
+<p class="sb-prop" id="p294-b001.sb9"><strong>Immunities</strong> Poison; Poisoned</p>
+<p class="sb-prop" id="p294-b001.sb10"><strong>Senses</strong> Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 22</p>
+<p class="sb-prop" id="p294-b001.sb11"><strong>Languages</strong> Common, Draconic</p>
+<p class="sb-prop" id="p294-b001.sb12"><strong>CR</strong> 15 (XP 13,000, or 15,000 in lair; PB +5)</p>
+<h6 class="sb-section" id="traits-13">Traits</h6>
+<p class="sb-entry" id="p294-b001.sb14"><strong><em>Amphibious.</em></strong> The dragon can breathe air and water.</p>
+<p class="sb-entry" id="p294-b001.sb15"><strong><em>Legendary Resistance (3/Day, or 4/Day in Lair).</em></strong> If the dragon fails a saving throw, it can choose to succeed instead.</p>
+<h6 class="sb-section" id="actions-20">Actions</h6>
+<p class="sb-entry" id="p294-b001.sb17"><strong><em>Multiattack.</em></strong> The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast <em>Mind Spike</em> (level 3 version).</p>
+<p class="sb-entry" id="p294-b001.sb18"><strong><em>Rend.</em></strong> <em>Melee Attack Roll:</em> +11, reach 10 ft. <em>Hit:</em> 15 (2d8 + 6) Slashing damage plus 7 (2d6) Poison damage.</p>
+<p class="sb-entry" id="p294-b001.sb19"><strong><em>Poison Breath (Recharge 5–6).</em></strong> <em>Constitution Saving Throw:</em> DC 18, each creature in a 60-foot Cone. <em>Failure:</em> 56 (16d6) Poison damage. <em>Success:</em> Half damage.</p>
+<p class="sb-entry" id="p294-b001.sb20"><strong><em>Spellcasting.</em></strong> The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 17):</p>
+<ul class="sb-text spells" id="p294-b001.sb21">
+<li><strong>At Will:</strong> <em>Detect Magic</em>, <em>Mind Spike</em> (level 3 version)</li>
+<li><strong>1/Day:</strong> <em>Geas</em></li>
+</ul>
+<h6 class="sb-section" id="legendary-actions-2">Legendary Actions</h6>
+<p class="sb-text intro" id="p294-b001.sb23"><em>Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns.</em></p>
+<p class="sb-entry" id="p294-b001.sb24"><strong><em>Mind Invasion.</em></strong> The dragon uses Spellcasting to cast <em>Mind Spike</em> (level 3 version).</p>
+<p class="sb-entry" id="p294-b001.sb25"><strong><em>Noxious Miasma.</em></strong> <em>Constitution Saving Throw:</em> DC 17, each creature in a 20-foot-radius Sphere centered on a point the dragon can see within 90 feet. <em>Failure:</em> 7 (2d6) Poison damage, and the target takes a −2 penalty to AC until the end of its next turn. <em>Failure or Success:</em> The dragon can’t take this action again until the start of its next turn.</p>
+<p class="sb-entry" id="p294-b001.sb26"><strong><em>Pounce.</em></strong> The dragon moves up to half its Speed, and it makes one Rend attack.</p>
+</section>
+<section class="statblock" id="p294-b002">
+<h5 class="sb-name" id="ancient-green-dragon"><span>Ancient Green Dragon</span><a class="anchor" href="#ancient-green-dragon" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p294-b002.sb2">Gargantuan Dragon (Chromatic), Lawful Evil</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p294-b002.sb3"><strong>AC</strong> 21</p>
+<p class="sb-prop" id="p294-b002.sb4"><strong>Initiative</strong> +15 (25)</p>
+</div>
+<p class="sb-prop" id="p294-b002.sb5"><strong>HP</strong> 402 (23d20 + 161)</p>
+<p class="sb-prop" id="p294-b002.sb6"><strong>Speed</strong> 40 ft., Fly 80 ft., Swim 40 ft.</p>
+<table class="sb-abilities" id="p294-b002.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">27</span></th><td>+8</td><td>+8</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">12</span></th><td>+1</td><td>+8</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">25</span></th><td>+7</td><td>+7</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">20</span></th><td>+5</td><td>+5</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">17</span></th><td>+3</td><td>+10</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">22</span></th><td>+6</td><td>+6</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p294-b002.sb8"><strong>Skills</strong> Deception +13, Perception +17, Persuasion +13, Stealth +8</p>
+<p class="sb-prop" id="p294-b002.sb9"><strong>Immunities</strong> Poison; Poisoned</p>
+<p class="sb-prop" id="p294-b002.sb10"><strong>Senses</strong> Blindsight 60 ft., Darkvision 120 ft.; Passive Perception 27</p>
+<p class="sb-prop" id="p294-b002.sb11"><strong>Languages</strong> Common, Draconic</p>
+<p class="sb-prop" id="p294-b002.sb12"><strong>CR</strong> 22 (XP 41,000, or 50,000 in lair; PB +7)</p>
+<h6 class="sb-section" id="traits-14">Traits</h6>
+<p class="sb-entry" id="p294-b002.sb14"><strong><em>Amphibious.</em></strong> The dragon can breathe air and water.</p>
+<p class="sb-entry" id="p294-b002.sb15"><strong><em>Legendary Resistance (4/Day, or 5/Day in Lair).</em></strong> If the dragon fails a saving throw, it can choose to succeed instead.</p>
+<h6 class="sb-section" id="actions-21">Actions</h6>
+<p class="sb-entry" id="p294-b002.sb17"><strong><em>Multiattack.</em></strong> The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast <em>Mind Spike</em> (level 5 version).</p>
+<p class="sb-entry" id="p294-b002.sb18"><strong><em>Rend.</em></strong> <em>Melee Attack Roll:</em> +15, reach 15 ft. <em>Hit:</em> 17 (2d8 + 8) Slashing damage plus 10 (3d6) Poison damage.</p>
+<p class="sb-entry" id="p294-b002.sb19"><strong><em>Poison Breath (Recharge 5–6).</em></strong> <em>Constitution Saving Throw:</em> DC 22, each creature in a 90-foot Cone. <em>Failure:</em> 77 (22d6) Poison damage. <em>Success:</em> Half damage.</p>
+<p class="sb-entry" id="p294-b002.sb20"><strong><em>Spellcasting.</em></strong> The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 21):</p>
+<ul class="sb-text spells" id="p294-b002.sb21">
+<li><strong>At Will:</strong> <em>Detect Magic</em>, <em>Mind Spike</em> (level 5 version)</li>
+<li><strong>1/Day Each:</strong> <em>Geas</em>, <em>Modify Memory</em></li>
+</ul>
+<h6 class="sb-section" id="legendary-actions-3">Legendary Actions</h6>
+<p class="sb-text intro" id="p294-b002.sb23"><em>Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns.</em></p>
+<p class="sb-entry" id="p294-b002.sb24"><strong><em>Mind Invasion.</em></strong> The dragon uses Spellcasting to cast <em>Mind Spike</em> (level 5 version).</p>
+<p class="sb-entry" id="p294-b002.sb25"><strong><em>Noxious Miasma.</em></strong> <em>Constitution Saving Throw:</em> DC 21, each creature in a 30-foot-radius Sphere centered on a point the dragon can see within 90 feet. <em>Failure:</em> 17 (5d6) Poison damage, and the target takes a −2 penalty to AC until the end of its next turn. <em>Failure or Success:</em> The dragon can’t take this action again until the start of its next turn.</p>
+<p class="sb-entry" id="p294-b002.sb26"><strong><em>Pounce.</em></strong> The dragon moves up to half its Speed, and it makes one Rend attack.</p>
+</section>
+<h2 id="green-hag">Green Hag<a class="anchor" href="#green-hag" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p295-b002">
+<h5 class="sb-name" id="green-hag-1"><span>Green Hag</span><a class="anchor" href="#green-hag-1" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p295-b002.sb2">Medium Fey, Neutral Evil</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p295-b002.sb3"><strong>AC</strong> 17</p>
+<p class="sb-prop" id="p295-b002.sb4"><strong>Initiative</strong> +1 (11)</p>
+</div>
+<p class="sb-prop" id="p295-b002.sb5"><strong>HP</strong> 82 (11d8 + 33)</p>
+<p class="sb-prop" id="p295-b002.sb6"><strong>Speed</strong> 30 ft., Swim 30 ft.</p>
+<table class="sb-abilities" id="p295-b002.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">16</span></th><td>+3</td><td>+3</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">13</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">14</span></th><td>+2</td><td>+2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p295-b002.sb8"><strong>Skills</strong> Arcana +5, Deception +4, Perception +4, Stealth +3</p>
+<p class="sb-prop" id="p295-b002.sb9"><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 14</p>
+<p class="sb-prop" id="p295-b002.sb10"><strong>Languages</strong> Common, Elvish, Sylvan</p>
+<p class="sb-prop" id="p295-b002.sb11"><strong>CR</strong> 3 (XP 700; PB +2)</p>
+<h6 class="sb-section" id="traits-15">Traits</h6>
+<p class="sb-entry" id="p295-b002.sb13"><strong><em>Amphibious.</em></strong> The hag can breathe air and water.</p>
+<p class="sb-entry" id="p295-b002.sb14"><strong><em>Coven Magic.</em></strong> While within 30 feet of at least two hag allies, the hag can cast one of the following spells, requiring no Material components, using the spell’s normal casting time, and using Intelligence as the spellcasting ability (spell save DC 11): <em>Augury</em>, <em>Find Familiar</em>, <em>Identify</em>, <em>Locate Object</em>, <em>Scrying</em>, or <em>Unseen Servant</em>. The hag must finish a Long Rest before using this trait to cast that spell again.</p>
+<p class="sb-entry" id="p295-b002.sb15"><strong><em>Mimicry.</em></strong> The hag can mimic animal sounds and humanoid voices. A creature that hears the sounds can tell they are imitations only with a successful DC 14 Wisdom (Insight) check.</p>
+<h6 class="sb-section" id="actions-22">Actions</h6>
+<p class="sb-entry" id="p295-b002.sb17"><strong><em>Multiattack.</em></strong> The hag makes two Claw attacks.</p>
+<p class="sb-entry" id="p295-b002.sb18"><strong><em>Claw.</em></strong> <em>Melee Attack Roll:</em> +6, reach 5 ft. <em>Hit:</em> 8 (1d8 + 4) Slashing damage plus 3 (1d6) Poison damage.</p>
+<p class="sb-entry" id="p295-b002.sb19"><strong><em>Spellcasting.</em></strong> The hag casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 12, +4 to hit with spell attacks):</p>
+<ul class="sb-text spells" id="p295-b002.sb20">
+<li><strong>At Will:</strong> <em>Dancing Lights</em>, <em>Disguise Self</em> (24-hour duration), <em>Invisibility</em> (self only, and the hag leaves no tracks while Invisible), <em>Minor Illusion</em>, <em>Ray of Sickness</em> (level 3 version)</li>
+</ul>
+</section>
+<h2 id="grick">Grick<a class="anchor" href="#grick" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p295-b004">
+<h5 class="sb-name" id="grick-1"><span>Grick</span><a class="anchor" href="#grick-1" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p295-b004.sb2">Medium Aberration, Unaligned</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p295-b004.sb3"><strong>AC</strong> 14</p>
+<p class="sb-prop" id="p295-b004.sb4"><strong>Initiative</strong> +2 (12)</p>
+</div>
+<p class="sb-prop" id="p295-b004.sb5"><strong>HP</strong> 54 (12d8)</p>
+<p class="sb-prop" id="p295-b004.sb6"><strong>Speed</strong> 30 ft., Climb 30 ft.</p>
+<table class="sb-abilities" id="p295-b004.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">11</span></th><td>+0</td><td>+0</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">3</span></th><td>−4</td><td>−4</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">5</span></th><td>−3</td><td>−3</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p295-b004.sb8"><strong>Skills</strong> Stealth +4</p>
+<p class="sb-prop" id="p295-b004.sb9"><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 12</p>
+<p class="sb-prop" id="p295-b004.sb10"><strong>Languages</strong> None</p>
+<p class="sb-prop" id="p295-b004.sb11"><strong>CR</strong> 2 (XP 450; PB +2)</p>
+<h6 class="sb-section" id="actions-23">Actions</h6>
+<p class="sb-entry" id="p295-b004.sb13"><strong><em>Multiattack.</em></strong> The grick makes one Beak attack and one Tentacles attack.</p>
+<p class="sb-entry" id="p295-b004.sb14"><strong><em>Beak.</em></strong> <em>Melee Attack Roll:</em> +4, reach 5 ft. <em>Hit:</em> 9 (2d6 + 2) Piercing damage.</p>
+<p class="sb-entry" id="p295-b004.sb15"><strong><em>Tentacles.</em></strong> <em>Melee Attack Roll:</em> +4, reach 5 ft. <em>Hit:</em> 7 (1d10 + 2) Slashing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 12) from all four tentacles.</p>
+</section>
+<h2 id="griffon">Griffon<a class="anchor" href="#griffon" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p295-b006">
+<h5 class="sb-name" id="griffon-1"><span>Griffon</span><a class="anchor" href="#griffon-1" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p295-b006.sb2">Large Monstrosity, Unaligned</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p295-b006.sb3"><strong>AC</strong> 12</p>
+<p class="sb-prop" id="p295-b006.sb4"><strong>Initiative</strong> +2 (12)</p>
+</div>
+<p class="sb-prop" id="p295-b006.sb5"><strong>HP</strong> 59 (7d10 + 21)</p>
+<p class="sb-prop" id="p295-b006.sb6"><strong>Speed</strong> 30 ft., Fly 80 ft.</p>
+<table class="sb-abilities" id="p295-b006.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">15</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">16</span></th><td>+3</td><td>+3</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">2</span></th><td>−4</td><td>−4</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">13</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">8</span></th><td>−1</td><td>−1</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p295-b006.sb8"><strong>Skills</strong> Perception +5</p>
+<p class="sb-prop" id="p295-b006.sb9"><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 15</p>
+<p class="sb-prop" id="p295-b006.sb10"><strong>Languages</strong> None</p>
+<p class="sb-prop" id="p295-b006.sb11"><strong>CR</strong> 2 (XP 450; PB +2)</p>
+<h6 class="sb-section" id="actions-24">Actions</h6>
+<p class="sb-entry" id="p295-b006.sb13"><strong><em>Multiattack.</em></strong> The griffon makes two Rend attacks.</p>
+<p class="sb-entry" id="p295-b006.sb14"><strong><em>Rend.</em></strong> <em>Melee Attack Roll:</em> +6, reach 5 ft. <em>Hit:</em> 8 (1d8 + 4) Piercing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 14) from both of the griffon’s front claws.</p>
+</section>
+<h2 id="grimlock">Grimlock<a class="anchor" href="#grimlock" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p296-b002">
+<h5 class="sb-name" id="grimlock-1"><span>Grimlock</span><a class="anchor" href="#grimlock-1" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p296-b002.sb2">Medium Aberration, Neutral Evil</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p296-b002.sb3"><strong>AC</strong> 11</p>
+<p class="sb-prop" id="p296-b002.sb4"><strong>Initiative</strong> +1 (11)</p>
+</div>
+<p class="sb-prop" id="p296-b002.sb5"><strong>HP</strong> 11 (2d8 + 2)</p>
+<p class="sb-prop" id="p296-b002.sb6"><strong>Speed</strong> 30 ft., Climb 30 ft.</p>
+<table class="sb-abilities" id="p296-b002.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">16</span></th><td>+3</td><td>+3</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">12</span></th><td>+1</td><td>+1</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">9</span></th><td>−1</td><td>−1</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">8</span></th><td>−1</td><td>−1</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">6</span></th><td>−2</td><td>−2</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p296-b002.sb8"><strong>Skills</strong> Athletics +5, Perception +3, Stealth +5</p>
+<p class="sb-prop" id="p296-b002.sb9"><strong>Senses</strong> Blindsight 30 ft.; Passive Perception 13</p>
+<p class="sb-prop" id="p296-b002.sb10"><strong>Languages</strong> None</p>
+<p class="sb-prop" id="p296-b002.sb11"><strong>CR</strong> 1/4 (XP 50; PB +2)</p>
+<h6 class="sb-section" id="actions-25">Actions</h6>
+<p class="sb-entry" id="p296-b002.sb13"><strong><em>Bone Cudgel.</em></strong> <em>Melee Attack Roll:</em> +5, reach 5 ft. <em>Hit:</em> 6 (1d6 + 3) Bludgeoning damage plus 2 (1d4) Psychic damage.</p>
+</section>
+<h2 id="guardian-naga">Guardian Naga<a class="anchor" href="#guardian-naga" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p296-b004">
+<h5 class="sb-name" id="guardian-naga-1"><span>Guardian Naga</span><a class="anchor" href="#guardian-naga-1" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p296-b004.sb2">Large Celestial, Lawful Good</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p296-b004.sb3"><strong>AC</strong> 18</p>
+<p class="sb-prop" id="p296-b004.sb4"><strong>Initiative</strong> +4 (14)</p>
+</div>
+<p class="sb-prop" id="p296-b004.sb5"><strong>HP</strong> 136 (16d10 + 48)</p>
+<p class="sb-prop" id="p296-b004.sb6"><strong>Speed</strong> 40 ft., Climb 40 ft., Swim 40 ft.</p>
+<table class="sb-abilities" id="p296-b004.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">19</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">18</span></th><td>+4</td><td>+8</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">16</span></th><td>+3</td><td>+7</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">16</span></th><td>+3</td><td>+7</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">19</span></th><td>+4</td><td>+8</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">18</span></th><td>+4</td><td>+8</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p296-b004.sb8"><strong>Skills</strong> Arcana +11, History +11, Religion +11</p>
+<p class="sb-prop" id="p296-b004.sb9"><strong>Immunities</strong> Poison; Charmed, Paralyzed, Poisoned, Restrained</p>
+<p class="sb-prop" id="p296-b004.sb10"><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 14</p>
+<p class="sb-prop" id="p296-b004.sb11"><strong>Languages</strong> Celestial, Common</p>
+<p class="sb-prop" id="p296-b004.sb12"><strong>CR</strong> 10 (XP 5,900; PB +4)</p>
+<h6 class="sb-section" id="traits-16">Traits</h6>
+<p class="sb-entry" id="p296-b004.sb14"><strong><em>Celestial Restoration.</em></strong> If the naga dies, it returns to life in 1d6 days and regains all its Hit Points unless <em>Dispel Evil and Good</em> is cast on its remains.</p>
+<h6 class="sb-section" id="actions-26">Actions</h6>
+<p class="sb-entry" id="p296-b004.sb16"><strong><em>Multiattack.</em></strong> The naga makes two Bite attacks. It can replace any attack with a use of Poisonous Spittle.</p>
+<p class="sb-entry" id="p296-b004.sb17"><strong><em>Bite.</em></strong> <em>Melee Attack Roll:</em> +8, reach 10 ft. <em>Hit:</em> 17 (2d12 + 4) Piercing damage plus 22 (4d10) Poison damage.</p>
+<p class="sb-entry" id="p296-b004.sb18"><strong><em>Poisonous Spittle.</em></strong> <em>Constitution Saving Throw:</em> DC 16, one creature the naga can see within 60 feet. <em>Failure:</em> 31 (7d8) Poison damage, and the target has the Blinded condition until the start of the naga’s next turn. <em>Success:</em> Half damage only.</p>
+<p class="sb-entry" id="p296-b004.sb19"><strong><em>Spellcasting.</em></strong> The naga casts one of the following spells, requiring no Somatic or Material components and using Wisdom as the spellcasting ability (spell save DC 16):</p>
+<ul class="sb-text spells" id="p296-b004.sb20">
+<li><strong>At Will:</strong> <em>Thaumaturgy</em></li>
+<li><strong>1/Day Each:</strong> <em>Clairvoyance</em>, <em>Cure Wounds</em> (level 6 version), <em>Flame Strike</em> (level 6 version), <em>Geas</em>, <em>True Seeing</em></li>
+</ul>
+</section>
+<h2 id="guards">Guards<a class="anchor" href="#guards" aria-label="Link to this section">#</a></h2>
+<section class="statblock" id="p296-b006">
+<h5 class="sb-name" id="guard"><span>Guard</span><a class="anchor" href="#guard" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p296-b006.sb2">Medium or Small Humanoid, Neutral</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p296-b006.sb3"><strong>AC</strong> 16</p>
+<p class="sb-prop" id="p296-b006.sb4"><strong>Initiative</strong> +1 (11)</p>
+</div>
+<p class="sb-prop" id="p296-b006.sb5"><strong>HP</strong> 11 (2d8 + 2)</p>
+<p class="sb-prop" id="p296-b006.sb6"><strong>Speed</strong> 30 ft.</p>
+<table class="sb-abilities" id="p296-b006.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">13</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">12</span></th><td>+1</td><td>+1</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">10</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">11</span></th><td>+0</td><td>+0</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">10</span></th><td>+0</td><td>+0</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p296-b006.sb8"><strong>Skills</strong> Perception +2</p>
+<p class="sb-prop" id="p296-b006.sb9"><strong>Gear</strong> Chain Shirt, Shield, Spear</p>
+<p class="sb-prop" id="p296-b006.sb10"><strong>Senses</strong> Passive Perception 12</p>
+<p class="sb-prop" id="p296-b006.sb11"><strong>Languages</strong> Common</p>
+<p class="sb-prop" id="p296-b006.sb12"><strong>CR</strong> 1/8 (XP 25; PB +2)</p>
+<h6 class="sb-section" id="actions-27">Actions</h6>
+<p class="sb-entry" id="p296-b006.sb14"><strong><em>Spear.</em></strong> <em>Melee or Ranged Attack Roll:</em> +3, reach 5 ft. or range 20/60 ft. <em>Hit:</em> 4 (1d6 + 1) Piercing damage.</p>
+</section>
+<section class="statblock" id="p296-b007">
+<h5 class="sb-name" id="guard-captain"><span>Guard Captain</span><a class="anchor" href="#guard-captain" aria-label="Link to this section">#</a></h5>
+<p class="sb-type" id="p296-b007.sb2">Medium or Small Humanoid, Neutral</p>
+<div class="sb-pair">
+<p class="sb-prop" id="p296-b007.sb3"><strong>AC</strong> 18</p>
+<p class="sb-prop" id="p296-b007.sb4"><strong>Initiative</strong> +4 (14)</p>
+</div>
+<p class="sb-prop" id="p296-b007.sb5"><strong>HP</strong> 75 (10d8 + 30)</p>
+<p class="sb-prop" id="p296-b007.sb6"><strong>Speed</strong> 30 ft.</p>
+<table class="sb-abilities" id="p296-b007.sb7">
+<thead><tr><td></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th><td class="gs"></td><th scope="col">MOD</th><th scope="col">SAVE</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="ab">Str</span> <span class="score">18</span></th><td>+4</td><td>+4</td><th scope="row" class="gs"><span class="ab">Dex</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Con</span> <span class="score">16</span></th><td>+3</td><td>+3</td></tr>
+<tr><th scope="row"><span class="ab">Int</span> <span class="score">12</span></th><td>+1</td><td>+1</td><th scope="row" class="gs"><span class="ab">Wis</span> <span class="score">14</span></th><td>+2</td><td>+2</td><th scope="row" class="gs"><span class="ab">Cha</span> <span class="score">13</span></th><td>+1</td><td>+1</td></tr>
+</tbody></table>
+<p class="sb-prop" id="p296-b007.sb8"><strong>Skills</strong> Athletics +6, Perception +4</p>
+<p class="sb-prop" id="p296-b007.sb9"><strong>Gear</strong> Breastplate, Javelins (6), Longsword, Shield</p>
+<p class="sb-prop" id="p296-b007.sb10"><strong>Senses</strong> Passive Perception 14</p>
+<p class="sb-prop" id="p296-b007.sb11"><strong>Languages</strong> Common</p>
+<p class="sb-prop" id="p296-b007.sb12"><strong>CR</strong> 4 (XP 1,100; PB +2)</p>
+<h6 class="sb-section" id="actions-28">Actions</h6>
+<p class="sb-entry" id="p296-b007.sb14"><strong><em>Multiattack.</em></strong> The guard makes two attacks, using Javelin or Longsword in any combination.</p>
+<p class="sb-entry" id="p296-b007.sb15"><strong><em>Javelin.</em></strong> <em>Melee or Ranged Attack Roll:</em> +6, reach 5 ft. or range 30/120 ft. <em>Hit:</em> 14 (3d6 + 4) Piercing damage.</p>
+<p class="sb-entry" id="p296-b007.sb16"><strong><em>Longsword.</em></strong> <em>Melee Attack Roll:</em> +6, reach 5 ft. <em>Hit:</em> 15 (2d10 + 4) Slashing damage.</p>
+</section>
+</article>
+<nav class="pager" aria-label="Pages"><a class="prev" href="f.html" rel="prev"><span class="pager-label">Previous</span><span class="pager-title">Monsters A–Z: F</span></a><a class="next" href="h.html" rel="next"><span class="pager-label">Next</span><span class="pager-title">Monsters A–Z: H</span></a></nav>
+<footer class="site-footer"><p><span>This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd">https://www.dndbeyond.com/srd</a>. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</span> <span class="modification-notice">This site renders the SRD 5.2.1 original English text as a web document. The wording of the original is unchanged; the printed layout (page numbers, columns, footers) has been reorganized for the web. This site is an unofficial community project.</span> <a href="../legal-information.html">Legal Information</a> · <a href="../legal-information.html#font-licenses">Font Licenses</a></p></footer>
+</main>
+<aside class="toc" aria-label="On This Page">
+<p class="toc-title">On This Page</p>
+<ul>
+<li class="lvl-0"><a href="#gargoyle">Gargoyle</a></li>
+<li class="lvl-0"><a href="#gelatinous-cube">Gelatinous Cube</a></li>
+<li class="lvl-0"><a href="#ghast">Ghast</a></li>
+<li class="lvl-0"><a href="#ghost">Ghost</a></li>
+<li class="lvl-0"><a href="#ghoul">Ghoul</a></li>
+<li class="lvl-0"><a href="#gibbering-mouther">Gibbering Mouther</a></li>
+<li class="lvl-0"><a href="#glabrezu">Glabrezu</a></li>
+<li class="lvl-0"><a href="#gladiator">Gladiator</a></li>
+<li class="lvl-0"><a href="#gnoll">Gnoll</a></li>
+<li class="lvl-1"><a href="#gnoll-warrior">Gnoll Warrior</a></li>
+<li class="lvl-0"><a href="#goblins">Goblins</a></li>
+<li class="lvl-1"><a href="#goblin-minion">Goblin Minion</a></li>
+<li class="lvl-1"><a href="#goblin-warrior">Goblin Warrior</a></li>
+<li class="lvl-1"><a href="#goblin-boss">Goblin Boss</a></li>
+<li class="lvl-0"><a href="#gold-dragons">Gold Dragons</a></li>
+<li class="lvl-1"><a href="#gold-dragon-wyrmling">Gold Dragon Wyrmling</a></li>
+<li class="lvl-1"><a href="#young-gold-dragon">Young Gold Dragon</a></li>
+<li class="lvl-1"><a href="#adult-gold-dragon">Adult Gold Dragon</a></li>
+<li class="lvl-1"><a href="#ancient-gold-dragon">Ancient Gold Dragon</a></li>
+<li class="lvl-0"><a href="#gorgon">Gorgon</a></li>
+<li class="lvl-0"><a href="#gray-ooze">Gray Ooze</a></li>
+<li class="lvl-0"><a href="#green-dragons">Green Dragons</a></li>
+<li class="lvl-1"><a href="#green-dragon-wyrmling">Green Dragon Wyrmling</a></li>
+<li class="lvl-1"><a href="#young-green-dragon">Young Green Dragon</a></li>
+<li class="lvl-1"><a href="#adult-green-dragon">Adult Green Dragon</a></li>
+<li class="lvl-1"><a href="#ancient-green-dragon">Ancient Green Dragon</a></li>
+<li class="lvl-0"><a href="#green-hag">Green Hag</a></li>
+<li class="lvl-0"><a href="#grick">Grick</a></li>
+<li class="lvl-0"><a href="#griffon">Griffon</a></li>
+<li class="lvl-0"><a href="#grimlock">Grimlock</a></li>
+<li class="lvl-0"><a href="#guardian-naga">Guardian Naga</a></li>
+<li class="lvl-0"><a href="#guards">Guards</a></li>
+<li class="lvl-1"><a href="#guard">Guard</a></li>
+<li class="lvl-1"><a href="#guard-captain">Guard Captain</a></li>
+</ul>
+</aside>
+</div>
+</body>
+</html>

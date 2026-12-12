@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>进行游戏 · 系统参考文档5.2.1</title>
+<script>if(location.search!=="?static"&&!!(window.MessageChannel&&window.ResizeObserver&&window.WeakRef&&window.CSS&&CSS.escape&&CSS.supports&&Element.prototype.replaceChildren)){location.replace("index.html#playing-the-game.html"+location.hash);document.write("<style>html{display:none}<\/style>")}</script>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/srd.css">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/shell.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar">
+<div class="topbar-inner">
+<button class="menu" type="button" aria-controls="sitenav" aria-expanded="false" aria-label="章节"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<a class="brand" href="index.html">系统参考文档5.2.1</a>
+<div class="search" id="site-search" role="search">
+<label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="search-input" type="search" placeholder="搜索" aria-label="搜索" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><kbd class="search-key">/</kbd></label>
+<div id="search-results" class="search-results" role="listbox"></div>
+</div>
+<button class="search-toggle" type="button" aria-controls="site-search" aria-expanded="false" aria-label="搜索"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+</div>
+</header>
+<div class="layout">
+<nav id="sitenav" class="sitenav" aria-label="章节">
+<ul class="nav">
+<li class="chapter current"><a href="playing-the-game.html" aria-current="page">进行游戏</a><details open><summary aria-label="进行游戏"></summary><ul><li><a href="#rhythm-of-play">游戏节奏</a></li><li><a href="#the-six-abilities">六项属性</a></li><li><a href="#d20-tests">D20检定</a><details><summary aria-label="D20检定"></summary><ul><li><a href="#ability-checks">属性检定</a></li><li><a href="#saving-throws">豁免检定</a></li><li><a href="#attack-rolls">攻击检定</a></li><li><a href="#advantage-disadvantage">优势/劣势</a></li></ul></details></li><li><a href="#proficiency">熟练</a></li><li><a href="#actions">动作</a><details><summary aria-label="动作"></summary><ul><li><a href="#bonus-actions">附赠动作</a></li><li><a href="#reactions">反应</a></li></ul></details></li><li><a href="#social-interaction">交涉</a></li><li><a href="#exploration">探索</a><details><summary aria-label="探索"></summary><ul><li><a href="#vision-and-light">视野与光照</a></li><li><a href="#hiding">躲藏</a></li><li><a href="#interacting-with-objects">与物件交互</a></li><li><a href="#hazards">危害</a></li><li><a href="#travel">旅行</a></li></ul></details></li><li><a href="#combat">战斗</a><details><summary aria-label="战斗"></summary><ul><li><a href="#the-order-of-combat">战斗流程</a></li><li><a href="#movement-and-position">移动和位置</a></li><li><a href="#making-an-attack">发动攻击</a></li><li><a href="#cover">掩护</a></li><li><a href="#ranged-attacks">远程攻击</a></li><li><a href="#melee-attacks">近战攻击</a></li><li><a href="#mounted-combat">骑乘战斗</a></li><li><a href="#underwater-combat">水下战斗</a></li></ul></details></li><li><a href="#damage-and-healing">伤害与治疗</a><details><summary aria-label="伤害与治疗"></summary><ul><li><a href="#hit-points">生命值</a></li><li><a href="#damage-rolls">伤害掷骰</a></li><li><a href="#critical-hits">重击</a></li><li><a href="#saving-throws-and-damage">豁免检定与伤害</a></li><li><a href="#damage-types">伤害类型</a></li><li><a href="#resistance-and-vulnerability">抗性和易伤</a></li><li><a href="#immunity">免疫</a></li><li><a href="#healing">治疗</a></li><li><a href="#dropping-to-0-hit-points">生命值降至0点</a></li><li><a href="#temporary-hit-points">临时生命值</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="character-creation.html">创建角色</a><details><summary aria-label="创建角色"></summary><ul><li><a href="character-creation.html#choose-a-character-sheet">选择一张角色卡</a></li><li><a href="character-creation.html#create-your-character">创建你的角色</a><details><summary aria-label="创建你的角色"></summary><ul><li><a href="character-creation.html#step-1-choose-class">第一步：选择职业</a></li><li><a href="character-creation.html#step-2-character-origin">第二步：角色起源</a></li><li><a href="character-creation.html#step-3-ability-scores">第三步：属性值</a></li><li><a href="character-creation.html#step-4-alignment">第四步：阵营</a></li><li><a href="character-creation.html#step-5-character-creation-details">第五步：创建角色细节</a></li></ul></details></li><li><a href="character-creation.html#level-advancement">等级提升</a></li><li><a href="character-creation.html#starting-at-higher-levels">以更高等级开始</a></li><li><a href="character-creation.html#multiclassing">兼职</a></li><li><a href="character-creation.html#trinkets">饰品</a></li></ul></details></li>
+<li class="chapter"><a href="classes.html">职业</a><details><summary aria-label="职业"></summary><ul><li><a href="classes/barbarian.html">野蛮人</a><details><summary aria-label="野蛮人"></summary><ul><li><a href="classes/barbarian.html#barbarian-subclass-path-of-the-berserker">野蛮人子职：狂战士道途</a></li></ul></details></li><li><a href="classes/bard.html">吟游诗人</a><details><summary aria-label="吟游诗人"></summary><ul><li><a href="classes/bard.html#bard-spell-list">吟游诗人法术列表</a></li><li><a href="classes/bard.html#bard-subclass-college-of-lore">吟游诗人子职：逸闻学院</a></li></ul></details></li><li><a href="classes/cleric.html">牧师</a><details><summary aria-label="牧师"></summary><ul><li><a href="classes/cleric.html#cleric-spell-list">牧师法术列表</a></li><li><a href="classes/cleric.html#cleric-subclass-life-domain">牧师子职：生命领域</a></li></ul></details></li><li><a href="classes/druid.html">德鲁伊</a><details><summary aria-label="德鲁伊"></summary><ul><li><a href="classes/druid.html#druid-spell-list">德鲁伊法术列表</a></li><li><a href="classes/druid.html#druid-subclass-circle-of-the-land">德鲁伊子职：大地结社</a></li></ul></details></li><li><a href="classes/fighter.html">战士</a><details><summary aria-label="战士"></summary><ul><li><a href="classes/fighter.html#fighter-subclass-champion">战士子职：勇士</a></li></ul></details></li><li><a href="classes/monk.html">武僧</a><details><summary aria-label="武僧"></summary><ul><li><a href="classes/monk.html#monk-subclass-warrior-of-the-open-hand">武僧子职：散打武者</a></li></ul></details></li><li><a href="classes/paladin.html">圣武士</a><details><summary aria-label="圣武士"></summary><ul><li><a href="classes/paladin.html#paladin-spell-list">圣武士法术列表</a></li><li><a href="classes/paladin.html#paladin-subclass-oath-of-devotion">圣武士子职：奉献之誓</a></li></ul></details></li><li><a href="classes/ranger.html">游侠</a><details><summary aria-label="游侠"></summary><ul><li><a href="classes/ranger.html#ranger-spell-list">游侠法术列表</a></li><li><a href="classes/ranger.html#ranger-subclass-hunter">游侠子职：猎人</a></li></ul></details></li><li><a href="classes/rogue.html">游荡者</a><details><summary aria-label="游荡者"></summary><ul><li><a href="classes/rogue.html#rogue-subclass-thief">游荡者子职：盗贼</a></li></ul></details></li><li><a href="classes/sorcerer.html">术士</a><details><summary aria-label="术士"></summary><ul><li><a href="classes/sorcerer.html#metamagic-options">超魔法选项</a></li><li><a href="classes/sorcerer.html#sorcerer-spell-list">术士法术列表</a></li><li><a href="classes/sorcerer.html#sorcerer-subclass-draconic-sorcery">术士子职：龙族术法</a></li></ul></details></li><li><a href="classes/warlock.html">魔契师</a><details><summary aria-label="魔契师"></summary><ul><li><a href="classes/warlock.html#eldritch-invocation-options">魔能祈唤选项</a></li><li><a href="classes/warlock.html#warlock-spell-list">魔契师法术列表</a></li><li><a href="classes/warlock.html#warlock-subclass-fiend-patron">魔契师子职：邪魔宗主</a></li></ul></details></li><li><a href="classes/wizard.html">法师</a><details><summary aria-label="法师"></summary><ul><li><a href="classes/wizard.html#wizard-spell-list">法师法术列表</a></li><li><a href="classes/wizard.html#wizard-subclass-evoker">法师子职：塑能师</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="character-origins.html">角色起源</a><details><summary aria-label="角色起源"></summary><ul><li><a href="character-origins.html#character-backgrounds">角色背景</a><details><summary aria-label="角色背景"></summary><ul><li><a href="character-origins.html#acolyte">侍僧</a></li><li><a href="character-origins.html#criminal">罪犯</a></li><li><a href="character-origins.html#sage">智者</a></li><li><a href="character-origins.html#soldier">士兵</a></li></ul></details></li><li><a href="character-origins.html#character-species">角色种族</a><details><summary aria-label="角色种族"></summary><ul><li><a href="character-origins.html#dragonborn">龙裔</a></li><li><a href="character-origins.html#dwarf">矮人</a></li><li><a href="character-origins.html#elf">精灵</a></li><li><a href="character-origins.html#gnome">侏儒</a></li><li><a href="character-origins.html#goliath">歌利亚</a></li><li><a href="character-origins.html#halfling">半身人</a></li><li><a href="character-origins.html#human">人类</a></li><li><a href="character-origins.html#orc">兽人</a></li><li><a href="character-origins.html#tiefling">提夫林</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="feats.html">专长</a><details><summary aria-label="专长"></summary><ul><li><a href="feats.html#feat-descriptions">专长描述</a><details><summary aria-label="专长描述"></summary><ul><li><a href="feats.html#origin-feats">起源专长</a></li><li><a href="feats.html#general-feats">通用专长</a></li><li><a href="feats.html#fighting-style-feats">战斗风格专长</a></li><li><a href="feats.html#epic-boon-feats">传奇恩惠专长</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="equipment.html">装备</a><details><summary aria-label="装备"></summary><ul><li><a href="equipment.html#coins">钱币</a></li><li><a href="equipment.html#weapons">武器</a><details><summary aria-label="武器"></summary><ul><li><a href="equipment.html#properties">词条</a></li><li><a href="equipment.html#mastery-properties">精通词条</a></li></ul></details></li><li><a href="equipment.html#armor">护甲</a></li><li><a href="equipment.html#tools">工具</a></li><li><a href="equipment.html#adventuring-gear">冒险装备</a></li><li><a href="equipment.html#mounts-and-vehicles">坐骑与载具</a></li><li><a href="equipment.html#lifestyle-expenses">生活开支</a></li><li><a href="equipment.html#food-drink-and-lodging">饮食与住宿</a></li><li><a href="equipment.html#hirelings">雇工</a></li><li><a href="equipment.html#spellcasting">施法</a></li><li><a href="equipment.html#magic-items">魔法物品</a></li><li><a href="equipment.html#crafting-nonmagical-items">制造非魔法物品</a></li><li><a href="equipment.html#brewing-potions-of-healing">酿造治疗药水</a></li><li><a href="equipment.html#scribing-spell-scrolls">抄录法术卷轴</a></li></ul></details></li>
+<li class="chapter"><a href="spells.html">法术</a><details><summary aria-label="法术"></summary><ul><li><a href="spells.html#gaining-spells">获得法术</a></li><li><a href="spells.html#casting-spells">施展法术</a></li><li><a href="spells.html#spell-descriptions">法术详述</a><details><summary aria-label="法术详述"></summary><ul><li><ul class="letters"><li class="browse"><a href="spells/list.html">法术一览</a></li><li><a href="spells/a.html">A</a></li><li><a href="spells/b.html">B</a></li><li><a href="spells/c.html">C</a></li><li><a href="spells/d.html">D</a></li><li><a href="spells/e.html">E</a></li><li><a href="spells/f.html">F</a></li><li><a href="spells/g.html">G</a></li><li><a href="spells/h.html">H</a></li><li><a href="spells/i.html">I</a></li><li><a href="spells/j.html">J</a></li><li><a href="spells/k.html">K</a></li><li><a href="spells/l.html">L</a></li><li><a href="spells/m.html">M</a></li><li><a href="spells/n.html">N</a></li><li><a href="spells/p.html">P</a></li><li><a href="spells/r.html">R</a></li><li><a href="spells/s.html">S</a></li><li><a href="spells/t.html">T</a></li><li><a href="spells/u.html">U</a></li><li><a href="spells/v.html">V</a></li><li><a href="spells/w.html">W</a></li><li><a href="spells/z.html">Z</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="rules-glossary.html">术语汇编</a><details><summary aria-label="术语汇编"></summary><ul><li><ul class="letters"><li class="browse"><a href="rules-glossary/list.html">术语一览</a></li><li><a href="rules-glossary/a.html">A</a></li><li><a href="rules-glossary/b.html">B</a></li><li><a href="rules-glossary/c.html">C</a></li><li><a href="rules-glossary/d.html">D</a></li><li><a href="rules-glossary/e.html">E</a></li><li><a href="rules-glossary/f.html">F</a></li><li><a href="rules-glossary/g.html">G</a></li><li><a href="rules-glossary/h.html">H</a></li><li><a href="rules-glossary/i.html">I</a></li><li><a href="rules-glossary/j.html">J</a></li><li><a href="rules-glossary/k.html">K</a></li><li><a href="rules-glossary/l.html">L</a></li><li><a href="rules-glossary/m.html">M</a></li><li><a href="rules-glossary/n.html">N</a></li><li><a href="rules-glossary/o.html">O</a></li><li><a href="rules-glossary/p.html">P</a></li><li><a href="rules-glossary/r.html">R</a></li><li><a href="rules-glossary/s.html">S</a></li><li><a href="rules-glossary/t.html">T</a></li><li><a href="rules-glossary/u.html">U</a></li><li><a href="rules-glossary/v.html">V</a></li><li><a href="rules-glossary/w.html">W</a></li></ul></li></ul></details></li>
+<li class="chapter"><a href="gameplay-toolbox.html">Gameplay 工具箱</a><details><summary aria-label="Gameplay 工具箱"></summary><ul><li><a href="gameplay-toolbox.html#travel-pace">旅行步调</a></li><li><a href="gameplay-toolbox.html#creating-a-background">创建背景</a></li><li><a href="gameplay-toolbox.html#curses-and-magical-contagions">诅咒与魔法疫病</a><details><summary aria-label="诅咒与魔法疫病"></summary><ul><li><a href="gameplay-toolbox.html#curses">诅咒</a></li><li><a href="gameplay-toolbox.html#magical-contagions">魔法疫病</a></li></ul></details></li><li><a href="gameplay-toolbox.html#environmental-effects">环境影响</a></li><li><a href="gameplay-toolbox.html#fear-and-mental-stress">恐惧与精神压力</a><details><summary aria-label="恐惧与精神压力"></summary><ul><li><a href="gameplay-toolbox.html#fear-effects">恐惧效应</a></li><li><a href="gameplay-toolbox.html#mental-stress-effects">精神压力效应</a></li></ul></details></li><li><a href="gameplay-toolbox.html#poison">毒药</a></li><li><a href="gameplay-toolbox.html#traps">陷阱</a></li><li><a href="gameplay-toolbox.html#combat-encounters">战斗遭遇</a></li></ul></details></li>
+<li class="chapter"><a href="magic-items.html">魔法物品</a><details><summary aria-label="魔法物品"></summary><ul><li><a href="magic-items.html#magic-item-categories">魔法物品的类别</a></li><li><a href="magic-items.html#magic-item-rarity">魔法物品的稀有度</a></li><li><a href="magic-items.html#activating-a-magic-item">激活魔法物品</a></li><li><a href="magic-items.html#the-next-dawn">“下个黎明”</a></li><li><a href="magic-items.html#cursed-items">被诅咒的物品</a></li><li><a href="magic-items.html#magic-item-resilience">魔法物品的耐久</a></li><li><a href="magic-items.html#crafting-magic-items">制造魔法物品</a></li><li><a href="magic-items.html#sentient-magic-items">智能魔法物品</a></li><li><a href="magic-items.html#magic-items-a-z">魔法物品详述</a><details><summary aria-label="魔法物品详述"></summary><ul><li><ul class="letters"><li class="browse"><a href="magic-items/list.html">魔法物品一览</a></li><li><a href="magic-items/a.html">A</a></li><li><a href="magic-items/b.html">B</a></li><li><a href="magic-items/c.html">C</a></li><li><a href="magic-items/d.html">D</a></li><li><a href="magic-items/e.html">E</a></li><li><a href="magic-items/f.html">F</a></li><li><a href="magic-items/g.html">G</a></li><li><a href="magic-items/h.html">H</a></li><li><a href="magic-items/i.html">I</a></li><li><a href="magic-items/j.html">J</a></li><li><a href="magic-items/l.html">L</a></li><li><a href="magic-items/m.html">M</a></li><li><a href="magic-items/n.html">N</a></li><li><a href="magic-items/o.html">O</a></li><li><a href="magic-items/p.html">P</a></li><li><a href="magic-items/q.html">Q</a></li><li><a href="magic-items/r.html">R</a></li><li><a href="magic-items/s.html">S</a></li><li><a href="magic-items/t.html">T</a></li><li><a href="magic-items/u.html">U</a></li><li><a href="magic-items/v.html">V</a></li><li><a href="magic-items/w.html">W</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="monsters.html">怪物</a><details><summary aria-label="怪物"></summary><ul><li><a href="monsters.html#stat-block-overview">数据卡概览</a></li><li><a href="monsters.html#parts-of-a-stat-block">数据卡的组成部分</a></li><li><a href="monsters.html#running-a-monster">运作怪物</a></li></ul></details></li>
+<li class="chapter"><a href="monsters-a-z.html">怪物 A–Z</a><details><summary aria-label="怪物 A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="index-of-stat-blocks.html#source=monsters">怪物一览</a></li><li><a href="monsters-a-z/a.html">A</a></li><li><a href="monsters-a-z/b.html">B</a></li><li><a href="monsters-a-z/c.html">C</a></li><li><a href="monsters-a-z/d.html">D</a></li><li><a href="monsters-a-z/e.html">E</a></li><li><a href="monsters-a-z/f.html">F</a></li><li><a href="monsters-a-z/g.html">G</a></li><li><a href="monsters-a-z/h.html">H</a></li><li><a href="monsters-a-z/i.html">I</a></li><li><a href="monsters-a-z/k.html">K</a></li><li><a href="monsters-a-z/l.html">L</a></li><li><a href="monsters-a-z/m.html">M</a></li><li><a href="monsters-a-z/n.html">N</a></li><li><a href="monsters-a-z/o.html">O</a></li><li><a href="monsters-a-z/p.html">P</a></li><li><a href="monsters-a-z/q.html">Q</a></li><li><a href="monsters-a-z/r.html">R</a></li><li><a href="monsters-a-z/s.html">S</a></li><li><a href="monsters-a-z/t.html">T</a></li><li><a href="monsters-a-z/u.html">U</a></li><li><a href="monsters-a-z/v.html">V</a></li><li><a href="monsters-a-z/w.html">W</a></li><li><a href="monsters-a-z/x.html">X</a></li><li><a href="monsters-a-z/z.html">Z</a></li></ul></li><li><a href="monsters-a-z/a.html#aboleth">底栖魔鱼</a></li><li><a href="monsters-a-z/a.html#air-elemental">气元素</a></li><li><a href="monsters-a-z/a.html#animated-objects">活化物件</a><details><summary aria-label="活化物件"></summary><ul><li><a href="monsters-a-z/a.html#animated-armor">活化盔甲</a></li><li><a href="monsters-a-z/a.html#animated-flying-sword">活化凌空剑</a></li><li><a href="monsters-a-z/a.html#animated-rug-of-smothering">活化闷人毯</a></li></ul></details></li><li><a href="monsters-a-z/a.html#ankheg">掘地虫</a></li><li><a href="monsters-a-z/a.html#assassin">刺客</a></li><li><a href="monsters-a-z/a.html#awakened-plants">启蒙植物</a><details><summary aria-label="启蒙植物"></summary><ul><li><a href="monsters-a-z/a.html#awakened-shrub">启蒙灌木</a></li><li><a href="monsters-a-z/a.html#awakened-tree">启蒙大树</a></li></ul></details></li><li><a href="monsters-a-z/a.html#axe-beak">斧嘴鸟</a></li><li><a href="monsters-a-z/a.html#azer-sentinel">火矮人哨兵</a></li><li><a href="monsters-a-z/b.html#balor">炎魔</a></li><li><a href="monsters-a-z/b.html#bandits">匪徒</a><details><summary aria-label="匪徒"></summary><ul><li><a href="monsters-a-z/b.html#bandit">匪徒</a></li><li><a href="monsters-a-z/b.html#bandit-captain">匪帮队长</a></li></ul></details></li><li><a href="monsters-a-z/b.html#barbed-devil">猬魔</a></li><li><a href="monsters-a-z/b.html#basilisk">石化蜥蜴</a></li><li><a href="monsters-a-z/b.html#bearded-devil">须魔</a></li><li><a href="monsters-a-z/b.html#behir">青足龙蛇</a></li><li><a href="monsters-a-z/b.html#berserker">狂战士</a></li><li><a href="monsters-a-z/b.html#black-dragons">黑龙</a><details><summary aria-label="黑龙"></summary><ul><li><a href="monsters-a-z/b.html#black-dragon-wyrmling">黑龙雏龙</a></li><li><a href="monsters-a-z/b.html#young-black-dragon">青年黑龙</a></li><li><a href="monsters-a-z/b.html#adult-black-dragon">成年黑龙</a></li><li><a href="monsters-a-z/b.html#ancient-black-dragon">远古黑龙</a></li></ul></details></li><li><a href="monsters-a-z/b.html#black-pudding">黑布丁</a></li><li><a href="monsters-a-z/b.html#blink-dog">闪现犬</a></li><li><a href="monsters-a-z/b.html#blue-dragons">蓝龙</a><details><summary aria-label="蓝龙"></summary><ul><li><a href="monsters-a-z/b.html#blue-dragon-wyrmling">蓝龙雏龙</a></li><li><a href="monsters-a-z/b.html#young-blue-dragon">青年蓝龙</a></li><li><a href="monsters-a-z/b.html#adult-blue-dragon">成年蓝龙</a></li><li><a href="monsters-a-z/b.html#ancient-blue-dragon">远古蓝龙</a></li></ul></details></li><li><a href="monsters-a-z/b.html#bone-devil">骨魔</a></li><li><a href="monsters-a-z/b.html#brass-dragons">黄铜龙</a><details><summary aria-label="黄铜龙"></summary><ul><li><a href="monsters-a-z/b.html#brass-dragon-wyrmling">黄铜龙雏龙</a></li><li><a href="monsters-a-z/b.html#young-brass-dragon">青年黄铜龙</a></li><li><a href="monsters-a-z/b.html#adult-brass-dragon">成年黄铜龙</a></li><li><a href="monsters-a-z/b.html#ancient-brass-dragon">远古黄铜龙</a></li></ul></details></li><li><a href="monsters-a-z/b.html#bronze-dragons">青铜龙</a><details><summary aria-label="青铜龙"></summary><ul><li><a href="monsters-a-z/b.html#bronze-dragon-wyrmling">青铜龙雏龙</a></li><li><a href="monsters-a-z/b.html#young-bronze-dragon">青年青铜龙</a></li><li><a href="monsters-a-z/b.html#adult-bronze-dragon">成年青铜龙</a></li><li><a href="monsters-a-z/b.html#ancient-bronze-dragon">远古青铜龙</a></li></ul></details></li><li><a href="monsters-a-z/b.html#bugbears">熊地精</a><details><summary aria-label="熊地精"></summary><ul><li><a href="monsters-a-z/b.html#bugbear-stalker">熊地精追猎者</a></li><li><a href="monsters-a-z/b.html#bugbear-warrior">熊地精武者</a></li></ul></details></li><li><a href="monsters-a-z/b.html#bulette">鲨蜥</a></li><li><a href="monsters-a-z/c.html#centaur-trooper">人马骠骑</a></li><li><a href="monsters-a-z/c.html#chain-devil">链魔</a></li><li><a href="monsters-a-z/c.html#chimera">奇美拉</a></li><li><a href="monsters-a-z/c.html#chuul">甲伏怪</a></li><li><a href="monsters-a-z/c.html#clay-golem">黏土魔像</a></li><li><a href="monsters-a-z/c.html#cloaker">斗篷怪</a></li><li><a href="monsters-a-z/c.html#cloud-giant">云巨人</a></li><li><a href="monsters-a-z/c.html#cockatrice">蛇鸡</a></li><li><a href="monsters-a-z/c.html#commoner">平民</a></li><li><a href="monsters-a-z/c.html#copper-dragons">赤铜龙</a><details><summary aria-label="赤铜龙"></summary><ul><li><a href="monsters-a-z/c.html#copper-dragon-wyrmling">赤铜龙雏龙</a></li><li><a href="monsters-a-z/c.html#young-copper-dragon">青年赤铜龙</a></li><li><a href="monsters-a-z/c.html#adult-copper-dragon">成年赤铜龙</a></li><li><a href="monsters-a-z/c.html#ancient-copper-dragon">远古赤铜龙</a></li></ul></details></li><li><a href="monsters-a-z/c.html#couatl">羽蛇</a></li><li><a href="monsters-a-z/c.html#swarm-of-crawling-claws">蠕行之爪集群</a></li><li><a href="monsters-a-z/c.html#cultists">邪教徒</a><details><summary aria-label="邪教徒"></summary><ul><li><a href="monsters-a-z/c.html#cultist">邪教徒</a></li><li><a href="monsters-a-z/c.html#cultist-fanatic">邪教狂信者</a></li></ul></details></li><li><a href="monsters-a-z/d.html#darkmantle">暗幕魔兽</a></li><li><a href="monsters-a-z/d.html#death-dog">亡命恶犬</a></li><li><a href="monsters-a-z/d.html#deva">天神使徒</a></li><li><a href="monsters-a-z/d.html#djinni">气巨灵</a></li><li><a href="monsters-a-z/d.html#doppelganger">变形怪</a></li><li><a href="monsters-a-z/d.html#dragon-turtle">龙龟</a></li><li><a href="monsters-a-z/d.html#dretch">怯魔</a></li><li><a href="monsters-a-z/d.html#drider">蛛化卓尔</a></li><li><a href="monsters-a-z/d.html#druid">德鲁伊</a></li><li><a href="monsters-a-z/d.html#dryad">树精</a></li><li><a href="monsters-a-z/e.html#earth-elemental">土元素</a></li><li><a href="monsters-a-z/e.html#efreeti">火巨灵</a></li><li><a href="monsters-a-z/e.html#erinyes">罪魔</a></li><li><a href="monsters-a-z/e.html#ettercap">伊特怪</a></li><li><a href="monsters-a-z/e.html#ettin">双头巨人</a></li><li><a href="monsters-a-z/f.html#fire-elemental">火元素</a></li><li><a href="monsters-a-z/f.html#fire-giant">火巨人</a></li><li><a href="monsters-a-z/f.html#flesh-golem">血肉魔像</a></li><li><a href="monsters-a-z/f.html#frost-giant">霜巨人</a></li><li><a href="monsters-a-z/f.html#fungi">真菌</a><details><summary aria-label="真菌"></summary><ul><li><a href="monsters-a-z/f.html#shrieker-fungus">尖叫菌</a></li><li><a href="monsters-a-z/f.html#violet-fungus">紫腐菌</a></li></ul></details></li><li><a href="monsters-a-z/g.html#gargoyle">石像鬼</a></li><li><a href="monsters-a-z/g.html#gelatinous-cube">凝胶方块</a></li><li><a href="monsters-a-z/g.html#ghast">妖鬼</a></li><li><a href="monsters-a-z/g.html#ghost">幽魂</a></li><li><a href="monsters-a-z/g.html#ghoul">食尸鬼</a></li><li><a href="monsters-a-z/g.html#gibbering-mouther">呓语之口</a></li><li><a href="monsters-a-z/g.html#glabrezu">迷诱魔</a></li><li><a href="monsters-a-z/g.html#gladiator">角斗士</a></li><li><a href="monsters-a-z/g.html#gnoll-warrior">鬣狗人武者</a></li><li><a href="monsters-a-z/g.html#goblins">地精</a><details><summary aria-label="地精"></summary><ul><li><a href="monsters-a-z/g.html#goblin-minion">地精喽啰</a></li><li><a href="monsters-a-z/g.html#goblin-warrior">地精武者</a></li><li><a href="monsters-a-z/g.html#goblin-boss">地精老大</a></li></ul></details></li><li><a href="monsters-a-z/g.html#gold-dragons">金龙</a><details><summary aria-label="金龙"></summary><ul><li><a href="monsters-a-z/g.html#gold-dragon-wyrmling">金龙雏龙</a></li><li><a href="monsters-a-z/g.html#young-gold-dragon">青年金龙</a></li><li><a href="monsters-a-z/g.html#adult-gold-dragon">成年金龙</a></li><li><a href="monsters-a-z/g.html#ancient-gold-dragon">远古金龙</a></li></ul></details></li><li><a href="monsters-a-z/g.html#gorgon">石化铁牛</a></li><li><a href="monsters-a-z/g.html#gray-ooze">灰泥怪</a></li><li><a href="monsters-a-z/g.html#green-dragons">绿龙</a><details><summary aria-label="绿龙"></summary><ul><li><a href="monsters-a-z/g.html#green-dragon-wyrmling">绿龙雏龙</a></li><li><a href="monsters-a-z/g.html#young-green-dragon">青年绿龙</a></li><li><a href="monsters-a-z/g.html#adult-green-dragon">成年绿龙</a></li><li><a href="monsters-a-z/g.html#ancient-green-dragon">远古绿龙</a></li></ul></details></li><li><a href="monsters-a-z/g.html#green-hag">绿鬼婆</a></li><li><a href="monsters-a-z/g.html#grick">穴居攫怪</a></li><li><a href="monsters-a-z/g.html#griffon">狮鹫</a></li><li><a href="monsters-a-z/g.html#grimlock">幽邃盲族</a></li><li><a href="monsters-a-z/g.html#guardian-naga">守秘纳迦</a></li><li><a href="monsters-a-z/g.html#guards">警卫</a><details><summary aria-label="警卫"></summary><ul><li><a href="monsters-a-z/g.html#guard">警卫</a></li><li><a href="monsters-a-z/g.html#guard-captain">警卫队长</a></li></ul></details></li><li><a href="monsters-a-z/h.html#half-dragon">半龙</a></li><li><a href="monsters-a-z/h.html#harpy">鸟妖</a></li><li><a href="monsters-a-z/h.html#hell-hound">地狱犬</a></li><li><a href="monsters-a-z/h.html#hezrou">狂蟾魔</a></li><li><a href="monsters-a-z/h.html#hill-giant">山丘巨人</a></li><li><a href="monsters-a-z/h.html#hippogriff">骏鹰</a></li><li><a href="monsters-a-z/h.html#hobgoblins">大地精</a><details><summary aria-label="大地精"></summary><ul><li><a href="monsters-a-z/h.html#hobgoblin-warrior">大地精武者</a></li><li><a href="monsters-a-z/h.html#hobgoblin-captain">大地精长官</a></li></ul></details></li><li><a href="monsters-a-z/h.html#homunculus">人工生命体</a></li><li><a href="monsters-a-z/h.html#horned-devil">角魔</a></li><li><a href="monsters-a-z/h.html#hydra">多头蛇</a></li><li><a href="monsters-a-z/i.html#ice-devil">冰魔</a></li><li><a href="monsters-a-z/i.html#imp">小魔鬼</a></li><li><a href="monsters-a-z/i.html#incubus">梦魔</a></li><li><a href="monsters-a-z/i.html#invisible-stalker">隐形追猎者</a></li><li><a href="monsters-a-z/i.html#iron-golem">铁魔像</a></li><li><a href="monsters-a-z/k.html#knight">骑士</a></li><li><a href="monsters-a-z/k.html#kobold-warrior">狗头人武者</a></li><li><a href="monsters-a-z/k.html#kraken">克拉肯</a></li><li><a href="monsters-a-z/l.html#lamia">拉迷亚</a></li><li><a href="monsters-a-z/l.html#lemure">劣魔</a></li><li><a href="monsters-a-z/l.html#lich">巫妖</a></li><li><a href="monsters-a-z/m.html#mages">魔法师</a><details><summary aria-label="魔法师"></summary><ul><li><a href="monsters-a-z/m.html#mage">魔法师</a></li><li><a href="monsters-a-z/m.html#archmage">大法师</a></li></ul></details></li><li><a href="monsters-a-z/m.html#magmin">火童</a></li><li><a href="monsters-a-z/m.html#manticore">刺尾狮</a></li><li><a href="monsters-a-z/m.html#marilith">六臂蛇魔</a></li><li><a href="monsters-a-z/m.html#medusa">美杜莎</a></li><li><a href="monsters-a-z/m.html#mephits">魔蝠</a><details><summary aria-label="魔蝠"></summary><ul><li><a href="monsters-a-z/m.html#dust-mephit">尘魔蝠</a></li><li><a href="monsters-a-z/m.html#ice-mephit">冰魔蝠</a></li><li><a href="monsters-a-z/m.html#magma-mephit">熔岩魔蝠</a></li><li><a href="monsters-a-z/m.html#steam-mephit">蒸汽魔蝠</a></li></ul></details></li><li><a href="monsters-a-z/m.html#merfolk-skirmisher">巡海人鱼</a></li><li><a href="monsters-a-z/m.html#merrow">梅洛</a></li><li><a href="monsters-a-z/m.html#mimic">拟身怪</a></li><li><a href="monsters-a-z/m.html#minotaur-of-baphomet">巴弗灭的牛头人</a></li><li><a href="monsters-a-z/m.html#mummies">木乃伊</a><details><summary aria-label="木乃伊"></summary><ul><li><a href="monsters-a-z/m.html#mummy">木乃伊</a></li><li><a href="monsters-a-z/m.html#mummy-lord">木乃伊领主</a></li></ul></details></li><li><a href="monsters-a-z/n.html#nalfeshnee">判魂魔</a></li><li><a href="monsters-a-z/n.html#night-hag">夜鬼婆</a></li><li><a href="monsters-a-z/n.html#nightmare">梦魇</a></li><li><a href="monsters-a-z/n.html#noble">贵族</a></li><li><a href="monsters-a-z/o.html#ochre-jelly">赭果冻</a></li><li><a href="monsters-a-z/o.html#ogre">食人魔</a></li><li><a href="monsters-a-z/o.html#oni">恶鬼</a></li><li><a href="monsters-a-z/o.html#otyugh">食腐兽</a></li><li><a href="monsters-a-z/o.html#owlbear">枭熊</a></li><li><a href="monsters-a-z/p.html#pegasus">天马</a></li><li><a href="monsters-a-z/p.html#phase-spider">相位蜘蛛</a></li><li><a href="monsters-a-z/p.html#pirates">海盗</a><details><summary aria-label="海盗"></summary><ul><li><a href="monsters-a-z/p.html#pirate">海盗</a></li><li><a href="monsters-a-z/p.html#pirate-captain">海盗船长</a></li></ul></details></li><li><a href="monsters-a-z/p.html#pit-fiend">深狱炼魔</a></li><li><a href="monsters-a-z/p.html#planetar">星天神使</a></li><li><a href="monsters-a-z/p.html#priests">祭司</a><details><summary aria-label="祭司"></summary><ul><li><a href="monsters-a-z/p.html#priest-acolyte">侍祭僧侣</a></li><li><a href="monsters-a-z/p.html#priest">祭司</a></li></ul></details></li><li><a href="monsters-a-z/p.html#pseudodragon">伪龙</a></li><li><a href="monsters-a-z/p.html#purple-worm">紫虫</a></li><li><a href="monsters-a-z/q.html#quasit">小恶魔</a></li><li><a href="monsters-a-z/r.html#rakshasa">罗刹</a></li><li><a href="monsters-a-z/r.html#red-dragons">红龙</a><details><summary aria-label="红龙"></summary><ul><li><a href="monsters-a-z/r.html#red-dragon-wyrmling">红龙雏龙</a></li><li><a href="monsters-a-z/r.html#young-red-dragon">青年红龙</a></li><li><a href="monsters-a-z/r.html#adult-red-dragon">成年红龙</a></li><li><a href="monsters-a-z/r.html#ancient-red-dragon">远古红龙</a></li></ul></details></li><li><a href="monsters-a-z/r.html#remorhaz">百足魔兽</a></li><li><a href="monsters-a-z/r.html#roc">鹏鸟</a></li><li><a href="monsters-a-z/r.html#roper">石绳怪</a></li><li><a href="monsters-a-z/r.html#rust-monster">锈蚀怪</a></li><li><a href="monsters-a-z/s.html#sahuagin-warrior">鲨华武者</a></li><li><a href="monsters-a-z/s.html#salamander">火蜥蜴</a></li><li><a href="monsters-a-z/s.html#satyr">半羊人</a></li><li><a href="monsters-a-z/s.html#scout">斥候</a></li><li><a href="monsters-a-z/s.html#sea-hag">海鬼婆</a></li><li><a href="monsters-a-z/s.html#shadow">幽影</a></li><li><a href="monsters-a-z/s.html#shambling-mound">蔓生怪</a></li><li><a href="monsters-a-z/s.html#shield-guardian">盾卫</a></li><li><a href="monsters-a-z/s.html#silver-dragons">银龙</a><details><summary aria-label="银龙"></summary><ul><li><a href="monsters-a-z/s.html#silver-dragon-wyrmling">银龙雏龙</a></li><li><a href="monsters-a-z/s.html#young-silver-dragon">青年银龙</a></li><li><a href="monsters-a-z/s.html#adult-silver-dragon">成年银龙</a></li><li><a href="monsters-a-z/s.html#ancient-silver-dragon">远古银龙</a></li></ul></details></li><li><a href="monsters-a-z/s.html#skeletons">骷髅</a><details><summary aria-label="骷髅"></summary><ul><li><a href="monsters-a-z/s.html#skeleton">骷髅</a></li><li><a href="monsters-a-z/s.html#warhorse-skeleton">战马骷髅</a></li><li><a href="monsters-a-z/s.html#minotaur-skeleton">牛头人骷髅</a></li></ul></details></li><li><a href="monsters-a-z/s.html#solar">炽天神使</a></li><li><a href="monsters-a-z/s.html#specter">恶灵</a></li><li><a href="monsters-a-z/s.html#sphinxes">斯芬克斯</a><details><summary aria-label="斯芬克斯"></summary><ul><li><a href="monsters-a-z/s.html#sphinx-of-wonder">求索斯芬克斯</a></li><li><a href="monsters-a-z/s.html#sphinx-of-lore">晓谕斯芬克斯</a></li><li><a href="monsters-a-z/s.html#sphinx-of-valor">勇气斯芬克斯</a></li></ul></details></li><li><a href="monsters-a-z/s.html#spirit-naga">阴魂纳迦</a></li><li><a href="monsters-a-z/s.html#sprite">小仙灵</a></li><li><a href="monsters-a-z/s.html#spy">间谍</a></li><li><a href="monsters-a-z/s.html#stirge">蚊蝠</a></li><li><a href="monsters-a-z/s.html#stone-giant">石巨人</a></li><li><a href="monsters-a-z/s.html#stone-golem">石魔像</a></li><li><a href="monsters-a-z/s.html#storm-giant">风暴巨人</a></li><li><a href="monsters-a-z/s.html#succubus">魅魔</a></li><li><a href="monsters-a-z/t.html#tarrasque">泰拉斯奎</a></li><li><a href="monsters-a-z/t.html#toughs">打手</a><details><summary aria-label="打手"></summary><ul><li><a href="monsters-a-z/t.html#tough">打手</a></li><li><a href="monsters-a-z/t.html#tough-boss">打手老大</a></li></ul></details></li><li><a href="monsters-a-z/t.html#treant">树人</a></li><li><a href="monsters-a-z/t.html#troll">巨魔</a></li><li><a href="monsters-a-z/t.html#troll-limb">巨魔断肢</a></li><li><a href="monsters-a-z/u.html#unicorn">独角兽</a></li><li><a href="monsters-a-z/v.html#vampires">吸血鬼</a><details><summary aria-label="吸血鬼"></summary><ul><li><a href="monsters-a-z/v.html#vampire-familiar">血仆</a></li><li><a href="monsters-a-z/v.html#vampire-spawn">初生吸血鬼</a></li><li><a href="monsters-a-z/v.html#vampire">吸血鬼</a></li></ul></details></li><li><a href="monsters-a-z/v.html#vrock">鹫魔</a></li><li><a href="monsters-a-z/w.html#warriors">武者</a></li><li><a href="monsters-a-z/w.html#warrior-infantry">新晋武者</a></li><li><a href="monsters-a-z/w.html#warrior-veteran">历战武者</a></li><li><a href="monsters-a-z/w.html#water-elemental">水元素</a></li><li><a href="monsters-a-z/w.html#werebear">熊人</a></li><li><a href="monsters-a-z/w.html#wereboar">野猪人</a></li><li><a href="monsters-a-z/w.html#wererat">鼠人</a></li><li><a href="monsters-a-z/w.html#weretiger">虎人</a></li><li><a href="monsters-a-z/w.html#werewolf">狼人</a></li><li><a href="monsters-a-z/w.html#white-dragons">白龙</a><details><summary aria-label="白龙"></summary><ul><li><a href="monsters-a-z/w.html#white-dragon-wyrmling">白龙雏龙</a></li><li><a href="monsters-a-z/w.html#young-white-dragon">青年白龙</a></li><li><a href="monsters-a-z/w.html#adult-white-dragon">成年白龙</a></li><li><a href="monsters-a-z/w.html#ancient-white-dragon">远古白龙</a></li></ul></details></li><li><a href="monsters-a-z/w.html#wight">尸妖</a></li><li><a href="monsters-a-z/w.html#will-o-wisp">鬼火</a></li><li><a href="monsters-a-z/w.html#winter-wolf">冬狼</a></li><li><a href="monsters-a-z/w.html#worg">座狼</a></li><li><a href="monsters-a-z/w.html#wraith">邪灵</a></li><li><a href="monsters-a-z/w.html#wyvern">飞龙</a></li><li><a href="monsters-a-z/x.html#xorn">石鼎兽</a></li><li><a href="monsters-a-z/z.html#zombies">丧尸</a><details><summary aria-label="丧尸"></summary><ul><li><a href="monsters-a-z/z.html#zombie">丧尸</a></li><li><a href="monsters-a-z/z.html#ogre-zombie">食人魔丧尸</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="animals.html">动物 A–Z</a><details><summary aria-label="动物 A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="index-of-stat-blocks.html#source=animals">动物一览</a></li><li><a href="animals/a.html">A</a></li><li><a href="animals/b.html">B</a></li><li><a href="animals/c.html">C</a></li><li><a href="animals/d.html">D</a></li><li><a href="animals/e.html">E</a></li><li><a href="animals/f.html">F</a></li><li><a href="animals/g.html">G</a></li><li><a href="animals/h.html">H</a></li><li><a href="animals/j.html">J</a></li><li><a href="animals/k.html">K</a></li><li><a href="animals/l.html">L</a></li><li><a href="animals/m.html">M</a></li><li><a href="animals/o.html">O</a></li><li><a href="animals/p.html">P</a></li><li><a href="animals/r.html">R</a></li><li><a href="animals/s.html">S</a></li><li><a href="animals/t.html">T</a></li><li><a href="animals/v.html">V</a></li><li><a href="animals/w.html">W</a></li></ul></li><li><a href="animals/a.html#allosaurus">异特龙</a></li><li><a href="animals/a.html#ankylosaurus">甲龙</a></li><li><a href="animals/a.html#ape">猿</a></li><li><a href="animals/a.html#archelon">帝龟</a></li><li><a href="animals/b.html#baboon">狒狒</a></li><li><a href="animals/b.html#badger">獾</a></li><li><a href="animals/b.html#bat">蝙蝠</a></li><li><a href="animals/b.html#black-bear">黑熊</a></li><li><a href="animals/b.html#blood-hawk">血鹰</a></li><li><a href="animals/b.html#boar">野猪</a></li><li><a href="animals/b.html#brown-bear">棕熊</a></li><li><a href="animals/c.html#camel">骆驼</a></li><li><a href="animals/c.html#cat">猫</a></li><li><a href="animals/c.html#constrictor-snake">蟒蛇</a></li><li><a href="animals/c.html#crab">蟹</a></li><li><a href="animals/c.html#crocodile">鳄鱼</a></li><li><a href="animals/d.html#deer">鹿</a></li><li><a href="animals/d.html#dire-wolf">恐狼</a></li><li><a href="animals/d.html#draft-horse">驮用马</a></li><li><a href="animals/e.html#eagle">鹰</a></li><li><a href="animals/e.html#elephant">象</a></li><li><a href="animals/e.html#elk">赤鹿</a></li><li><a href="animals/f.html#flying-snake">飞蛇</a></li><li><a href="animals/f.html#frog">蛙</a></li><li><a href="animals/g.html#giant-ape">巨猿</a></li><li><a href="animals/g.html#giant-badger">巨獾</a></li><li><a href="animals/g.html#giant-bat">巨蝙蝠</a></li><li><a href="animals/g.html#giant-boar">巨野猪</a></li><li><a href="animals/g.html#giant-centipede">巨蜈蚣</a></li><li><a href="animals/g.html#giant-constrictor-snake">巨蟒蛇</a></li><li><a href="animals/g.html#giant-crab">巨蟹</a></li><li><a href="animals/g.html#giant-crocodile">巨鳄鱼</a></li><li><a href="animals/g.html#giant-eagle">巨鹰</a></li><li><a href="animals/g.html#giant-elk">巨赤鹿</a></li><li><a href="animals/g.html#giant-fire-beetle">巨火甲虫</a></li><li><a href="animals/g.html#giant-frog">巨蛙</a></li><li><a href="animals/g.html#giant-goat">巨山羊</a></li><li><a href="animals/g.html#giant-hyena">巨鬣狗</a></li><li><a href="animals/g.html#giant-lizard">巨蜥蜴</a></li><li><a href="animals/g.html#giant-octopus">巨章鱼</a></li><li><a href="animals/g.html#giant-owl">巨猫头鹰</a></li><li><a href="animals/g.html#giant-rat">巨鼠</a></li><li><a href="animals/g.html#giant-scorpion">巨蝎</a></li><li><a href="animals/g.html#giant-seahorse">巨海马</a></li><li><a href="animals/g.html#giant-shark">巨鲨</a></li><li><a href="animals/g.html#giant-spider">巨蜘蛛</a></li><li><a href="animals/g.html#giant-toad">巨蟾蜍</a></li><li><a href="animals/g.html#giant-venomous-snake">巨毒蛇</a></li><li><a href="animals/g.html#giant-vulture">巨秃鹫</a></li><li><a href="animals/g.html#giant-wasp">巨黄蜂</a></li><li><a href="animals/g.html#giant-weasel">巨鼬</a></li><li><a href="animals/g.html#giant-wolf-spider">巨狼蛛</a></li><li><a href="animals/g.html#goat">山羊</a></li><li><a href="animals/h.html#hawk">隼</a></li><li><a href="animals/h.html#hippopotamus">河马</a></li><li><a href="animals/h.html#hunter-shark">寻猎鲨</a></li><li><a href="animals/h.html#hyena">鬣狗</a></li><li><a href="animals/j.html#jackal">胡狼</a></li><li><a href="animals/k.html#killer-whale">虎鲸</a></li><li><a href="animals/l.html#lion">狮子</a></li><li><a href="animals/l.html#lizard">蜥蜴</a></li><li><a href="animals/m.html#mammoth">猛犸</a></li><li><a href="animals/m.html#mastiff">獒犬</a></li><li><a href="animals/m.html#mule">骡</a></li><li><a href="animals/o.html#octopus">章鱼</a></li><li><a href="animals/o.html#owl">猫头鹰</a></li><li><a href="animals/p.html#panther">豹</a></li><li><a href="animals/p.html#piranha">食人鱼</a></li><li><a href="animals/p.html#plesiosaurus">蛇颈龙</a></li><li><a href="animals/p.html#polar-bear">白熊</a></li><li><a href="animals/p.html#pony">矮种马</a></li><li><a href="animals/p.html#pteranodon">无齿翼龙</a></li><li><a href="animals/r.html#rat">鼠</a></li><li><a href="animals/r.html#raven">渡鸦</a></li><li><a href="animals/r.html#reef-shark">礁鲨</a></li><li><a href="animals/r.html#rhinoceros">犀牛</a></li><li><a href="animals/r.html#riding-horse">乘用马</a></li><li><a href="animals/s.html#saber-toothed-tiger">剑齿虎</a></li><li><a href="animals/s.html#scorpion">蝎</a></li><li><a href="animals/s.html#seahorse">海马</a></li><li><a href="animals/s.html#spider">蜘蛛</a></li><li><a href="animals/s.html#swarm-of-bats">蝙蝠集群</a></li><li><a href="animals/s.html#swarm-of-insects">昆虫集群</a></li><li><a href="animals/s.html#swarm-of-piranhas">食人鱼集群</a></li><li><a href="animals/s.html#swarm-of-rats">鼠集群</a></li><li><a href="animals/s.html#swarm-of-ravens">渡鸦集群</a></li><li><a href="animals/s.html#swarm-of-venomous-snakes">毒蛇集群</a></li><li><a href="animals/t.html#tiger">虎</a></li><li><a href="animals/t.html#triceratops">三角龙</a></li><li><a href="animals/t.html#tyrannosaurus-rex">霸王龙</a></li><li><a href="animals/v.html#venomous-snake">毒蛇</a></li><li><a href="animals/v.html#vulture">秃鹫</a></li><li><a href="animals/w.html#warhorse">战马</a></li><li><a href="animals/w.html#weasel">鼬</a></li><li><a href="animals/w.html#wolf">狼</a></li></ul></details></li>
+<li class="chapter"><a href="index-of-stat-blocks.html">数据卡一览</a></li>
+</ul>
+</nav>
+<div class="scrim"></div>
+<main id="main" class="main">
+<article class="doc">
+<h1 class="chapter" id="playing-the-game">进行游戏<span class="en" lang="en">Playing the Game</span></h1>
+<details class="toc-inline">
+<summary>本页目录</summary>
+<ul>
+<li class="lvl-0"><a href="#rhythm-of-play">游戏节奏</a></li>
+<li class="lvl-0"><a href="#the-six-abilities">六项属性</a></li>
+<li class="lvl-1"><a href="#ability-scores">属性值</a></li>
+<li class="lvl-1"><a href="#ability-modifiers">属性调整值</a></li>
+<li class="lvl-0"><a href="#d20-tests">D20检定</a></li>
+<li class="lvl-1"><a href="#ability-checks">属性检定</a></li>
+<li class="lvl-1"><a href="#saving-throws">豁免检定</a></li>
+<li class="lvl-1"><a href="#attack-rolls">攻击检定</a></li>
+<li class="lvl-1"><a href="#advantage-disadvantage">优势/劣势</a></li>
+<li class="lvl-0"><a href="#proficiency">熟练</a></li>
+<li class="lvl-1"><a href="#the-bonus-doesnt-stack">熟练加值不叠加</a></li>
+<li class="lvl-1"><a href="#skill-proficiencies">技能熟练</a></li>
+<li class="lvl-1"><a href="#saving-throw-proficiencies">豁免熟练</a></li>
+<li class="lvl-1"><a href="#equipment-proficiencies">装备熟练</a></li>
+<li class="lvl-0"><a href="#actions">动作</a></li>
+<li class="lvl-1"><a href="#one-thing-at-a-time">一次一件事</a></li>
+<li class="lvl-1"><a href="#bonus-actions">附赠动作</a></li>
+<li class="lvl-1"><a href="#reactions">反应</a></li>
+<li class="lvl-0"><a href="#social-interaction">交涉</a></li>
+<li class="lvl-1"><a href="#roleplaying">角色扮演</a></li>
+<li class="lvl-1"><a href="#ability-checks-1">属性检定</a></li>
+<li class="lvl-0"><a href="#exploration">探索</a></li>
+<li class="lvl-1"><a href="#adventuring-equipment">冒险装备</a></li>
+<li class="lvl-1"><a href="#vision-and-light">视野与光照</a></li>
+<li class="lvl-1"><a href="#hiding">躲藏</a></li>
+<li class="lvl-1"><a href="#interacting-with-objects">与物件交互</a></li>
+<li class="lvl-1"><a href="#hazards">危害</a></li>
+<li class="lvl-1"><a href="#travel">旅行</a></li>
+<li class="lvl-0"><a href="#combat">战斗</a></li>
+<li class="lvl-1"><a href="#the-order-of-combat">战斗流程</a></li>
+<li class="lvl-1"><a href="#movement-and-position">移动和位置</a></li>
+<li class="lvl-1"><a href="#making-an-attack">发动攻击</a></li>
+<li class="lvl-1"><a href="#cover">掩护</a></li>
+<li class="lvl-1"><a href="#ranged-attacks">远程攻击</a></li>
+<li class="lvl-1"><a href="#melee-attacks">近战攻击</a></li>
+<li class="lvl-1"><a href="#mounted-combat">骑乘战斗</a></li>
+<li class="lvl-1"><a href="#underwater-combat">水下战斗</a></li>
+<li class="lvl-0"><a href="#damage-and-healing">伤害与治疗</a></li>
+<li class="lvl-1"><a href="#hit-points">生命值</a></li>
+<li class="lvl-1"><a href="#damage-rolls">伤害掷骰</a></li>
+<li class="lvl-1"><a href="#critical-hits">重击</a></li>
+<li class="lvl-1"><a href="#saving-throws-and-damage">豁免检定与伤害</a></li>
+<li class="lvl-1"><a href="#damage-types">伤害类型</a></li>
+<li class="lvl-1"><a href="#resistance-and-vulnerability">抗性和易伤</a></li>
+<li class="lvl-1"><a href="#immunity">免疫</a></li>
+<li class="lvl-1"><a href="#healing">治疗</a></li>
+<li class="lvl-1"><a href="#dropping-to-0-hit-points">生命值降至0点</a></li>
+<li class="lvl-1"><a href="#temporary-hit-points">临时生命值</a></li>
+</ul>
+</details>
+<h2 id="rhythm-of-play">游戏节奏<span class="en" lang="en">Rhythm of Play</span><a class="anchor" href="#rhythm-of-play" aria-label="本节链接">#</a></h2>
+<p id="p005-b003">构成D&amp;D游戏的三大支柱分别是交涉、探索以及战斗。无论你正在经历哪一种，游戏都按照以下基本模式展开：</p>
+<ol class="numbered">
+<li id="p005-b004"><strong><span class="num">1：</span>GM描绘场景<span class="en" lang="en">The Game Master Describes a Scene</span>。</strong>GM告诉玩家们他们的冒险者身处何处，周围有些什么（有几道门通往房间外、桌子上有什么，诸如此类）。</li>
+<li id="p005-b005"><strong><span class="num">2：</span>玩家们描述他们角色的行动<span class="en" lang="en">The Players Describe What Their Characters Do</span>。</strong>通常来说，角色们会在穿过地下城或其他环境时一起行动。有时，不同的冒险者会做不同的事：一名冒险者可能在搜查宝箱，而第二名在研究刻在墙上的神秘符号，第三名则在保持警戒，提防怪物。战斗外，GM会确保每个角色都有行动的机会，并决定如何结算他们的活动。战斗中，角色们依次执行回合。</li>
+<li id="p005-b006"><strong><span class="num">3：</span>GM表述冒险者们行动的结果<span class="en" lang="en">The GM Narrates the Results of the Adventurers’ Actions</span>。</strong>有时，结算一项任务很容易。如果一名冒险者穿过房间并试图开门，GM可能会说门打开了，并描述门后有什么。但门也可能锁着，地板上也可能藏着陷阱，或是别的一些情况可能会让冒险者难以完成任务。这些情况下，GM可能会要求玩家掷骰来帮助决定发生什么。描述结果往往又会引出另一个决策点，使游戏回到第1步。</li>
+</ol>
+<p id="p005-b007">无论冒险者们是在与贵族攀谈、探索废墟还是与龙交锋，这种模式在每一次游戏中（也就是你每次坐下来游玩D&amp;D的时候）都适用。在特定情形下——尤其是战斗中——行动会更有章法，每个人都依次执行回合。</p>
+<aside class="sidebar" id="p005-b008">
+<h5 class="sidebar-title" id="exceptions-supersede-general-rules">特例高于通用规则<span class="en" lang="en">Exceptions Supersede General Rules</span></h5>
+<p id="p005-b008.sd2">游戏的每个部分都由通用规则支配。例如，战斗规则会告诉你近战攻击使用力量，远程攻击使用敏捷，这就是一条通用规则；只要游戏中没有内容明确另作说明，通用规则就一直有效。</p>
+<p id="p005-b008.sd3">游戏中还有某些元素有时会与通用规则相矛盾——职业特性、专长、武器词条、法术、魔法物品、怪物能力，诸如此类。当特例与通用规则不一致时，以特例为准。例如，如果一个特性说你可以使用魅力进行近战攻击，那么尽管这一说法与通用规则不一致，你仍然可以这样做。</p>
+</aside>
+<h2 id="the-six-abilities">六项属性<span class="en" lang="en">The Six Abilities</span><a class="anchor" href="#the-six-abilities" aria-label="本节链接">#</a></h2>
+<p id="p005-b010">所有生物——无论是角色还是怪物——都有六项属性，用于衡量其身体和精神特征，如“属性描述”表所示。</p>
+<div class="t-wrap">
+<table class="t" id="p005-b012">
+<caption id="p005-b011">属性描述<span class="en" lang="en">Ability Descriptions</span></caption>
+<thead>
+<tr><th scope="col" id="p005-b012.r1c1">属性</th><th scope="col" id="p005-b012.r1c2">数值衡量…</th></tr>
+</thead>
+<tbody>
+<tr><td id="p005-b012.r2c1">力量</td><td id="p005-b012.r2c2">身体力量</td></tr>
+<tr><td id="p005-b012.r3c1">敏捷</td><td id="p005-b012.r3c2">灵活性、反应能力和平衡感</td></tr>
+<tr><td id="p005-b012.r4c1">体质</td><td id="p005-b012.r4c2">健康程度和耐力</td></tr>
+<tr><td id="p005-b012.r5c1">智力</td><td id="p005-b012.r5c2">推理能力和记忆力</td></tr>
+<tr><td id="p005-b012.r6c1">感知</td><td id="p005-b012.r6c2">洞察力和精神坚韧程度</td></tr>
+<tr><td id="p005-b012.r7c1">魅力</td><td id="p005-b012.r7c2">自信、仪态以及吸引力</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="ability-scores">属性值<span class="en" lang="en">Ability Scores</span><a class="anchor" href="#ability-scores" aria-label="本节链接">#</a></h3>
+<p id="p005-b014">每项属性都有一个从1到20的数值，不过有些怪物的数值可高达30。这个数值代表属性的强弱。“属性值”表概述了这些数值的含义。</p>
+<div class="t-wrap">
+<table class="t" id="p005-b016">
+<caption id="p005-b015">属性值<span class="en" lang="en">Ability Scores</span></caption>
+<thead>
+<tr><th scope="col" class="c" id="p005-b016.r1c1">数值</th><th scope="col" class="w" id="p005-b016.r1c2">含义</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p005-b016.r2c1">1</td><td class="w" id="p005-b016.r2c2">这是通常情况下属性值可以降到的最低值。如果一个效应将属性值降低到0，那么该效应会说明发生什么。</td></tr>
+<tr><td class="c" id="p005-b016.r3c1">2-9</td><td class="w" id="p005-b016.r3c2">这代表能力较弱。</td></tr>
+<tr><td class="c" id="p005-b016.r4c1">10-11</td><td class="w" id="p005-b016.r4c2">这代表人类的平均值。</td></tr>
+<tr><td class="c" id="p005-b016.r5c1">12-19</td><td class="w" id="p005-b016.r5c2">这代表能力较强。</td></tr>
+<tr><td class="c" id="p005-b016.r6c1">20</td><td class="w" id="p005-b016.r6c2">除非某特性另有说明，否则这是冒险者的属性值所能达到的最高值。</td></tr>
+<tr><td class="c" id="p005-b016.r7c1">21-29</td><td class="w" id="p005-b016.r7c2">这代表能力非凡。</td></tr>
+<tr><td class="c" id="p005-b016.r8c1">30</td><td class="w" id="p005-b016.r8c2">这是属性值所能达到的最高值。</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="ability-modifiers">属性调整值<span class="en" lang="en">Ability Modifiers</span><a class="anchor" href="#ability-modifiers" aria-label="本节链接">#</a></h3>
+<p id="p005-b018">每项属性都有一个调整值，每当你使用该属性进行D20检定时（详见“<a href="#d20-tests">D20检定</a>”），你都要应用这个调整值。属性调整值由属性的数值决定，如“属性调整值”表所示。</p>
+<aside class="sidebar" id="p005-b019">
+<h5 class="sidebar-title" id="round-down">向下取整<span class="en" lang="en">Round Down</span></h5>
+<p id="p005-b019.sd2">每当你在游戏里对某个数字进行除法或乘法运算时，如果最终结果有小数部分，就向下取整，即使小数部分等于或大于二分之一也是如此。部分规则会做出例外，告诉你要向上取整。</p>
+</aside>
+<div class="t-wrap">
+<table class="t" id="p006-b002">
+<caption id="p006-b001">属性调整值<span class="en" lang="en">Ability Modifiers</span></caption>
+<thead>
+<tr><th scope="col" class="c" id="p006-b002.r1c1">数值</th><th scope="col" class="c" id="p006-b002.r1c2">调整值</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p006-b002.r2c1">1</td><td class="c" id="p006-b002.r2c2">-5</td></tr>
+<tr><td class="c" id="p006-b002.r3c1">2-3</td><td class="c" id="p006-b002.r3c2">-4</td></tr>
+<tr><td class="c" id="p006-b002.r4c1">4-5</td><td class="c" id="p006-b002.r4c2">-3</td></tr>
+<tr><td class="c" id="p006-b002.r5c1">6-7</td><td class="c" id="p006-b002.r5c2">-2</td></tr>
+<tr><td class="c" id="p006-b002.r6c1">8-9</td><td class="c" id="p006-b002.r6c2">-1</td></tr>
+<tr><td class="c" id="p006-b002.r7c1">10-11</td><td class="c" id="p006-b002.r7c2">+0</td></tr>
+<tr><td class="c" id="p006-b002.r8c1">12-13</td><td class="c" id="p006-b002.r8c2">+1</td></tr>
+<tr><td class="c" id="p006-b002.r9c1">14-15</td><td class="c" id="p006-b002.r9c2">+2</td></tr>
+<tr><td class="c" id="p006-b003.r2c1">16-17</td><td class="c" id="p006-b003.r2c2">+3</td></tr>
+<tr><td class="c" id="p006-b003.r3c1">18-19</td><td class="c" id="p006-b003.r3c2">+4</td></tr>
+<tr><td class="c" id="p006-b003.r4c1">20-21</td><td class="c" id="p006-b003.r4c2">+5</td></tr>
+<tr><td class="c" id="p006-b003.r5c1">22-23</td><td class="c" id="p006-b003.r5c2">+6</td></tr>
+<tr><td class="c" id="p006-b003.r6c1">24-25</td><td class="c" id="p006-b003.r6c2">+7</td></tr>
+<tr><td class="c" id="p006-b003.r7c1">26-27</td><td class="c" id="p006-b003.r7c2">+8</td></tr>
+<tr><td class="c" id="p006-b003.r8c1">28-29</td><td class="c" id="p006-b003.r8c2">+9</td></tr>
+<tr><td class="c" id="p006-b003.r9c1">30</td><td class="c" id="p006-b003.r9c2">+10</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="d20-tests">D20检定<span class="en" lang="en">D20 Tests</span><a class="anchor" href="#d20-tests" aria-label="本节链接">#</a></h2>
+<p id="p006-b005">当一项行动的结果不确定时，游戏使用d20掷骰来决定成功或是失败。这些掷骰称作D20检定，总共有三个种类：属性检定、豁免检定以及攻击检定。它们遵循以下步骤：</p>
+<ol class="numbered">
+<li id="p006-b006"><strong><span class="num">4：</span>掷1d20骰子<span class="en" lang="en">Roll 1d20</span>。</strong>你总是希望掷得越高越好。如果掷骰具有优势或劣势（在“进行游戏”后文有所描述），你就投掷两个d20，但只使用其中一个骰子的点数——如果你有优势，就使用较高的骰值；如果你有劣势，就使用较低的骰值。</li>
+<li id="p006-b007"><strong><span class="num">5：</span>添加调整值<span class="en" lang="en">Add Modifiers</span>。</strong>将下列调整值加到d20掷出的点数上：
+<ul class="bullets">
+<li id="p006-b008"><strong>相关的属性调整值<span class="en" lang="en">The Relevant Ability Modifier</span>。</strong>“进行游戏”和“<a href="rules-glossary.html">术语汇编</a>”解释了不同的D20检定中需要使用哪个属性调整值。</li>
+<li id="p006-b009"><strong>你的熟练加值（如相关）<span class="en" lang="en">Your Proficiency Bonus If Relevant</span>。</strong>每名生物都有熟练加值，生物进行D20检定时，如果该检定用到其具有熟练的事物（例如技能），就会加入这个数值。见“进行游戏”后文的“<a href="#proficiency">熟练</a>”。</li>
+<li id="p006-b010"><strong>临时加值和减值<span class="en" lang="en">Circumstantial Bonuses and Penalties</span>。</strong>职业特性、法术或是其他规则可能会给该掷骰带来加值或是减值。</li>
+</ul></li>
+<li id="p006-b011"><strong><span class="num">6：</span>比较最终结果和目标数值<span class="en" lang="en">Compare the Total to a Target Number</span>。</strong>如果d20的结果加上各项调整值后的总和大于等于目标数值，则该D20检定成功；否则，检定失败。GM会决定目标数值，并告知玩家他们的掷骰是否成功。属性检定或豁免检定的目标数值被称为难度等级（DC）。攻击检定的目标数值被称为护甲等级（AC），它记录在角色卡或数据卡中（见“<a href="rules-glossary.html">术语汇编</a>”）。</li>
+</ol>
+<h3 id="ability-checks">属性检定<span class="en" lang="en">Ability Checks</span><a class="anchor" href="#ability-checks" aria-label="本节链接">#</a></h3>
+<p id="p006-b013">属性检定代表着一名生物运用天赋和训练去尝试克服挑战，例如强行打开一扇卡住的门、撬锁、取悦观众或是破译密码。当一名生物尝试做攻击以外的、有可能导致有意义失败的事情时，GM和规则通常会要求进行一次属性检定。当结果不确定而且在叙事上有趣时，就由骰子来决定结果。</p>
+<h4 id="ability-modifier">属性调整值<span class="en" lang="en">Ability Modifier</span><a class="anchor" href="#ability-modifier" aria-label="本节链接">#</a></h4>
+<p id="p006-b015">属性检定根据其使用的属性调整值命名：力量检定、智力检定等等。不同的情况需要不同的属性检定，具体需要哪种检定取决于哪项属性最具相关性。查看“属性检定示例”表，了解每种检定的使用范例。</p>
+<div class="t-wrap">
+<table class="t" id="p006-b017">
+<caption id="p006-b016">属性检定示例<span class="en" lang="en">Ability Check Examples</span></caption>
+<thead>
+<tr><th scope="col" id="p006-b017.r1c1">属性</th><th scope="col" class="w" id="p006-b017.r1c2">进行检定用来…</th></tr>
+</thead>
+<tbody>
+<tr><td id="p006-b017.r2c1">力量</td><td class="w" id="p006-b017.r2c2">举起、推动、拉拽或破坏某样东西</td></tr>
+<tr><td id="p006-b017.r3c1">敏捷</td><td class="w" id="p006-b017.r3c2">灵巧、迅捷或安静地移动</td></tr>
+<tr><td id="p006-b017.r4c1">体质</td><td class="w" id="p006-b017.r4c2">努力让身体超越常规的极限</td></tr>
+<tr><td id="p006-b017.r5c1">智力</td><td class="w" id="p006-b017.r5c2">推理或回忆</td></tr>
+<tr><td id="p006-b017.r6c1">感知</td><td class="w" id="p006-b017.r6c2">注意到环境中或生物行为中的事物</td></tr>
+<tr><td id="p006-b017.r7c1">魅力</td><td class="w" id="p006-b017.r7c2">影响、取悦或欺骗</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="proficiency-bonus">熟练加值<span class="en" lang="en">Proficiency Bonus</span><a class="anchor" href="#proficiency-bonus" aria-label="本节链接">#</a></h4>
+<p id="p006-b019">如果GM判定某项技能或工具熟练与属性检定有关，且你具有该熟练，你就将你的熟练加值添加到这次属性检定中。例如，如果某条规则提到力量（体操或运动）检定，而你具有体操或运动技能的熟练，你就可以在检定中加上你的熟练加值。有关技能和工具熟练的更多信息，见“进行游戏”后文的“<a href="#proficiency">熟练</a>”。</p>
+<h4 id="difficulty-class">难度等级<span class="en" lang="en">Difficulty Class</span><a class="anchor" href="#difficulty-class" aria-label="本节链接">#</a></h4>
+<p id="p006-b021">属性检定的难度等级代表完成该任务的难度。任务越困难，其DC越高。规则规定了一些检定的DC，不过最终仍由GM设定。“范例难度等级”表列出了属性检定可能采用的一系列DC。</p>
+<div class="t-wrap">
+<table class="t" id="p006-b023">
+<caption id="p006-b022">范例难度等级<span class="en" lang="en">Typical Difficulty Classes</span></caption>
+<thead>
+<tr><th scope="col" id="p006-b023.r1c1">任务难度</th><th scope="col" class="c" id="p006-b023.r1c2">DC</th></tr>
+</thead>
+<tbody>
+<tr><td id="p006-b023.r2c1">非常简单</td><td class="c" id="p006-b023.r2c2">5</td></tr>
+<tr><td id="p006-b023.r3c1">简单</td><td class="c" id="p006-b023.r3c2">10</td></tr>
+<tr><td id="p006-b023.r4c1">中等</td><td class="c" id="p006-b023.r4c2">15</td></tr>
+<tr><td id="p006-b023.r5c1">困难</td><td class="c" id="p006-b023.r5c2">20</td></tr>
+<tr><td id="p006-b024.r2c1">非常困难</td><td class="c" id="p006-b024.r2c2">25</td></tr>
+<tr><td id="p006-b024.r3c1">近乎不可能</td><td class="c" id="p006-b024.r3c2">30</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="saving-throws">豁免检定<span class="en" lang="en">Saving Throws</span><a class="anchor" href="#saving-throws" aria-label="本节链接">#</a></h3>
+<p id="p007-b002">豁免检定——又称豁免——代表试图去规避或抵抗某种威胁，比如烈焰爆炸、一股毒气或是试图侵入你心智的法术。通常情况下，你不会主动选择进行豁免；你之所以必须进行豁免，是因为你的角色或是怪物（如果你是GM）正处于危险之中。豁免的结果会在导致该豁免的效应中详述。</p>
+<p id="p007-b003">如果你不想抵抗该效应，你可以选择不掷骰而直接让此次豁免失败。</p>
+<h4 id="ability-modifier-1">属性调整值<span class="en" lang="en">Ability Modifier</span><a class="anchor" href="#ability-modifier-1" aria-label="本节链接">#</a></h4>
+<p id="p007-b005">豁免检定根据其使用的属性调整值命名：体质豁免、感知豁免等等。不同的豁免检定用于抵抗不同类型的效应，如“豁免检定示例”表所示。</p>
+<div class="t-wrap">
+<table class="t" id="p007-b007">
+<caption id="p007-b006">豁免检定示例<span class="en" lang="en">Saving Throw Examples</span></caption>
+<thead>
+<tr><th scope="col" id="p007-b007.r1c1">属性</th><th scope="col" id="p007-b007.r1c2">进行豁免用来…</th></tr>
+</thead>
+<tbody>
+<tr><td id="p007-b007.r2c1">力量</td><td id="p007-b007.r2c2">以身体抵抗直接的外力</td></tr>
+<tr><td id="p007-b007.r3c1">敏捷</td><td id="p007-b007.r3c2">回避危险</td></tr>
+<tr><td id="p007-b007.r4c1">体质</td><td id="p007-b007.r4c2">承受毒性的危害</td></tr>
+<tr><td id="p007-b007.r5c1">智力</td><td id="p007-b007.r5c2">识别出幻象是虚假的</td></tr>
+<tr><td id="p007-b007.r6c1">感知</td><td id="p007-b007.r6c2">抵抗精神侵袭</td></tr>
+<tr><td id="p007-b007.r7c1">魅力</td><td id="p007-b007.r7c2">坚守你的自我</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="proficiency-bonus-1">熟练加值<span class="en" lang="en">Proficiency Bonus</span><a class="anchor" href="#proficiency-bonus-1" aria-label="本节链接">#</a></h4>
+<p id="p007-b009">如果你具有某类豁免的熟练，你就将熟练加值加到你的豁免检定中。见“进行游戏”后文的“<a href="#proficiency">熟练</a>”。</p>
+<h4 id="difficulty-class-1">难度等级<span class="en" lang="en">Difficulty Class</span><a class="anchor" href="#difficulty-class-1" aria-label="本节链接">#</a></h4>
+<p id="p007-b011">豁免检定的难度等级由导致该豁免的效应或GM决定。例如，如果一道法术迫使你进行豁免，其DC由施法者的施法属性和熟练加值决定。要求进行豁免的怪物能力会标明其DC。</p>
+<h3 id="attack-rolls">攻击检定<span class="en" lang="en">Attack Rolls</span><a class="anchor" href="#attack-rolls" aria-label="本节链接">#</a></h3>
+<p id="p007-b013">攻击检定能确定一次攻击是否命中目标。如果攻击检定的结果大于等于目标的护甲等级，则攻击检定命中。攻击检定通常出现在战斗中，“进行游戏”后文的“<a href="#combat">战斗</a>”对此有所描述，但GM也可能在其他情况下要求进行攻击检定，比如在射箭比赛中。</p>
+<h4 id="ability-modifier-2">属性调整值<span class="en" lang="en">Ability Modifier</span><a class="anchor" href="#ability-modifier-2" aria-label="本节链接">#</a></h4>
+<p id="p007-b015">“攻击检定属性”表列出了不同类型的攻击检定所使用的属性调整值。</p>
+<div class="t-wrap">
+<table class="t" id="p007-b017">
+<caption id="p007-b016">攻击检定属性<span class="en" lang="en">Attack Roll Abilities</span></caption>
+<thead>
+<tr><th scope="col" id="p007-b017.r1c1">属性</th><th scope="col" class="w" id="p007-b017.r1c2">攻击类型</th></tr>
+</thead>
+<tbody>
+<tr><td id="p007-b017.r2c1">力量</td><td class="w" id="p007-b017.r2c2">使用武器或徒手打击（见“<a href="rules-glossary.html">术语汇编</a>”）进行的近战攻击</td></tr>
+<tr><td id="p007-b017.r3c1">敏捷</td><td class="w" id="p007-b017.r3c2">使用武器进行的远程攻击</td></tr>
+<tr><td id="p007-b017.r4c1">视情况</td><td class="w" id="p007-b017.r4c2">法术攻击（使用的属性由施法者的施法特性决定，详见“<a href="spells.html">法术</a>”）</td></tr>
+</tbody>
+</table>
+</div>
+<p id="p007-b018">有些特性允许你使用和表上所列不一样的属性调整值。例如，灵巧词条（见“<a href="equipment.html">装备</a>”）允许你在使用具有该词条的武器时使用力量或敏捷。</p>
+<h4 id="proficiency-bonus-2">熟练加值<span class="en" lang="en">Proficiency Bonus</span><a class="anchor" href="#proficiency-bonus-2" aria-label="本节链接">#</a></h4>
+<p id="p007-b020">当你使用具有熟练的武器进行攻击时，以及当你使用法术进行攻击时，你将你的熟练加值添加到你的攻击检定中。有关武器熟练的更多信息，见“进行游戏”后文的“<a href="#proficiency">熟练</a>”。</p>
+<h4 id="armor-class">护甲等级<span class="en" lang="en">Armor Class</span><a class="anchor" href="#armor-class" aria-label="本节链接">#</a></h4>
+<p id="p007-b022">生物的护甲等级代表该生物在战斗中能多有效地避免受伤。角色的AC是在创建角色时决定的（见“<a href="character-creation.html">创建角色</a>”），而怪物的AC会在它的数据卡中列出。</p>
+<p id="p007-b023"><strong><em>计算AC <span class="en" lang="en">Calculating AC</span>。</em></strong>所有生物都以相同的基础AC算法开始计算：</p>
+<p class="formula" id="p007-b024"><span class="lhs"><strong>基础AC</strong>=</span><span class="rhs">10+该生物的敏捷调整值</span></p>
+<p id="p007-b025">生物的AC随后可以被护甲、魔法物品、法术等改变。</p>
+<p id="p007-b026"><strong><em>仅限一种基础AC <span class="en" lang="en">Only One Base AC</span>。</em></strong>某些法术和职业特性能为角色提供另一种计算AC的方式。如果一名角色有多个特性提供了不同的AC计算方式，该角色必须选择使用其中哪一种；对一名生物而言，只能有一种基础计算方式生效。</p>
+<h4 id="rolling-20-or-1">掷出20或1<span class="en" lang="en">Rolling 20 or 1</span><a class="anchor" href="#rolling-20-or-1" aria-label="本节链接">#</a></h4>
+<p id="p007-b028">如果你在一次攻击检定的d20中掷出20（称为“天然20”），则无论调整值有多少或目标的AC如何，这次攻击都会命中。这种情况被称为重击（见“进行游戏”后文的“<a href="#combat">战斗</a>”）。</p>
+<p id="p007-b029">如果你在一次攻击检定的d20中掷出1（即“天然1”），则无论调整值有多少或目标的AC如何，这次攻击都会失手。</p>
+<h3 id="advantage-disadvantage">优势/劣势<span class="en" lang="en">Advantage/Disadvantage</span><a class="anchor" href="#advantage-disadvantage" aria-label="本节链接">#</a></h3>
+<p id="p007-b031">有时D20检定会受到优势或劣势的影响。优势反映了一次d20掷骰所处的有利状况，而劣势则反映了不利的状况。</p>
+<p id="p007-b032">你通常会通过使用特殊能力和动作来获得优势或劣势。GM也可以判定某些情况给予优势或施加劣势。</p>
+<h4 id="roll-two-d20s">投掷两个D20<span class="en" lang="en">Roll Two D20s</span><a class="anchor" href="#roll-two-d20s" aria-label="本节链接">#</a></h4>
+<p id="p008-b003">如果一次掷骰具有优势或劣势，则在进行该掷骰时掷出第二个d20。如果你具有优势，便使用两次掷骰中较高的一个；如果你具有劣势，则使用较低的一个。例如，具有劣势时，如果你掷出一个18和一个3，就用3。如果你改为在具有优势时掷出这两个数，则用18。</p>
+<h4 id="they-dont-stack">优劣不叠加<span class="en" lang="en">They Don’t Stack</span><a class="anchor" href="#they-dont-stack" aria-label="本节链接">#</a></h4>
+<p id="p008-b005">如果有多种情况影响同一次掷骰，并且它们都给予该掷骰优势，你仍然只投掷两个d20。同样，如果有多种情况对一次掷骰施加劣势，你也只投掷两个d20。</p>
+<p id="p008-b006">如果某些情况导致一次掷骰同时具有优势和劣势，那么该掷骰既没有优势也没有劣势，你只投掷一个d20。即使有多种情况施加劣势而只有一种情况给予优势，或者反之，也是如此。在这种情况下，你既没有优势，也没有劣势。</p>
+<h4 id="interactions-with-rerolls">重骰时如何操作<span class="en" lang="en">Interactions with Rerolls</span><a class="anchor" href="#interactions-with-rerolls" aria-label="本节链接">#</a></h4>
+<p id="p008-b008">在你有优势或劣势时，如果游戏中的某些东西可以让你重骰或替换d20，你只能重骰或替换其中一个骰子，而不是两个。由你选择哪一个。</p>
+<p id="p008-b009">例如，如果你有英雄激励（见下方边栏），然后在具有优势或劣势的属性检定上掷出了3和18，你可以消耗你的英雄激励来重骰其中一个骰子，而不是两个。</p>
+<aside class="sidebar" id="p008-b001">
+<h5 class="sidebar-title" id="heroic-inspiration">英雄激励<span class="en" lang="en">Heroic Inspiration</span></h5>
+<p id="p008-b001.sd2">有时GM或规则会给予你英雄激励。如果你拥有英雄激励，你可以在投掷任何骰子后立即消耗它来重骰该骰子，并且你必须采用新的掷骰结果。</p>
+<p id="p008-b001.sd3"><strong><em>一次只有一个<span class="en" lang="en">Only One at a Time</span>。</em></strong>你拥有的英雄激励永远不能超过一个。如果在你已经拥有英雄激励时又有什么东西给予了你英雄激励，你可以把它交给你们队伍中一名没有英雄激励的玩家角色。</p>
+<p id="p008-b001.sd4"><strong><em>获得英雄激励<span class="en" lang="en">Gaining Heroic Inspiration</span>。</em></strong>你的GM可以因各式各样的原因给予你英雄激励。一般来说，GM会在你做出特别英勇、符合角色设定或有趣的举动时给予英雄激励。它奖励的是让游戏对所有参与者都更有趣的行为。</p>
+<p id="p008-b001.sd5">也有些规则可能会让你的角色能够以不依赖GM决定的方式获得英雄激励。例如，人类角色每日开始时都拥有英雄激励。</p>
+</aside>
+<h2 id="proficiency">熟练<span class="en" lang="en">Proficiency</span><a class="anchor" href="#proficiency" aria-label="本节链接">#</a></h2>
+<p id="p008-b011">角色和怪物有各式各样擅长的事情。有些精通许多武器，而另一些只能使用其中几种。有些更善于揣度人们的动机，而另一些则更善于解开多元宇宙的奥秘。所有生物都有熟练加值，这种加值反映了训练对生物能力的影响。一个角色的熟练加值会随着角色等级的提高而提升（详见“<a href="character-creation.html">创建角色</a>”）。怪物的熟练加值则取决于它的挑战等级（见“<a href="rules-glossary.html">术语汇编</a>”）。“熟练加值”表列出了该加值具体是如何确定的。</p>
+<p id="p008-b012">当生物熟练于某项技能、某种豁免检定，或熟练于其用来进行D20检定的物品时，这次D20检定就会加上该加值。在进行法术攻击和计算法术的豁免检定DC时也会使用该加值。</p>
+<div class="t-wrap">
+<table class="t" id="p008-b014">
+<caption id="p008-b013">熟练加值<span class="en" lang="en">Proficiency Bonus</span></caption>
+<thead>
+<tr><th scope="col" id="p008-b014.r1c1">等级或者CR</th><th scope="col" class="c" id="p008-b014.r1c2">加值</th></tr>
+</thead>
+<tbody>
+<tr><td id="p008-b014.r2c1">至多4</td><td class="c" id="p008-b014.r2c2">+2</td></tr>
+<tr><td id="p008-b014.r3c1">5-8</td><td class="c" id="p008-b014.r3c2">+3</td></tr>
+<tr><td id="p008-b014.r4c1">9-12</td><td class="c" id="p008-b014.r4c2">+4</td></tr>
+<tr><td id="p008-b014.r5c1">13-16</td><td class="c" id="p008-b014.r5c2">+5</td></tr>
+<tr><td id="p008-b015.r2c1">17-20</td><td class="c" id="p008-b015.r2c2">+6</td></tr>
+<tr><td id="p008-b015.r3c1">21-24</td><td class="c" id="p008-b015.r3c2">+7</td></tr>
+<tr><td id="p008-b015.r4c1">25-28</td><td class="c" id="p008-b015.r4c2">+8</td></tr>
+<tr><td id="p008-b015.r5c1">29-30</td><td class="c" id="p008-b015.r5c2">+9</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="the-bonus-doesnt-stack">熟练加值不叠加<span class="en" lang="en">The Bonus Doesn’t Stack</span><a class="anchor" href="#the-bonus-doesnt-stack" aria-label="本节链接">#</a></h3>
+<p id="p008-b017">你的熟练加值无法多次添加到某次掷骰或其他数值中。例如，如果某条规则允许你进行魅力（欺瞒或游说）检定，那么只要你熟练其中任一技能，你就加上你的熟练加值；但即使你两项技能都熟练，你也不会添加两次。</p>
+<p id="p008-b018">有些时候，熟练加值可能会在被乘除（例如翻倍或减半）后才加入。例如，专精特性（见“<a href="rules-glossary.html">术语汇编</a>”）能令特定属性检定的熟练加值翻倍。每当使用该加值时，它只能被乘一次、被除一次。</p>
+<h3 id="skill-proficiencies">技能熟练<span class="en" lang="en">Skill Proficiencies</span><a class="anchor" href="#skill-proficiencies" aria-label="本节链接">#</a></h3>
+<p id="p008-b020">大多数属性检定都涉及到使用某个技能，技能代表生物尝试通过属性检定去做的某类事情。你所执行的动作的描述（见“进行游戏”后文的“<a href="#actions">动作</a>”）会写明你为该动作进行属性检定时适用哪个技能，还有许多其他规则也会注明何时某个技能是相关的。对于一个技能在某种情况下是否相关，GM拥有最终决定权。</p>
+<p id="p008-b021">如果一名生物熟练于某项技能，则该生物将其熟练加值应用于涉及该技能的属性检定中。如果没有某项技能的熟练，生物仍然可以进行涉及该技能的属性检定，但不加入其熟练加值。例如，如果一名角色尝试攀爬悬崖，GM可能会要求进行力量（运动）检定。如果该角色具有运动熟练，则该角色进行这次力量检定时会加上其熟练加值。如果该角色缺少该熟练，则在不加入熟练加值的情况下进行检定。</p>
+<div class="t-wrap wide">
+<table class="t" id="p009-b002">
+<caption id="p009-b001">技能<span class="en" lang="en">Skills</span></caption>
+<thead>
+<tr><th scope="col" id="p009-b002.r1c1">技能</th><th scope="col" id="p009-b002.r1c2">属性</th><th scope="col" class="w" id="p009-b002.r1c3">适用示例</th></tr>
+</thead>
+<tbody>
+<tr><td id="p009-b002.r2c1">体操</td><td id="p009-b002.r2c2">敏捷</td><td class="w" id="p009-b002.r2c3">在棘手的情况下站稳不倒，或是表演杂技动作。</td></tr>
+<tr><td id="p009-b002.r3c1">驯兽</td><td id="p009-b002.r3c2">感知</td><td class="w" id="p009-b002.r3c3">让动物平静下来、训练它们，又或者让它们按某种特定方式行事。</td></tr>
+<tr><td id="p009-b002.r4c1">奥秘</td><td id="p009-b002.r4c2">智力</td><td class="w" id="p009-b002.r4c3">回忆有关法术、魔法物品和存在位面的知识。</td></tr>
+<tr><td id="p009-b002.r5c1">运动</td><td id="p009-b002.r5c2">力量</td><td class="w" id="p009-b002.r5c3">比平时跳得更远，在汹涌的水面上保持漂浮，或是打碎某样东西。</td></tr>
+<tr><td id="p009-b002.r6c1">欺瞒</td><td id="p009-b002.r6c2">魅力</td><td class="w" id="p009-b002.r6c3">撒一个让人信服的谎话，或者做出让人深信不疑的伪装。</td></tr>
+<tr><td id="p009-b002.r7c1">历史</td><td id="p009-b002.r7c2">智力</td><td class="w" id="p009-b002.r7c3">回忆有关历史事件、人物、国家和文化的知识。</td></tr>
+<tr><td id="p009-b002.r8c1">洞悉</td><td id="p009-b002.r8c2">感知</td><td class="w" id="p009-b002.r8c3">辨别某人的情绪和意图。</td></tr>
+<tr><td id="p009-b002.r9c1">威吓</td><td id="p009-b002.r9c2">魅力</td><td class="w" id="p009-b002.r9c3">震慑或威胁某人，使其按你的意愿行事。</td></tr>
+<tr><td id="p009-b002.r10c1">调查</td><td id="p009-b002.r10c2">智力</td><td class="w" id="p009-b002.r10c3">在书本中找出鲜为人知的信息，或是推断某物如何运作。</td></tr>
+<tr><td id="p009-b002.r11c1">医药</td><td id="p009-b002.r11c2">感知</td><td class="w" id="p009-b002.r11c3">诊断某种疾病，或是确定新近被杀者的死因。</td></tr>
+<tr><td id="p009-b002.r12c1">自然</td><td id="p009-b002.r12c2">智力</td><td class="w" id="p009-b002.r12c3">回忆有关地形、植物、动物和天气的知识。</td></tr>
+<tr><td id="p009-b002.r13c1">察觉</td><td id="p009-b002.r13c2">感知</td><td class="w" id="p009-b002.r13c3">结合各种感官，注意到某些容易忽略的事物。</td></tr>
+<tr><td id="p009-b002.r14c1">表演</td><td id="p009-b002.r14c2">魅力</td><td class="w" id="p009-b002.r14c3">演戏、讲述故事、演奏乐曲或跳舞。</td></tr>
+<tr><td id="p009-b002.r15c1">游说</td><td id="p009-b002.r15c2">魅力</td><td class="w" id="p009-b002.r15c3">真诚且得体地在某件事上说服他人。</td></tr>
+<tr><td id="p009-b002.r16c1">宗教</td><td id="p009-b002.r16c2">智力</td><td class="w" id="p009-b002.r16c3">回忆有关神祇、宗教仪式和圣徽的知识。</td></tr>
+<tr><td id="p009-b002.r17c1">巧手</td><td id="p009-b002.r17c2">敏捷</td><td class="w" id="p009-b002.r17c3">扒窃口袋、藏起手持的物件，或是耍一些手上把戏。</td></tr>
+<tr><td id="p009-b002.r18c1">隐匿</td><td id="p009-b002.r18c2">敏捷</td><td class="w" id="p009-b002.r18c3">通过悄悄地移动和藏在东西后面来躲避别人的注意。</td></tr>
+<tr><td id="p009-b002.r19c1">求生</td><td id="p009-b002.r19c2">感知</td><td class="w" id="p009-b002.r19c3">追踪足迹、寻找食物、找到路径，或是避开自然危害。</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="skill-list">技能表<span class="en" lang="en">Skill List</span><a class="anchor" href="#skill-list" aria-label="本节链接">#</a></h4>
+<p id="p009-b004">“技能”表列出了各项技能，并注明了每项技能熟练的适用示例，以及该技能最常联用的属性检定。</p>
+<h4 id="determining-skills">决定技能<span class="en" lang="en">Determining Skills</span><a class="anchor" href="#determining-skills" aria-label="本节链接">#</a></h4>
+<p id="p009-b006">角色的初始技能熟练在创建角色时确定，而怪物的技能熟练则列在其数据卡中。</p>
+<h3 id="saving-throw-proficiencies">豁免熟练<span class="en" lang="en">Saving Throw Proficiencies</span><a class="anchor" href="#saving-throw-proficiencies" aria-label="本节链接">#</a></h3>
+<p id="p009-b008">对某种豁免检定的熟练可以让角色将其熟练加值加到使用某项特定属性的豁免中。例如，感知豁免熟练可以让你将熟练加值加到你的感知豁免中。一些怪物也具有豁免熟练，具体会标注在它们的数据卡中。</p>
+<p id="p009-b009">每个职业都会给予至少两种豁免检定的熟练，代表该职业在规避或抵抗某些威胁方面所受的训练。例如，法师熟练于智力和感知豁免；他们受过抵抗精神侵袭的训练。</p>
+<h3 id="equipment-proficiencies">装备熟练<span class="en" lang="en">Equipment Proficiencies</span><a class="anchor" href="#equipment-proficiencies" aria-label="本节链接">#</a></h3>
+<p id="p009-b011">角色从其职业和背景中获得各种武器和工具的熟练。装备熟练分为两类：</p>
+<p class="hang" id="p009-b012"><strong>武器<span class="en" lang="en">Weapons</span>。</strong>任何人都能够持用武器，但熟练会让你用得更得心应手。如果你熟练于某种武器，你使用该武器进行的攻击检定就会加上你的熟练加值。</p>
+<p class="hang" id="p009-b013"><strong>工具<span class="en" lang="en">Tools</span>。</strong>如果你熟练于某种工具，你使用该工具进行的任何属性检定都可以加上你的熟练加值。如果你同时也熟练于该检定所使用的技能，你在该检定上还具有优势。也就是说，你可以在同一次属性检定中同时从技能熟练和工具熟练中获得增益。</p>
+<h2 id="actions">动作<span class="en" lang="en">Actions</span><a class="anchor" href="#actions" aria-label="本节链接">#</a></h2>
+<p id="p009-b015">当你进行除移动或交流以外的行动时，你通常要执行一个动作。“动作”表列出了游戏中的主要动作，其更详细的定义见“<a href="rules-glossary.html">术语汇编</a>”。</p>
+<div class="t-wrap">
+<table class="t" id="p009-b017">
+<caption id="p009-b016">动作<span class="en" lang="en">Actions</span></caption>
+<thead>
+<tr><th scope="col" id="p009-b017.r1c1">动作</th><th scope="col" class="w" id="p009-b017.r1c2">概述</th></tr>
+</thead>
+<tbody>
+<tr><td id="p009-b017.r2c1">攻击</td><td class="w" id="p009-b017.r2c2">使用武器发动攻击或发动徒手打击。</td></tr>
+<tr><td id="p009-b017.r3c1">疾走</td><td class="w" id="p009-b017.r3c2">在当前回合的剩余时间内，给予自己等于自身速度的额外移动力。</td></tr>
+<tr><td id="p010-b001.r2c1">撤离</td><td class="w" id="p010-b001.r2c2">在当前回合的剩余时间内，你的移动不会引发借机攻击。</td></tr>
+<tr><td id="p010-b001.r3c1">回避</td><td class="w" id="p010-b001.r3c2">直至你的下个回合开始，对你进行的攻击检定具有劣势，并且你进行的敏捷豁免具有优势。如果你陷入失能状态或速度变为0，你就会失去此增益。</td></tr>
+<tr><td id="p010-b001.r4c1">协助</td><td class="w" id="p010-b001.r4c2">协助另一名生物进行属性检定或攻击检定，或进行急救。</td></tr>
+<tr><td id="p010-b001.r5c1">躲藏</td><td class="w" id="p010-b001.r5c2">进行一次敏捷（隐匿）检定。</td></tr>
+<tr><td id="p010-b001.r6c1">影响</td><td class="w" id="p010-b001.r6c2">进行一次魅力（欺瞒、威吓、表演或游说）或感知（驯兽）检定，以改变一名生物的态度。</td></tr>
+<tr><td id="p010-b001.r7c1">魔法</td><td class="w" id="p010-b001.r7c2">施展一道法术、使用一个魔法物品或是使用一个魔法特性。</td></tr>
+<tr><td id="p010-b001.r8c1">预备</td><td class="w" id="p010-b001.r8c2">做好执行某个动作的准备，以响应由你设定的触发条件。</td></tr>
+<tr><td id="p010-b001.r9c1">搜索</td><td class="w" id="p010-b001.r9c2">进行一次感知（洞悉、医药、察觉或求生）检定。</td></tr>
+<tr><td id="p010-b001.r10c1">研究</td><td class="w" id="p010-b001.r10c2">进行一次智力（奥秘、历史、调查、自然或宗教）检定。</td></tr>
+<tr><td id="p010-b001.r11c1">操作</td><td class="w" id="p010-b001.r11c2">使用一个非魔法物件。</td></tr>
+</tbody>
+</table>
+</div>
+<p id="p010-b002">玩家角色和怪物也可以做这些动作未涵盖的事情。许多职业特性和其他能力会提供额外的动作选项，你也可以即兴执行其他动作。当你描述一个规则中其他地方未予详述的动作时，GM会告诉你该动作是否可行，以及你需要进行哪种D20检定（如果需要的话）。</p>
+<h3 id="one-thing-at-a-time">一次一件事<span class="en" lang="en">One Thing at a Time</span><a class="anchor" href="#one-thing-at-a-time" aria-label="本节链接">#</a></h3>
+<p id="p010-b004">游戏通过动作来规范你在同一时间内能做多少事情。你一次只能执行一个动作。这条准则在战斗中最为重要，详见“进行游戏”后文的“<a href="#combat">战斗</a>”。</p>
+<p id="p010-b005">动作也会出现在其他情况中：交涉时，你可以尝试影响一名生物，或者使用搜索动作来解读该生物的肢体语言，但你无法同时做这两件事。而当你在探索地下城时，你也无法一边使用搜索动作寻找陷阱，一边使用协助动作帮助另一名正尝试（以操作动作）打开一扇卡住的门的角色。</p>
+<h3 id="bonus-actions">附赠动作<span class="en" lang="en">Bonus Actions</span><a class="anchor" href="#bonus-actions" aria-label="本节链接">#</a></h3>
+<p id="p010-b007">各种职业特性、法术和其他能力能让你在你的回合中执行一个额外的动作，这种动作称为附赠动作。例如，灵巧动作特性让游荡者能够使用附赠动作。只有当某项特殊能力、某道法术或游戏中的其他特性声明你能够以一个附赠动作做某事时，你才能使用附赠动作。否则，你没有可以使用的附赠动作。</p>
+<p id="p010-b008">你在你的回合中只能使用一个附赠动作，因此如果你有多个可用的附赠动作，你必须选择使用哪一个。</p>
+<p id="p010-b009">除非某个附赠动作的时机有明确规定，否则由你选择在你的回合中何时使用附赠动作。任何使你失去执行动作能力的事物，也都会使你无法使用附赠动作。</p>
+<h3 id="reactions">反应<span class="en" lang="en">Reactions</span><a class="anchor" href="#reactions" aria-label="本节链接">#</a></h3>
+<p id="p010-b011">某些特殊能力、法术和情况允许你执行一种特殊的动作，这种动作称为反应。反应是对某种触发条件的即时响应，它既可能发生在你的回合中，也可能发生在其他人的回合中。“进行游戏”后文所述的借机攻击就是最常见的一种反应。</p>
+<p id="p010-b012">当你执行一个反应后，直至你的下个回合开始，你都无法再执行另一个反应。如果该反应打断了另一名生物的回合，那么该生物可以在该反应结束后立即继续其回合。</p>
+<p id="p010-b013">就时机而言，除非反应的描述另有说明，否则反应会在其触发条件发生后立即进行。</p>
+<h2 id="social-interaction">交涉<span class="en" lang="en">Social Interaction</span><a class="anchor" href="#social-interaction" aria-label="本节链接">#</a></h2>
+<p id="p010-b015">冒险途中，玩家角色会遇见形形色色的人物，也会面对一些宁愿交谈也不愿战斗的怪物。在这些情况下，就该进行交涉了，而交涉的形式多种多样。例如，你可能会尝试劝说一名窃贼认罪，或者尝试讨好一名卫兵。GM会扮演所有参与其中的非玩家角色。</p>
+<p id="p010-b016">NPC对你角色的态度为友好、冷漠或敌对（定义见“<a href="rules-glossary.html">术语汇编</a>”）。友好的NPC乐于相助，敌对的NPC则倾向于从中阻挠。</p>
+<p id="p010-b017">交涉通过两种方式推进：角色扮演和属性检定。</p>
+<h3 id="roleplaying">角色扮演<span class="en" lang="en">Roleplaying</span><a class="anchor" href="#roleplaying" aria-label="本节链接">#</a></h3>
+<p id="p010-b019">角色扮演，顾名思义，就是扮演一个角色的行为。在这里，是由身为玩家的你来决定你的角色如何思考、行动和说话。角色扮演贯穿游戏的方方面面，并在交涉中尤为突出。</p>
+<p id="p010-b020">进行角色扮演时，考虑一下你更倾向于演出式扮演还是描述式扮演。</p>
+<p id="p010-b021">GM会根据NPC的性格以及你角色的行为和态度来决定NPC如何反应。懦弱的匪徒可能会在入狱的威胁下屈服。如果角色们纠缠不休，顽固的商人就会拒绝提供帮助。虚荣的巨龙则会欣然接受奉承。</p>
+<p id="p011-b001">与NPC互动时，要留意GM对该NPC性格的刻画。你也许能了解到NPC的目标，然后利用这些信息来影响该NPC。</p>
+<p id="p011-b002">如果你向NPC提供他们想要的东西，或者利用他们的同情心、恐惧或目标，你就能结下友谊、避免暴力或获知一条关键信息。反之，如果你侮辱一名骄傲的武者，或者说某位贵族的盟友的坏话，你为说服或欺骗所做的努力很可能会失败。</p>
+<h3 id="ability-checks-1">属性检定<span class="en" lang="en">Ability Checks</span><a class="anchor" href="#ability-checks-1" aria-label="本节链接">#</a></h3>
+<p id="p011-b004">属性检定可能是决定交涉结果的关键。你在角色扮演上的努力可以改变NPC的态度，但如果GM希望让骰子在决定NPC对你的回应时发挥作用，其中仍可能存在偶然因素。在这种情况下，GM通常会要求你执行影响动作。</p>
+<p id="p011-b005">在思考如何与NPC互动时，留意你的技能熟练；采用能发挥你们团队技能熟练的方式。例如，如果团队需要骗一名卫兵放他们进入一座城堡，那么熟练于欺瞒的游荡者就应当主导这场交谈。</p>
+<h2 id="exploration">探索<span class="en" lang="en">Exploration</span><a class="anchor" href="#exploration" aria-label="本节链接">#</a></h2>
+<p id="p011-b007">探索意味着深入危机四伏、充满神秘的地方。本节的规则详细说明了冒险者在这类地方与环境交互的一些方式。</p>
+<h3 id="adventuring-equipment">冒险装备<span class="en" lang="en">Adventuring Equipment</span><a class="anchor" href="#adventuring-equipment" aria-label="本节链接">#</a></h3>
+<p id="p011-b009">冒险者探索时，他们的装备能在许多方面为他们提供帮助。例如，他们可以用梯子到达偏僻难至之处，借助火把或其他光源察觉原本不会注意到的东西，用盗贼工具突破上锁的门和容器，以及用铁蒺藜给追击者设置障碍。</p>
+<p id="p011-b010">冒险中许多实用物品的规则见“<a href="equipment.html">装备</a>”。“<a href="equipment.html#tools">工具</a>”和“<a href="equipment.html#adventuring-gear">冒险装备</a>”两节中的物品尤其有用。“<a href="equipment.html">装备</a>”中的武器也不只能用于战斗；例如，你可以用长棍去按一个看起来不祥、你又不愿亲手触碰的按钮。</p>
+<h3 id="vision-and-light">视野与光照<span class="en" lang="en">Vision and Light</span><a class="anchor" href="#vision-and-light" aria-label="本节链接">#</a></h3>
+<p id="p011-b012">有些冒险任务——例如察觉危险、命中敌人以及为某些法术选定目标——会受到视觉的影响，因此遮蔽视野的效应可能会妨碍你，详见下文。</p>
+<h4 id="obscured-areas">遮蔽区域<span class="en" lang="en">Obscured Areas</span><a class="anchor" href="#obscured-areas" aria-label="本节链接">#</a></h4>
+<p id="p011-b014">一片区域可能处于轻度遮蔽或重度遮蔽。在轻度遮蔽区域中——例如有微光光照、零散雾气或密度适中的植被的区域——你进行依赖视觉的感知（察觉）检定时具有劣势。</p>
+<p id="p011-b015">重度遮蔽区域——例如有黑暗、浓雾或茂密植被的区域——是不透明的。当你尝试看见其中的事物时，你陷入目盲状态（见“<a href="rules-glossary.html">术语汇编</a>”）。</p>
+<h4 id="light">光照<span class="en" lang="en">Light</span><a class="anchor" href="#light" aria-label="本节链接">#</a></h4>
+<p id="p011-b017">区域内光的有无决定了该区域的光照类别，定义如下。</p>
+<p id="p011-b018"><strong><em>明亮光照<span class="en" lang="en">Bright Light</span>。</em></strong>明亮光照能让大多数生物正常视物。即便是阴沉的白天也能提供明亮光照，火把、提灯、火焰以及其他光源在特定半径内同样如此。</p>
+<p id="p011-b019"><strong><em>微光光照<span class="en" lang="en">Dim Light</span>。</em></strong>微光光照又称阴影，会形成轻度遮蔽区域。微光光照区域通常是明亮光照与周围黑暗之间的交界地带。黄昏和黎明时的柔和天光也算作微光光照。满月可能会让大地沐浴在微光光照之中。</p>
+<p id="p011-b020"><strong><em>黑暗<span class="en" lang="en">Darkness</span>。</em></strong>黑暗会形成重度遮蔽区域。角色会在夜晚的户外（即便是大多数有月光的夜晚）、在无光的地下城之内或在魔法黑暗区域中面对黑暗。</p>
+<h4 id="special-senses">特殊感官<span class="en" lang="en">Special Senses</span><a class="anchor" href="#special-senses" aria-label="本节链接">#</a></h4>
+<p id="p011-b022">一些生物拥有特殊感官，能帮助它们在特定情况下感知事物。“<a href="rules-glossary.html">术语汇编</a>”定义了以下特殊感官：</p>
+<ul class="terms">
+<li id="p011-b023">盲视</li>
+<li id="p011-b024">黑暗视觉</li>
+<li id="p011-b025">震颤感知</li>
+<li id="p011-b026">真实视觉</li>
+</ul>
+<h3 id="hiding">躲藏<span class="en" lang="en">Hiding</span><a class="anchor" href="#hiding" aria-label="本节链接">#</a></h3>
+<p id="p011-b028">冒险者和怪物经常躲藏起来，无论是为了互相监视、偷偷溜过守卫，还是为了设下伏击。情况何时适合躲藏，由GM决定。当你尝试躲藏时，你执行躲藏动作。</p>
+<h3 id="interacting-with-objects">与物件交互<span class="en" lang="en">Interacting with Objects</span><a class="anchor" href="#interacting-with-objects" aria-label="本节链接">#</a></h3>
+<p id="p011-b030">与物件交互通常很容易结算。玩家告诉GM其角色正在做某件事，例如拉动拉杆或打开一扇门，然后GM描述会发生什么。不过，有时规则会规定你能用物件做什么，详见下文各小节。</p>
+<h4 id="what-is-an-object">什么是物件？<span class="en" lang="en">What Is an Object?</span><a class="anchor" href="#what-is-an-object" aria-label="本节链接">#</a></h4>
+<p id="p012-b002">就规则而言，物件是指独立的无生命物品，例如窗、门、剑、书、桌子、椅子或石头。物件不包括建筑或载具，它们由许多物件组成。</p>
+<h4 id="time-limited-object-interactions">短时物件交互<span class="en" lang="en">Time-Limited Object Interactions</span><a class="anchor" href="#time-limited-object-interactions" aria-label="本节链接">#</a></h4>
+<p id="p012-b004">时间紧迫时，例如在战斗中，与物件的交互会受到限制：每回合只能进行一次无需动作的交互。这次交互必须发生在生物移动或执行动作期间。任何额外的交互都需要执行操作动作，详见“进行游戏”后文的“<a href="#combat">战斗</a>”。</p>
+<h4 id="finding-hidden-objects">寻找隐藏物件<span class="en" lang="en">Finding Hidden Objects</span><a class="anchor" href="#finding-hidden-objects" aria-label="本节链接">#</a></h4>
+<p id="p012-b006">当你的角色搜寻隐藏的事物时，例如一扇密门或一个陷阱，GM通常会要求你进行一次感知（察觉）检定，前提是你描述了角色在该隐藏物件附近进行搜寻。如果成功，你会找到该物件、其他重要细节，或两者兼得。</p>
+<p id="p012-b007">如果你描述你的角色在远离隐藏物件的地方搜寻，那么无论检定总值多少，感知（察觉）检定都不会让你发现该物件。</p>
+<h4 id="carrying-objects">携带物件<span class="en" lang="en">Carrying Objects</span><a class="anchor" href="#carrying-objects" aria-label="本节链接">#</a></h4>
+<p id="p012-b009">你通常可以携带你的装备和宝物，而无需担心这些物件的重量。但如果你试图搬运一件异常沉重的物件或大量较轻的物件，GM可能会要求你遵守“<a href="rules-glossary.html">术语汇编</a>”中的载重规则。</p>
+<h4 id="breaking-objects">破坏物件<span class="en" lang="en">Breaking Objects</span><a class="anchor" href="#breaking-objects" aria-label="本节链接">#</a></h4>
+<p id="p012-b011">以一个动作，你可以自动打碎或以其他方式摧毁一个易碎的非魔法物件，例如一个玻璃容器或一张纸。如果你试图对更坚韧的东西造成伤害，GM可能会采用“<a href="rules-glossary.html">术语汇编</a>”中的破坏物件规则。</p>
+<aside class="sidebar" id="p012-b012">
+<h5 class="sidebar-title" id="marching-order">行军顺序<span class="en" lang="en">Marching Order</span></h5>
+<p id="p012-b012.sd2">冒险者们在旅行时，无论是在室内还是户外，都应确立一个行军顺序。有了行军顺序，就更容易确定哪些角色会受到陷阱影响、哪些角色能发现隐藏的敌人，以及战斗爆发时哪些角色离这些敌人最近。你们可以在战斗外更改你们的行军顺序，并以任何喜欢的方式记录这一顺序：例如把它写下来，或者摆放微缩模型来展示。</p>
+</aside>
+<h3 id="hazards">危害<span class="en" lang="en">Hazards</span><a class="anchor" href="#hazards" aria-label="本节链接">#</a></h3>
+<p id="p012-b014">怪物是角色们面临的主要威胁，但其他危险也在等着他们。“<a href="rules-glossary.html">术语汇编</a>”定义了以下危害：</p>
+<ul class="columns n3" id="p012-b015">
+<li id="p012-b015.r1c1"><a href="rules-glossary/b.html#burning-hazard">燃烧</a></li>
+<li id="p012-b015.r2c1"><a href="rules-glossary/d.html#dehydration-hazard">脱水</a></li>
+<li id="p012-b015.r1c2"><a href="rules-glossary/f.html#falling-hazard">坠落</a></li>
+<li id="p012-b015.r2c2"><a href="rules-glossary/m.html#malnutrition-hazard">饥饿</a></li>
+<li id="p012-b015.r1c3"><a href="rules-glossary/s.html#suffocation-hazard">窒息</a></li>
+</ul>
+<h3 id="travel">旅行<span class="en" lang="en">Travel</span><a class="anchor" href="#travel" aria-label="本节链接">#</a></h3>
+<p id="p012-b017">在冒险过程中，角色们可能会进行耗时数小时或数日的长途旅行。GM可以简要概述这段旅行，而不计算确切的距离或旅行时间；GM也可能会让你使用下文的旅行步调规则。</p>
+<p id="p012-b018">如果你需要知道在分秒必争时你能移动多快，见“进行游戏”后文“<a href="#combat">战斗</a>”中的移动规则。</p>
+<h4 id="travel-pace">旅行步调<span class="en" lang="en">Travel Pace</span><a class="anchor" href="#travel-pace" aria-label="本节链接">#</a></h4>
+<p id="p012-b020">在战斗外旅行时，团队可以按快速、中速或慢速步调移动，如“旅行步调”表所示。该表列出了队伍在一段时间内能够移动多远；如果骑乘马匹或其他坐骑，团队可以在1小时内移动两倍于此的距离，之后坐骑需要进行一次短休或长休，才能再次以这种加快的步调移动（可供购买的一些坐骑见“<a href="equipment.html">装备</a>”）。“<a href="gameplay-toolbox.html">Gameplay 工具箱</a>”中有一些规则，会影响你在某些类型的地形中能选择哪种步调。</p>
+<div class="t-wrap">
+<table class="t" id="p012-b022">
+<caption id="p012-b021">旅行步调<span class="en" lang="en">Travel Pace</span></caption>
+<thead>
+<tr class="groups"><td></td><th scope="colgroup" colspan="3" id="p012-b022.g1">每…旅行的距离</th></tr>
+<tr><th scope="col" id="p012-b022.r1c1">步调</th><th scope="col" class="c" id="p012-b022.r1c2">分钟</th><th scope="col" class="c" id="p012-b022.r1c3">小时</th><th scope="col" class="c" id="p012-b022.r1c4">日</th></tr>
+</thead>
+<tbody>
+<tr><td id="p012-b022.r2c1">快速</td><td class="c" id="p012-b022.r2c2">400尺</td><td class="c" id="p012-b022.r2c3">4里</td><td class="c" id="p012-b022.r2c4">30里</td></tr>
+<tr><td id="p012-b022.r3c1">中速</td><td class="c" id="p012-b022.r3c2">300尺</td><td class="c" id="p012-b022.r3c3">3里</td><td class="c" id="p012-b022.r3c4">24里</td></tr>
+<tr><td id="p012-b022.r4c1">慢速</td><td class="c" id="p012-b022.r4c2">200尺</td><td class="c" id="p012-b022.r4c3">2里</td><td class="c" id="p012-b022.r4c4">18里</td></tr>
+</tbody>
+</table>
+</div>
+<p id="p012-b023">每种旅行步调都有一种游戏效应，定义如下。</p>
+<p id="p012-b024"><strong><em>快速<span class="en" lang="en">Fast</span>。</em></strong>以快速步调旅行会对旅行者的感知（察觉或求生）与敏捷（隐匿）检定施加劣势。</p>
+<p id="p012-b025"><strong><em>中速<span class="en" lang="en">Normal</span>。</em></strong>以中速步调旅行会对敏捷（隐匿）检定施加劣势。</p>
+<p id="p012-b026"><strong><em>慢速<span class="en" lang="en">Slow</span>。</em></strong>以慢速步调旅行会为感知（察觉或求生）检定提供优势。</p>
+<h4 id="vehicles">载具<span class="en" lang="en">Vehicles</span><a class="anchor" href="#vehicles" aria-label="本节链接">#</a></h4>
+<p id="p012-b028">乘坐货车、四轮客车或其他陆地载具的旅行者如常选择步调。乘坐水上船只的角色受限于船只的速度，并且不选择旅行步调。视船只与船员规模而定，船只每日也许能航行至多24小时。“<a href="equipment.html">装备</a>”中列有可供购买的载具。</p>
+<h2 id="combat">战斗<span class="en" lang="en">Combat</span><a class="anchor" href="#combat" aria-label="本节链接">#</a></h2>
+<p id="p013-b002">冒险者会遭遇许多危险的怪物和邪恶的反派。每逢此时，往往会爆发战斗。</p>
+<h3 id="the-order-of-combat">战斗流程<span class="en" lang="en">The Order of Combat</span><a class="anchor" href="#the-order-of-combat" aria-label="本节链接">#</a></h3>
+<p id="p013-b004">典型的战斗遭遇是双方之间的交锋：武器挥砍、虚招佯攻、格挡招架、步法腾挪和施展法术接连不断。游戏将战斗组织成由轮与回合构成的循环。一轮约代表游戏世界中的6秒。在一轮中，战斗的每名参与者各执行一个回合。回合的顺序在战斗开始时由所有人投掷先攻决定。所有人都执行完一个回合后，如果双方都没有被击败，战斗就继续进入下一轮。</p>
+<h4 id="combat-step-by-step">战斗步骤<span class="en" lang="en">Combat Step by Step</span><a class="anchor" href="#combat-step-by-step" aria-label="本节链接">#</a></h4>
+<p id="p013-b006">战斗按以下步骤展开：</p>
+<ol class="numbered">
+<li id="p013-b007"><strong><span class="num">1：</span>确定位置<span class="en" lang="en">Establish Positions</span>。</strong>GM决定所有角色和怪物所处的位置。根据冒险者的行军顺序，或他们在房间或其他地点中所说明的位置，GM确定敌人在哪里——距离多远、在什么方向。</li>
+<li id="p013-b008"><strong><span class="num">2：</span>投掷先攻<span class="en" lang="en">Roll Initiative</span>。</strong>参与战斗遭遇的所有人都投掷先攻，以决定各参战者的回合顺序。</li>
+<li id="p013-b009"><strong><span class="num">3：</span>执行回合<span class="en" lang="en">Take Turns</span>。</strong>战斗的每名参与者按照先攻序列执行一个回合。当所有参与战斗的人都执行过一个回合后，该轮结束。重复此步骤，直至战斗停止。</li>
+</ol>
+<h4 id="initiative">先攻<span class="en" lang="en">Initiative</span><a class="anchor" href="#initiative" aria-label="本节链接">#</a></h4>
+<p id="p013-b011">先攻决定了战斗中的回合顺序。战斗开始时，每名参与者都投掷先攻；他们进行一次敏捷检定，以决定自己在先攻序列中的位置。GM为怪物掷骰。对于一组相同的生物，GM只进行一次掷骰，因此该组的每名成员都具有相同的先攻。</p>
+<p id="p013-b012"><strong><em>突袭<span class="en" lang="en">Surprise</span>。</em></strong>如果一名参战者因战斗开始而遭到突袭，该参战者的先攻掷骰具有劣势。例如，如果一名伏击者在对某个敌人保持躲藏时开始战斗，而该敌人没有意识到战斗正在开始，那么该敌人就遭到突袭。</p>
+<p id="p013-b013"><strong><em>先攻序列<span class="en" lang="en">Initiative Order</span>。</em></strong>参战者的检定总值称为其先攻值，简称先攻。GM按先攻从高到低为参战者排序。这就是他们在每一轮中行动的顺序。先攻序列在各轮之间保持不变。</p>
+<p id="p013-b014"><strong><em>数值相同<span class="en" lang="en">Ties</span>。</em></strong>如果出现数值相同的情况，GM决定数值相同的怪物之间的顺序，玩家们决定数值相同的角色之间的顺序。如果数值相同的是一个怪物和一名玩家角色，则由GM决定顺序。</p>
+<h4 id="your-turn">你的回合<span class="en" lang="en">Your Turn</span><a class="anchor" href="#your-turn" aria-label="本节链接">#</a></h4>
+<p id="p013-b016">在你的回合中，你可以移动至多等于你速度的距离，并执行一个动作。由你决定是先移动还是先执行动作。</p>
+<p id="p013-b017">你可以执行的主要动作列于“进行游戏”前文的“<a href="#actions">动作</a>”中。角色的特性和怪物的数据卡也会提供动作选项。“进行游戏”后文的“<a href="#movement-and-position">移动和位置</a>”给出了移动的规则。</p>
+<p id="p013-b018"><strong><em>交流<span class="en" lang="en">Communicating</span>。</em></strong>在你执行回合时，你可以用你能做到的任何方式交流——通过简短的话语和手势。这样做既不占用你的动作，也不占用你的移动。</p>
+<p id="p013-b019">较长的交流，例如详细解释某件事或尝试说服一名敌人，需要一个动作。影响动作是你尝试影响怪物的主要方式。</p>
+<p id="p013-b020"><strong><em>物件交互<span class="en" lang="en">Interacting with Things</span>。</em></strong>无论是在你移动还是执行动作期间，你都可以无需动作地与一个物件或一处环境特征交互。例如，你可以在大步迈向敌人的移动途中打开一扇门。</p>
+<p id="p013-b021">如果你想与第二个物件交互，你需要执行操作动作。某些魔法物品和其他特殊物件总是需要一个动作才能使用，这会在其描述中注明。</p>
+<p id="p014-b001">当这些活动中的任何一项需要特别小心，或会带来不寻常的阻碍时，GM可能会要求你为此使用一个动作。例如，GM可能会要求你执行操作动作来打开一扇卡住的门，或者转动曲柄放下吊桥。</p>
+<p id="p014-b002"><strong><em>在你的回合里什么也不干<span class="en" lang="en">Doing Nothing on Your Turn</span>。</em></strong>在你的回合中，你可以不移动、不执行动作，甚至什么都不做。如果你无法决定要做什么，可以考虑执行防御性的回避动作，或者执行预备动作来推迟行动。</p>
+<aside class="sidebar" id="p013-b022">
+<h5 class="sidebar-title" id="playing-on-a-grid">在方格地图上游玩<span class="en" lang="en">Playing on a Grid</span></h5>
+<p id="p013-b022.sd2">如果你使用方格地图和微缩模型或其他指示物进行游戏，那么遵照以下规则。</p>
+<p id="p013-b022.sd3"><strong><em>方格<span class="en" lang="en">Squares</span>。</em></strong>每一格代表5尺。</p>
+<p id="p013-b022.sd4"><strong><em>速度<span class="en" lang="en">Speed</span>。</em></strong>在方格地图上逐格移动，而不是逐尺移动，以5尺为一段来使用你的速度。你可以将你的速度除以5，换算成格数。例如，30尺的速度换算为6格。如果你经常使用方格地图，可以考虑在角色卡上以格为单位写下你的速度。</p>
+<p id="p013-b022.sd5"><strong><em>进入某格<span class="en" lang="en">Entering a Square</span>。</em></strong>要进入一个格子，你必须有足够的剩余移动力来支付进入的消耗。进入一个与你所在空间邻接（直线邻接或斜线邻接）且未被占据的格子，需要消耗1格移动力。进入困难地形的格子需要消耗2格移动力。其他效应可能会使进入某格的消耗更高。</p>
+<p id="p013-b022.sd6"><strong><em>转角<span class="en" lang="en">Corners</span>。</em></strong>斜线移动无法穿过墙壁、大型树木或其他填满其所在空间的地形特征的转角。</p>
+<p id="p013-b022.sd7"><strong><em>距离<span class="en" lang="en">Ranges</span>。</em></strong>要确定方格地图上两个事物——无论是生物还是物件——之间的距离，从与其中一方邻接的格子开始数格，数到另一方所在的空间时停止。按最短的路线计数。</p>
+</aside>
+<h4 id="ending-combat">结束战斗<span class="en" lang="en">Ending Combat</span><a class="anchor" href="#ending-combat" aria-label="本节链接">#</a></h4>
+<p id="p014-b004">当其中一方被击败时，战斗结束；被击败可能意味着这些生物被杀死、被击晕、已经投降或已经逃走。当双方都同意结束战斗时，战斗也可以结束。</p>
+<h3 id="movement-and-position">移动和位置<span class="en" lang="en">Movement and Position</span><a class="anchor" href="#movement-and-position" aria-label="本节链接">#</a></h3>
+<p id="p014-b006">在你的回合中，你可以移动至多等于你速度的距离。或者，你也可以决定不移动。</p>
+<p id="p014-b007">你的移动可以包括攀爬、匍匐、跳跃和游泳（均见“<a href="rules-glossary.html">术语汇编</a>”）。这些不同的移动模式可以与你的常规移动结合使用，也可以构成你的全部移动。</p>
+<p id="p014-b008">无论你以何种方式使用你的速度移动，你都要将每一段移动的距离从速度中扣除，直至速度用尽或你完成移动为止，以先发生者为准。</p>
+<p id="p014-b009">角色的速度在创建角色时决定。怪物的速度标注在该怪物的数据卡中。关于速度以及特殊速度（例如攀爬速度、飞行速度或游泳速度）的更多信息，见“<a href="rules-glossary.html">术语汇编</a>”。</p>
+<h4 id="difficult-terrain">困难地形<span class="en" lang="en">Difficult Terrain</span><a class="anchor" href="#difficult-terrain" aria-label="本节链接">#</a></h4>
+<p id="p014-b011">参战者经常会因困难地形而放慢脚步。低矮家具、碎石、灌木丛、陡峭的阶梯、积雪和浅洼沼地都是困难地形的例子。</p>
+<p id="p014-b012">在困难地形中，每尺移动都需要额外消耗1尺移动力，即使一处空间中有多种事物都算作困难地形也是如此。</p>
+<h4 id="breaking-up-your-move">拆分移动<span class="en" lang="en">Breaking Up Your Move</span><a class="anchor" href="#breaking-up-your-move" aria-label="本节链接">#</a></h4>
+<p id="p014-b014">你可以拆分你的移动，在你于同一回合中执行的任何动作、附赠动作或反应之前和之后，各使用其中一部分移动力。例如，如果你的速度为30尺，你可以先移动10尺，执行一个动作，然后再移动20尺。</p>
+<h4 id="dropping-prone">俯卧倒地<span class="en" lang="en">Dropping Prone</span><a class="anchor" href="#dropping-prone" aria-label="本节链接">#</a></h4>
+<p id="p014-b016">在你的回合中，你可以使自己陷入倒地状态（见“<a href="rules-glossary.html">术语汇编</a>”），这无需使用动作，也不消耗你的任何速度；但如果你的速度变为0，你就无法这样做。</p>
+<h4 id="creature-size">生物体型<span class="en" lang="en">Creature Size</span><a class="anchor" href="#creature-size" aria-label="本节链接">#</a></h4>
+<p id="p014-b018">每名生物都属于某个体型类别，体型决定了该生物在地图上所占据的方形空间的宽度，如“生物体型和空间”表所示。该表按从最小（微型）到最大（超巨型）的顺序列出了各个体型。生物的空间是指它在战斗中能有效控制的区域，也是它为有效作战所需的区域。</p>
+<p id="p014-b019">角色的体型由其种族决定，怪物的体型则标注在该怪物的数据卡中。</p>
+<div class="t-wrap">
+<table class="t" id="p014-b021">
+<caption id="p014-b020">生物体型和空间<span class="en" lang="en">Creature Size and Space</span></caption>
+<thead>
+<tr><th scope="col" id="p014-b021.r1c1">体型</th><th scope="col" id="p014-b021.r1c2">空间（尺）</th><th scope="col" id="p014-b021.r1c3">空间（格）</th></tr>
+</thead>
+<tbody>
+<tr><td id="p014-b021.r2c1">微型</td><td id="p014-b021.r2c2">2.5×2.5尺</td><td id="p014-b021.r2c3">每格4名</td></tr>
+<tr><td id="p014-b021.r3c1">小型</td><td id="p014-b021.r3c2">5×5尺</td><td id="p014-b021.r3c3">1格</td></tr>
+<tr><td id="p014-b021.r4c1">中型</td><td id="p014-b021.r4c2">5×5尺</td><td id="p014-b021.r4c3">1格</td></tr>
+<tr><td id="p014-b021.r5c1">大型</td><td id="p014-b021.r5c2">10×10尺</td><td id="p014-b021.r5c3">4格（2×2）</td></tr>
+<tr><td id="p014-b021.r6c1">巨型</td><td id="p014-b021.r6c2">15×15尺</td><td id="p014-b021.r6c3">9格（3×3）</td></tr>
+<tr><td id="p014-b021.r7c1">超巨型</td><td id="p014-b021.r7c2">20×20尺</td><td id="p014-b021.r7c3">16格（4×4）</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="moving-around-other-creatures">穿过其他生物<span class="en" lang="en">Moving around Other Creatures</span><a class="anchor" href="#moving-around-other-creatures" aria-label="本节链接">#</a></h4>
+<p id="p014-b023">在你移动期间，你可以穿过以下生物的空间：盟友、处于失能状态（见“<a href="rules-glossary.html">术语汇编</a>”）的生物、微型生物，或是体型比你大或小两级的生物。</p>
+<p id="p014-b024">除非另一名生物是微型生物或你的盟友，否则其空间对你而言是困难地形。</p>
+<p id="p014-b025">你不能自愿在另一名生物所占据的空间中结束移动。如果你因故在有另一名生物的空间中结束回合，你会陷入倒地状态（见“<a href="rules-glossary.html">术语汇编</a>”），除非你的体型是微型或比该生物大。</p>
+<h3 id="making-an-attack">发动攻击<span class="en" lang="en">Making an Attack</span><a class="anchor" href="#making-an-attack" aria-label="本节链接">#</a></h3>
+<p id="p014-b027">当你执行攻击动作时，你会发动一次攻击。其他一些动作、附赠动作和反应也能让你发动攻击。无论你是用近战武器打击、用远程武器射击，还是作为法术的一部分进行攻击检定，攻击均遵循以下流程：</p>
+<ol class="numbered">
+<li id="p015-b001"><strong><span class="num">1：</span>选择目标<span class="en" lang="en">Choose a Target</span>。</strong>在你的攻击范围内挑选一个目标：一名生物、一个物件或一个位置。</li>
+<li id="p015-b002"><strong><span class="num">2：</span>确定调整<span class="en" lang="en">Determine Modifiers</span>。</strong>GM判定目标是否具有掩护（见下一节），以及你对该目标是否具有优势或劣势。此外，法术、特殊能力和其他效应可以对你的攻击检定施加减值或加值。</li>
+<li id="p015-b003"><strong><span class="num">3：</span>结算攻击<span class="en" lang="en">Resolve the Attack</span>。</strong>按“进行游戏”前文所述进行攻击检定。命中时，除非该次攻击的规则另有规定，否则你投掷伤害。有些攻击会在伤害之外额外造成特殊效应，或以特殊效应取代伤害。</li>
+</ol>
+<aside class="sidebar" id="p014-b028">
+<h5 class="sidebar-title" id="unseen-attackers-and-targets">不可见的攻击者与目标<span class="en" lang="en">Unseen Attackers and Targets</span></h5>
+<p id="p014-b028.sd2">当你对一个你看不见的目标进行攻击检定时，你在该检定上具有劣势。无论你是在猜测目标的位置，还是以一名你能听见却看不见的生物为目标，都是如此。如果目标不在你所选定的位置，你的攻击就会失手。</p>
+<p id="p014-b028.sd3">当一名生物看不见你时，你对其进行的攻击检定具有优势。</p>
+<p id="p014-b028.sd4">如果你在进行攻击检定时正处于躲藏中，那么无论攻击命中还是失手，你都会暴露自己的位置。</p>
+</aside>
+<h3 id="cover">掩护<span class="en" lang="en">Cover</span><a class="anchor" href="#cover" aria-label="本节链接">#</a></h3>
+<p id="p015-b005">墙壁、树木、生物以及其他障碍物都可以提供掩护，使目标更难受到伤害。如“掩护”表所详述，掩护分为三种程度，每种程度都为目标提供不同的增益。</p>
+<p id="p015-b006">只有当攻击或其他效应源自掩护的另一侧时，目标才能从掩护中获益。如果目标位于多个掩护来源之后，则只有保护程度最高的掩护生效；各程度不会累加。例如，如果目标位于一个提供半身掩护的生物和一个提供四分之三掩护的树干之后，则该目标具有四分之三掩护。</p>
+<div class="t-wrap">
+<table class="t" id="p015-b008">
+<caption id="p015-b007">掩护<span class="en" lang="en">Cover</span></caption>
+<thead>
+<tr><th scope="col" id="p015-b008.r1c1">程度</th><th scope="col" id="p015-b008.r1c2">对目标的增益</th><th scope="col" class="w" id="p015-b008.r1c3">由…提供</th></tr>
+</thead>
+<tbody>
+<tr><td id="p015-b008.r2c1">半身掩护</td><td id="p015-b008.r2c2">AC与敏捷豁免获得+2加值</td><td class="w" id="p015-b008.r2c3">另一名生物，或至少遮挡住目标一半的物件</td></tr>
+<tr><td id="p015-b008.r3c1">四分之三掩护</td><td id="p015-b008.r3c2">AC与敏捷豁免获得+5加值</td><td class="w" id="p015-b008.r3c3">至少遮挡住目标四分之三的物件</td></tr>
+<tr><td id="p015-b008.r4c1">全身掩护</td><td id="p015-b008.r4c2">无法被直接选为目标</td><td class="w" id="p015-b008.r4c3">完全遮挡住目标的物件</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="ranged-attacks">远程攻击<span class="en" lang="en">Ranged Attacks</span><a class="anchor" href="#ranged-attacks" aria-label="本节链接">#</a></h3>
+<p id="p015-b010">当你发动远程攻击时，你会用弓射击、掷出斧头，或以其他方式发射投射物来打击一定距离外的敌人。许多法术也涉及发动远程攻击。</p>
+<h4 id="range">射程<span class="en" lang="en">Range</span><a class="anchor" href="#range" aria-label="本节链接">#</a></h4>
+<p id="p015-b012">你只能对特定射程内的目标发动远程攻击。如果一次远程攻击（例如用法术发动的远程攻击）只有单一射程，你就无法攻击超出该射程的目标。</p>
+<p id="p015-b013">有些远程攻击（例如用长弓发动的远程攻击）有两个射程。较小的数字是常规射程，较大的数字是最大射程。当你的目标位于常规射程之外时，你的攻击检定具有劣势；并且你无法攻击位于最大射程之外的目标。</p>
+<h4 id="ranged-attacks-in-close-combat">接近战时的远程攻击<span class="en" lang="en">Ranged Attacks in Close Combat</span><a class="anchor" href="#ranged-attacks-in-close-combat" aria-label="本节链接">#</a></h4>
+<p id="p015-b015">当有敌人在你身旁时，远程攻击会更难瞄准。当你用武器、法术或其他方式进行远程攻击检定时，如果你位于一名能看见你且未处于失能状态（见“<a href="rules-glossary.html">术语汇编</a>”）的敌人5尺内，你在该检定上具有劣势。</p>
+<h3 id="melee-attacks">近战攻击<span class="en" lang="en">Melee Attacks</span><a class="anchor" href="#melee-attacks" aria-label="本节链接">#</a></h3>
+<p id="p015-b017">近战攻击让你能够攻击你触及范围内的目标。近战攻击通常使用手持武器或徒手打击进行。许多怪物会用爪子、牙齿或其他身体部位发动近战攻击。少数法术也涉及近战攻击。</p>
+<h4 id="reach">触及<span class="en" lang="en">Reach</span><a class="anchor" href="#reach" aria-label="本节链接">#</a></h4>
+<p id="p015-b019">生物的触及为5尺，因此其发动近战攻击时可以攻击5尺内的目标。某些生物拥有触及超过5尺的近战攻击，这会在其描述中注明。</p>
+<h4 id="opportunity-attacks">借机攻击<span class="en" lang="en">Opportunity Attacks</span><a class="anchor" href="#opportunity-attacks" aria-label="本节链接">#</a></h4>
+<p id="p015-b021">参战者会伺机等待敌人放松防备。如果你贸然从敌人身旁经过，就会因引发借机攻击而让自己身陷险境。</p>
+<p id="p015-b022"><strong><em>避免借机攻击<span class="en" lang="en">Avoiding Opportunity Attacks</span>。</em></strong>你可以通过执行撤离动作来避免引发借机攻击。当你传送时，或者当你在未使用你的移动力、动作、附赠动作或反应的情况下被移动时，你也不会引发借机攻击。例如，如果一场爆炸将你抛出敌人的触及范围，或者你在坠落途中经过一名敌人，你都不会引发借机攻击。</p>
+<p id="p015-b023"><strong><em>发动借机攻击<span class="en" lang="en">Making an Opportunity Attack</span>。</em></strong>当一名你可见的生物离开你的触及范围时，你可以发动一次借机攻击。发动这次攻击时，你执行一个反应，用武器或徒手打击对该生物进行一次近战攻击。该攻击恰好在该生物离开你的触及范围之前发生。</p>
+<h3 id="mounted-combat">骑乘战斗<span class="en" lang="en">Mounted Combat</span><a class="anchor" href="#mounted-combat" aria-label="本节链接">#</a></h3>
+<p id="p015-b025">体型比骑手至少大一级、具有合适身体构造的自愿生物可以充当坐骑，并遵循以下规则。</p>
+<h4 id="mounting-and-dismounting">上下坐骑<span class="en" lang="en">Mounting and Dismounting</span><a class="anchor" href="#mounting-and-dismounting" aria-label="本节链接">#</a></h4>
+<p id="p015-b027">在你移动期间，你可以骑上你5尺内的一名生物，或者下坐骑。这样做需要消耗等于你速度一半的移动力（向下取整）。例如，如果你的速度为30尺，你需要消耗15尺移动力来骑上一匹马。</p>
+<h4 id="controlling-a-mount">驾驭坐骑<span class="en" lang="en">Controlling a Mount</span><a class="anchor" href="#controlling-a-mount" aria-label="本节链接">#</a></h4>
+<p id="p016-b002">只有当坐骑受过接纳骑手的训练时，你才能控制它。驯养的马、骡子以及类似的生物都受过这种训练。</p>
+<p id="p016-b003">当你骑上受控坐骑时，它的先攻会变为与你相同。它在你的回合中按你的指挥移动，并且在该回合中只有三个动作选项：疾走、撤离和回避。受控坐骑即使在你骑上它的那个回合也可以移动和行动。</p>
+<p id="p016-b004">与之相对，自主坐骑——即让你骑乘但无视你控制的坐骑——会保持其在先攻序列中的位置，并按自己的意愿移动和行动。</p>
+<h4 id="falling-off">跌落坐骑<span class="en" lang="en">Falling Off</span><a class="anchor" href="#falling-off" aria-label="本节链接">#</a></h4>
+<p id="p016-b006">当你骑在坐骑上时，如果某个效应即将违背你坐骑的意愿移动它，你必须成功通过一次DC10的敏捷豁免，否则你会跌落坐骑，以倒地状态（见“<a href="rules-glossary.html">术语汇编</a>”）落在坐骑5尺内的一处未占据空间中。</p>
+<p id="p016-b007">骑乘期间，如果你或你的坐骑被击至倒地，你必须进行同样的豁免。</p>
+<h3 id="underwater-combat">水下战斗<span class="en" lang="en">Underwater Combat</span><a class="anchor" href="#underwater-combat" aria-label="本节链接">#</a></h3>
+<p id="p016-b009">水下战斗遵循以下规则。</p>
+<h4 id="impeded-weapons">武器受阻<span class="en" lang="en">Impeded Weapons</span><a class="anchor" href="#impeded-weapons" aria-label="本节链接">#</a></h4>
+<p id="p016-b011">在水下用武器进行近战攻击检定时，没有游泳速度的生物在该攻击检定上具有劣势，除非该武器造成穿刺伤害。</p>
+<p id="p016-b012">在水下用武器进行远程攻击检定时，如果目标位于武器的常规射程之外，攻击会自动失手；如果目标位于常规射程内，该攻击检定具有劣势。</p>
+<h4 id="fire-resistance">火焰抗性<span class="en" lang="en">Fire Resistance</span><a class="anchor" href="#fire-resistance" aria-label="本节链接">#</a></h4>
+<p id="p016-b014">水下的一切都具有对火焰伤害的抗性（详见“<a href="#damage-and-healing">伤害与治疗</a>”）。</p>
+<h2 id="damage-and-healing">伤害与治疗<span class="en" lang="en">Damage and Healing</span><a class="anchor" href="#damage-and-healing" aria-label="本节链接">#</a></h2>
+<p id="p016-b016">受伤与死亡是时常出现的威胁，详见以下规则。</p>
+<h3 id="hit-points">生命值<span class="en" lang="en">Hit Points</span><a class="anchor" href="#hit-points" aria-label="本节链接">#</a></h3>
+<p id="p016-b018">生命值代表耐久力和生存意志。生命值较多的生物更难被杀死。你的生命值上限是你未受伤时拥有的生命值数值。你的当前生命值可以是从该上限往下直至0的任何数值；生命值无法降得更低。</p>
+<p id="p016-b020">每当你受到伤害时，从你的生命值中减去该伤害。在你的生命值降至0之前，失去生命值不会对你的能力产生任何影响。</p>
+<p id="p016-b021">如果你剩余的生命值不超过一半，你就处于浴血；浴血本身没有游戏效应，但可能会触发其他游戏效应。</p>
+<aside class="sidebar" id="p016-b019">
+<h5 class="sidebar-title" id="resting">休息<span class="en" lang="en">Resting</span></h5>
+<p id="p016-b019.sd2">冒险者无法把每一个小时都用在冒险上。他们需要休息。任何生物都可以在一日之中进行数次一小时长的短休，并以一次8小时的长休来结束这一日。恢复生命值是休息的主要增益之一。“<a href="rules-glossary.html">术语汇编</a>”提供了短休和长休的规则。</p>
+</aside>
+<h3 id="damage-rolls">伤害掷骰<span class="en" lang="en">Damage Rolls</span><a class="anchor" href="#damage-rolls" aria-label="本节链接">#</a></h3>
+<p id="p016-b023">每种武器、法术和造成伤害的怪物能力都会写明其造成的伤害。你投掷伤害骰，加上任何调整值，然后对你的目标造成该伤害。如果伤害带有减值，就有可能造成0点伤害，但不会造成负数伤害。</p>
+<p id="p016-b024">用武器进行攻击时，你将你的属性调整值——即攻击检定所用的同一调整值——加到伤害掷骰上。法术会告诉你投掷哪些骰子来决定伤害，以及是否要加上任何调整值。除非规则另有说明，否则你不会将属性调整值加到不使用掷骰的固定伤害值上，例如吹箭筒的伤害。武器的伤害骰见“<a href="equipment.html">装备</a>”，法术的伤害骰见“<a href="spells.html">法术</a>”。</p>
+<h3 id="critical-hits">重击<span class="en" lang="en">Critical Hits</span><a class="anchor" href="#critical-hits" aria-label="本节链接">#</a></h3>
+<p id="p016-b026">当你打出重击时，你会造成额外伤害。将该次攻击的伤害骰投掷两次，把结果相加，然后照常加上任何相关的调整值。例如，如果你用匕首打出重击，你投掷2d4而非1d4来决定伤害，并加上你相关的属性调整值。如果该次攻击还涉及其他伤害骰，例如来自游荡者偷袭特性的伤害骰，你也要将那些骰子投掷两次。</p>
+<h3 id="saving-throws-and-damage">豁免检定与伤害<span class="en" lang="en">Saving Throws and Damage</span><a class="anchor" href="#saving-throws-and-damage" aria-label="本节链接">#</a></h3>
+<p id="p016-b028">通过豁免造成的伤害使用以下规则。</p>
+<h4 id="damage-against-multiple-targets">对多个目标造成的伤害<span class="en" lang="en">Damage against Multiple Targets</span><a class="anchor" href="#damage-against-multiple-targets" aria-label="本节链接">#</a></h4>
+<p id="p016-b030">当你制造的伤害性效应迫使两个或更多目标同时对其进行豁免检定时，只需为所有目标投掷一次伤害。例如，当一名法师施展<em>火球术Fireball</em>时，此法术的伤害只需为爆炸范围内的所有生物投掷一次。</p>
+<h4 id="half-damage">伤害减半<span class="en" lang="en">Half Damage</span><a class="anchor" href="#half-damage" aria-label="本节链接">#</a></h4>
+<p id="p016-b032">许多豁免检定效应会在目标豁免成功时对其造成一半伤害（向下取整）。减半后的伤害等于豁免失败时本应造成的伤害的一半。</p>
+<h3 id="damage-types">伤害类型<span class="en" lang="en">Damage Types</span><a class="anchor" href="#damage-types" aria-label="本节链接">#</a></h3>
+<p id="p016-b034">每个伤害实例都有一种类型，例如火焰或挥砍。伤害类型列于“<a href="rules-glossary.html">术语汇编</a>”中，其本身没有任何规则，但其他规则（例如抗性）会依赖伤害类型来运作。</p>
+<h3 id="resistance-and-vulnerability">抗性和易伤<span class="en" lang="en">Resistance and Vulnerability</span><a class="anchor" href="#resistance-and-vulnerability" aria-label="本节链接">#</a></h3>
+<p id="p017-b002">一些生物和物件对特定伤害类型具有抗性或易伤。如果你具有某种伤害类型的抗性，你受到的该类型伤害将减半（向下取整）。如果你具有某种伤害类型的易伤，你受到的该类型伤害将加倍。例如，如果你具有对寒冷伤害的抗性，你受到的此类伤害减半；如果你具有对火焰伤害的易伤，你受到的此类伤害加倍。</p>
+<h4 id="no-stacking">抗性/易伤不叠加<span class="en" lang="en">No Stacking</span><a class="anchor" href="#no-stacking" aria-label="本节链接">#</a></h4>
+<p id="p017-b004">影响同一种伤害类型的多个抗性或易伤实例只算作一个实例。例如，如果你同时具有对黯蚀伤害的抗性和对所有伤害的抗性，你受到的黯蚀伤害减半。</p>
+<h4 id="order-of-application">生效顺序<span class="en" lang="en">Order of Application</span><a class="anchor" href="#order-of-application" aria-label="本节链接">#</a></h4>
+<p id="p017-b006">伤害的调整按以下顺序生效：首先应用加值、减值或乘数之类的调整；其次应用抗性；最后应用易伤。</p>
+<p id="p017-b007">例如，一名生物具有对所有伤害的抗性和对火焰伤害的易伤，并且位于一个使所有伤害减少5点的魔法灵光中。如果它受到28点火焰伤害，该伤害首先减少5点（变为23点），然后因该生物的抗性而减半（并向下取整为11点），再因其易伤而加倍（变为22点）。</p>
+<h3 id="immunity">免疫<span class="en" lang="en">Immunity</span><a class="anchor" href="#immunity" aria-label="本节链接">#</a></h3>
+<p id="p017-b009">一些生物和物件对特定伤害类型和状态具有免疫。对某种伤害类型免疫意味着你不会受到该类型的伤害，对某种状态免疫则意味着你不受该状态影响。</p>
+<h3 id="healing">治疗<span class="en" lang="en">Healing</span><a class="anchor" href="#healing" aria-label="本节链接">#</a></h3>
+<p id="p017-b011">生命值可以通过魔法恢复，例如<em>疗伤术Cure Wounds</em>法术或<em>治疗药水Potion of Healing</em>，也可以通过短休或长休恢复（见“<a href="rules-glossary.html">术语汇编</a>”）。</p>
+<p id="p017-b013">当你接受治疗时，将恢复的生命值加到你的当前生命值上。你的生命值无法超过你的生命值上限，因此恢复的生命值中超出上限的部分都会失去。例如，如果你接受了8点生命值的治疗，而你当前有14点生命值、生命值上限为20，你恢复6点生命值，而非8点。</p>
+<aside class="sidebar" id="p017-b012">
+<h5 class="sidebar-title" id="knocking-out-a-creature">击晕生物<span class="en" lang="en">Knocking Out a Creature</span></h5>
+<p id="p017-b012.sd2">当你的近战攻击即将使一名生物的生命值降至0时，你可以改为使其生命值降至1，并使其陷入昏迷状态。该生物随后开始一次短休，此状态在该短休结束时终止。如果该生物恢复了任何生命值，或者有人执行一个动作对其进行急救，并成功通过一次DC10的感知（医药）检定，该状态就会提前终止。</p>
+</aside>
+<h3 id="dropping-to-0-hit-points">生命值降至0点<span class="en" lang="en">Dropping to 0 Hit Points</span><a class="anchor" href="#dropping-to-0-hit-points" aria-label="本节链接">#</a></h3>
+<p id="p017-b015">当一名生物的生命值降至0时，它要么当场死亡，要么陷入昏迷，详见下文。</p>
+<h4 id="instant-death">即刻毙命<span class="en" lang="en">Instant Death</span><a class="anchor" href="#instant-death" aria-label="本节链接">#</a></h4>
+<p id="p017-b017">以下是生物可能即刻死亡的主要方式。</p>
+<p id="p017-b018"><strong><em>怪物的死亡<span class="en" lang="en">Monster Death</span>。</em></strong>怪物在其生命值降至0的那一刻死亡，不过GM可以对个别怪物无视这条规则，像对待角色一样对待它。</p>
+<p id="p017-b019"><strong><em>生命值上限归0 <span class="en" lang="en">Hit Point Maximum of 0</span>。</em></strong>如果一名生物的生命值上限降至0，该生物死亡。某些效应会吸取生命能量，从而降低生物的生命值上限。</p>
+<p id="p017-b020"><strong><em>过量伤害<span class="en" lang="en">Massive Damage</span>。</em></strong>当伤害使一名角色的生命值降至0且仍有伤害剩余时，如果剩余的伤害大于等于该角色的生命值上限，该角色死亡。例如，如果你的角色生命值上限为12，当前有6点生命值，并受到18点伤害，那么该角色的生命值降至0，但仍有12点伤害剩余。由于12等于其生命值上限，该角色随即死亡。</p>
+<h4 id="character-demise">角色离世<span class="en" lang="en">Character Demise</span><a class="anchor" href="#character-demise" aria-label="本节链接">#</a></h4>
+<p id="p017-b022">如果你的角色死亡，其他人也许能找到复活你角色的魔法途径，例如<em>死者复活Raise Dead</em>法术。或者，与GM商量创建一个新角色来加入队伍。“<a href="rules-glossary.html">术语汇编</a>”中有更多关于死亡的信息。</p>
+<h4 id="falling-unconscious">陷入昏迷<span class="en" lang="en">Falling Unconscious</span><a class="anchor" href="#falling-unconscious" aria-label="本节链接">#</a></h4>
+<p id="p017-b024">如果你的生命值降至0且没有即刻死亡，你会陷入昏迷状态（见“<a href="rules-glossary.html">术语汇编</a>”），直至你恢复任何生命值；此时你还要面临死亡豁免检定（见下文）。</p>
+<h4 id="death-saving-throws">死亡豁免检定<span class="en" lang="en">Death Saving Throws</span><a class="anchor" href="#death-saving-throws" aria-label="本节链接">#</a></h4>
+<p id="p017-b026">每当你在自己的回合开始时生命值为0，你都必须进行一次死亡豁免检定，以决定你是逐渐步入死亡，还是仍能维持生机。与其他豁免检定不同，这次豁免检定不与任何属性值挂钩。此刻你只能听天由命。</p>
+<p id="p017-b027"><strong><em>三次成功/三次失败<span class="en" lang="en">Three Successes/Failures</span>。</em></strong>投掷1d20。如果掷骰结果为10或更高，你就成功；否则，你就失败。单次成功或失败本身不会产生任何影响。在你第三次成功时，你变为伤势稳定（见下文“<a href="#stabilizing-a-character">稳定角色伤势</a>”）。在你第三次失败时，你死亡。</p>
+<p id="p017-b028">成功与失败不需要连续；持续记录两者的次数，直至其中一种累计满三次。当你恢复任何生命值或变为伤势稳定时，两者的次数都会归零。</p>
+<p id="p018-b001"><strong><em>骰出1或者20 <span class="en" lang="en">Rolling a 1 or 20</span>。</em></strong>当你在死亡豁免检定的d20上掷出1时，你会获得两次失败。如果你在d20上掷出20，你恢复1点生命值。</p>
+<p id="p018-b002"><strong><em>生命值为0时受到伤害<span class="en" lang="en">Damage at 0 Hit Points</span>。</em></strong>如果你在生命值为0期间受到任何伤害，你会获得一次死亡豁免检定失败。如果该伤害来自重击，你改为获得两次失败。如果该伤害大于等于你的生命值上限，你死亡。</p>
+<h4 id="stabilizing-a-character">稳定角色伤势<span class="en" lang="en">Stabilizing a Character</span><a class="anchor" href="#stabilizing-a-character" aria-label="本节链接">#</a></h4>
+<p id="p018-b004">你可以执行协助动作，尝试稳定一名生命值为0的生物的伤势，这需要成功通过一次DC10的感知（医药）检定。</p>
+<p id="p018-b005">伤势稳定的生物尽管生命值为0，也不进行死亡豁免检定，但它仍处于昏迷状态。如果该生物受到伤害，它就不再伤势稳定，并重新开始进行死亡豁免检定。未受治疗的伤势稳定生物会在1d4小时后恢复1点生命值。</p>
+<h3 id="temporary-hit-points">临时生命值<span class="en" lang="en">Temporary Hit Points</span><a class="anchor" href="#temporary-hit-points" aria-label="本节链接">#</a></h3>
+<p id="p018-b007">一些法术和其他效应会给予临时生命值，它们可以作为防止你失去实际生命值的缓冲，详见下文。</p>
+<h4 id="lose-temporary-hit-points-first">优先失去临时生命值<span class="en" lang="en">Lose Temporary Hit Points First</span><a class="anchor" href="#lose-temporary-hit-points-first" aria-label="本节链接">#</a></h4>
+<p id="p018-b009">如果你拥有临时生命值并受到伤害，会先失去这些临时生命值，剩余的伤害再转移到你的生命值上。例如，如果你有5点临时生命值并受到7点伤害，你会失去这些临时生命值，然后再失去2点生命值。</p>
+<h4 id="duration">持续时间<span class="en" lang="en">Duration</span><a class="anchor" href="#duration" aria-label="本节链接">#</a></h4>
+<p id="p018-b011">临时生命值会一直持续，直至其耗尽或你完成长休（见“<a href="rules-glossary.html">术语汇编</a>”）。</p>
+<h4 id="they-dont-stack-1">临时生命不叠加<span class="en" lang="en">They Don’t Stack</span><a class="anchor" href="#they-dont-stack-1" aria-label="本节链接">#</a></h4>
+<p id="p018-b013">临时生命值无法叠加。如果你已有临时生命值，又获得了更多临时生命值，由你决定是保留现有的临时生命值，还是获得新的临时生命值。例如，如果在你已有10点临时生命值时，一道法术给予你12点临时生命值，你可以拥有12点或10点，而不是22点。</p>
+<h4 id="theyre-not-hit-points-or-healing">临时生命值既不是治疗也不是生命值<span class="en" lang="en">They’re Not Hit Points or Healing</span><a class="anchor" href="#theyre-not-hit-points-or-healing" aria-label="本节链接">#</a></h4>
+<p id="p018-b015">临时生命值无法加到你的生命值上，治疗无法恢复临时生命值，并且获得临时生命值也不算作治疗。由于临时生命值不是生命值，一名生物可以在生命值全满时获得临时生命值。</p>
+<p id="p018-b016">如果你的生命值为0，获得临时生命值并不能让你恢复意识。只有真正的治疗才能救你。</p>
+</article>
+<nav class="pager" aria-label="翻页"><a class="next" href="character-creation.html" rel="next"><span class="pager-label">下一页</span><span class="pager-title">创建角色</span></a></nav>
+<footer class="site-footer"><p><span lang="en">This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd">https://www.dndbeyond.com/srd</a>. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</span> <span class="modification-notice">本站是SRD 5.2.1的非官方中文译本，由英文原文翻译并重新编排而成；译文按CC-BY-4.0发布。</span> <a href="legal-information.html">法律信息</a> · <a href="legal-information.html#font-licenses">字体许可证</a></p></footer>
+</main>
+<aside class="toc" aria-label="本页目录">
+<p class="toc-title">本页目录</p>
+<ul>
+<li class="lvl-0"><a href="#rhythm-of-play">游戏节奏</a></li>
+<li class="lvl-0"><a href="#the-six-abilities">六项属性</a></li>
+<li class="lvl-1"><a href="#ability-scores">属性值</a></li>
+<li class="lvl-1"><a href="#ability-modifiers">属性调整值</a></li>
+<li class="lvl-0"><a href="#d20-tests">D20检定</a></li>
+<li class="lvl-1"><a href="#ability-checks">属性检定</a></li>
+<li class="lvl-1"><a href="#saving-throws">豁免检定</a></li>
+<li class="lvl-1"><a href="#attack-rolls">攻击检定</a></li>
+<li class="lvl-1"><a href="#advantage-disadvantage">优势/劣势</a></li>
+<li class="lvl-0"><a href="#proficiency">熟练</a></li>
+<li class="lvl-1"><a href="#the-bonus-doesnt-stack">熟练加值不叠加</a></li>
+<li class="lvl-1"><a href="#skill-proficiencies">技能熟练</a></li>
+<li class="lvl-1"><a href="#saving-throw-proficiencies">豁免熟练</a></li>
+<li class="lvl-1"><a href="#equipment-proficiencies">装备熟练</a></li>
+<li class="lvl-0"><a href="#actions">动作</a></li>
+<li class="lvl-1"><a href="#one-thing-at-a-time">一次一件事</a></li>
+<li class="lvl-1"><a href="#bonus-actions">附赠动作</a></li>
+<li class="lvl-1"><a href="#reactions">反应</a></li>
+<li class="lvl-0"><a href="#social-interaction">交涉</a></li>
+<li class="lvl-1"><a href="#roleplaying">角色扮演</a></li>
+<li class="lvl-1"><a href="#ability-checks-1">属性检定</a></li>
+<li class="lvl-0"><a href="#exploration">探索</a></li>
+<li class="lvl-1"><a href="#adventuring-equipment">冒险装备</a></li>
+<li class="lvl-1"><a href="#vision-and-light">视野与光照</a></li>
+<li class="lvl-1"><a href="#hiding">躲藏</a></li>
+<li class="lvl-1"><a href="#interacting-with-objects">与物件交互</a></li>
+<li class="lvl-1"><a href="#hazards">危害</a></li>
+<li class="lvl-1"><a href="#travel">旅行</a></li>
+<li class="lvl-0"><a href="#combat">战斗</a></li>
+<li class="lvl-1"><a href="#the-order-of-combat">战斗流程</a></li>
+<li class="lvl-1"><a href="#movement-and-position">移动和位置</a></li>
+<li class="lvl-1"><a href="#making-an-attack">发动攻击</a></li>
+<li class="lvl-1"><a href="#cover">掩护</a></li>
+<li class="lvl-1"><a href="#ranged-attacks">远程攻击</a></li>
+<li class="lvl-1"><a href="#melee-attacks">近战攻击</a></li>
+<li class="lvl-1"><a href="#mounted-combat">骑乘战斗</a></li>
+<li class="lvl-1"><a href="#underwater-combat">水下战斗</a></li>
+<li class="lvl-0"><a href="#damage-and-healing">伤害与治疗</a></li>
+<li class="lvl-1"><a href="#hit-points">生命值</a></li>
+<li class="lvl-1"><a href="#damage-rolls">伤害掷骰</a></li>
+<li class="lvl-1"><a href="#critical-hits">重击</a></li>
+<li class="lvl-1"><a href="#saving-throws-and-damage">豁免检定与伤害</a></li>
+<li class="lvl-1"><a href="#damage-types">伤害类型</a></li>
+<li class="lvl-1"><a href="#resistance-and-vulnerability">抗性和易伤</a></li>
+<li class="lvl-1"><a href="#immunity">免疫</a></li>
+<li class="lvl-1"><a href="#healing">治疗</a></li>
+<li class="lvl-1"><a href="#dropping-to-0-hit-points">生命值降至0点</a></li>
+<li class="lvl-1"><a href="#temporary-hit-points">临时生命值</a></li>
+</ul>
+</aside>
+</div>
+</body>
+</html>

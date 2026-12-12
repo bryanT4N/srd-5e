@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equipment · System Reference Document 5.2.1</title>
+<script>if(location.search!=="?static"&&!!(window.MessageChannel&&window.ResizeObserver&&window.WeakRef&&window.CSS&&CSS.escape&&CSS.supports&&Element.prototype.replaceChildren)){location.replace("index.html#equipment.html"+location.hash);document.write("<style>html{display:none}<\/style>")}</script>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/srd.css">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/shell.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+<div class="topbar-inner">
+<button class="menu" type="button" aria-controls="sitenav" aria-expanded="false" aria-label="Chapters"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<a class="brand" href="index.html">System Reference Document 5.2.1</a>
+<div class="search" id="site-search" role="search">
+<label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="search-input" type="search" placeholder="Search" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><kbd class="search-key">/</kbd></label>
+<div id="search-results" class="search-results" role="listbox"></div>
+</div>
+<button class="search-toggle" type="button" aria-controls="site-search" aria-expanded="false" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+</div>
+</header>
+<div class="layout">
+<nav id="sitenav" class="sitenav" aria-label="Chapters">
+<ul class="nav">
+<li class="chapter"><a href="playing-the-game.html">Playing the Game</a><details><summary aria-label="Playing the Game"></summary><ul><li><a href="playing-the-game.html#rhythm-of-play">Rhythm of Play</a></li><li><a href="playing-the-game.html#the-six-abilities">The Six Abilities</a></li><li><a href="playing-the-game.html#d20-tests">D20 Tests</a><details><summary aria-label="D20 Tests"></summary><ul><li><a href="playing-the-game.html#ability-checks">Ability Checks</a></li><li><a href="playing-the-game.html#saving-throws">Saving Throws</a></li><li><a href="playing-the-game.html#attack-rolls">Attack Rolls</a></li><li><a href="playing-the-game.html#advantage-disadvantage">Advantage/Disadvantage</a></li></ul></details></li><li><a href="playing-the-game.html#proficiency">Proficiency</a></li><li><a href="playing-the-game.html#actions">Actions</a><details><summary aria-label="Actions"></summary><ul><li><a href="playing-the-game.html#bonus-actions">Bonus Actions</a></li><li><a href="playing-the-game.html#reactions">Reactions</a></li></ul></details></li><li><a href="playing-the-game.html#social-interaction">Social Interaction</a></li><li><a href="playing-the-game.html#exploration">Exploration</a><details><summary aria-label="Exploration"></summary><ul><li><a href="playing-the-game.html#vision-and-light">Vision and Light</a></li><li><a href="playing-the-game.html#hiding">Hiding</a></li><li><a href="playing-the-game.html#interacting-with-objects">Interacting with Objects</a></li><li><a href="playing-the-game.html#hazards">Hazards</a></li><li><a href="playing-the-game.html#travel">Travel</a></li></ul></details></li><li><a href="playing-the-game.html#combat">Combat</a><details><summary aria-label="Combat"></summary><ul><li><a href="playing-the-game.html#the-order-of-combat">The Order of Combat</a></li><li><a href="playing-the-game.html#movement-and-position">Movement and Position</a></li><li><a href="playing-the-game.html#making-an-attack">Making an Attack</a></li><li><a href="playing-the-game.html#cover">Cover</a></li><li><a href="playing-the-game.html#ranged-attacks">Ranged Attacks</a></li><li><a href="playing-the-game.html#melee-attacks">Melee Attacks</a></li><li><a href="playing-the-game.html#mounted-combat">Mounted Combat</a></li><li><a href="playing-the-game.html#underwater-combat">Underwater Combat</a></li></ul></details></li><li><a href="playing-the-game.html#damage-and-healing">Damage and Healing</a><details><summary aria-label="Damage and Healing"></summary><ul><li><a href="playing-the-game.html#hit-points">Hit Points</a></li><li><a href="playing-the-game.html#damage-rolls">Damage Rolls</a></li><li><a href="playing-the-game.html#critical-hits">Critical Hits</a></li><li><a href="playing-the-game.html#saving-throws-and-damage">Saving Throws and Damage</a></li><li><a href="playing-the-game.html#damage-types">Damage Types</a></li><li><a href="playing-the-game.html#resistance-and-vulnerability">Resistance and Vulnerability</a></li><li><a href="playing-the-game.html#immunity">Immunity</a></li><li><a href="playing-the-game.html#healing">Healing</a></li><li><a href="playing-the-game.html#dropping-to-0-hit-points">Dropping to 0 Hit Points</a></li><li><a href="playing-the-game.html#temporary-hit-points">Temporary Hit Points</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="character-creation.html">Character Creation</a><details><summary aria-label="Character Creation"></summary><ul><li><a href="character-creation.html#choose-a-character-sheet">Choose a Character Sheet</a></li><li><a href="character-creation.html#create-your-character">Create Your Character</a><details><summary aria-label="Create Your Character"></summary><ul><li><a href="character-creation.html#step-1-choose-class">Step 1: Choose Class</a></li><li><a href="character-creation.html#step-2-character-origin">Step 2: Character Origin</a></li><li><a href="character-creation.html#step-3-ability-scores">Step 3: Ability Scores</a></li><li><a href="character-creation.html#step-4-alignment">Step 4: Alignment</a></li><li><a href="character-creation.html#step-5-character-creation-details">Step 5: Character Creation Details</a></li></ul></details></li><li><a href="character-creation.html#level-advancement">Level Advancement</a></li><li><a href="character-creation.html#starting-at-higher-levels">Starting at Higher Levels</a></li><li><a href="character-creation.html#multiclassing">Multiclassing</a></li><li><a href="character-creation.html#trinkets">Trinkets</a></li></ul></details></li>
+<li class="chapter"><a href="classes.html">Classes</a><details><summary aria-label="Classes"></summary><ul><li><a href="classes/barbarian.html">Barbarian</a><details><summary aria-label="Barbarian"></summary><ul><li><a href="classes/barbarian.html#barbarian-subclass-path-of-the-berserker">Barbarian Subclass: Path of the Berserker</a></li></ul></details></li><li><a href="classes/bard.html">Bard</a><details><summary aria-label="Bard"></summary><ul><li><a href="classes/bard.html#bard-spell-list">Bard Spell List</a></li><li><a href="classes/bard.html#bard-subclass-college-of-lore">Bard Subclass: College of Lore</a></li></ul></details></li><li><a href="classes/cleric.html">Cleric</a><details><summary aria-label="Cleric"></summary><ul><li><a href="classes/cleric.html#cleric-spell-list">Cleric Spell List</a></li><li><a href="classes/cleric.html#cleric-subclass-life-domain">Cleric Subclass: Life Domain</a></li></ul></details></li><li><a href="classes/druid.html">Druid</a><details><summary aria-label="Druid"></summary><ul><li><a href="classes/druid.html#druid-spell-list">Druid Spell List</a></li><li><a href="classes/druid.html#druid-subclass-circle-of-the-land">Druid Subclass: Circle of the Land</a></li></ul></details></li><li><a href="classes/fighter.html">Fighter</a><details><summary aria-label="Fighter"></summary><ul><li><a href="classes/fighter.html#fighter-subclass-champion">Fighter Subclass: Champion</a></li></ul></details></li><li><a href="classes/monk.html">Monk</a><details><summary aria-label="Monk"></summary><ul><li><a href="classes/monk.html#monk-subclass-warrior-of-the-open-hand">Monk Subclass: Warrior of the Open Hand</a></li></ul></details></li><li><a href="classes/paladin.html">Paladin</a><details><summary aria-label="Paladin"></summary><ul><li><a href="classes/paladin.html#paladin-spell-list">Paladin Spell List</a></li><li><a href="classes/paladin.html#paladin-subclass-oath-of-devotion">Paladin Subclass: Oath of Devotion</a></li></ul></details></li><li><a href="classes/ranger.html">Ranger</a><details><summary aria-label="Ranger"></summary><ul><li><a href="classes/ranger.html#ranger-spell-list">Ranger Spell List</a></li><li><a href="classes/ranger.html#ranger-subclass-hunter">Ranger Subclass: Hunter</a></li></ul></details></li><li><a href="classes/rogue.html">Rogue</a><details><summary aria-label="Rogue"></summary><ul><li><a href="classes/rogue.html#rogue-subclass-thief">Rogue Subclass: Thief</a></li></ul></details></li><li><a href="classes/sorcerer.html">Sorcerer</a><details><summary aria-label="Sorcerer"></summary><ul><li><a href="classes/sorcerer.html#metamagic-options">Metamagic Options</a></li><li><a href="classes/sorcerer.html#sorcerer-spell-list">Sorcerer Spell List</a></li><li><a href="classes/sorcerer.html#sorcerer-subclass-draconic-sorcery">Sorcerer Subclass: Draconic Sorcery</a></li></ul></details></li><li><a href="classes/warlock.html">Warlock</a><details><summary aria-label="Warlock"></summary><ul><li><a href="classes/warlock.html#eldritch-invocation-options">Eldritch Invocation Options</a></li><li><a href="classes/warlock.html#warlock-spell-list">Warlock Spell List</a></li><li><a href="classes/warlock.html#warlock-subclass-fiend-patron">Warlock Subclass: Fiend Patron</a></li></ul></details></li><li><a href="classes/wizard.html">Wizard</a><details><summary aria-label="Wizard"></summary><ul><li><a href="classes/wizard.html#wizard-spell-list">Wizard Spell List</a></li><li><a href="classes/wizard.html#wizard-subclass-evoker">Wizard Subclass: Evoker</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="character-origins.html">Character Origins</a><details><summary aria-label="Character Origins"></summary><ul><li><a href="character-origins.html#character-backgrounds">Character Backgrounds</a><details><summary aria-label="Character Backgrounds"></summary><ul><li><a href="character-origins.html#acolyte">Acolyte</a></li><li><a href="character-origins.html#criminal">Criminal</a></li><li><a href="character-origins.html#sage">Sage</a></li><li><a href="character-origins.html#soldier">Soldier</a></li></ul></details></li><li><a href="character-origins.html#character-species">Character Species</a><details><summary aria-label="Character Species"></summary><ul><li><a href="character-origins.html#dragonborn">Dragonborn</a></li><li><a href="character-origins.html#dwarf">Dwarf</a></li><li><a href="character-origins.html#elf">Elf</a></li><li><a href="character-origins.html#gnome">Gnome</a></li><li><a href="character-origins.html#goliath">Goliath</a></li><li><a href="character-origins.html#halfling">Halfling</a></li><li><a href="character-origins.html#human">Human</a></li><li><a href="character-origins.html#orc">Orc</a></li><li><a href="character-origins.html#tiefling">Tiefling</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="feats.html">Feats</a><details><summary aria-label="Feats"></summary><ul><li><a href="feats.html#feat-descriptions">Feat Descriptions</a><details><summary aria-label="Feat Descriptions"></summary><ul><li><a href="feats.html#origin-feats">Origin Feats</a></li><li><a href="feats.html#general-feats">General Feats</a></li><li><a href="feats.html#fighting-style-feats">Fighting Style Feats</a></li><li><a href="feats.html#epic-boon-feats">Epic Boon Feats</a></li></ul></details></li></ul></details></li>
+<li class="chapter current"><a href="equipment.html" aria-current="page">Equipment</a><details open><summary aria-label="Equipment"></summary><ul><li><a href="#coins">Coins</a></li><li><a href="#weapons">Weapons</a><details><summary aria-label="Weapons"></summary><ul><li><a href="#properties">Properties</a></li><li><a href="#mastery-properties">Mastery Properties</a></li></ul></details></li><li><a href="#armor">Armor</a></li><li><a href="#tools">Tools</a></li><li><a href="#adventuring-gear">Adventuring Gear</a></li><li><a href="#mounts-and-vehicles">Mounts and Vehicles</a></li><li><a href="#lifestyle-expenses">Lifestyle Expenses</a></li><li><a href="#food-drink-and-lodging">Food, Drink, and Lodging</a></li><li><a href="#hirelings">Hirelings</a></li><li><a href="#spellcasting">Spellcasting</a></li><li><a href="#magic-items">Magic Items</a></li><li><a href="#crafting-nonmagical-items">Crafting Nonmagical Items</a></li><li><a href="#brewing-potions-of-healing">Brewing Potions of Healing</a></li><li><a href="#scribing-spell-scrolls">Scribing Spell Scrolls</a></li></ul></details></li>
+<li class="chapter"><a href="spells.html">Spells</a><details><summary aria-label="Spells"></summary><ul><li><a href="spells.html#gaining-spells">Gaining Spells</a></li><li><a href="spells.html#casting-spells">Casting Spells</a></li><li><a href="spells.html#spell-descriptions">Spell Descriptions</a><details><summary aria-label="Spell Descriptions"></summary><ul><li><ul class="letters"><li class="browse"><a href="spells/list.html">Browse Spells</a></li><li><a href="spells/a.html">A</a></li><li><a href="spells/b.html">B</a></li><li><a href="spells/c.html">C</a></li><li><a href="spells/d.html">D</a></li><li><a href="spells/e.html">E</a></li><li><a href="spells/f.html">F</a></li><li><a href="spells/g.html">G</a></li><li><a href="spells/h.html">H</a></li><li><a href="spells/i.html">I</a></li><li><a href="spells/j.html">J</a></li><li><a href="spells/k.html">K</a></li><li><a href="spells/l.html">L</a></li><li><a href="spells/m.html">M</a></li><li><a href="spells/n.html">N</a></li><li><a href="spells/p.html">P</a></li><li><a href="spells/r.html">R</a></li><li><a href="spells/s.html">S</a></li><li><a href="spells/t.html">T</a></li><li><a href="spells/u.html">U</a></li><li><a href="spells/v.html">V</a></li><li><a href="spells/w.html">W</a></li><li><a href="spells/z.html">Z</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="rules-glossary.html">Rules Glossary</a><details><summary aria-label="Rules Glossary"></summary><ul><li><ul class="letters"><li class="browse"><a href="rules-glossary/list.html">Browse Rules Glossary</a></li><li><a href="rules-glossary/a.html">A</a></li><li><a href="rules-glossary/b.html">B</a></li><li><a href="rules-glossary/c.html">C</a></li><li><a href="rules-glossary/d.html">D</a></li><li><a href="rules-glossary/e.html">E</a></li><li><a href="rules-glossary/f.html">F</a></li><li><a href="rules-glossary/g.html">G</a></li><li><a href="rules-glossary/h.html">H</a></li><li><a href="rules-glossary/i.html">I</a></li><li><a href="rules-glossary/j.html">J</a></li><li><a href="rules-glossary/k.html">K</a></li><li><a href="rules-glossary/l.html">L</a></li><li><a href="rules-glossary/m.html">M</a></li><li><a href="rules-glossary/n.html">N</a></li><li><a href="rules-glossary/o.html">O</a></li><li><a href="rules-glossary/p.html">P</a></li><li><a href="rules-glossary/r.html">R</a></li><li><a href="rules-glossary/s.html">S</a></li><li><a href="rules-glossary/t.html">T</a></li><li><a href="rules-glossary/u.html">U</a></li><li><a href="rules-glossary/v.html">V</a></li><li><a href="rules-glossary/w.html">W</a></li></ul></li></ul></details></li>
+<li class="chapter"><a href="gameplay-toolbox.html">Gameplay Toolbox</a><details><summary aria-label="Gameplay Toolbox"></summary><ul><li><a href="gameplay-toolbox.html#travel-pace">Travel Pace</a></li><li><a href="gameplay-toolbox.html#creating-a-background">Creating a Background</a></li><li><a href="gameplay-toolbox.html#curses-and-magical-contagions">Curses and Magical Contagions</a><details><summary aria-label="Curses and Magical Contagions"></summary><ul><li><a href="gameplay-toolbox.html#curses">Curses</a></li><li><a href="gameplay-toolbox.html#magical-contagions">Magical Contagions</a></li></ul></details></li><li><a href="gameplay-toolbox.html#environmental-effects">Environmental Effects</a></li><li><a href="gameplay-toolbox.html#fear-and-mental-stress">Fear and Mental Stress</a><details><summary aria-label="Fear and Mental Stress"></summary><ul><li><a href="gameplay-toolbox.html#fear-effects">Fear Effects</a></li><li><a href="gameplay-toolbox.html#mental-stress-effects">Mental Stress Effects</a></li></ul></details></li><li><a href="gameplay-toolbox.html#poison">Poison</a></li><li><a href="gameplay-toolbox.html#traps">Traps</a></li><li><a href="gameplay-toolbox.html#combat-encounters">Combat Encounters</a></li></ul></details></li>
+<li class="chapter"><a href="magic-items.html">Magic Items</a><details><summary aria-label="Magic Items"></summary><ul><li><a href="magic-items.html#magic-item-categories">Magic Item Categories</a></li><li><a href="magic-items.html#magic-item-rarity">Magic Item Rarity</a></li><li><a href="magic-items.html#activating-a-magic-item">Activating a Magic Item</a></li><li><a href="magic-items.html#the-next-dawn">“The Next Dawn”</a></li><li><a href="magic-items.html#cursed-items">Cursed Items</a></li><li><a href="magic-items.html#magic-item-resilience">Magic Item Resilience</a></li><li><a href="magic-items.html#crafting-magic-items">Crafting Magic Items</a></li><li><a href="magic-items.html#sentient-magic-items">Sentient Magic Items</a></li><li><a href="magic-items.html#magic-items-a-z">Magic Items A–Z</a><details><summary aria-label="Magic Items A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="magic-items/list.html">Browse Magic Items</a></li><li><a href="magic-items/a.html">A</a></li><li><a href="magic-items/b.html">B</a></li><li><a href="magic-items/c.html">C</a></li><li><a href="magic-items/d.html">D</a></li><li><a href="magic-items/e.html">E</a></li><li><a href="magic-items/f.html">F</a></li><li><a href="magic-items/g.html">G</a></li><li><a href="magic-items/h.html">H</a></li><li><a href="magic-items/i.html">I</a></li><li><a href="magic-items/j.html">J</a></li><li><a href="magic-items/l.html">L</a></li><li><a href="magic-items/m.html">M</a></li><li><a href="magic-items/n.html">N</a></li><li><a href="magic-items/o.html">O</a></li><li><a href="magic-items/p.html">P</a></li><li><a href="magic-items/q.html">Q</a></li><li><a href="magic-items/r.html">R</a></li><li><a href="magic-items/s.html">S</a></li><li><a href="magic-items/t.html">T</a></li><li><a href="magic-items/u.html">U</a></li><li><a href="magic-items/v.html">V</a></li><li><a href="magic-items/w.html">W</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="monsters.html">Monsters</a><details><summary aria-label="Monsters"></summary><ul><li><a href="monsters.html#stat-block-overview">Stat Block Overview</a></li><li><a href="monsters.html#parts-of-a-stat-block">Parts of a Stat Block</a></li><li><a href="monsters.html#running-a-monster">Running a Monster</a></li></ul></details></li>
+<li class="chapter"><a href="monsters-a-z.html">Monsters A–Z</a><details><summary aria-label="Monsters A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="index-of-stat-blocks.html#source=monsters">Browse Monsters</a></li><li><a href="monsters-a-z/a.html">A</a></li><li><a href="monsters-a-z/b.html">B</a></li><li><a href="monsters-a-z/c.html">C</a></li><li><a href="monsters-a-z/d.html">D</a></li><li><a href="monsters-a-z/e.html">E</a></li><li><a href="monsters-a-z/f.html">F</a></li><li><a href="monsters-a-z/g.html">G</a></li><li><a href="monsters-a-z/h.html">H</a></li><li><a href="monsters-a-z/i.html">I</a></li><li><a href="monsters-a-z/k.html">K</a></li><li><a href="monsters-a-z/l.html">L</a></li><li><a href="monsters-a-z/m.html">M</a></li><li><a href="monsters-a-z/n.html">N</a></li><li><a href="monsters-a-z/o.html">O</a></li><li><a href="monsters-a-z/p.html">P</a></li><li><a href="monsters-a-z/q.html">Q</a></li><li><a href="monsters-a-z/r.html">R</a></li><li><a href="monsters-a-z/s.html">S</a></li><li><a href="monsters-a-z/t.html">T</a></li><li><a href="monsters-a-z/u.html">U</a></li><li><a href="monsters-a-z/v.html">V</a></li><li><a href="monsters-a-z/w.html">W</a></li><li><a href="monsters-a-z/x.html">X</a></li><li><a href="monsters-a-z/z.html">Z</a></li></ul></li><li><a href="monsters-a-z/a.html#aboleth">Aboleth</a></li><li><a href="monsters-a-z/a.html#air-elemental">Air Elemental</a></li><li><a href="monsters-a-z/a.html#animated-objects">Animated Objects</a><details><summary aria-label="Animated Objects"></summary><ul><li><a href="monsters-a-z/a.html#animated-armor">Animated Armor</a></li><li><a href="monsters-a-z/a.html#animated-flying-sword">Animated Flying Sword</a></li><li><a href="monsters-a-z/a.html#animated-rug-of-smothering">Animated Rug of Smothering</a></li></ul></details></li><li><a href="monsters-a-z/a.html#ankheg">Ankheg</a></li><li><a href="monsters-a-z/a.html#assassin">Assassin</a></li><li><a href="monsters-a-z/a.html#awakened-plants">Awakened Plants</a><details><summary aria-label="Awakened Plants"></summary><ul><li><a href="monsters-a-z/a.html#awakened-shrub">Awakened Shrub</a></li><li><a href="monsters-a-z/a.html#awakened-tree">Awakened Tree</a></li></ul></details></li><li><a href="monsters-a-z/a.html#axe-beak">Axe Beak</a></li><li><a href="monsters-a-z/a.html#azer-sentinel">Azer Sentinel</a></li><li><a href="monsters-a-z/b.html#balor">Balor</a></li><li><a href="monsters-a-z/b.html#bandits">Bandits</a><details><summary aria-label="Bandits"></summary><ul><li><a href="monsters-a-z/b.html#bandit">Bandit</a></li><li><a href="monsters-a-z/b.html#bandit-captain">Bandit Captain</a></li></ul></details></li><li><a href="monsters-a-z/b.html#barbed-devil">Barbed Devil</a></li><li><a href="monsters-a-z/b.html#basilisk">Basilisk</a></li><li><a href="monsters-a-z/b.html#bearded-devil">Bearded Devil</a></li><li><a href="monsters-a-z/b.html#behir">Behir</a></li><li><a href="monsters-a-z/b.html#berserker">Berserker</a></li><li><a href="monsters-a-z/b.html#black-dragons">Black Dragons</a><details><summary aria-label="Black Dragons"></summary><ul><li><a href="monsters-a-z/b.html#black-dragon-wyrmling">Black Dragon Wyrmling</a></li><li><a href="monsters-a-z/b.html#young-black-dragon">Young Black Dragon</a></li><li><a href="monsters-a-z/b.html#adult-black-dragon">Adult Black Dragon</a></li><li><a href="monsters-a-z/b.html#ancient-black-dragon">Ancient Black Dragon</a></li></ul></details></li><li><a href="monsters-a-z/b.html#black-pudding">Black Pudding</a></li><li><a href="monsters-a-z/b.html#blink-dog">Blink Dog</a></li><li><a href="monsters-a-z/b.html#blue-dragons">Blue Dragons</a><details><summary aria-label="Blue Dragons"></summary><ul><li><a href="monsters-a-z/b.html#blue-dragon-wyrmling">Blue Dragon Wyrmling</a></li><li><a href="monsters-a-z/b.html#young-blue-dragon">Young Blue Dragon</a></li><li><a href="monsters-a-z/b.html#adult-blue-dragon">Adult Blue Dragon</a></li><li><a href="monsters-a-z/b.html#ancient-blue-dragon">Ancient Blue Dragon</a></li></ul></details></li><li><a href="monsters-a-z/b.html#bone-devil">Bone Devil</a></li><li><a href="monsters-a-z/b.html#brass-dragons">Brass Dragons</a><details><summary aria-label="Brass Dragons"></summary><ul><li><a href="monsters-a-z/b.html#brass-dragon-wyrmling">Brass Dragon Wyrmling</a></li><li><a href="monsters-a-z/b.html#young-brass-dragon">Young Brass Dragon</a></li><li><a href="monsters-a-z/b.html#adult-brass-dragon">Adult Brass Dragon</a></li><li><a href="monsters-a-z/b.html#ancient-brass-dragon">Ancient Brass Dragon</a></li></ul></details></li><li><a href="monsters-a-z/b.html#bronze-dragons">Bronze Dragons</a><details><summary aria-label="Bronze Dragons"></summary><ul><li><a href="monsters-a-z/b.html#bronze-dragon-wyrmling">Bronze Dragon Wyrmling</a></li><li><a href="monsters-a-z/b.html#young-bronze-dragon">Young Bronze Dragon</a></li><li><a href="monsters-a-z/b.html#adult-bronze-dragon">Adult Bronze Dragon</a></li><li><a href="monsters-a-z/b.html#ancient-bronze-dragon">Ancient Bronze Dragon</a></li></ul></details></li><li><a href="monsters-a-z/b.html#bugbears">Bugbears</a><details><summary aria-label="Bugbears"></summary><ul><li><a href="monsters-a-z/b.html#bugbear-stalker">Bugbear Stalker</a></li><li><a href="monsters-a-z/b.html#bugbear-warrior">Bugbear Warrior</a></li></ul></details></li><li><a href="monsters-a-z/b.html#bulette">Bulette</a></li><li><a href="monsters-a-z/c.html#centaur-trooper">Centaur Trooper</a></li><li><a href="monsters-a-z/c.html#chain-devil">Chain Devil</a></li><li><a href="monsters-a-z/c.html#chimera">Chimera</a></li><li><a href="monsters-a-z/c.html#chuul">Chuul</a></li><li><a href="monsters-a-z/c.html#clay-golem">Clay Golem</a></li><li><a href="monsters-a-z/c.html#cloaker">Cloaker</a></li><li><a href="monsters-a-z/c.html#cloud-giant">Cloud Giant</a></li><li><a href="monsters-a-z/c.html#cockatrice">Cockatrice</a></li><li><a href="monsters-a-z/c.html#commoner">Commoner</a></li><li><a href="monsters-a-z/c.html#copper-dragons">Copper Dragons</a><details><summary aria-label="Copper Dragons"></summary><ul><li><a href="monsters-a-z/c.html#copper-dragon-wyrmling">Copper Dragon Wyrmling</a></li><li><a href="monsters-a-z/c.html#young-copper-dragon">Young Copper Dragon</a></li><li><a href="monsters-a-z/c.html#adult-copper-dragon">Adult Copper Dragon</a></li><li><a href="monsters-a-z/c.html#ancient-copper-dragon">Ancient Copper Dragon</a></li></ul></details></li><li><a href="monsters-a-z/c.html#couatl">Couatl</a></li><li><a href="monsters-a-z/c.html#swarm-of-crawling-claws">Swarm of Crawling Claws</a></li><li><a href="monsters-a-z/c.html#cultists">Cultists</a><details><summary aria-label="Cultists"></summary><ul><li><a href="monsters-a-z/c.html#cultist">Cultist</a></li><li><a href="monsters-a-z/c.html#cultist-fanatic">Cultist Fanatic</a></li></ul></details></li><li><a href="monsters-a-z/d.html#darkmantle">Darkmantle</a></li><li><a href="monsters-a-z/d.html#death-dog">Death Dog</a></li><li><a href="monsters-a-z/d.html#deva">Deva</a></li><li><a href="monsters-a-z/d.html#djinni">Djinni</a></li><li><a href="monsters-a-z/d.html#doppelganger">Doppelganger</a></li><li><a href="monsters-a-z/d.html#dragon-turtle">Dragon Turtle</a></li><li><a href="monsters-a-z/d.html#dretch">Dretch</a></li><li><a href="monsters-a-z/d.html#drider">Drider</a></li><li><a href="monsters-a-z/d.html#druid">Druid</a></li><li><a href="monsters-a-z/d.html#dryad">Dryad</a></li><li><a href="monsters-a-z/e.html#earth-elemental">Earth Elemental</a></li><li><a href="monsters-a-z/e.html#efreeti">Efreeti</a></li><li><a href="monsters-a-z/e.html#erinyes">Erinyes</a></li><li><a href="monsters-a-z/e.html#ettercap">Ettercap</a></li><li><a href="monsters-a-z/e.html#ettin">Ettin</a></li><li><a href="monsters-a-z/f.html#fire-elemental">Fire Elemental</a></li><li><a href="monsters-a-z/f.html#fire-giant">Fire Giant</a></li><li><a href="monsters-a-z/f.html#flesh-golem">Flesh Golem</a></li><li><a href="monsters-a-z/f.html#frost-giant">Frost Giant</a></li><li><a href="monsters-a-z/f.html#fungi">Fungi</a><details><summary aria-label="Fungi"></summary><ul><li><a href="monsters-a-z/f.html#shrieker-fungus">Shrieker Fungus</a></li><li><a href="monsters-a-z/f.html#violet-fungus">Violet Fungus</a></li></ul></details></li><li><a href="monsters-a-z/g.html#gargoyle">Gargoyle</a></li><li><a href="monsters-a-z/g.html#gelatinous-cube">Gelatinous Cube</a></li><li><a href="monsters-a-z/g.html#ghast">Ghast</a></li><li><a href="monsters-a-z/g.html#ghost">Ghost</a></li><li><a href="monsters-a-z/g.html#ghoul">Ghoul</a></li><li><a href="monsters-a-z/g.html#gibbering-mouther">Gibbering Mouther</a></li><li><a href="monsters-a-z/g.html#glabrezu">Glabrezu</a></li><li><a href="monsters-a-z/g.html#gladiator">Gladiator</a></li><li><a href="monsters-a-z/g.html#gnoll-warrior">Gnoll Warrior</a></li><li><a href="monsters-a-z/g.html#goblins">Goblins</a><details><summary aria-label="Goblins"></summary><ul><li><a href="monsters-a-z/g.html#goblin-minion">Goblin Minion</a></li><li><a href="monsters-a-z/g.html#goblin-warrior">Goblin Warrior</a></li><li><a href="monsters-a-z/g.html#goblin-boss">Goblin Boss</a></li></ul></details></li><li><a href="monsters-a-z/g.html#gold-dragons">Gold Dragons</a><details><summary aria-label="Gold Dragons"></summary><ul><li><a href="monsters-a-z/g.html#gold-dragon-wyrmling">Gold Dragon Wyrmling</a></li><li><a href="monsters-a-z/g.html#young-gold-dragon">Young Gold Dragon</a></li><li><a href="monsters-a-z/g.html#adult-gold-dragon">Adult Gold Dragon</a></li><li><a href="monsters-a-z/g.html#ancient-gold-dragon">Ancient Gold Dragon</a></li></ul></details></li><li><a href="monsters-a-z/g.html#gorgon">Gorgon</a></li><li><a href="monsters-a-z/g.html#gray-ooze">Gray Ooze</a></li><li><a href="monsters-a-z/g.html#green-dragons">Green Dragons</a><details><summary aria-label="Green Dragons"></summary><ul><li><a href="monsters-a-z/g.html#green-dragon-wyrmling">Green Dragon Wyrmling</a></li><li><a href="monsters-a-z/g.html#young-green-dragon">Young Green Dragon</a></li><li><a href="monsters-a-z/g.html#adult-green-dragon">Adult Green Dragon</a></li><li><a href="monsters-a-z/g.html#ancient-green-dragon">Ancient Green Dragon</a></li></ul></details></li><li><a href="monsters-a-z/g.html#green-hag">Green Hag</a></li><li><a href="monsters-a-z/g.html#grick">Grick</a></li><li><a href="monsters-a-z/g.html#griffon">Griffon</a></li><li><a href="monsters-a-z/g.html#grimlock">Grimlock</a></li><li><a href="monsters-a-z/g.html#guardian-naga">Guardian Naga</a></li><li><a href="monsters-a-z/g.html#guards">Guards</a><details><summary aria-label="Guards"></summary><ul><li><a href="monsters-a-z/g.html#guard">Guard</a></li><li><a href="monsters-a-z/g.html#guard-captain">Guard Captain</a></li></ul></details></li><li><a href="monsters-a-z/h.html#half-dragon">Half-Dragon</a></li><li><a href="monsters-a-z/h.html#harpy">Harpy</a></li><li><a href="monsters-a-z/h.html#hell-hound">Hell Hound</a></li><li><a href="monsters-a-z/h.html#hezrou">Hezrou</a></li><li><a href="monsters-a-z/h.html#hill-giant">Hill Giant</a></li><li><a href="monsters-a-z/h.html#hippogriff">Hippogriff</a></li><li><a href="monsters-a-z/h.html#hobgoblins">Hobgoblins</a><details><summary aria-label="Hobgoblins"></summary><ul><li><a href="monsters-a-z/h.html#hobgoblin-warrior">Hobgoblin Warrior</a></li><li><a href="monsters-a-z/h.html#hobgoblin-captain">Hobgoblin Captain</a></li></ul></details></li><li><a href="monsters-a-z/h.html#homunculus">Homunculus</a></li><li><a href="monsters-a-z/h.html#horned-devil">Horned Devil</a></li><li><a href="monsters-a-z/h.html#hydra">Hydra</a></li><li><a href="monsters-a-z/i.html#ice-devil">Ice Devil</a></li><li><a href="monsters-a-z/i.html#imp">Imp</a></li><li><a href="monsters-a-z/i.html#incubus">Incubus</a></li><li><a href="monsters-a-z/i.html#invisible-stalker">Invisible Stalker</a></li><li><a href="monsters-a-z/i.html#iron-golem">Iron Golem</a></li><li><a href="monsters-a-z/k.html#knight">Knight</a></li><li><a href="monsters-a-z/k.html#kobold-warrior">Kobold Warrior</a></li><li><a href="monsters-a-z/k.html#kraken">Kraken</a></li><li><a href="monsters-a-z/l.html#lamia">Lamia</a></li><li><a href="monsters-a-z/l.html#lemure">Lemure</a></li><li><a href="monsters-a-z/l.html#lich">Lich</a></li><li><a href="monsters-a-z/m.html#mages">Mages</a><details><summary aria-label="Mages"></summary><ul><li><a href="monsters-a-z/m.html#mage">Mage</a></li><li><a href="monsters-a-z/m.html#archmage">Archmage</a></li></ul></details></li><li><a href="monsters-a-z/m.html#magmin">Magmin</a></li><li><a href="monsters-a-z/m.html#manticore">Manticore</a></li><li><a href="monsters-a-z/m.html#marilith">Marilith</a></li><li><a href="monsters-a-z/m.html#medusa">Medusa</a></li><li><a href="monsters-a-z/m.html#mephits">Mephits</a><details><summary aria-label="Mephits"></summary><ul><li><a href="monsters-a-z/m.html#dust-mephit">Dust Mephit</a></li><li><a href="monsters-a-z/m.html#ice-mephit">Ice Mephit</a></li><li><a href="monsters-a-z/m.html#magma-mephit">Magma Mephit</a></li><li><a href="monsters-a-z/m.html#steam-mephit">Steam Mephit</a></li></ul></details></li><li><a href="monsters-a-z/m.html#merfolk-skirmisher">Merfolk Skirmisher</a></li><li><a href="monsters-a-z/m.html#merrow">Merrow</a></li><li><a href="monsters-a-z/m.html#mimic">Mimic</a></li><li><a href="monsters-a-z/m.html#minotaur-of-baphomet">Minotaur of Baphomet</a></li><li><a href="monsters-a-z/m.html#mummies">Mummies</a><details><summary aria-label="Mummies"></summary><ul><li><a href="monsters-a-z/m.html#mummy">Mummy</a></li><li><a href="monsters-a-z/m.html#mummy-lord">Mummy Lord</a></li></ul></details></li><li><a href="monsters-a-z/n.html#nalfeshnee">Nalfeshnee</a></li><li><a href="monsters-a-z/n.html#night-hag">Night Hag</a></li><li><a href="monsters-a-z/n.html#nightmare">Nightmare</a></li><li><a href="monsters-a-z/n.html#noble">Noble</a></li><li><a href="monsters-a-z/o.html#ochre-jelly">Ochre Jelly</a></li><li><a href="monsters-a-z/o.html#ogre">Ogre</a></li><li><a href="monsters-a-z/o.html#oni">Oni</a></li><li><a href="monsters-a-z/o.html#otyugh">Otyugh</a></li><li><a href="monsters-a-z/o.html#owlbear">Owlbear</a></li><li><a href="monsters-a-z/p.html#pegasus">Pegasus</a></li><li><a href="monsters-a-z/p.html#phase-spider">Phase Spider</a></li><li><a href="monsters-a-z/p.html#pirates">Pirates</a><details><summary aria-label="Pirates"></summary><ul><li><a href="monsters-a-z/p.html#pirate">Pirate</a></li><li><a href="monsters-a-z/p.html#pirate-captain">Pirate Captain</a></li></ul></details></li><li><a href="monsters-a-z/p.html#pit-fiend">Pit Fiend</a></li><li><a href="monsters-a-z/p.html#planetar">Planetar</a></li><li><a href="monsters-a-z/p.html#priests">Priests</a><details><summary aria-label="Priests"></summary><ul><li><a href="monsters-a-z/p.html#priest-acolyte">Priest Acolyte</a></li><li><a href="monsters-a-z/p.html#priest">Priest</a></li></ul></details></li><li><a href="monsters-a-z/p.html#pseudodragon">Pseudodragon</a></li><li><a href="monsters-a-z/p.html#purple-worm">Purple Worm</a></li><li><a href="monsters-a-z/q.html#quasit">Quasit</a></li><li><a href="monsters-a-z/r.html#rakshasa">Rakshasa</a></li><li><a href="monsters-a-z/r.html#red-dragons">Red Dragons</a><details><summary aria-label="Red Dragons"></summary><ul><li><a href="monsters-a-z/r.html#red-dragon-wyrmling">Red Dragon Wyrmling</a></li><li><a href="monsters-a-z/r.html#young-red-dragon">Young Red Dragon</a></li><li><a href="monsters-a-z/r.html#adult-red-dragon">Adult Red Dragon</a></li><li><a href="monsters-a-z/r.html#ancient-red-dragon">Ancient Red Dragon</a></li></ul></details></li><li><a href="monsters-a-z/r.html#remorhaz">Remorhaz</a></li><li><a href="monsters-a-z/r.html#roc">Roc</a></li><li><a href="monsters-a-z/r.html#roper">Roper</a></li><li><a href="monsters-a-z/r.html#rust-monster">Rust Monster</a></li><li><a href="monsters-a-z/s.html#sahuagin-warrior">Sahuagin Warrior</a></li><li><a href="monsters-a-z/s.html#salamander">Salamander</a></li><li><a href="monsters-a-z/s.html#satyr">Satyr</a></li><li><a href="monsters-a-z/s.html#scout">Scout</a></li><li><a href="monsters-a-z/s.html#sea-hag">Sea Hag</a></li><li><a href="monsters-a-z/s.html#shadow">Shadow</a></li><li><a href="monsters-a-z/s.html#shambling-mound">Shambling Mound</a></li><li><a href="monsters-a-z/s.html#shield-guardian">Shield Guardian</a></li><li><a href="monsters-a-z/s.html#silver-dragons">Silver Dragons</a><details><summary aria-label="Silver Dragons"></summary><ul><li><a href="monsters-a-z/s.html#silver-dragon-wyrmling">Silver Dragon Wyrmling</a></li><li><a href="monsters-a-z/s.html#young-silver-dragon">Young Silver Dragon</a></li><li><a href="monsters-a-z/s.html#adult-silver-dragon">Adult Silver Dragon</a></li><li><a href="monsters-a-z/s.html#ancient-silver-dragon">Ancient Silver Dragon</a></li></ul></details></li><li><a href="monsters-a-z/s.html#skeletons">Skeletons</a><details><summary aria-label="Skeletons"></summary><ul><li><a href="monsters-a-z/s.html#skeleton">Skeleton</a></li><li><a href="monsters-a-z/s.html#warhorse-skeleton">Warhorse Skeleton</a></li><li><a href="monsters-a-z/s.html#minotaur-skeleton">Minotaur Skeleton</a></li></ul></details></li><li><a href="monsters-a-z/s.html#solar">Solar</a></li><li><a href="monsters-a-z/s.html#specter">Specter</a></li><li><a href="monsters-a-z/s.html#sphinxes">Sphinxes</a><details><summary aria-label="Sphinxes"></summary><ul><li><a href="monsters-a-z/s.html#sphinx-of-wonder">Sphinx of Wonder</a></li><li><a href="monsters-a-z/s.html#sphinx-of-lore">Sphinx of Lore</a></li><li><a href="monsters-a-z/s.html#sphinx-of-valor">Sphinx of Valor</a></li></ul></details></li><li><a href="monsters-a-z/s.html#spirit-naga">Spirit Naga</a></li><li><a href="monsters-a-z/s.html#sprite">Sprite</a></li><li><a href="monsters-a-z/s.html#spy">Spy</a></li><li><a href="monsters-a-z/s.html#stirge">Stirge</a></li><li><a href="monsters-a-z/s.html#stone-giant">Stone Giant</a></li><li><a href="monsters-a-z/s.html#stone-golem">Stone Golem</a></li><li><a href="monsters-a-z/s.html#storm-giant">Storm Giant</a></li><li><a href="monsters-a-z/s.html#succubus">Succubus</a></li><li><a href="monsters-a-z/t.html#tarrasque">Tarrasque</a></li><li><a href="monsters-a-z/t.html#toughs">Toughs</a><details><summary aria-label="Toughs"></summary><ul><li><a href="monsters-a-z/t.html#tough">Tough</a></li><li><a href="monsters-a-z/t.html#tough-boss">Tough Boss</a></li></ul></details></li><li><a href="monsters-a-z/t.html#treant">Treant</a></li><li><a href="monsters-a-z/t.html#troll">Troll</a></li><li><a href="monsters-a-z/t.html#troll-limb">Troll Limb</a></li><li><a href="monsters-a-z/u.html#unicorn">Unicorn</a></li><li><a href="monsters-a-z/v.html#vampires">Vampires</a><details><summary aria-label="Vampires"></summary><ul><li><a href="monsters-a-z/v.html#vampire-familiar">Vampire Familiar</a></li><li><a href="monsters-a-z/v.html#vampire-spawn">Vampire Spawn</a></li><li><a href="monsters-a-z/v.html#vampire">Vampire</a></li></ul></details></li><li><a href="monsters-a-z/v.html#vrock">Vrock</a></li><li><a href="monsters-a-z/w.html#warriors">Warriors</a></li><li><a href="monsters-a-z/w.html#warrior-infantry">Warrior Infantry</a></li><li><a href="monsters-a-z/w.html#warrior-veteran">Warrior Veteran</a></li><li><a href="monsters-a-z/w.html#water-elemental">Water Elemental</a></li><li><a href="monsters-a-z/w.html#werebear">Werebear</a></li><li><a href="monsters-a-z/w.html#wereboar">Wereboar</a></li><li><a href="monsters-a-z/w.html#wererat">Wererat</a></li><li><a href="monsters-a-z/w.html#weretiger">Weretiger</a></li><li><a href="monsters-a-z/w.html#werewolf">Werewolf</a></li><li><a href="monsters-a-z/w.html#white-dragons">White Dragons</a><details><summary aria-label="White Dragons"></summary><ul><li><a href="monsters-a-z/w.html#white-dragon-wyrmling">White Dragon Wyrmling</a></li><li><a href="monsters-a-z/w.html#young-white-dragon">Young White Dragon</a></li><li><a href="monsters-a-z/w.html#adult-white-dragon">Adult White Dragon</a></li><li><a href="monsters-a-z/w.html#ancient-white-dragon">Ancient White Dragon</a></li></ul></details></li><li><a href="monsters-a-z/w.html#wight">Wight</a></li><li><a href="monsters-a-z/w.html#will-o-wisp">Will-o’-Wisp</a></li><li><a href="monsters-a-z/w.html#winter-wolf">Winter Wolf</a></li><li><a href="monsters-a-z/w.html#worg">Worg</a></li><li><a href="monsters-a-z/w.html#wraith">Wraith</a></li><li><a href="monsters-a-z/w.html#wyvern">Wyvern</a></li><li><a href="monsters-a-z/x.html#xorn">Xorn</a></li><li><a href="monsters-a-z/z.html#zombies">Zombies</a><details><summary aria-label="Zombies"></summary><ul><li><a href="monsters-a-z/z.html#zombie">Zombie</a></li><li><a href="monsters-a-z/z.html#ogre-zombie">Ogre Zombie</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="animals.html">Animals</a><details><summary aria-label="Animals"></summary><ul><li><ul class="letters"><li class="browse"><a href="index-of-stat-blocks.html#source=animals">Browse Animals</a></li><li><a href="animals/a.html">A</a></li><li><a href="animals/b.html">B</a></li><li><a href="animals/c.html">C</a></li><li><a href="animals/d.html">D</a></li><li><a href="animals/e.html">E</a></li><li><a href="animals/f.html">F</a></li><li><a href="animals/g.html">G</a></li><li><a href="animals/h.html">H</a></li><li><a href="animals/j.html">J</a></li><li><a href="animals/k.html">K</a></li><li><a href="animals/l.html">L</a></li><li><a href="animals/m.html">M</a></li><li><a href="animals/o.html">O</a></li><li><a href="animals/p.html">P</a></li><li><a href="animals/r.html">R</a></li><li><a href="animals/s.html">S</a></li><li><a href="animals/t.html">T</a></li><li><a href="animals/v.html">V</a></li><li><a href="animals/w.html">W</a></li></ul></li><li><a href="animals/a.html#allosaurus">Allosaurus</a></li><li><a href="animals/a.html#ankylosaurus">Ankylosaurus</a></li><li><a href="animals/a.html#ape">Ape</a></li><li><a href="animals/a.html#archelon">Archelon</a></li><li><a href="animals/b.html#baboon">Baboon</a></li><li><a href="animals/b.html#badger">Badger</a></li><li><a href="animals/b.html#bat">Bat</a></li><li><a href="animals/b.html#black-bear">Black Bear</a></li><li><a href="animals/b.html#blood-hawk">Blood Hawk</a></li><li><a href="animals/b.html#boar">Boar</a></li><li><a href="animals/b.html#brown-bear">Brown Bear</a></li><li><a href="animals/c.html#camel">Camel</a></li><li><a href="animals/c.html#cat">Cat</a></li><li><a href="animals/c.html#constrictor-snake">Constrictor Snake</a></li><li><a href="animals/c.html#crab">Crab</a></li><li><a href="animals/c.html#crocodile">Crocodile</a></li><li><a href="animals/d.html#deer">Deer</a></li><li><a href="animals/d.html#dire-wolf">Dire Wolf</a></li><li><a href="animals/d.html#draft-horse">Draft Horse</a></li><li><a href="animals/e.html#eagle">Eagle</a></li><li><a href="animals/e.html#elephant">Elephant</a></li><li><a href="animals/e.html#elk">Elk</a></li><li><a href="animals/f.html#flying-snake">Flying Snake</a></li><li><a href="animals/f.html#frog">Frog</a></li><li><a href="animals/g.html#giant-ape">Giant Ape</a></li><li><a href="animals/g.html#giant-badger">Giant Badger</a></li><li><a href="animals/g.html#giant-bat">Giant Bat</a></li><li><a href="animals/g.html#giant-boar">Giant Boar</a></li><li><a href="animals/g.html#giant-centipede">Giant Centipede</a></li><li><a href="animals/g.html#giant-constrictor-snake">Giant Constrictor Snake</a></li><li><a href="animals/g.html#giant-crab">Giant Crab</a></li><li><a href="animals/g.html#giant-crocodile">Giant Crocodile</a></li><li><a href="animals/g.html#giant-eagle">Giant Eagle</a></li><li><a href="animals/g.html#giant-elk">Giant Elk</a></li><li><a href="animals/g.html#giant-fire-beetle">Giant Fire Beetle</a></li><li><a href="animals/g.html#giant-frog">Giant Frog</a></li><li><a href="animals/g.html#giant-goat">Giant Goat</a></li><li><a href="animals/g.html#giant-hyena">Giant Hyena</a></li><li><a href="animals/g.html#giant-lizard">Giant Lizard</a></li><li><a href="animals/g.html#giant-octopus">Giant Octopus</a></li><li><a href="animals/g.html#giant-owl">Giant Owl</a></li><li><a href="animals/g.html#giant-rat">Giant Rat</a></li><li><a href="animals/g.html#giant-scorpion">Giant Scorpion</a></li><li><a href="animals/g.html#giant-seahorse">Giant Seahorse</a></li><li><a href="animals/g.html#giant-shark">Giant Shark</a></li><li><a href="animals/g.html#giant-spider">Giant Spider</a></li><li><a href="animals/g.html#giant-toad">Giant Toad</a></li><li><a href="animals/g.html#giant-venomous-snake">Giant Venomous Snake</a></li><li><a href="animals/g.html#giant-vulture">Giant Vulture</a></li><li><a href="animals/g.html#giant-wasp">Giant Wasp</a></li><li><a href="animals/g.html#giant-weasel">Giant Weasel</a></li><li><a href="animals/g.html#giant-wolf-spider">Giant Wolf Spider</a></li><li><a href="animals/g.html#goat">Goat</a></li><li><a href="animals/h.html#hawk">Hawk</a></li><li><a href="animals/h.html#hippopotamus">Hippopotamus</a></li><li><a href="animals/h.html#hunter-shark">Hunter Shark</a></li><li><a href="animals/h.html#hyena">Hyena</a></li><li><a href="animals/j.html#jackal">Jackal</a></li><li><a href="animals/k.html#killer-whale">Killer Whale</a></li><li><a href="animals/l.html#lion">Lion</a></li><li><a href="animals/l.html#lizard">Lizard</a></li><li><a href="animals/m.html#mammoth">Mammoth</a></li><li><a href="animals/m.html#mastiff">Mastiff</a></li><li><a href="animals/m.html#mule">Mule</a></li><li><a href="animals/o.html#octopus">Octopus</a></li><li><a href="animals/o.html#owl">Owl</a></li><li><a href="animals/p.html#panther">Panther</a></li><li><a href="animals/p.html#piranha">Piranha</a></li><li><a href="animals/p.html#plesiosaurus">Plesiosaurus</a></li><li><a href="animals/p.html#polar-bear">Polar Bear</a></li><li><a href="animals/p.html#pony">Pony</a></li><li><a href="animals/p.html#pteranodon">Pteranodon</a></li><li><a href="animals/r.html#rat">Rat</a></li><li><a href="animals/r.html#raven">Raven</a></li><li><a href="animals/r.html#reef-shark">Reef Shark</a></li><li><a href="animals/r.html#rhinoceros">Rhinoceros</a></li><li><a href="animals/r.html#riding-horse">Riding Horse</a></li><li><a href="animals/s.html#saber-toothed-tiger">Saber-Toothed Tiger</a></li><li><a href="animals/s.html#scorpion">Scorpion</a></li><li><a href="animals/s.html#seahorse">Seahorse</a></li><li><a href="animals/s.html#spider">Spider</a></li><li><a href="animals/s.html#swarm-of-bats">Swarm of Bats</a></li><li><a href="animals/s.html#swarm-of-insects">Swarm of Insects</a></li><li><a href="animals/s.html#swarm-of-piranhas">Swarm of Piranhas</a></li><li><a href="animals/s.html#swarm-of-rats">Swarm of Rats</a></li><li><a href="animals/s.html#swarm-of-ravens">Swarm of Ravens</a></li><li><a href="animals/s.html#swarm-of-venomous-snakes">Swarm of Venomous Snakes</a></li><li><a href="animals/t.html#tiger">Tiger</a></li><li><a href="animals/t.html#triceratops">Triceratops</a></li><li><a href="animals/t.html#tyrannosaurus-rex">Tyrannosaurus Rex</a></li><li><a href="animals/v.html#venomous-snake">Venomous Snake</a></li><li><a href="animals/v.html#vulture">Vulture</a></li><li><a href="animals/w.html#warhorse">Warhorse</a></li><li><a href="animals/w.html#weasel">Weasel</a></li><li><a href="animals/w.html#wolf">Wolf</a></li></ul></details></li>
+<li class="chapter"><a href="index-of-stat-blocks.html">Index of Stat Blocks</a></li>
+</ul>
+</nav>
+<div class="scrim"></div>
+<main id="main" class="main">
+<article class="doc">
+<h1 class="chapter" id="equipment">Equipment</h1>
+<details class="toc-inline">
+<summary>On This Page</summary>
+<ul>
+<li class="lvl-0"><a href="#coins">Coins</a></li>
+<li class="lvl-0"><a href="#weapons">Weapons</a></li>
+<li class="lvl-1"><a href="#weapon-proficiency">Weapon Proficiency</a></li>
+<li class="lvl-1"><a href="#properties">Properties</a></li>
+<li class="lvl-1"><a href="#mastery-properties">Mastery Properties</a></li>
+<li class="lvl-0"><a href="#armor">Armor</a></li>
+<li class="lvl-1"><a href="#armor-training">Armor Training</a></li>
+<li class="lvl-1"><a href="#one-at-a-time">One at a Time</a></li>
+<li class="lvl-0"><a href="#tools">Tools</a></li>
+<li class="lvl-1"><a href="#tool-proficiency">Tool Proficiency</a></li>
+<li class="lvl-1"><a href="#artisans-tools">Artisan’s Tools</a></li>
+<li class="lvl-1"><a href="#other-tools">Other Tools</a></li>
+<li class="lvl-0"><a href="#adventuring-gear">Adventuring Gear</a></li>
+<li class="lvl-0"><a href="#mounts-and-vehicles">Mounts and Vehicles</a></li>
+<li class="lvl-1"><a href="#mounts-and-cargo">Mounts and Cargo</a></li>
+<li class="lvl-1"><a href="#barding">Barding</a></li>
+<li class="lvl-1"><a href="#saddles">Saddles</a></li>
+<li class="lvl-1"><a href="#large-vehicles">Large Vehicles</a></li>
+<li class="lvl-0"><a href="#lifestyle-expenses">Lifestyle Expenses</a></li>
+<li class="lvl-1"><a href="#wretched-free">Wretched (Free)</a></li>
+<li class="lvl-1"><a href="#squalid-1-sp-per-day">Squalid (1 SP per Day)</a></li>
+<li class="lvl-1"><a href="#poor-2-sp-per-day">Poor (2 SP per Day)</a></li>
+<li class="lvl-1"><a href="#modest-1-gp-per-day">Modest (1 GP per Day)</a></li>
+<li class="lvl-1"><a href="#comfortable-2-gp-per-day">Comfortable (2 GP per Day)</a></li>
+<li class="lvl-1"><a href="#wealthy-4-gp-per-day">Wealthy (4 GP per Day)</a></li>
+<li class="lvl-1"><a href="#aristocratic-10-gp-per-day">Aristocratic (10 GP per Day)</a></li>
+<li class="lvl-0"><a href="#food-drink-and-lodging">Food, Drink, and Lodging</a></li>
+<li class="lvl-0"><a href="#hirelings">Hirelings</a></li>
+<li class="lvl-0"><a href="#spellcasting">Spellcasting</a></li>
+<li class="lvl-0"><a href="#magic-items">Magic Items</a></li>
+<li class="lvl-1"><a href="#identifying-a-magic-item">Identifying a Magic Item</a></li>
+<li class="lvl-1"><a href="#attunement">Attunement</a></li>
+<li class="lvl-1"><a href="#wearing-and-wielding-items">Wearing and Wielding Items</a></li>
+<li class="lvl-0"><a href="#crafting-nonmagical-items">Crafting Nonmagical Items</a></li>
+<li class="lvl-1"><a href="#tools-1">Tools</a></li>
+<li class="lvl-1"><a href="#raw-materials">Raw Materials</a></li>
+<li class="lvl-1"><a href="#time">Time</a></li>
+<li class="lvl-0"><a href="#brewing-potions-of-healing">Brewing Potions of Healing</a></li>
+<li class="lvl-0"><a href="#scribing-spell-scrolls">Scribing Spell Scrolls</a></li>
+<li class="lvl-1"><a href="#time-and-cost">Time and Cost</a></li>
+<li class="lvl-1"><a href="#prerequisites-for-the-scribe">Prerequisites for the Scribe</a></li>
+<li class="lvl-1"><a href="#cantrips">Cantrips</a></li>
+</ul>
+</details>
+<h2 id="coins">Coins<a class="anchor" href="#coins" aria-label="Link to this section">#</a></h2>
+<p id="p089-b003">Characters often find coins on their adventures and can spend those coins in shops, inns, and other businesses. Coins come in different denominations based on the relative worth of their material. The Coin Values table lists coins and how much they’re worth relative to the Gold Piece, which is the game’s main coin. For example, 100 Copper Pieces are worth 1 Gold Piece.</p>
+<p id="p089-b004">A coin weighs about a third of an ounce, so fifty coins weigh a pound.</p>
+<div class="t-wrap">
+<table class="t" id="p089-b006">
+<caption id="p089-b005">Coin Values</caption>
+<thead>
+<tr><th scope="col" id="p089-b006.r1c1">Coin</th><th scope="col" class="c" id="p089-b006.r1c2">Value in GP</th></tr>
+</thead>
+<tbody>
+<tr><td id="p089-b006.r2c1">Copper Piece (CP)</td><td class="c" id="p089-b006.r2c2">1/100</td></tr>
+<tr><td id="p089-b006.r3c1">Silver Piece (SP)</td><td class="c" id="p089-b006.r3c2">1/10</td></tr>
+<tr><td id="p089-b006.r4c1">Electrum Piece (EP)</td><td class="c" id="p089-b006.r4c2">1/2</td></tr>
+<tr><td id="p089-b006.r5c1">Gold Piece (GP)</td><td class="c" id="p089-b006.r5c2">1</td></tr>
+<tr><td id="p089-b006.r6c1">Platinum Piece (PP)</td><td class="c" id="p089-b006.r6c2">10</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="weapons">Weapons<a class="anchor" href="#weapons" aria-label="Link to this section">#</a></h2>
+<p id="p089-b008">The Weapons table in this section shows the game’s main weapons. The table lists the cost and weight of each weapon, as well as the following details:</p>
+<p class="hang" id="p089-b009"><strong>Category.</strong> Every weapon falls into a category: Simple or Martial. Weapon proficiencies are usually tied to one of these categories. For example, you might have proficiency with Simple weapons.</p>
+<p class="hang" id="p089-b010"><strong>Melee or Ranged.</strong> A weapon is classified as either Melee or Ranged. A Melee weapon is used to attack a target within 5 feet, whereas a Ranged weapon is used to attack at a greater distance.</p>
+<p class="hang" id="p089-b011"><strong>Damage.</strong> The table lists the amount of damage a weapon deals when an attacker hits with it as well as the type of that damage.</p>
+<p class="hang" id="p089-b012"><strong>Properties.</strong> Any properties a weapon has are listed in the Properties column. Each property is defined in the “<a href="#properties">Properties</a>” section.</p>
+<p class="hang" id="p089-b013"><strong>Mastery.</strong> Each weapon has a mastery property, which is defined in the “<a href="#mastery-properties">Mastery Properties</a>” section. To use that property, you must have a feature that lets you use it.</p>
+<div class="t-wrap wide">
+<table class="t" id="p091-b002">
+<caption id="p091-b001">Weapons</caption>
+<thead>
+<tr><th scope="col" id="p091-b002.r1c1">Name</th><th scope="col" id="p091-b002.r1c2">Damage</th><th scope="col" class="w" id="p091-b002.r1c3">Properties</th><th scope="col" id="p091-b002.r1c4">Mastery</th><th scope="col" id="p091-b002.r1c5">Weight</th><th scope="col" id="p091-b002.r1c6">Cost</th></tr>
+</thead>
+<tbody>
+<tr><td colspan="2" id="p091-b002.r2c1"><em>Simple Melee Weapons</em></td><td class="w"></td><td></td><td></td><td></td></tr>
+<tr><td id="p091-b002.r3c1">Club</td><td id="p091-b002.r3c2">1d4 Bludgeoning</td><td class="w" id="p091-b002.r3c3">Light</td><td id="p091-b002.r3c4">Slow</td><td id="p091-b002.r3c5">2 lb.</td><td id="p091-b002.r3c6">1 SP</td></tr>
+<tr><td id="p091-b002.r4c1">Dagger</td><td id="p091-b002.r4c2">1d4 Piercing</td><td class="w" id="p091-b002.r4c3">Finesse, Light, Thrown (Range 20/60)</td><td id="p091-b002.r4c4">Nick</td><td id="p091-b002.r4c5">1 lb.</td><td id="p091-b002.r4c6">2 GP</td></tr>
+<tr><td id="p091-b002.r5c1">Greatclub</td><td id="p091-b002.r5c2">1d8 Bludgeoning</td><td class="w" id="p091-b002.r5c3">Two-Handed</td><td id="p091-b002.r5c4">Push</td><td id="p091-b002.r5c5">10 lb.</td><td id="p091-b002.r5c6">2 SP</td></tr>
+<tr><td id="p091-b002.r6c1">Handaxe</td><td id="p091-b002.r6c2">1d6 Slashing</td><td class="w" id="p091-b002.r6c3">Light, Thrown (Range 20/60)</td><td id="p091-b002.r6c4">Vex</td><td id="p091-b002.r6c5">2 lb.</td><td id="p091-b002.r6c6">5 GP</td></tr>
+<tr><td id="p091-b002.r7c1">Javelin</td><td id="p091-b002.r7c2">1d6 Piercing</td><td class="w" id="p091-b002.r7c3">Thrown (Range 30/120)</td><td id="p091-b002.r7c4">Slow</td><td id="p091-b002.r7c5">2 lb.</td><td id="p091-b002.r7c6">5 SP</td></tr>
+<tr><td id="p091-b002.r8c1">Light Hammer</td><td id="p091-b002.r8c2">1d4 Bludgeoning</td><td class="w" id="p091-b002.r8c3">Light, Thrown (Range 20/60)</td><td id="p091-b002.r8c4">Nick</td><td id="p091-b002.r8c5">2 lb.</td><td id="p091-b002.r8c6">2 GP</td></tr>
+<tr><td id="p091-b002.r9c1">Mace</td><td id="p091-b002.r9c2">1d6 Bludgeoning</td><td class="w" id="p091-b002.r9c3">—</td><td id="p091-b002.r9c4">Sap</td><td id="p091-b002.r9c5">4 lb.</td><td id="p091-b002.r9c6">5 GP</td></tr>
+<tr><td id="p091-b002.r10c1">Quarterstaff</td><td id="p091-b002.r10c2">1d6 Bludgeoning</td><td class="w" id="p091-b002.r10c3">Versatile (1d8)</td><td id="p091-b002.r10c4">Topple</td><td id="p091-b002.r10c5">4 lb.</td><td id="p091-b002.r10c6">2 SP</td></tr>
+<tr><td id="p091-b002.r11c1">Sickle</td><td id="p091-b002.r11c2">1d4 Slashing</td><td class="w" id="p091-b002.r11c3">Light</td><td id="p091-b002.r11c4">Nick</td><td id="p091-b002.r11c5">2 lb.</td><td id="p091-b002.r11c6">1 GP</td></tr>
+<tr><td id="p091-b002.r12c1">Spear</td><td id="p091-b002.r12c2">1d6 Piercing</td><td class="w" id="p091-b002.r12c3">Thrown (Range 20/60), Versatile (1d8)</td><td id="p091-b002.r12c4">Sap</td><td id="p091-b002.r12c5">3 lb.</td><td id="p091-b002.r12c6">1 GP</td></tr>
+<tr><td colspan="2" id="p091-b002.r13c1"><em>Simple Ranged Weapons</em></td><td class="w"></td><td></td><td></td><td></td></tr>
+<tr><td id="p091-b002.r14c1">Dart</td><td id="p091-b002.r14c2">1d4 Piercing</td><td class="w" id="p091-b002.r14c3">Finesse, Thrown (Range 20/60)</td><td id="p091-b002.r14c4">Vex</td><td id="p091-b002.r14c5">1/4 lb.</td><td id="p091-b002.r14c6">5 CP</td></tr>
+<tr><td id="p091-b002.r15c1">Light Crossbow</td><td id="p091-b002.r15c2">1d8 Piercing</td><td class="w" id="p091-b002.r15c3">Ammunition (Range 80/320; Bolt), Loading, Two-Handed</td><td id="p091-b002.r15c4">Slow</td><td id="p091-b002.r15c5">5 lb.</td><td id="p091-b002.r15c6">25 GP</td></tr>
+<tr><td id="p091-b002.r16c1">Shortbow</td><td id="p091-b002.r16c2">1d6 Piercing</td><td class="w" id="p091-b002.r16c3">Ammunition (Range 80/320; Arrow), Two-Handed</td><td id="p091-b002.r16c4">Vex</td><td id="p091-b002.r16c5">2 lb.</td><td id="p091-b002.r16c6">25 GP</td></tr>
+<tr><td id="p091-b002.r17c1">Sling</td><td id="p091-b002.r17c2">1d4 Bludgeoning</td><td class="w" id="p091-b002.r17c3">Ammunition (Range 30/120; Bullet)</td><td id="p091-b002.r17c4">Slow</td><td id="p091-b002.r17c5">—</td><td id="p091-b002.r17c6">1 SP</td></tr>
+<tr><td colspan="2" id="p091-b002.r18c1"><em>Martial Melee Weapons</em></td><td class="w"></td><td></td><td></td><td></td></tr>
+<tr><td id="p091-b002.r19c1">Battleaxe</td><td id="p091-b002.r19c2">1d8 Slashing</td><td class="w" id="p091-b002.r19c3">Versatile (1d10)</td><td id="p091-b002.r19c4">Topple</td><td id="p091-b002.r19c5">4 lb.</td><td id="p091-b002.r19c6">10 GP</td></tr>
+<tr><td id="p091-b002.r20c1">Flail</td><td id="p091-b002.r20c2">1d8 Bludgeoning</td><td class="w" id="p091-b002.r20c3">—</td><td id="p091-b002.r20c4">Sap</td><td id="p091-b002.r20c5">2 lb.</td><td id="p091-b002.r20c6">10 GP</td></tr>
+<tr><td id="p091-b002.r21c1">Glaive</td><td id="p091-b002.r21c2">1d10 Slashing</td><td class="w" id="p091-b002.r21c3">Heavy, Reach, Two-Handed</td><td id="p091-b002.r21c4">Graze</td><td id="p091-b002.r21c5">6 lb.</td><td id="p091-b002.r21c6">20 GP</td></tr>
+<tr><td id="p091-b002.r22c1">Greataxe</td><td id="p091-b002.r22c2">1d12 Slashing</td><td class="w" id="p091-b002.r22c3">Heavy, Two-Handed</td><td id="p091-b002.r22c4">Cleave</td><td id="p091-b002.r22c5">7 lb.</td><td id="p091-b002.r22c6">30 GP</td></tr>
+<tr><td id="p091-b002.r23c1">Greatsword</td><td id="p091-b002.r23c2">2d6 Slashing</td><td class="w" id="p091-b002.r23c3">Heavy, Two-Handed</td><td id="p091-b002.r23c4">Graze</td><td id="p091-b002.r23c5">6 lb.</td><td id="p091-b002.r23c6">50 GP</td></tr>
+<tr><td id="p091-b002.r24c1">Halberd</td><td id="p091-b002.r24c2">1d10 Slashing</td><td class="w" id="p091-b002.r24c3">Heavy, Reach, Two-Handed</td><td id="p091-b002.r24c4">Cleave</td><td id="p091-b002.r24c5">6 lb.</td><td id="p091-b002.r24c6">20 GP</td></tr>
+<tr><td id="p091-b002.r25c1">Lance</td><td id="p091-b002.r25c2">1d10 Piercing</td><td class="w" id="p091-b002.r25c3">Heavy, Reach, Two-Handed (unless mounted)</td><td id="p091-b002.r25c4">Topple</td><td id="p091-b002.r25c5">6 lb.</td><td id="p091-b002.r25c6">10 GP</td></tr>
+<tr><td id="p091-b002.r26c1">Longsword</td><td id="p091-b002.r26c2">1d8 Slashing</td><td class="w" id="p091-b002.r26c3">Versatile (1d10)</td><td id="p091-b002.r26c4">Sap</td><td id="p091-b002.r26c5">3 lb.</td><td id="p091-b002.r26c6">15 GP</td></tr>
+<tr><td id="p091-b002.r27c1">Maul</td><td id="p091-b002.r27c2">2d6 Bludgeoning</td><td class="w" id="p091-b002.r27c3">Heavy, Two-Handed</td><td id="p091-b002.r27c4">Topple</td><td id="p091-b002.r27c5">10 lb.</td><td id="p091-b002.r27c6">10 GP</td></tr>
+<tr><td id="p091-b002.r28c1">Morningstar</td><td id="p091-b002.r28c2">1d8 Piercing</td><td class="w" id="p091-b002.r28c3">—</td><td id="p091-b002.r28c4">Sap</td><td id="p091-b002.r28c5">4 lb.</td><td id="p091-b002.r28c6">15 GP</td></tr>
+<tr><td id="p091-b002.r29c1">Pike</td><td id="p091-b002.r29c2">1d10 Piercing</td><td class="w" id="p091-b002.r29c3">Heavy, Reach, Two-Handed</td><td id="p091-b002.r29c4">Push</td><td id="p091-b002.r29c5">18 lb.</td><td id="p091-b002.r29c6">5 GP</td></tr>
+<tr><td id="p091-b002.r30c1">Rapier</td><td id="p091-b002.r30c2">1d8 Piercing</td><td class="w" id="p091-b002.r30c3">Finesse</td><td id="p091-b002.r30c4">Vex</td><td id="p091-b002.r30c5">2 lb.</td><td id="p091-b002.r30c6">25 GP</td></tr>
+<tr><td id="p091-b002.r31c1">Scimitar</td><td id="p091-b002.r31c2">1d6 Slashing</td><td class="w" id="p091-b002.r31c3">Finesse, Light</td><td id="p091-b002.r31c4">Nick</td><td id="p091-b002.r31c5">3 lb.</td><td id="p091-b002.r31c6">25 GP</td></tr>
+<tr><td id="p091-b002.r32c1">Shortsword</td><td id="p091-b002.r32c2">1d6 Piercing</td><td class="w" id="p091-b002.r32c3">Finesse, Light</td><td id="p091-b002.r32c4">Vex</td><td id="p091-b002.r32c5">2 lb.</td><td id="p091-b002.r32c6">10 GP</td></tr>
+<tr><td id="p091-b002.r33c1">Trident</td><td id="p091-b002.r33c2">1d8 Piercing</td><td class="w" id="p091-b002.r33c3">Thrown (Range 20/60), Versatile (1d10)</td><td id="p091-b002.r33c4">Topple</td><td id="p091-b002.r33c5">4 lb.</td><td id="p091-b002.r33c6">5 GP</td></tr>
+<tr><td id="p091-b002.r34c1">Warhammer</td><td id="p091-b002.r34c2">1d8 Bludgeoning</td><td class="w" id="p091-b002.r34c3">Versatile (1d10)</td><td id="p091-b002.r34c4">Push</td><td id="p091-b002.r34c5">5 lb.</td><td id="p091-b002.r34c6">15 GP</td></tr>
+<tr><td id="p091-b002.r35c1">War Pick</td><td id="p091-b002.r35c2">1d8 Piercing</td><td class="w" id="p091-b002.r35c3">Versatile (1d10)</td><td id="p091-b002.r35c4">Sap</td><td id="p091-b002.r35c5">2 lb.</td><td id="p091-b002.r35c6">5 GP</td></tr>
+<tr><td id="p091-b002.r36c1">Whip</td><td id="p091-b002.r36c2">1d4 Slashing</td><td class="w" id="p091-b002.r36c3">Finesse, Reach</td><td id="p091-b002.r36c4">Slow</td><td id="p091-b002.r36c5">3 lb.</td><td id="p091-b002.r36c6">2 GP</td></tr>
+<tr><td colspan="2" id="p091-b002.r37c1"><em>Martial Ranged Weapons</em></td><td class="w"></td><td></td><td></td><td></td></tr>
+<tr><td id="p091-b002.r38c1">Blowgun</td><td id="p091-b002.r38c2">1 Piercing</td><td class="w" id="p091-b002.r38c3">Ammunition (Range 25/100; Needle), Loading</td><td id="p091-b002.r38c4">Vex</td><td id="p091-b002.r38c5">1 lb.</td><td id="p091-b002.r38c6">10 GP</td></tr>
+<tr><td id="p091-b002.r39c1">Hand Crossbow</td><td id="p091-b002.r39c2">1d6 Piercing</td><td class="w" id="p091-b002.r39c3">Ammunition (Range 30/120; Bolt), Light, Loading</td><td id="p091-b002.r39c4">Vex</td><td id="p091-b002.r39c5">3 lb.</td><td id="p091-b002.r39c6">75 GP</td></tr>
+<tr><td id="p091-b002.r40c1">Heavy Crossbow</td><td id="p091-b002.r40c2">1d10 Piercing</td><td class="w" id="p091-b002.r40c3">Ammunition (Range 100/400; Bolt), Heavy, Loading, Two-Handed</td><td id="p091-b002.r40c4">Push</td><td id="p091-b002.r40c5">18 lb.</td><td id="p091-b002.r40c6">50 GP</td></tr>
+<tr><td id="p091-b002.r41c1">Longbow</td><td id="p091-b002.r41c2">1d8 Piercing</td><td class="w" id="p091-b002.r41c3">Ammunition (Range 150/600; Arrow), Heavy, Two-Handed</td><td id="p091-b002.r41c4">Slow</td><td id="p091-b002.r41c5">2 lb.</td><td id="p091-b002.r41c6">50 GP</td></tr>
+<tr><td id="p091-b002.r42c1">Musket</td><td id="p091-b002.r42c2">1d12 Piercing</td><td class="w" id="p091-b002.r42c3">Ammunition (Range 40/120; Bullet), Loading, Two-Handed</td><td id="p091-b002.r42c4">Slow</td><td id="p091-b002.r42c5">10 lb.</td><td id="p091-b002.r42c6">500 GP</td></tr>
+<tr><td id="p091-b002.r43c1">Pistol</td><td id="p091-b002.r43c2">1d10 Piercing</td><td class="w" id="p091-b002.r43c3">Ammunition (Range 30/90; Bullet), Loading</td><td id="p091-b002.r43c4">Vex</td><td id="p091-b002.r43c5">3 lb.</td><td id="p091-b002.r43c6">250 GP</td></tr>
+</tbody>
+</table>
+</div>
+<aside class="sidebar" id="p089-b014">
+<h5 class="sidebar-title" id="selling-equipment">Selling Equipment</h5>
+<p id="p089-b014.sd2">Equipment fetches half its cost when sold. In contrast, trade goods and valuables—like gems and art objects—retain their full value in the marketplace. “<a href="magic-items.html">Magic Items</a>” has prices for magic items.</p>
+</aside>
+<h3 id="weapon-proficiency">Weapon Proficiency<a class="anchor" href="#weapon-proficiency" aria-label="Link to this section">#</a></h3>
+<p id="p089-b016">Anyone can wield a weapon, but you must have proficiency with it to add your Proficiency Bonus to an attack roll you make with it. A player character’s features can provide weapon proficiencies. A monster is proficient with any weapon in its stat block.</p>
+<h3 id="properties">Properties<a class="anchor" href="#properties" aria-label="Link to this section">#</a></h3>
+<p id="p089-b018">Here are definitions of the properties in the Properties column of the Weapons table.</p>
+<h4 id="ammunition">Ammunition<a class="anchor" href="#ammunition" aria-label="Link to this section">#</a></h4>
+<p id="p089-b020">You can use a weapon that has the Ammunition property to make a ranged attack only if you have ammunition to fire from it. The type of ammunition required is specified with the weapon’s range. Each attack expends one piece of ammunition. Drawing the ammunition is part of the attack (you need a free hand to load a one-handed weapon). After a fight, you can spend 1 minute to recover half the ammunition (round down) you used in the fight; the rest is lost.</p>
+<h4 id="finesse">Finesse<a class="anchor" href="#finesse" aria-label="Link to this section">#</a></h4>
+<p id="p089-b022">When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.</p>
+<h4 id="heavy">Heavy<a class="anchor" href="#heavy" aria-label="Link to this section">#</a></h4>
+<p id="p089-b024">You have Disadvantage on attack rolls with a Heavy weapon if it’s a Melee weapon and your Strength score isn’t at least 13 or if it’s a Ranged weapon and your Dexterity score isn’t at least 13.</p>
+<h4 id="light">Light<a class="anchor" href="#light" aria-label="Link to this section">#</a></h4>
+<p id="p089-b026">When you take the Attack action on your turn and attack with a Light weapon, you can make one extra attack as a Bonus Action later on the same turn. That extra attack must be made with a different Light weapon, and you don’t add your ability modifier to the extra attack’s damage unless that modifier is negative. For example, you can attack with a Shortsword in one hand and a Dagger in the other using the Attack action and a Bonus Action, but you don’t add your Strength or Dexterity modifier to the damage roll of the Bonus Action unless that modifier is negative.</p>
+<h4 id="loading">Loading<a class="anchor" href="#loading" aria-label="Link to this section">#</a></h4>
+<p id="p090-b002">You can fire only one piece of ammunition from a Loading weapon when you use an action, a Bonus Action, or a Reaction to fire it, regardless of the number of attacks you can normally make.</p>
+<h4 id="range">Range<a class="anchor" href="#range" aria-label="Link to this section">#</a></h4>
+<p id="p090-b004">A Range weapon has a range in parentheses after the Ammunition or Thrown property. The range lists two numbers. The first is the weapon’s normal range in feet, and the second is the weapon’s long range. When attacking a target beyond normal range, you have Disadvantage on the attack roll. You can’t attack a target beyond the long range.</p>
+<h4 id="reach">Reach<a class="anchor" href="#reach" aria-label="Link to this section">#</a></h4>
+<p id="p090-b006">A Reach weapon adds 5 feet to your reach when you attack with it, as well as when determining your reach for Opportunity Attacks with it.</p>
+<h4 id="thrown">Thrown<a class="anchor" href="#thrown" aria-label="Link to this section">#</a></h4>
+<p id="p090-b008">If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack and damage rolls that you use for a melee attack with that weapon.</p>
+<h4 id="two-handed">Two-Handed<a class="anchor" href="#two-handed" aria-label="Link to this section">#</a></h4>
+<p id="p090-b010">A Two-Handed weapon requires two hands when you attack with it.</p>
+<h4 id="versatile">Versatile<a class="anchor" href="#versatile" aria-label="Link to this section">#</a></h4>
+<p id="p090-b012">A Versatile weapon can be used with one or two hands. A damage value in parentheses appears with the property. The weapon deals that damage when used with two hands to make a melee attack.</p>
+<h3 id="mastery-properties">Mastery Properties<a class="anchor" href="#mastery-properties" aria-label="Link to this section">#</a></h3>
+<p id="p090-b014">Each weapon has a mastery property, which is usable only by a character who has a feature, such as Weapon Mastery, that unlocks the property for the character. The properties are defined below.</p>
+<aside class="sidebar" id="p090-b015">
+<h5 class="sidebar-title" id="improvised-weapons">Improvised Weapons</h5>
+<p id="p090-b015.sd2">If you use an object—such as a table leg, frying pan, or bottle—as a makeshift weapon, see “<a href="rules-glossary/i.html#improvised-weapons">Improvised Weapons</a>” in “<a href="rules-glossary.html">Rules Glossary</a>.” Also see those rules if you wield a weapon in an unusual way, such as using a Ranged weapon to make a melee attack.</p>
+</aside>
+<h4 id="cleave">Cleave<a class="anchor" href="#cleave" aria-label="Link to this section">#</a></h4>
+<p id="p090-b017">If you hit a creature with a melee attack roll using this weapon, you can make a melee attack roll with the weapon against a second creature within 5 feet of the first that is also within your reach. On a hit, the second creature takes the weapon’s damage, but don’t add your ability modifier to that damage unless that modifier is negative. You can make this extra attack only once per turn.</p>
+<h4 id="graze">Graze<a class="anchor" href="#graze" aria-label="Link to this section">#</a></h4>
+<p id="p090-b019">If your attack roll with this weapon misses a creature, you can deal damage to that creature equal to the ability modifier you used to make the attack roll. This damage is the same type dealt by the weapon, and the damage can be increased only by increasing the ability modifier.</p>
+<h4 id="nick">Nick<a class="anchor" href="#nick" aria-label="Link to this section">#</a></h4>
+<p id="p090-b021">When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.</p>
+<h4 id="push">Push<a class="anchor" href="#push" aria-label="Link to this section">#</a></h4>
+<p id="p090-b023">If you hit a creature with this weapon, you can push the creature up to 10 feet straight away from yourself if it is Large or smaller.</p>
+<h4 id="sap">Sap<a class="anchor" href="#sap" aria-label="Link to this section">#</a></h4>
+<p id="p090-b025">If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.</p>
+<h4 id="slow">Slow<a class="anchor" href="#slow" aria-label="Link to this section">#</a></h4>
+<p id="p090-b027">If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn. If the creature is hit more than once by weapons that have this property, the Speed reduction doesn’t exceed 10 feet.</p>
+<h4 id="topple">Topple<a class="anchor" href="#topple" aria-label="Link to this section">#</a></h4>
+<p id="p090-b029">If you hit a creature with this weapon, you can force the creature to make a Constitution saving throw (DC 8 plus the ability modifier used to make the attack roll and your Proficiency Bonus). On a failed save, the creature has the Prone condition.</p>
+<h4 id="vex">Vex<a class="anchor" href="#vex" aria-label="Link to this section">#</a></h4>
+<p id="p090-b031">If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before the end of your next turn.</p>
+<h2 id="armor">Armor<a class="anchor" href="#armor" aria-label="Link to this section">#</a></h2>
+<p id="p092-b002">The Armor table lists the game’s main armor. The table includes the cost and weight of armor, as well as the following details:</p>
+<p class="hang" id="p092-b003"><strong>Category.</strong> Every type of armor falls into a category: Light, Medium, or Heavy. The category determines how long it takes to don or doff the armor (as shown in the table).</p>
+<p class="hang" id="p092-b004"><strong>Armor Class (AC).</strong> The table’s Armor Class column tells you what your base AC is when you wear a type of armor. For example, if you wear Leather Armor, your base AC is 11 plus your Dexterity modifier, whereas your AC is 16 in Chain Mail.</p>
+<p class="hang" id="p092-b005"><strong>Strength.</strong> If the table shows a Strength score in the Strength column for an armor type, that armor reduces the wearer’s speed by 10 feet unless the wearer has a Strength score equal to or higher than the listed score.</p>
+<p class="hang" id="p092-b006"><strong>Stealth.</strong> If the table shows “<a href="rules-glossary/d.html#disadvantage">Disadvantage</a>” in the Stealth column for an armor type, the wearer has Disadvantage on Dexterity (Stealth) checks.</p>
+<div class="t-wrap wide">
+<table class="t" id="p092-b016">
+<caption id="p092-b015">Armor</caption>
+<thead>
+<tr><th scope="col" id="p092-b016.r1c1">Armor</th><th scope="col" id="p092-b016.r1c2">Armor Class (AC)</th><th scope="col" id="p092-b016.r1c3">Strength</th><th scope="col" id="p092-b016.r1c4">Stealth</th><th scope="col" id="p092-b016.r1c5">Weight</th><th scope="col" id="p092-b016.r1c6">Cost</th></tr>
+</thead>
+<tbody>
+<tr><td colspan="2" id="p092-b016.r2c1"><em>Light Armor (1 Minute to Don or Doff)</em></td><td></td><td></td><td></td><td></td></tr>
+<tr><td id="p092-b016.r3c1">Padded Armor</td><td id="p092-b016.r3c2">11 + Dex modifier</td><td id="p092-b016.r3c3">—</td><td id="p092-b016.r3c4">Disadvantage</td><td id="p092-b016.r3c5">8 lb.</td><td id="p092-b016.r3c6">5 GP</td></tr>
+<tr><td id="p092-b016.r4c1">Leather Armor</td><td id="p092-b016.r4c2">11 + Dex modifier</td><td id="p092-b016.r4c3">—</td><td id="p092-b016.r4c4">—</td><td id="p092-b016.r4c5">10 lb.</td><td id="p092-b016.r4c6">10 GP</td></tr>
+<tr><td id="p092-b016.r5c1">Studded Leather Armor</td><td id="p092-b016.r5c2">12 + Dex modifier</td><td id="p092-b016.r5c3">—</td><td id="p092-b016.r5c4">—</td><td id="p092-b016.r5c5">13 lb.</td><td id="p092-b016.r5c6">45 GP</td></tr>
+<tr><td colspan="2" id="p092-b016.r6c1"><em>Medium Armor (5 Minutes to Don and 1 Minute to Doff)</em></td><td></td><td></td><td></td><td></td></tr>
+<tr><td id="p092-b016.r7c1">Hide Armor</td><td id="p092-b016.r7c2">12 + Dex modifier (max 2)</td><td id="p092-b016.r7c3">—</td><td id="p092-b016.r7c4">—</td><td id="p092-b016.r7c5">12 lb.</td><td id="p092-b016.r7c6">10 GP</td></tr>
+<tr><td id="p092-b016.r8c1">Chain Shirt</td><td id="p092-b016.r8c2">13 + Dex modifier (max 2)</td><td id="p092-b016.r8c3">—</td><td id="p092-b016.r8c4">—</td><td id="p092-b016.r8c5">20 lb.</td><td id="p092-b016.r8c6">50 GP</td></tr>
+<tr><td id="p092-b016.r9c1">Scale Mail</td><td id="p092-b016.r9c2">14 + Dex modifier (max 2)</td><td id="p092-b016.r9c3">—</td><td id="p092-b016.r9c4">Disadvantage</td><td id="p092-b016.r9c5">45 lb.</td><td id="p092-b016.r9c6">50 GP</td></tr>
+<tr><td id="p092-b016.r10c1">Breastplate</td><td id="p092-b016.r10c2">14 + Dex modifier (max 2)</td><td id="p092-b016.r10c3">—</td><td id="p092-b016.r10c4">—</td><td id="p092-b016.r10c5">20 lb.</td><td id="p092-b016.r10c6">400 GP</td></tr>
+<tr><td id="p092-b016.r11c1">Half Plate Armor</td><td id="p092-b016.r11c2">15 + Dex modifier (max 2)</td><td id="p092-b016.r11c3">—</td><td id="p092-b016.r11c4">Disadvantage</td><td id="p092-b016.r11c5">40 lb.</td><td id="p092-b016.r11c6">750 GP</td></tr>
+<tr><td colspan="2" id="p092-b016.r12c1"><em>Heavy Armor (10 Minutes to Don and 5 Minutes to Doff)</em></td><td></td><td></td><td></td><td></td></tr>
+<tr><td id="p092-b016.r13c1">Ring Mail</td><td id="p092-b016.r13c2">14</td><td id="p092-b016.r13c3">—</td><td id="p092-b016.r13c4">Disadvantage</td><td id="p092-b016.r13c5">40 lb.</td><td id="p092-b016.r13c6">30 GP</td></tr>
+<tr><td id="p092-b016.r14c1">Chain Mail</td><td id="p092-b016.r14c2">16</td><td id="p092-b016.r14c3">Str 13</td><td id="p092-b016.r14c4">Disadvantage</td><td id="p092-b016.r14c5">55 lb.</td><td id="p092-b016.r14c6">75 GP</td></tr>
+<tr><td id="p092-b016.r15c1">Splint Armor</td><td id="p092-b016.r15c2">17</td><td id="p092-b016.r15c3">Str 15</td><td id="p092-b016.r15c4">Disadvantage</td><td id="p092-b016.r15c5">60 lb.</td><td id="p092-b016.r15c6">200 GP</td></tr>
+<tr><td id="p092-b016.r16c1">Plate Armor</td><td id="p092-b016.r16c2">18</td><td id="p092-b016.r16c3">Str 15</td><td id="p092-b016.r16c4">Disadvantage</td><td id="p092-b016.r16c5">65 lb.</td><td id="p092-b016.r16c6">1,500 GP</td></tr>
+<tr><td colspan="2" id="p092-b016.r17c1"><em>Shield (Utilize Action to Don or Doff)</em></td><td></td><td></td><td></td><td></td></tr>
+<tr><td id="p092-b016.r18c1">Shield</td><td id="p092-b016.r18c2">+2</td><td id="p092-b016.r18c3">—</td><td id="p092-b016.r18c4">—</td><td id="p092-b016.r18c5">6 lb.</td><td id="p092-b016.r18c6">10 GP</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="armor-training">Armor Training<a class="anchor" href="#armor-training" aria-label="Link to this section">#</a></h3>
+<p id="p092-b008">Anyone can don armor or hold a Shield, but only those with training can use them effectively, as explained below. A character’s class and other features determine the character’s armor training. A monster has training with any armor in its stat block.</p>
+<h4 id="light-medium-or-heavy-armor">Light, Medium, or Heavy Armor<a class="anchor" href="#light-medium-or-heavy-armor" aria-label="Link to this section">#</a></h4>
+<p id="p092-b010">If you wear Light, Medium, or Heavy armor and lack training with it, you have Disadvantage on any D20 Test that involves Strength or Dexterity, and you can’t cast spells.</p>
+<h4 id="shield">Shield<a class="anchor" href="#shield" aria-label="Link to this section">#</a></h4>
+<p id="p092-b012">You gain the Armor Class benefit of a Shield only if you have training with it.</p>
+<h3 id="one-at-a-time">One at a Time<a class="anchor" href="#one-at-a-time" aria-label="Link to this section">#</a></h3>
+<p id="p092-b014">A creature can wear only one suit of armor at a time and wield only one Shield at a time.</p>
+<h2 id="tools">Tools<a class="anchor" href="#tools" aria-label="Link to this section">#</a></h2>
+<p id="p093-b002">A tool helps you make specialized ability checks, craft certain items, or both. A tool’s description includes the tool’s cost and weight, as well as the following entries:</p>
+<p class="hang" id="p093-b003"><strong>Ability.</strong> This entry lists the ability to use when making an ability check with the tool.</p>
+<p class="hang" id="p093-b004"><strong>Utilize.</strong> This entry lists things you can do with the tool when you take the Utilize action. You can do one of those things each time you take the action. This entry also provides the DC for the action.</p>
+<p class="hang" id="p093-b005"><strong>Craft.</strong> This entry lists what, if anything, you can craft with the tool. For crafting rules, see “<a href="#crafting-nonmagical-items">Crafting Nonmagical Items</a>,” “<a href="#brewing-potions-of-healing">Brewing Potions of Healing</a>,” and “<a href="#scribing-spell-scrolls">Scribing Spell Scrolls</a>” later in “Equipment.”</p>
+<p class="hang" id="p093-b006"><strong>Variants.</strong> This entry appears if the tool has variants, which are listed. Each requires a separate proficiency.</p>
+<h3 id="tool-proficiency">Tool Proficiency<a class="anchor" href="#tool-proficiency" aria-label="Link to this section">#</a></h3>
+<p id="p093-b008">If you have proficiency with a tool, add your Proficiency Bonus to any ability check you make that uses the tool. If you have proficiency in a skill that’s used with that check, you have Advantage on the check too.</p>
+<p id="p093-b009">Your features might give you proficiency with a tool. A monster has proficiency with any tool in its stat block.</p>
+<h3 id="artisans-tools">Artisan’s Tools<a class="anchor" href="#artisans-tools" aria-label="Link to this section">#</a></h3>
+<p id="p093-b011">Artisan’s Tools are each focused on crafting items and pursuing a trade. Each of these tools requires a separate proficiency.</p>
+<h4 id="alchemists-supplies-50-gp">Alchemist’s Supplies (50 GP)<a class="anchor" href="#alchemists-supplies-50-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p093-b013"><strong>Ability:</strong> Intelligence</p>
+<p class="prop tool" id="p093-b014"><strong>Weight:</strong> 8 lb.</p>
+<p class="prop tool" id="p093-b015"><strong>Utilize:</strong> Identify a substance (DC 15), or start a fire (DC 15)</p>
+<p class="prop tool" id="p093-b016"><strong>Craft:</strong> Acid, Alchemist’s Fire, Component Pouch, Oil, Paper, Perfume</p>
+<h4 id="brewers-supplies-20-gp">Brewer’s Supplies (20 GP)<a class="anchor" href="#brewers-supplies-20-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p093-b018"><strong>Ability:</strong> Intelligence</p>
+<p class="prop tool" id="p093-b019"><strong>Weight:</strong> 9 lb.</p>
+<p class="prop tool" id="p093-b020"><strong>Utilize:</strong> Detect poisoned drink (DC 15), or identify alcohol (DC 10)</p>
+<p class="prop tool" id="p093-b021"><strong>Craft:</strong> Antitoxin</p>
+<h4 id="calligraphers-supplies-10-gp">Calligrapher’s Supplies (10 GP)<a class="anchor" href="#calligraphers-supplies-10-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p093-b023"><strong>Ability:</strong> Dexterity</p>
+<p class="prop tool" id="p093-b024"><strong>Weight:</strong> 5 lb.</p>
+<p class="prop tool" id="p093-b025"><strong>Utilize:</strong> Write text with impressive flourishes that guard against forgery (DC 15)</p>
+<p class="prop tool" id="p093-b026"><strong>Craft:</strong> Ink, <em>Spell Scroll</em></p>
+<h4 id="carpenters-tools-8-gp">Carpenter’s Tools (8 GP)<a class="anchor" href="#carpenters-tools-8-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p093-b028"><strong>Ability:</strong> Strength</p>
+<p class="prop tool" id="p093-b029"><strong>Weight:</strong> 6 lb.</p>
+<p class="prop tool" id="p093-b030"><strong>Utilize:</strong> Seal or pry open a door or container (DC 20)</p>
+<p class="prop tool" id="p093-b031"><strong>Craft:</strong> Club, Greatclub, Quarterstaff, Barrel, Chest, Ladder, Pole, Portable Ram, Torch</p>
+<h4 id="cartographers-tools-15-gp">Cartographer’s Tools (15 GP)<a class="anchor" href="#cartographers-tools-15-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p093-b033"><strong>Ability:</strong> Wisdom</p>
+<p class="prop tool" id="p093-b034"><strong>Weight:</strong> 6 lb.</p>
+<p class="prop tool" id="p093-b035"><strong>Utilize:</strong> Draft a map of a small area (DC 15)</p>
+<p class="prop tool" id="p093-b036"><strong>Craft:</strong> Map</p>
+<h4 id="cobblers-tools-5-gp">Cobbler’s Tools (5 GP)<a class="anchor" href="#cobblers-tools-5-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p093-b038"><strong>Ability:</strong> Dexterity</p>
+<p class="prop tool" id="p093-b039"><strong>Weight:</strong> 5 lb.</p>
+<p class="prop tool" id="p093-b040"><strong>Utilize:</strong> Modify footwear to give Advantage on the wearer’s next Dexterity (Acrobatics) check (DC 10)</p>
+<p class="prop tool" id="p093-b041"><strong>Craft:</strong> Climber’s Kit</p>
+<h4 id="cooks-utensils-1-gp">Cook’s Utensils (1 GP)<a class="anchor" href="#cooks-utensils-1-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p093-b043"><strong>Ability:</strong> Wisdom</p>
+<p class="prop tool" id="p093-b044"><strong>Weight:</strong> 8 lb.</p>
+<p class="prop tool" id="p093-b045"><strong>Utilize:</strong> Improve food’s flavor (DC 10), or detect spoiled or poisoned food (DC 15)</p>
+<p class="prop tool" id="p093-b046"><strong>Craft:</strong> Rations</p>
+<h4 id="glassblowers-tools-30-gp">Glassblower’s Tools (30 GP)<a class="anchor" href="#glassblowers-tools-30-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p093-b048"><strong>Ability:</strong> Intelligence</p>
+<p class="prop tool" id="p093-b049"><strong>Weight:</strong> 5 lb.</p>
+<p class="prop tool" id="p093-b050"><strong>Utilize:</strong> Discern what a glass object held in the past 24 hours (DC 15)</p>
+<p class="prop tool" id="p093-b051"><strong>Craft:</strong> Glass Bottle, Magnifying Glass, Spyglass, Vial</p>
+<h4 id="jewelers-tools-25-gp">Jeweler’s Tools (25 GP)<a class="anchor" href="#jewelers-tools-25-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p093-b053"><strong>Ability:</strong> Intelligence</p>
+<p class="prop tool" id="p093-b054"><strong>Weight:</strong> 2 lb.</p>
+<p class="prop tool" id="p093-b055"><strong>Utilize:</strong> Discern a gem’s value (DC 15)</p>
+<p class="prop tool" id="p093-b056"><strong>Craft:</strong> Arcane Focus, Holy Symbol</p>
+<h4 id="leatherworkers-tools-5-gp">Leatherworker’s Tools (5 GP)<a class="anchor" href="#leatherworkers-tools-5-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p093-b058"><strong>Ability:</strong> Dexterity</p>
+<p class="prop tool" id="p093-b059"><strong>Weight:</strong> 5 lb.</p>
+<p class="prop tool" id="p093-b060"><strong>Utilize:</strong> Add a design to a leather item (DC 10)</p>
+<p class="prop tool" id="p093-b061"><strong>Craft:</strong> Sling, Whip, Hide Armor, Leather Armor, Studded Leather Armor, Backpack, Crossbow Bolt Case, Map or Scroll Case, Parchment, Pouch, Quiver, Waterskin</p>
+<h4 id="masons-tools-10-gp">Mason’s Tools (10 GP)<a class="anchor" href="#masons-tools-10-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p093-b063"><strong>Ability:</strong> Strength</p>
+<p class="prop tool" id="p093-b064"><strong>Weight:</strong> 8 lb.</p>
+<p class="prop tool" id="p093-b065"><strong>Utilize:</strong> Chisel a symbol or hole in stone (DC 10)</p>
+<p class="prop tool" id="p093-b066"><strong>Craft:</strong> Block and Tackle</p>
+<h4 id="painters-supplies-10-gp">Painter’s Supplies (10 GP)<a class="anchor" href="#painters-supplies-10-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p093-b068"><strong>Ability:</strong> Wisdom</p>
+<p class="prop tool" id="p093-b069"><strong>Weight:</strong> 5 lb.</p>
+<p class="prop tool" id="p093-b070"><strong>Utilize:</strong> Paint a recognizable image of something you’ve seen (DC 10)</p>
+<p class="prop tool" id="p093-b071"><strong>Craft:</strong> Druidic Focus, Holy Symbol</p>
+<h4 id="potters-tools-10-gp">Potter’s Tools (10 GP)<a class="anchor" href="#potters-tools-10-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p093-b073"><strong>Ability:</strong> Intelligence</p>
+<p class="prop tool" id="p093-b074"><strong>Weight:</strong> 3 lb.</p>
+<p class="prop tool" id="p093-b075"><strong>Utilize:</strong> Discern what a ceramic object held in the past 24 hours (DC 15)</p>
+<p class="prop tool" id="p093-b076"><strong>Craft:</strong> Jug, Lamp</p>
+<h4 id="smiths-tools-20-gp">Smith’s Tools (20 GP)<a class="anchor" href="#smiths-tools-20-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p093-b078"><strong>Ability:</strong> Strength</p>
+<p class="prop tool" id="p093-b079"><strong>Weight:</strong> 8 lb.</p>
+<p class="prop tool" id="p093-b080"><strong>Utilize:</strong> Pry open a door or container (DC 20)</p>
+<p class="prop tool" id="p094-b001"><strong>Craft:</strong> Any Melee weapon (except Club, Greatclub, Quarterstaff, and Whip), Medium armor (except Hide), Heavy armor, Ball Bearings, Bucket, Caltrops, Chain, Crowbar, Firearm Bullets, Grappling Hook, Iron Pot, Iron Spikes, Sling Bullets</p>
+<h4 id="tinkers-tools-50-gp">Tinker’s Tools (50 GP)<a class="anchor" href="#tinkers-tools-50-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p094-b003"><strong>Ability:</strong> Dexterity</p>
+<p class="prop tool" id="p094-b004"><strong>Weight:</strong> 10 lb.</p>
+<p class="prop tool" id="p094-b005"><strong>Utilize:</strong> Assemble a Tiny item composed of scrap, which falls apart in 1 minute (DC 20)</p>
+<p class="prop tool" id="p094-b006"><strong>Craft:</strong> Musket, Pistol, Bell, Bullseye Lantern, Flask, Hooded Lantern, Hunting Trap, Lock, Manacles, Mirror, Shovel, Signal Whistle, Tinderbox</p>
+<h4 id="weavers-tools-1-gp">Weaver’s Tools (1 GP)<a class="anchor" href="#weavers-tools-1-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p094-b008"><strong>Ability:</strong> Dexterity</p>
+<p class="prop tool" id="p094-b009"><strong>Weight:</strong> 5 lb.</p>
+<p class="prop tool" id="p094-b010"><strong>Utilize:</strong> Mend a tear in clothing (DC 10), or sew a Tiny design (DC 10)</p>
+<p class="prop tool" id="p094-b011"><strong>Craft:</strong> Padded Armor, Basket, Bedroll, Blanket, Fine Clothes, Net, Robe, Rope, Sack, String, Tent, Traveler’s Clothes</p>
+<h4 id="woodcarvers-tools-1-gp">Woodcarver’s Tools (1 GP)<a class="anchor" href="#woodcarvers-tools-1-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p094-b013"><strong>Ability:</strong> Dexterity</p>
+<p class="prop tool" id="p094-b014"><strong>Weight:</strong> 5 lb.</p>
+<p class="prop tool" id="p094-b015"><strong>Utilize:</strong> Carve a pattern in wood (DC 10)</p>
+<p class="prop tool" id="p094-b016"><strong>Craft:</strong> Club, Greatclub, Quarterstaff, Ranged weapons (except Pistol, Musket, and Sling), Arcane Focus, Arrows, Bolts, Druidic Focus, Ink Pen, Needles</p>
+<h3 id="other-tools">Other Tools<a class="anchor" href="#other-tools" aria-label="Link to this section">#</a></h3>
+<h4 id="disguise-kit-25-gp">Disguise Kit (25 GP)<a class="anchor" href="#disguise-kit-25-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p094-b019"><strong>Ability:</strong> Charisma</p>
+<p class="prop tool" id="p094-b020"><strong>Weight:</strong> 3 lb.</p>
+<p class="prop tool" id="p094-b021"><strong>Utilize:</strong> Apply makeup (DC 10)</p>
+<p class="prop tool" id="p094-b022"><strong>Craft:</strong> Costume</p>
+<h4 id="forgery-kit-15-gp">Forgery Kit (15 GP)<a class="anchor" href="#forgery-kit-15-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p094-b024"><strong>Ability:</strong> Dexterity</p>
+<p class="prop tool" id="p094-b025"><strong>Weight:</strong> 5 lb.</p>
+<p class="prop tool" id="p094-b026"><strong>Utilize:</strong> Mimic 10 or fewer words of someone else’s handwriting (DC 15), or duplicate a wax seal (DC 20)</p>
+<h4 id="gaming-set-varies">Gaming Set (Varies)<a class="anchor" href="#gaming-set-varies" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p094-b028"><strong>Ability:</strong> Wisdom</p>
+<p class="prop tool" id="p094-b029"><strong>Weight:</strong> —</p>
+<p class="prop tool" id="p094-b030"><strong>Utilize:</strong> Discern whether someone is cheating (DC 10), or win the game (DC 20)</p>
+<p class="prop tool" id="p094-b031"><strong>Variants:</strong> Dice (1 SP), dragonchess (1 GP), playing cards (5 SP), three-dragon ante (1 GP)</p>
+<h4 id="herbalism-kit-5-gp">Herbalism Kit (5 GP)<a class="anchor" href="#herbalism-kit-5-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p094-b033"><strong>Ability:</strong> Intelligence</p>
+<p class="prop tool" id="p094-b034"><strong>Weight:</strong> 3 lb.</p>
+<p class="prop tool" id="p094-b035"><strong>Utilize:</strong> Identify a plant (DC 10)</p>
+<p class="prop tool" id="p094-b036"><strong>Craft:</strong> Antitoxin, Candle, Healer’s Kit, <em>Potion of Healing</em></p>
+<h4 id="musical-instrument-varies">Musical Instrument (Varies)<a class="anchor" href="#musical-instrument-varies" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p094-b038"><strong>Ability:</strong> Charisma</p>
+<p class="prop tool" id="p094-b039"><strong>Weight:</strong> Varies</p>
+<p class="prop tool" id="p094-b040"><strong>Utilize:</strong> Play a known tune (DC 10), or improvise a song (DC 15)</p>
+<p class="prop tool" id="p094-b041"><strong>Variants:</strong> Bagpipes (30 GP, 6 lb.), drum (6 GP, 3 lb.), dulcimer (25 GP, 10 lb.), flute (2 GP, 1 lb.), horn (3 GP, 2 lb.), lute (35 GP, 2 lb.), lyre (30 GP, 2 lb.), pan flute (12 GP, 2 lb.), shawm (2 GP, 1 lb.), viol (30 GP, 1 lb.)</p>
+<h4 id="navigators-tools-25-gp">Navigator’s Tools (25 GP)<a class="anchor" href="#navigators-tools-25-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p094-b043"><strong>Ability:</strong> Wisdom</p>
+<p class="prop tool" id="p094-b044"><strong>Weight:</strong> 2 lb.</p>
+<p class="prop tool" id="p094-b045"><strong>Utilize:</strong> Plot a course (DC 10), or determine position by stargazing (DC 15)</p>
+<h4 id="poisoners-kit-50-gp">Poisoner’s Kit (50 GP)<a class="anchor" href="#poisoners-kit-50-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p094-b047"><strong>Ability:</strong> Intelligence</p>
+<p class="prop tool" id="p094-b048"><strong>Weight:</strong> 2 lb.</p>
+<p class="prop tool" id="p094-b049"><strong>Utilize:</strong> Detect a poisoned object (DC 10)</p>
+<p class="prop tool" id="p094-b050"><strong>Craft:</strong> Basic Poison</p>
+<h4 id="thieves-tools-25-gp">Thieves’ Tools (25 GP)<a class="anchor" href="#thieves-tools-25-gp" aria-label="Link to this section">#</a></h4>
+<p class="prop tool" id="p094-b052"><strong>Ability:</strong> Dexterity</p>
+<p class="prop tool" id="p094-b053"><strong>Weight:</strong> 1 lb.</p>
+<p class="prop tool" id="p094-b054"><strong>Utilize:</strong> Pick a lock (DC 15), or disarm a trap (DC 15)</p>
+<h2 id="adventuring-gear">Adventuring Gear<a class="anchor" href="#adventuring-gear" aria-label="Link to this section">#</a></h2>
+<p id="p094-b056">The Adventuring Gear table in this section includes gear that adventurers often find useful. These items are described here in alphabetical order, with an item’s price appearing after its name.</p>
+<div class="t-wrap">
+<table class="t" id="p095-b002">
+<caption id="p095-b001">Adventuring Gear</caption>
+<thead>
+<tr><th scope="col" id="p095-b002.r1c1">Item</th><th scope="col" id="p095-b002.r1c2">Weight</th><th scope="col" id="p095-b002.r1c3">Cost</th></tr>
+</thead>
+<tbody>
+<tr><td id="p095-b002.r2c1">Acid</td><td id="p095-b002.r2c2">1 lb.</td><td id="p095-b002.r2c3">25 GP</td></tr>
+<tr><td id="p095-b002.r3c1">Alchemist’s Fire</td><td id="p095-b002.r3c2">1 lb.</td><td id="p095-b002.r3c3">50 GP</td></tr>
+<tr><td id="p095-b002.r4c1">Ammunition</td><td id="p095-b002.r4c2">Varies</td><td id="p095-b002.r4c3">Varies</td></tr>
+<tr><td id="p095-b002.r5c1">Antitoxin</td><td id="p095-b002.r5c2">—</td><td id="p095-b002.r5c3">50 GP</td></tr>
+<tr><td id="p095-b002.r6c1">Arcane Focus</td><td id="p095-b002.r6c2">Varies</td><td id="p095-b002.r6c3">Varies</td></tr>
+<tr><td id="p095-b002.r7c1">Backpack</td><td id="p095-b002.r7c2">5 lb.</td><td id="p095-b002.r7c3">2 GP</td></tr>
+<tr><td id="p095-b002.r8c1">Ball Bearings</td><td id="p095-b002.r8c2">2 lb.</td><td id="p095-b002.r8c3">1 GP</td></tr>
+<tr><td id="p095-b002.r9c1">Barrel</td><td id="p095-b002.r9c2">70 lb.</td><td id="p095-b002.r9c3">2 GP</td></tr>
+<tr><td id="p095-b002.r10c1">Basket</td><td id="p095-b002.r10c2">2 lb.</td><td id="p095-b002.r10c3">4 SP</td></tr>
+<tr><td id="p095-b002.r11c1">Bedroll</td><td id="p095-b002.r11c2">7 lb.</td><td id="p095-b002.r11c3">1 GP</td></tr>
+<tr><td id="p095-b002.r12c1">Bell</td><td id="p095-b002.r12c2">—</td><td id="p095-b002.r12c3">1 GP</td></tr>
+<tr><td id="p095-b002.r13c1">Blanket</td><td id="p095-b002.r13c2">3 lb.</td><td id="p095-b002.r13c3">5 SP</td></tr>
+<tr><td id="p095-b002.r14c1">Block and Tackle</td><td id="p095-b002.r14c2">5 lb.</td><td id="p095-b002.r14c3">1 GP</td></tr>
+<tr><td id="p095-b002.r15c1">Book</td><td id="p095-b002.r15c2">5 lb.</td><td id="p095-b002.r15c3">25 GP</td></tr>
+<tr><td id="p095-b002.r16c1">Bottle, Glass</td><td id="p095-b002.r16c2">2 lb.</td><td id="p095-b002.r16c3">2 GP</td></tr>
+<tr><td id="p095-b002.r17c1">Bucket</td><td id="p095-b002.r17c2">2 lb.</td><td id="p095-b002.r17c3">5 CP</td></tr>
+<tr><td id="p095-b002.r18c1">Burglar’s Pack</td><td id="p095-b002.r18c2">42 lb.</td><td id="p095-b002.r18c3">16 GP</td></tr>
+<tr><td id="p095-b002.r19c1">Caltrops</td><td id="p095-b002.r19c2">2 lb.</td><td id="p095-b002.r19c3">1 GP</td></tr>
+<tr><td id="p095-b002.r20c1">Candle</td><td id="p095-b002.r20c2">—</td><td id="p095-b002.r20c3">1 CP</td></tr>
+<tr><td id="p095-b002.r21c1">Case, Crossbow Bolt</td><td id="p095-b002.r21c2">1 lb.</td><td id="p095-b002.r21c3">1 GP</td></tr>
+<tr><td id="p095-b002.r22c1">Case, Map or Scroll</td><td id="p095-b002.r22c2">1 lb.</td><td id="p095-b002.r22c3">1 GP</td></tr>
+<tr><td id="p095-b002.r23c1">Chain</td><td id="p095-b002.r23c2">10 lb.</td><td id="p095-b002.r23c3">5 GP</td></tr>
+<tr><td id="p095-b002.r24c1">Chest</td><td id="p095-b002.r24c2">25 lb.</td><td id="p095-b002.r24c3">5 GP</td></tr>
+<tr><td id="p095-b002.r25c1">Climber’s Kit</td><td id="p095-b002.r25c2">12 lb.</td><td id="p095-b002.r25c3">25 GP</td></tr>
+<tr><td id="p095-b002.r26c1">Clothes, Fine</td><td id="p095-b002.r26c2">6 lb.</td><td id="p095-b002.r26c3">15 GP</td></tr>
+<tr><td id="p095-b002.r27c1">Clothes, Traveler’s</td><td id="p095-b002.r27c2">4 lb.</td><td id="p095-b002.r27c3">2 GP</td></tr>
+<tr><td id="p095-b002.r28c1">Component Pouch</td><td id="p095-b002.r28c2">2 lb.</td><td id="p095-b002.r28c3">25 GP</td></tr>
+<tr><td id="p095-b002.r29c1">Costume</td><td id="p095-b002.r29c2">4 lb.</td><td id="p095-b002.r29c3">5 GP</td></tr>
+<tr><td id="p095-b002.r30c1">Crowbar</td><td id="p095-b002.r30c2">5 lb.</td><td id="p095-b002.r30c3">2 GP</td></tr>
+<tr><td id="p095-b002.r31c1">Diplomat’s Pack</td><td id="p095-b002.r31c2">39 lb.</td><td id="p095-b002.r31c3">39 GP</td></tr>
+<tr><td id="p095-b002.r32c1">Druidic Focus</td><td id="p095-b002.r32c2">Varies</td><td id="p095-b002.r32c3">Varies</td></tr>
+<tr><td id="p095-b002.r33c1">Dungeoneer’s Pack</td><td id="p095-b002.r33c2">55 lb.</td><td id="p095-b002.r33c3">12 GP</td></tr>
+<tr><td id="p095-b002.r34c1">Entertainer’s Pack</td><td id="p095-b002.r34c2">58½ lb.</td><td id="p095-b002.r34c3">40 GP</td></tr>
+<tr><td id="p095-b002.r35c1">Explorer’s Pack</td><td id="p095-b002.r35c2">55 lb.</td><td id="p095-b002.r35c3">10 GP</td></tr>
+<tr><td id="p095-b002.r36c1">Flask</td><td id="p095-b002.r36c2">1 lb.</td><td id="p095-b002.r36c3">2 CP</td></tr>
+<tr><td id="p095-b002.r37c1">Grappling Hook</td><td id="p095-b002.r37c2">4 lb.</td><td id="p095-b002.r37c3">2 GP</td></tr>
+<tr><td id="p095-b002.r38c1">Healer’s Kit</td><td id="p095-b002.r38c2">3 lb.</td><td id="p095-b002.r38c3">5 GP</td></tr>
+<tr><td id="p095-b002.r39c1">Holy Symbol</td><td id="p095-b002.r39c2">Varies</td><td id="p095-b002.r39c3">Varies</td></tr>
+<tr><td id="p095-b002.r40c1">Holy Water</td><td id="p095-b002.r40c2">1 lb.</td><td id="p095-b002.r40c3">25 GP</td></tr>
+<tr><td id="p095-b002.r41c1">Hunting Trap</td><td id="p095-b002.r41c2">25 lb.</td><td id="p095-b002.r41c3">5 GP</td></tr>
+<tr><td id="p095-b002.r42c1">Ink</td><td id="p095-b002.r42c2">—</td><td id="p095-b002.r42c3">10 GP</td></tr>
+<tr><td id="p095-b003.r2c1">Ink Pen</td><td id="p095-b003.r2c2">—</td><td id="p095-b003.r2c3">2 CP</td></tr>
+<tr><td id="p095-b003.r3c1">Jug</td><td id="p095-b003.r3c2">4 lb.</td><td id="p095-b003.r3c3">2 CP</td></tr>
+<tr><td id="p095-b003.r4c1">Ladder</td><td id="p095-b003.r4c2">25 lb.</td><td id="p095-b003.r4c3">1 SP</td></tr>
+<tr><td id="p095-b003.r5c1">Lamp</td><td id="p095-b003.r5c2">1 lb.</td><td id="p095-b003.r5c3">5 SP</td></tr>
+<tr><td id="p095-b003.r6c1">Lantern, Bullseye</td><td id="p095-b003.r6c2">2 lb.</td><td id="p095-b003.r6c3">10 GP</td></tr>
+<tr><td id="p095-b003.r7c1">Lantern, Hooded</td><td id="p095-b003.r7c2">2 lb.</td><td id="p095-b003.r7c3">5 GP</td></tr>
+<tr><td id="p095-b003.r8c1">Lock</td><td id="p095-b003.r8c2">1 lb.</td><td id="p095-b003.r8c3">10 GP</td></tr>
+<tr><td id="p095-b003.r9c1">Magnifying Glass</td><td id="p095-b003.r9c2">—</td><td id="p095-b003.r9c3">100 GP</td></tr>
+<tr><td id="p095-b003.r10c1">Manacles</td><td id="p095-b003.r10c2">6 lb.</td><td id="p095-b003.r10c3">2 GP</td></tr>
+<tr><td id="p095-b003.r11c1">Map</td><td id="p095-b003.r11c2">—</td><td id="p095-b003.r11c3">1 GP</td></tr>
+<tr><td id="p095-b003.r12c1">Mirror</td><td id="p095-b003.r12c2">1/2 lb.</td><td id="p095-b003.r12c3">5 GP</td></tr>
+<tr><td id="p095-b003.r13c1">Net</td><td id="p095-b003.r13c2">3 lb.</td><td id="p095-b003.r13c3">1 GP</td></tr>
+<tr><td id="p095-b003.r14c1">Oil</td><td id="p095-b003.r14c2">1 lb.</td><td id="p095-b003.r14c3">1 SP</td></tr>
+<tr><td id="p095-b003.r15c1">Paper</td><td id="p095-b003.r15c2">—</td><td id="p095-b003.r15c3">2 SP</td></tr>
+<tr><td id="p095-b003.r16c1">Parchment</td><td id="p095-b003.r16c2">—</td><td id="p095-b003.r16c3">1 SP</td></tr>
+<tr><td id="p095-b003.r17c1">Perfume</td><td id="p095-b003.r17c2">—</td><td id="p095-b003.r17c3">5 GP</td></tr>
+<tr><td id="p095-b003.r18c1">Poison, Basic</td><td id="p095-b003.r18c2">—</td><td id="p095-b003.r18c3">100 GP</td></tr>
+<tr><td id="p095-b003.r19c1">Pole</td><td id="p095-b003.r19c2">7 lb.</td><td id="p095-b003.r19c3">5 CP</td></tr>
+<tr><td id="p095-b003.r20c1">Pot, Iron</td><td id="p095-b003.r20c2">10 lb.</td><td id="p095-b003.r20c3">2 GP</td></tr>
+<tr><td id="p095-b003.r21c1"><em>Potion of Healing</em></td><td id="p095-b003.r21c2">1/2 lb.</td><td id="p095-b003.r21c3">50 GP</td></tr>
+<tr><td id="p095-b003.r22c1">Pouch</td><td id="p095-b003.r22c2">1 lb.</td><td id="p095-b003.r22c3">5 SP</td></tr>
+<tr><td id="p095-b003.r23c1">Priest’s Pack</td><td id="p095-b003.r23c2">29 lb.</td><td id="p095-b003.r23c3">33 GP</td></tr>
+<tr><td id="p095-b003.r24c1">Quiver</td><td id="p095-b003.r24c2">1 lb.</td><td id="p095-b003.r24c3">1 GP</td></tr>
+<tr><td id="p095-b003.r25c1">Ram, Portable</td><td id="p095-b003.r25c2">35 lb.</td><td id="p095-b003.r25c3">4 GP</td></tr>
+<tr><td id="p095-b003.r26c1">Rations</td><td id="p095-b003.r26c2">2 lb.</td><td id="p095-b003.r26c3">5 SP</td></tr>
+<tr><td id="p095-b003.r27c1">Robe</td><td id="p095-b003.r27c2">4 lb.</td><td id="p095-b003.r27c3">1 GP</td></tr>
+<tr><td id="p095-b003.r28c1">Rope</td><td id="p095-b003.r28c2">5 lb.</td><td id="p095-b003.r28c3">1 GP</td></tr>
+<tr><td id="p095-b003.r29c1">Sack</td><td id="p095-b003.r29c2">1/2 lb.</td><td id="p095-b003.r29c3">1 CP</td></tr>
+<tr><td id="p095-b003.r30c1">Scholar’s Pack</td><td id="p095-b003.r30c2">22 lb.</td><td id="p095-b003.r30c3">40 GP</td></tr>
+<tr><td id="p095-b003.r31c1">Shovel</td><td id="p095-b003.r31c2">5 lb.</td><td id="p095-b003.r31c3">2 GP</td></tr>
+<tr><td id="p095-b003.r32c1">Signal Whistle</td><td id="p095-b003.r32c2">—</td><td id="p095-b003.r32c3">5 CP</td></tr>
+<tr><td id="p095-b003.r33c1"><em>Spell Scroll</em> (Cantrip)</td><td id="p095-b003.r33c2">—</td><td id="p095-b003.r33c3">30 GP</td></tr>
+<tr><td id="p095-b003.r34c1"><em>Spell Scroll</em> (Level 1)</td><td id="p095-b003.r34c2">—</td><td id="p095-b003.r34c3">50 GP</td></tr>
+<tr><td id="p095-b003.r35c1">Spikes, Iron</td><td id="p095-b003.r35c2">5 lb.</td><td id="p095-b003.r35c3">1 GP</td></tr>
+<tr><td id="p095-b003.r36c1">Spyglass</td><td id="p095-b003.r36c2">1 lb.</td><td id="p095-b003.r36c3">1,000 GP</td></tr>
+<tr><td id="p095-b003.r37c1">String</td><td id="p095-b003.r37c2">—</td><td id="p095-b003.r37c3">1 SP</td></tr>
+<tr><td id="p095-b003.r38c1">Tent</td><td id="p095-b003.r38c2">20 lb.</td><td id="p095-b003.r38c3">2 GP</td></tr>
+<tr><td id="p095-b003.r39c1">Tinderbox</td><td id="p095-b003.r39c2">1 lb.</td><td id="p095-b003.r39c3">5 SP</td></tr>
+<tr><td id="p095-b003.r40c1">Torch</td><td id="p095-b003.r40c2">1 lb.</td><td id="p095-b003.r40c3">1 CP</td></tr>
+<tr><td id="p095-b003.r41c1">Vial</td><td id="p095-b003.r41c2">—</td><td id="p095-b003.r41c3">1 GP</td></tr>
+<tr><td id="p095-b003.r42c1">Waterskin</td><td id="p095-b003.r42c2">5 lb. (full)</td><td id="p095-b003.r42c3">2 SP</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="acid-25-gp">Acid (25 GP)<a class="anchor" href="#acid-25-gp" aria-label="Link to this section">#</a></h4>
+<p id="p094-b058">When you take the Attack action, you can replace one of your attacks with throwing a vial of Acid. Target one creature or object you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d6 Acid damage.</p>
+<h4 id="alchemists-fire-50-gp">Alchemist’s Fire (50 GP)<a class="anchor" href="#alchemists-fire-50-gp" aria-label="Link to this section">#</a></h4>
+<p id="p094-b060">When you take the Attack action, you can replace one of your attacks with throwing a flask of Alchemist’s Fire. Target one creature or object you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 1d4 Fire damage and start burning (see “<a href="rules-glossary.html">Rules Glossary</a>”).</p>
+<h4 id="ammunition-varies">Ammunition (Varies)<a class="anchor" href="#ammunition-varies" aria-label="Link to this section">#</a></h4>
+<p id="p094-b062">Ammunition is required by a weapon that has the Ammunition property. A weapon’s description specifies the type of ammunition used by the weapon. The Ammunition table lists the different types and the amount you get when you buy them. The table also lists the item that is typically used to store each type; storage must be bought separately.</p>
+<div class="t-wrap">
+<table class="t" id="p096-b002">
+<caption id="p096-b001">Ammunition</caption>
+<thead>
+<tr><th scope="col" id="p096-b002.r1c1">Type</th><th scope="col" class="c" id="p096-b002.r1c2">Amount</th><th scope="col" id="p096-b002.r1c3">Storage</th><th scope="col" id="p096-b002.r1c4">Weight</th><th scope="col" id="p096-b002.r1c5">Cost</th></tr>
+</thead>
+<tbody>
+<tr><td id="p096-b002.r2c1">Arrows</td><td class="c" id="p096-b002.r2c2">20</td><td id="p096-b002.r2c3">Quiver</td><td id="p096-b002.r2c4">1 lb.</td><td id="p096-b002.r2c5">1 GP</td></tr>
+<tr><td id="p096-b002.r3c1">Bolts</td><td class="c" id="p096-b002.r3c2">20</td><td id="p096-b002.r3c3">Case</td><td id="p096-b002.r3c4">1½ lb.</td><td id="p096-b002.r3c5">1 GP</td></tr>
+<tr><td id="p096-b002.r4c1">Bullets, Firearm</td><td class="c" id="p096-b002.r4c2">10</td><td id="p096-b002.r4c3">Pouch</td><td id="p096-b002.r4c4">2 lb.</td><td id="p096-b002.r4c5">3 GP</td></tr>
+<tr><td id="p096-b002.r5c1">Bullets, Sling</td><td class="c" id="p096-b002.r5c2">20</td><td id="p096-b002.r5c3">Pouch</td><td id="p096-b002.r5c4">1½ lb.</td><td id="p096-b002.r5c5">4 CP</td></tr>
+<tr><td id="p096-b002.r6c1">Needles</td><td class="c" id="p096-b002.r6c2">50</td><td id="p096-b002.r6c3">Pouch</td><td id="p096-b002.r6c4">1 lb.</td><td id="p096-b002.r6c5">1 GP</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="antitoxin-50-gp">Antitoxin (50 GP)<a class="anchor" href="#antitoxin-50-gp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b004">As a Bonus Action, you can drink a vial of Antitoxin to gain Advantage on saving throws to avoid or end the Poisoned condition for 1 hour.</p>
+<h4 id="arcane-focus-varies">Arcane Focus (Varies)<a class="anchor" href="#arcane-focus-varies" aria-label="Link to this section">#</a></h4>
+<p id="p096-b006">An Arcane Focus takes one of the forms in the Arcane Focuses table and is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus.</p>
+<div class="t-wrap">
+<table class="t" id="p096-b008">
+<caption id="p096-b007">Arcane Focuses</caption>
+<thead>
+<tr><th scope="col" id="p096-b008.r1c1">Focus</th><th scope="col" id="p096-b008.r1c2">Weight</th><th scope="col" id="p096-b008.r1c3">Cost</th></tr>
+</thead>
+<tbody>
+<tr><td id="p096-b008.r2c1">Crystal</td><td id="p096-b008.r2c2">1 lb.</td><td id="p096-b008.r2c3">10 GP</td></tr>
+<tr><td id="p096-b008.r3c1">Orb</td><td id="p096-b008.r3c2">3 lb.</td><td id="p096-b008.r3c3">20 GP</td></tr>
+<tr><td id="p096-b008.r4c1">Rod</td><td id="p096-b008.r4c2">2 lb.</td><td id="p096-b008.r4c3">10 GP</td></tr>
+<tr><td id="p096-b008.r5c1">Staff (also a Quarterstaff)</td><td id="p096-b008.r5c2">4 lb.</td><td id="p096-b008.r5c3">5 GP</td></tr>
+<tr><td id="p096-b008.r6c1">Wand</td><td id="p096-b008.r6c2">1 lb.</td><td id="p096-b008.r6c3">10 GP</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="backpack-2-gp">Backpack (2 GP)<a class="anchor" href="#backpack-2-gp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b010">A Backpack holds up to 30 pounds within 1 cubic foot. It can also serve as a saddlebag.</p>
+<h4 id="ball-bearings-1-gp">Ball Bearings (1 GP)<a class="anchor" href="#ball-bearings-1-gp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b012">As a Utilize action, you can spill Ball Bearings from their pouch. They spread to cover a level, 10-foot-square area within 10 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 10 Dexterity saving throw or have the Prone condition. It takes 10 minutes to recover the Ball Bearings.</p>
+<h4 id="barrel-2-gp">Barrel (2 GP)<a class="anchor" href="#barrel-2-gp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b014">A Barrel holds up to 40 gallons of liquid or up to 4 cubic feet of dry goods.</p>
+<h4 id="basket-4-sp">Basket (4 SP)<a class="anchor" href="#basket-4-sp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b016">A Basket holds up to 40 pounds within 2 cubic feet.</p>
+<h4 id="bedroll-1-gp">Bedroll (1 GP)<a class="anchor" href="#bedroll-1-gp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b018">A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on saving throws against extreme cold (see “<a href="gameplay-toolbox.html">Gameplay Toolbox</a>”).</p>
+<h4 id="bell-1-gp">Bell (1 GP)<a class="anchor" href="#bell-1-gp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b020">When rung as a Utilize action, a Bell produces a sound that can be heard up to 60 feet away.</p>
+<h4 id="blanket-5-sp">Blanket (5 SP)<a class="anchor" href="#blanket-5-sp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b022">While wrapped in a blanket, you have Advantage on saving throws against extreme cold (see “<a href="gameplay-toolbox.html">Gameplay Toolbox</a>”).</p>
+<h4 id="block-and-tackle-1-gp">Block and Tackle (1 GP)<a class="anchor" href="#block-and-tackle-1-gp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b024">A Block and Tackle allows you to hoist up to four times the weight you can normally lift.</p>
+<h4 id="book-25-gp">Book (25 GP)<a class="anchor" href="#book-25-gp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b026">A Book contains fiction or nonfiction. If you consult an accurate nonfiction Book about its topic, you gain a +5 bonus to Intelligence (Arcana, History, Nature, or Religion) checks you make about that topic.</p>
+<h4 id="bottle-glass-2-gp">Bottle, Glass (2 GP)<a class="anchor" href="#bottle-glass-2-gp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b028">A Glass Bottle holds up to 11/2 pints.</p>
+<h4 id="bucket-5-cp">Bucket (5 CP)<a class="anchor" href="#bucket-5-cp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b030">A Bucket holds up to half a cubic foot of contents.</p>
+<h4 id="burglars-pack-16-gp">Burglar’s Pack (16 GP)<a class="anchor" href="#burglars-pack-16-gp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b032">A Burglar’s Pack contains the following items: Backpack, Ball Bearings, Bell, 10 Candles, Crowbar, Hooded Lantern, 7 flasks of Oil, 5 days of Rations, Rope, Tinderbox, and Waterskin.</p>
+<h4 id="caltrops-1-gp">Caltrops (1 GP)<a class="anchor" href="#caltrops-1-gp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b034">As a Utilize action, you can spread Caltrops from their bag to cover a 5-foot-square area within 5 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 15 Dexterity saving throw or take 1 Piercing damage and have its Speed reduced to 0 until the start of its next turn. It takes 10 minutes to recover the Caltrops.</p>
+<h4 id="candle-1-cp">Candle (1 CP)<a class="anchor" href="#candle-1-cp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b036">For 1 hour, a lit Candle sheds Bright Light in a 5-foot radius and Dim Light for an additional 5 feet.</p>
+<h4 id="case-crossbow-bolt-1-gp">Case, Crossbow Bolt (1 GP)<a class="anchor" href="#case-crossbow-bolt-1-gp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b038">A Crossbow Bolt Case holds up to 20 Bolts.</p>
+<h4 id="case-map-or-scroll-1-gp">Case, Map or Scroll (1 GP)<a class="anchor" href="#case-map-or-scroll-1-gp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b040">A Map or Scroll Case holds up to 10 sheets of paper or 5 sheets of parchment.</p>
+<h4 id="chain-5-gp">Chain (5 GP)<a class="anchor" href="#chain-5-gp" aria-label="Link to this section">#</a></h4>
+<p id="p096-b042">As a Utilize action, you can wrap a Chain around an unwilling creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition if you succeed on a DC 13 Strength (Athletics) check. If the creature’s legs are bound, the creature has the Restrained condition until it escapes. Escaping the Chain requires the creature to make a successful DC 18 Dexterity (Acrobatics) check as an action. Bursting the Chain requires a successful DC 20 Strength (Athletics) check as an action.</p>
+<h4 id="chest-5-gp">Chest (5 GP)<a class="anchor" href="#chest-5-gp" aria-label="Link to this section">#</a></h4>
+<p id="p097-b002">A Chest holds up to 12 cubic feet of contents.</p>
+<h4 id="climbers-kit-25-gp">Climber’s Kit (25 GP)<a class="anchor" href="#climbers-kit-25-gp" aria-label="Link to this section">#</a></h4>
+<p id="p097-b004">A Climber’s Kit includes boot tips, gloves, pitons, and a harness. As a Utilize action, you can use the Climber’s Kit to anchor yourself; when you do, you can’t fall more than 25 feet from the anchor point, and you can’t move more than 25 feet from there without undoing the anchor as a Bonus Action.</p>
+<h4 id="clothes-fine-15-gp">Clothes, Fine (15 GP)<a class="anchor" href="#clothes-fine-15-gp" aria-label="Link to this section">#</a></h4>
+<p id="p097-b006">Fine Clothes are made of expensive fabrics and adorned with expertly crafted details. Some events and locations admit only people wearing these clothes.</p>
+<h4 id="clothes-travelers-2-gp">Clothes, Traveler’s (2 GP)<a class="anchor" href="#clothes-travelers-2-gp" aria-label="Link to this section">#</a></h4>
+<p id="p097-b008">Traveler’s Clothes are resilient garments designed for travel in various environments.</p>
+<h4 id="component-pouch-25-gp">Component Pouch (25 GP)<a class="anchor" href="#component-pouch-25-gp" aria-label="Link to this section">#</a></h4>
+<p id="p097-b010">A Component Pouch is watertight and filled with compartments that hold all the free Material components of your spells.</p>
+<h4 id="costume-5-gp">Costume (5 GP)<a class="anchor" href="#costume-5-gp" aria-label="Link to this section">#</a></h4>
+<p id="p097-b012">While wearing a Costume, you have Advantage on any ability check you make to impersonate the person or type of person it represents.</p>
+<h4 id="crowbar-2-gp">Crowbar (2 GP)<a class="anchor" href="#crowbar-2-gp" aria-label="Link to this section">#</a></h4>
+<p id="p097-b014">Using a Crowbar gives you Advantage on Strength checks where the Crowbar’s leverage can be applied.</p>
+<h4 id="diplomats-pack-39-gp">Diplomat’s Pack (39 GP)<a class="anchor" href="#diplomats-pack-39-gp" aria-label="Link to this section">#</a></h4>
+<p id="p097-b016">A Diplomat’s Pack contains the following items: Chest, Fine Clothes, Ink, 5 Ink Pens, Lamp, 2 Map or Scroll Cases, 4 flasks of Oil, 5 sheets of Paper, 5 sheets of Parchment, Perfume, and Tinderbox.</p>
+<h4 id="druidic-focus-varies">Druidic Focus (Varies)<a class="anchor" href="#druidic-focus-varies" aria-label="Link to this section">#</a></h4>
+<p id="p097-b018">A Druidic Focus takes one of the forms in the Druidic Focuses table and is carved, tied with ribbon, or painted to channel primal magic. A Druid or Ranger can use such an object as a Spellcasting Focus.</p>
+<div class="t-wrap">
+<table class="t" id="p097-b020">
+<caption id="p097-b019">Druidic Focuses</caption>
+<thead>
+<tr><th scope="col" class="w" id="p097-b020.r1c1">Focus</th><th scope="col" id="p097-b020.r1c2">Weight</th><th scope="col" id="p097-b020.r1c3">Cost</th></tr>
+</thead>
+<tbody>
+<tr><td class="w" id="p097-b020.r2c1">Sprig of mistletoe</td><td id="p097-b020.r2c2">—</td><td id="p097-b020.r2c3">1 GP</td></tr>
+<tr><td class="w" id="p097-b020.r3c1">Wooden staff (also a Quarterstaff)</td><td id="p097-b020.r3c2">4 lb.</td><td id="p097-b020.r3c3">5 GP</td></tr>
+<tr><td class="w" id="p097-b020.r4c1">Yew wand</td><td id="p097-b020.r4c2">1 lb.</td><td id="p097-b020.r4c3">10 GP</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="dungeoneers-pack-12-gp">Dungeoneer’s Pack (12 GP)<a class="anchor" href="#dungeoneers-pack-12-gp" aria-label="Link to this section">#</a></h4>
+<p id="p097-b022">A Dungeoneer’s Pack contains the following items: Backpack, Caltrops, Crowbar, 2 flasks of Oil, 10 days of Rations, Rope, Tinderbox, 10 Torches, and Waterskin.</p>
+<h4 id="entertainers-pack-40-gp">Entertainer’s Pack (40 GP)<a class="anchor" href="#entertainers-pack-40-gp" aria-label="Link to this section">#</a></h4>
+<p id="p097-b024">An Entertainer’s Pack contains the following items: Backpack, Bedroll, Bell, Bullseye Lantern, 3 Costumes, Mirror, 8 flasks of Oil, 9 days of Rations, Tinderbox, and Waterskin.</p>
+<h4 id="explorers-pack-10-gp">Explorer’s Pack (10 GP)<a class="anchor" href="#explorers-pack-10-gp" aria-label="Link to this section">#</a></h4>
+<p id="p097-b026">An Explorer’s Pack contains the following items: Backpack, Bedroll, 2 flasks of Oil, 10 days of Rations, Rope, Tinderbox, 10 Torches, and Waterskin.</p>
+<h4 id="flask-2-cp">Flask (2 CP)<a class="anchor" href="#flask-2-cp" aria-label="Link to this section">#</a></h4>
+<p id="p097-b028">A Flask holds up to 1 pint.</p>
+<h4 id="grappling-hook-2-gp">Grappling Hook (2 GP)<a class="anchor" href="#grappling-hook-2-gp" aria-label="Link to this section">#</a></h4>
+<p id="p097-b030">As a Utilize action, you can throw the Grappling Hook at a railing, a ledge, or another catch within 50 feet of yourself, and the hook catches on if you succeed on a DC 13 Dexterity (Acrobatics) check. If you tied a Rope to the hook, you can then climb it.</p>
+<h4 id="healers-kit-5-gp">Healer’s Kit (5 GP)<a class="anchor" href="#healers-kit-5-gp" aria-label="Link to this section">#</a></h4>
+<p id="p097-b032">A Healer’s Kit has ten uses. As a Utilize action, you can expend one of its uses to stabilize an Unconscious creature that has 0 Hit Points without needing to make a Wisdom (Medicine) check.</p>
+<h4 id="holy-symbol-varies">Holy Symbol (Varies)<a class="anchor" href="#holy-symbol-varies" aria-label="Link to this section">#</a></h4>
+<p id="p097-b034">A Holy Symbol takes one of the forms in the Holy Symbol table and is bejeweled or painted to channel divine magic. A Cleric or Paladin can use a Holy Symbol as a Spellcasting Focus.</p>
+<p id="p097-b035">The table indicates whether a Holy Symbol needs to be held, worn, or borne on fabric (such as a tabard or banner) or a Shield.</p>
+<div class="t-wrap">
+<table class="t" id="p097-b037">
+<caption id="p097-b036">Holy Symbols</caption>
+<thead>
+<tr><th scope="col" class="w" id="p097-b037.r1c1">Symbol</th><th scope="col" id="p097-b037.r1c2">Weight</th><th scope="col" id="p097-b037.r1c3">Cost</th></tr>
+</thead>
+<tbody>
+<tr><td class="w" id="p097-b037.r2c1">Amulet (worn or held)</td><td id="p097-b037.r2c2">1 lb.</td><td id="p097-b037.r2c3">5 GP</td></tr>
+<tr><td class="w" id="p097-b037.r3c1">Emblem (borne on fabric or a Shield)</td><td id="p097-b037.r3c2">—</td><td id="p097-b037.r3c3">5 GP</td></tr>
+<tr><td class="w" id="p097-b037.r4c1">Reliquary (held)</td><td id="p097-b037.r4c2">2 lb.</td><td id="p097-b037.r4c3">5 GP</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="holy-water-25-gp">Holy Water (25 GP)<a class="anchor" href="#holy-water-25-gp" aria-label="Link to this section">#</a></h4>
+<p id="p097-b039">When you take the Attack action, you can replace one of your attacks with throwing a flask of Holy Water. Target one creature you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d8 Radiant damage if it is a Fiend or an Undead.</p>
+<h4 id="hunting-trap-5-gp">Hunting Trap (5 GP)<a class="anchor" href="#hunting-trap-5-gp" aria-label="Link to this section">#</a></h4>
+<p id="p097-b041">As a Utilize action, you can set a Hunting Trap, which is a sawtooth steel ring that snaps shut when a creature steps on a pressure plate in the center. The trap is affixed by a heavy chain to an immobile object, such as a tree or a spike driven into the ground. A creature that steps on the plate must succeed on a DC 13 Dexterity saving throw or take 1d4 Piercing damage and have its Speed reduced to 0 until the start of its next turn. Thereafter, until the creature breaks free of the trap, its movement is limited by the length of the chain (typically 3 feet). A creature can use its action to make a DC 13 Strength (Athletics) check, freeing itself or another creature within its reach on a success. Each failed check deals 1 Piercing damage to the trapped creature.</p>
+<h4 id="ink-10-gp">Ink (10 GP)<a class="anchor" href="#ink-10-gp" aria-label="Link to this section">#</a></h4>
+<p id="p098-b002">Ink comes in a 1-ounce bottle, which provides enough ink to write about 500 pages.</p>
+<h4 id="ink-pen-2-cp">Ink Pen (2 CP)<a class="anchor" href="#ink-pen-2-cp" aria-label="Link to this section">#</a></h4>
+<p id="p098-b004">Using Ink, an Ink Pen is used to write or draw.</p>
+<h4 id="jug-2-cp">Jug (2 CP)<a class="anchor" href="#jug-2-cp" aria-label="Link to this section">#</a></h4>
+<p id="p098-b006">A Jug holds up to 1 gallon.</p>
+<h4 id="ladder-1-sp">Ladder (1 SP)<a class="anchor" href="#ladder-1-sp" aria-label="Link to this section">#</a></h4>
+<p id="p098-b008">A Ladder is 10 feet tall. You must climb to move up or down it.</p>
+<h4 id="lamp-5-sp">Lamp (5 SP)<a class="anchor" href="#lamp-5-sp" aria-label="Link to this section">#</a></h4>
+<p id="p098-b010">A Lamp burns Oil as fuel to cast Bright Light in a 15-foot radius and Dim Light for an additional 30 feet.</p>
+<h4 id="lantern-bullseye-10-gp">Lantern, Bullseye (10 GP)<a class="anchor" href="#lantern-bullseye-10-gp" aria-label="Link to this section">#</a></h4>
+<p id="p098-b012">A Bullseye Lantern burns Oil as fuel to cast Bright Light in a 60-foot Cone and Dim Light for an additional 60 feet.</p>
+<h4 id="lantern-hooded-5-gp">Lantern, Hooded (5 GP)<a class="anchor" href="#lantern-hooded-5-gp" aria-label="Link to this section">#</a></h4>
+<p id="p098-b014">A Hooded Lantern burns Oil as fuel to cast Bright Light in a 30-foot radius and Dim Light for an additional 30 feet. As a Bonus Action, you can lower the hood, reducing the light to Dim Light in a 5-foot radius, or raise it again.</p>
+<h4 id="lock-10-gp">Lock (10 GP)<a class="anchor" href="#lock-10-gp" aria-label="Link to this section">#</a></h4>
+<p id="p098-b016">A Lock comes with a key. Without the key, a creature can use Thieves’ Tools to pick this Lock with a successful DC 15 Dexterity (Sleight of Hand) check.</p>
+<h4 id="magnifying-glass-100-gp">Magnifying Glass (100 GP)<a class="anchor" href="#magnifying-glass-100-gp" aria-label="Link to this section">#</a></h4>
+<p id="p098-b018">A Magnifying Glass grants Advantage on any ability check made to appraise or inspect a highly detailed item. Lighting a fire with a Magnifying Glass requires light as bright as sunlight to focus, tinder to ignite, and about 5 minutes for the fire to ignite.</p>
+<h4 id="manacles-2-gp">Manacles (2 GP)<a class="anchor" href="#manacles-2-gp" aria-label="Link to this section">#</a></h4>
+<p id="p098-b020">As a Utilize action, you can use Manacles to bind an unwilling Small or Medium creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition if you succeed on a DC 13 Dexterity (Sleight of Hand) check. While bound, a creature has Disadvantage on attack rolls, and the creature is Restrained if the Manacles are attached to a chain or hook that is fixed in place. Escaping the Manacles requires a successful DC 20 Dexterity (Sleight of Hand) check as an action. Bursting them requires a successful DC 25 Strength (Athletics) check as an action.</p>
+<p id="p098-b021">Each set of Manacles comes with a key. Without the key, a creature can use Thieves’ Tools to pick the Manacles’ lock with a successful DC 15 Dexterity (Sleight of Hand) check.</p>
+<h4 id="map-1-gp">Map (1 GP)<a class="anchor" href="#map-1-gp" aria-label="Link to this section">#</a></h4>
+<p id="p098-b023">If you consult an accurate Map, you gain a +5 bonus to Wisdom (Survival) checks you make to find your way in the place represented on it.</p>
+<h4 id="mirror-5-gp">Mirror (5 GP)<a class="anchor" href="#mirror-5-gp" aria-label="Link to this section">#</a></h4>
+<p id="p098-b025">A handheld steel Mirror is useful for personal cosmetics but also for peeking around corners and reflecting light as a signal.</p>
+<h4 id="net-1-gp">Net (1 GP)<a class="anchor" href="#net-1-gp" aria-label="Link to this section">#</a></h4>
+<p id="p098-b027">When you take the Attack action, you can replace one of your attacks with throwing a Net. Target a creature you can see within 15 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or have the Restrained condition until it escapes. The target succeeds automatically if it is Huge or larger.</p>
+<p id="p098-b028">To escape, the target or a creature within 5 feet of it must take an action to make a DC 10 Strength (Athletics) check, freeing the Restrained creature on a success. Destroying the Net (AC 10; 5 HP; Immunity to Bludgeoning, Poison, and Psychic damage) also frees the target, ending the effect.</p>
+<h4 id="oil-1-sp">Oil (1 SP)<a class="anchor" href="#oil-1-sp" aria-label="Link to this section">#</a></h4>
+<p id="p098-b030">You can douse a creature, object, or space with Oil or use it as fuel, as detailed below.</p>
+<p id="p098-b031"><strong><em>Dousing a Creature or an Object.</em></strong> When you take the Attack action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or be covered in oil. If the target takes Fire damage before the oil dries (after 1 minute), the target takes an extra 5 Fire damage from burning oil.</p>
+<p id="p098-b032"><strong><em>Dousing a Space.</em></strong> You can take the Utilize action to pour an Oil flask on level ground to cover a 5-foot-square area within 5 feet of yourself. If lit, the oil burns until the end of the turn 2 rounds from when the oil was lit (or 12 seconds) and deals 5 Fire damage to any creature that enters the area or ends its turn there. A creature can take this damage only once per turn.</p>
+<p id="p099-b001"><strong><em>Fuel.</em></strong> Oil serves as fuel for Lamps and Lanterns. Once lit, a flask of Oil burns for 6 hours in a Lamp or Lantern. That duration doesn’t need to be consecutive; you can extinguish the burning Oil (as a Utilize action) and rekindle it again until it has burned for a total of 6 hours.</p>
+<h4 id="paper-2-sp">Paper (2 SP)<a class="anchor" href="#paper-2-sp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b003">One sheet of Paper can hold about 250 handwritten words.</p>
+<h4 id="parchment-1-sp">Parchment (1 SP)<a class="anchor" href="#parchment-1-sp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b005">One sheet of Parchment can hold about 250 handwritten words.</p>
+<h4 id="perfume-5-gp">Perfume (5 GP)<a class="anchor" href="#perfume-5-gp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b007">Perfume comes in a 4-ounce vial. For 1 hour after applying Perfume to yourself, you have Advantage on Charisma (Persuasion) checks made to influence an Indifferent Humanoid within 5 feet of yourself.</p>
+<h4 id="poison-basic-100-gp">Poison, Basic (100 GP)<a class="anchor" href="#poison-basic-100-gp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b009">As a Bonus Action, you can use a vial of Basic Poison to coat one weapon or up to three pieces of ammunition. A creature that takes Piercing or Slashing damage from the poisoned weapon or ammunition takes an extra 1d4 Poison damage. Once applied, the poison retains potency for 1 minute or until its damage is dealt, whichever comes first.</p>
+<h4 id="pole-5-cp">Pole (5 CP)<a class="anchor" href="#pole-5-cp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b011">A Pole is 10 feet long. You can use it to touch something up to 10 feet away. If you must make a Strength (Athletics) check as part of a High or Long Jump, you can use the Pole to vault, giving yourself Advantage on the check.</p>
+<h4 id="pot-iron-2-gp">Pot, Iron (2 GP)<a class="anchor" href="#pot-iron-2-gp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b013">An Iron Pot holds up to 1 gallon.</p>
+<h4 id="potion-of-healing-50-gp">Potion of Healing (50 GP)<a class="anchor" href="#potion-of-healing-50-gp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b015">This potion is a magic item. As a Bonus Action, you can drink it or administer it to another creature within 5 feet of yourself. The creature that drinks the magical red fluid in this vial regains 2d4 + 2 Hit Points.</p>
+<h4 id="pouch-5-sp">Pouch (5 SP)<a class="anchor" href="#pouch-5-sp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b017">A Pouch holds up to 6 pounds within one-fifth of a cubic foot.</p>
+<h4 id="priests-pack-33-gp">Priest’s Pack (33 GP)<a class="anchor" href="#priests-pack-33-gp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b019">A Priest’s Pack contains the following items: Backpack, Blanket, Holy Water, Lamp, 7 days of Rations, Robe, and Tinderbox.</p>
+<h4 id="quiver-1-gp">Quiver (1 GP)<a class="anchor" href="#quiver-1-gp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b021">A Quiver holds up to 20 Arrows.</p>
+<h4 id="ram-portable-4-gp">Ram, Portable (4 GP)<a class="anchor" href="#ram-portable-4-gp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b023">You can use a Portable Ram to break down doors. When doing so, you gain a +4 bonus to the Strength check. One other character can help you use the ram, giving you Advantage on this check.</p>
+<h4 id="rations-5-sp">Rations (5 SP)<a class="anchor" href="#rations-5-sp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b025">Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See “<a href="rules-glossary/m.html#malnutrition-hazard">Malnutrition</a>” in “<a href="rules-glossary.html">Rules Glossary</a>” for the risks of not eating.</p>
+<h4 id="robe-1-gp">Robe (1 GP)<a class="anchor" href="#robe-1-gp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b027">A Robe has vocational or ceremonial significance. Some events and locations admit only people wearing a Robe bearing certain colors or symbols.</p>
+<h4 id="rope-1-gp">Rope (1 GP)<a class="anchor" href="#rope-1-gp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b029">As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check.</p>
+<p id="p099-b030">You can bind an unwilling creature with the Rope only if the creature has the Grappled, Incapacitated, or Restrained condition. If the creature’s legs are bound, the creature has the Restrained condition until it escapes. Escaping the Rope requires the creature to make a successful DC 15 Dexterity (Acrobatics) check as an action.</p>
+<h4 id="sack-1-cp">Sack (1 CP)<a class="anchor" href="#sack-1-cp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b032">A Sack holds up to 30 pounds within 1 cubic foot.</p>
+<h4 id="scholars-pack-40-gp">Scholar’s Pack (40 GP)<a class="anchor" href="#scholars-pack-40-gp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b034">A Scholar’s Pack contains the following items: Backpack, Book, Ink, Ink Pen, Lamp, 10 flasks of Oil, 10 sheets of Parchment, and Tinderbox.</p>
+<h4 id="shovel-2-gp">Shovel (2 GP)<a class="anchor" href="#shovel-2-gp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b036">Working for 1 hour, you can use a Shovel to dig a hole that is 5 feet on each side in soil or similar material.</p>
+<h4 id="signal-whistle-5-cp">Signal Whistle (5 CP)<a class="anchor" href="#signal-whistle-5-cp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b038">When blown as a Utilize action, a Signal Whistle produces a sound that can be heard up to 600 feet away.</p>
+<h4 id="spell-scroll-cantrip-30-gp-level-1-50-gp">Spell Scroll (Cantrip, 30 GP; Level 1, 50 GP)<a class="anchor" href="#spell-scroll-cantrip-30-gp-level-1-50-gp" aria-label="Link to this section">#</a></h4>
+<p id="p099-b040">A <em>Spell Scroll</em> (Cantrip) or <em>Spell Scroll</em> (Level 1) is a magic item that bears the words of a cantrip or level 1 spell, respectively, determined by the scroll’s creator. If the spell is on your class’s spell list, you can read the scroll and cast the spell using its normal casting time and without providing any Material components.</p>
+<p id="p099-b041">If the spell requires a saving throw or an attack roll, the spell save DC is 13, and the attack bonus is +5. The scroll disintegrates when the casting is completed.</p>
+<h4 id="spikes-iron-1-gp">Spikes, Iron (1 GP)<a class="anchor" href="#spikes-iron-1-gp" aria-label="Link to this section">#</a></h4>
+<p id="p100-b002">Iron Spikes come in bundles of ten. As a Utilize action, you can use a blunt object, such as a Light Hammer, to hammer a spike into wood, earth, or a similar material. You can do so to jam a door shut or to then tie a Rope or Chain to the Spike.</p>
+<h4 id="spyglass-1-000-gp">Spyglass (1,000 GP)<a class="anchor" href="#spyglass-1-000-gp" aria-label="Link to this section">#</a></h4>
+<p id="p100-b004">Objects viewed through a Spyglass are magnified to twice their size.</p>
+<h4 id="string-1-sp">String (1 SP)<a class="anchor" href="#string-1-sp" aria-label="Link to this section">#</a></h4>
+<p id="p100-b006">String is 10 feet long. You can tie a knot in it as a Utilize action.</p>
+<h4 id="tent-2-gp">Tent (2 GP)<a class="anchor" href="#tent-2-gp" aria-label="Link to this section">#</a></h4>
+<p id="p100-b008">A Tent sleeps up to two Small or Medium creatures.</p>
+<h4 id="tinderbox-5-sp">Tinderbox (5 SP)<a class="anchor" href="#tinderbox-5-sp" aria-label="Link to this section">#</a></h4>
+<p id="p100-b010">A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute.</p>
+<h4 id="torch-1-cp">Torch (1 CP)<a class="anchor" href="#torch-1-cp" aria-label="Link to this section">#</a></h4>
+<p id="p100-b012">A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee weapon. On a hit, the target takes 1 Fire damage.</p>
+<h4 id="vial-1-gp">Vial (1 GP)<a class="anchor" href="#vial-1-gp" aria-label="Link to this section">#</a></h4>
+<p id="p100-b014">A Vial holds up to 4 ounces.</p>
+<h4 id="waterskin-2-sp">Waterskin (2 SP)<a class="anchor" href="#waterskin-2-sp" aria-label="Link to this section">#</a></h4>
+<p id="p100-b016">A Waterskin holds up to 4 pints. If you don’t drink sufficient water, you risk dehydration (see “<a href="rules-glossary.html">Rules Glossary</a>”).</p>
+<h2 id="mounts-and-vehicles">Mounts and Vehicles<a class="anchor" href="#mounts-and-vehicles" aria-label="Link to this section">#</a></h2>
+<p id="p100-b018">A mount can help you move more quickly through the wilderness, but its primary purpose is to carry gear that would otherwise slow you down. The Mounts and Other Animals table shows each animal’s carrying capacity. See “<a href="monsters.html">Monsters</a>” for the animals’ stat blocks.</p>
+<h3 id="mounts-and-cargo">Mounts and Cargo<a class="anchor" href="#mounts-and-cargo" aria-label="Link to this section">#</a></h3>
+<p id="p100-b020">An animal pulling a carriage, cart, chariot, sled, or wagon can move weight up to five times its base carrying capacity, including the weight of the vehicle. If multiple animals pull the same vehicle, add their carrying capacities together.</p>
+<h3 id="barding">Barding<a class="anchor" href="#barding" aria-label="Link to this section">#</a></h3>
+<p id="p100-b022">Barding is armor designed for a mount. Any type of armor on the Armor table in “Equipment” can be purchased as barding. The cost is four times the normal cost, and it weighs twice as much.</p>
+<h3 id="saddles">Saddles<a class="anchor" href="#saddles" aria-label="Link to this section">#</a></h3>
+<p id="p100-b024">A saddle comes with a bit, a bridle, reins, and any other equipment needed to use the saddle. A Military Saddle gives Advantage on any ability check you make to remain mounted. An Exotic Saddle is required for riding an aquatic or a flying mount.</p>
+<div class="t-wrap">
+<table class="t" id="p100-b026">
+<caption id="p100-b025">Mounts and Other Animals</caption>
+<thead>
+<tr><th scope="col" id="p100-b026.r1c1">Item</th><th scope="col" id="p100-b026.r1c2">Carrying Capacity</th><th scope="col" id="p100-b026.r1c3">Cost</th></tr>
+</thead>
+<tbody>
+<tr><td id="p100-b026.r2c1">Camel</td><td id="p100-b026.r2c2">450 lb.</td><td id="p100-b026.r2c3">50 GP</td></tr>
+<tr><td id="p100-b026.r3c1">Elephant</td><td id="p100-b026.r3c2">1,320 lb.</td><td id="p100-b026.r3c3">200 GP</td></tr>
+<tr><td id="p100-b026.r4c1">Horse, Draft</td><td id="p100-b026.r4c2">540 lb.</td><td id="p100-b026.r4c3">50 GP</td></tr>
+<tr><td id="p100-b026.r5c1">Horse, Riding</td><td id="p100-b026.r5c2">480 lb.</td><td id="p100-b026.r5c3">75 GP</td></tr>
+<tr><td id="p100-b026.r6c1">Mastiff</td><td id="p100-b026.r6c2">195 lb.</td><td id="p100-b026.r6c3">25 GP</td></tr>
+<tr><td id="p100-b026.r7c1">Mule</td><td id="p100-b026.r7c2">420 lb.</td><td id="p100-b026.r7c3">8 GP</td></tr>
+<tr><td id="p100-b026.r8c1">Pony</td><td id="p100-b026.r8c2">225 lb.</td><td id="p100-b026.r8c3">30 GP</td></tr>
+<tr><td id="p100-b026.r9c1">Warhorse</td><td id="p100-b026.r9c2">540 lb.</td><td id="p100-b026.r9c3">400 GP</td></tr>
+</tbody>
+</table>
+</div>
+<div class="t-wrap">
+<table class="t" id="p100-b028">
+<caption id="p100-b027">Tack, Harness, and Drawn Vehicles</caption>
+<thead>
+<tr><th scope="col" id="p100-b028.r1c1">Item</th><th scope="col" id="p100-b028.r1c2">Weight</th><th scope="col" id="p100-b028.r1c3">Cost</th></tr>
+</thead>
+<tbody>
+<tr><td id="p100-b028.r2c1">Carriage</td><td id="p100-b028.r2c2">600 lb.</td><td id="p100-b028.r2c3">100 GP</td></tr>
+<tr><td id="p100-b028.r3c1">Cart</td><td id="p100-b028.r3c2">200 lb.</td><td id="p100-b028.r3c3">15 GP</td></tr>
+<tr><td id="p100-b028.r4c1">Chariot</td><td id="p100-b028.r4c2">100 lb.</td><td id="p100-b028.r4c3">250 GP</td></tr>
+<tr><td id="p100-b028.r5c1">Feed per day</td><td id="p100-b028.r5c2">10 lb.</td><td id="p100-b028.r5c3">5 CP</td></tr>
+<tr><td id="p100-b028.r6c1"><em>Saddle</em></td><td></td><td></td></tr>
+<tr><td id="p100-b028.r7c1">Exotic</td><td id="p100-b028.r7c2">40 lb.</td><td id="p100-b028.r7c3">60 GP</td></tr>
+<tr><td id="p100-b028.r8c1">Military</td><td id="p100-b028.r8c2">30 lb.</td><td id="p100-b028.r8c3">20 GP</td></tr>
+<tr><td id="p100-b028.r9c1">Riding</td><td id="p100-b028.r9c2">25 lb.</td><td id="p100-b028.r9c3">10 GP</td></tr>
+<tr><td id="p100-b028.r10c1">Sled</td><td id="p100-b028.r10c2">300 lb.</td><td id="p100-b028.r10c3">20 GP</td></tr>
+<tr><td id="p100-b028.r11c1">Stabling per day</td><td id="p100-b028.r11c2">—</td><td id="p100-b028.r11c3">5 SP</td></tr>
+<tr><td id="p100-b028.r12c1">Wagon</td><td id="p100-b028.r12c2">400 lb.</td><td id="p100-b028.r12c3">35 GP</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="large-vehicles">Large Vehicles<a class="anchor" href="#large-vehicles" aria-label="Link to this section">#</a></h3>
+<p id="p100-b030">The Airborne and Waterborne Vehicles table provides statistics for various types of large vehicles. The following notes apply.</p>
+<div class="t-wrap wide">
+<table class="t" id="p101-b002">
+<caption id="p101-b001">Airborne and Waterborne Vehicles</caption>
+<thead>
+<tr><th scope="col" id="p101-b002.r1c1">Ship</th><th scope="col" id="p101-b002.r1c2">Speed</th><th scope="col" class="c" id="p101-b002.r1c3">Crew</th><th scope="col" class="c" id="p101-b002.r1c4">Passengers</th><th scope="col" class="c" id="p101-b002.r1c5">Cargo (Tons)</th><th scope="col" class="c" id="p101-b002.r1c6">AC</th><th scope="col" class="c" id="p101-b002.r1c7">HP</th><th scope="col" class="c" id="p101-b002.r1c8">Damage Threshold</th><th scope="col" id="p101-b002.r1c9">Cost</th></tr>
+</thead>
+<tbody>
+<tr><td id="p101-b002.r2c1">Airship</td><td id="p101-b002.r2c2">8 mph</td><td class="c" id="p101-b002.r2c3">10</td><td class="c" id="p101-b002.r2c4">20</td><td class="c" id="p101-b002.r2c5">1</td><td class="c" id="p101-b002.r2c6">13</td><td class="c" id="p101-b002.r2c7">300</td><td class="c" id="p101-b002.r2c8">—</td><td id="p101-b002.r2c9">40,000 GP</td></tr>
+<tr><td id="p101-b002.r3c1">Galley</td><td id="p101-b002.r3c2">4 mph</td><td class="c" id="p101-b002.r3c3">80</td><td class="c" id="p101-b002.r3c4">—</td><td class="c" id="p101-b002.r3c5">150</td><td class="c" id="p101-b002.r3c6">15</td><td class="c" id="p101-b002.r3c7">500</td><td class="c" id="p101-b002.r3c8">20</td><td id="p101-b002.r3c9">30,000 GP</td></tr>
+<tr><td id="p101-b002.r4c1">Keelboat</td><td id="p101-b002.r4c2">1 mph</td><td class="c" id="p101-b002.r4c3">1</td><td class="c" id="p101-b002.r4c4">6</td><td class="c" id="p101-b002.r4c5">1/2</td><td class="c" id="p101-b002.r4c6">15</td><td class="c" id="p101-b002.r4c7">100</td><td class="c" id="p101-b002.r4c8">10</td><td id="p101-b002.r4c9">3,000 GP</td></tr>
+<tr><td id="p101-b002.r5c1">Longship</td><td id="p101-b002.r5c2">3 mph</td><td class="c" id="p101-b002.r5c3">40</td><td class="c" id="p101-b002.r5c4">150</td><td class="c" id="p101-b002.r5c5">10</td><td class="c" id="p101-b002.r5c6">15</td><td class="c" id="p101-b002.r5c7">300</td><td class="c" id="p101-b002.r5c8">15</td><td id="p101-b002.r5c9">10,000 GP</td></tr>
+<tr><td id="p101-b002.r6c1">Rowboat</td><td id="p101-b002.r6c2">1½ mph</td><td class="c" id="p101-b002.r6c3">1</td><td class="c" id="p101-b002.r6c4">3</td><td class="c" id="p101-b002.r6c5">—</td><td class="c" id="p101-b002.r6c6">11</td><td class="c" id="p101-b002.r6c7">50</td><td class="c" id="p101-b002.r6c8">—</td><td id="p101-b002.r6c9">50 GP</td></tr>
+<tr><td id="p101-b002.r7c1">Sailing Ship</td><td id="p101-b002.r7c2">2 mph</td><td class="c" id="p101-b002.r7c3">20</td><td class="c" id="p101-b002.r7c4">20</td><td class="c" id="p101-b002.r7c5">100</td><td class="c" id="p101-b002.r7c6">15</td><td class="c" id="p101-b002.r7c7">300</td><td class="c" id="p101-b002.r7c8">15</td><td id="p101-b002.r7c9">10,000 GP</td></tr>
+<tr><td id="p101-b002.r8c1">Warship</td><td id="p101-b002.r8c2">2½ mph</td><td class="c" id="p101-b002.r8c3">60</td><td class="c" id="p101-b002.r8c4">60</td><td class="c" id="p101-b002.r8c5">200</td><td class="c" id="p101-b002.r8c6">15</td><td class="c" id="p101-b002.r8c7">500</td><td class="c" id="p101-b002.r8c8">20</td><td id="p101-b002.r8c9">25,000 GP</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="speed">Speed<a class="anchor" href="#speed" aria-label="Link to this section">#</a></h4>
+<p id="p100-b032">A ship sailing against a strong wind moves at half speed. In a dead calm (no wind), waterborne ships can’t move under sail and must be rowed. Keelboats and Rowboats are used on lakes and rivers. If going downstream, add the speed of the current (typically 3 miles per hour) to the speed of the vehicle. These vehicles can’t be rowed against any significant current, but they can be pulled upstream by draft animals on the shores. A Rowboat can be carried and weighs 100 pounds.</p>
+<h4 id="crew">Crew<a class="anchor" href="#crew" aria-label="Link to this section">#</a></h4>
+<p id="p101-b004">A ship larger than a Keelboat or Rowboat needs a crew of skilled hirelings (see “<a href="#hirelings">Hirelings</a>” later in “Equipment”) to function. The minimum number of skilled hirelings needed to crew a ship depends on the type of ship, as shown in the table.</p>
+<h4 id="passengers">Passengers<a class="anchor" href="#passengers" aria-label="Link to this section">#</a></h4>
+<p id="p101-b006">The table lists the number of Small and Medium passengers the ship can accommodate using hammocks. A ship outfitted with private accommodations can carry one-fifth as many passengers. A passenger usually pays 5 SP per day for a hammock, but prices can vary from ship to ship. A small private cabin usually costs 2 GP per day.</p>
+<h4 id="damage-threshold">Damage Threshold<a class="anchor" href="#damage-threshold" aria-label="Link to this section">#</a></h4>
+<p id="p101-b008">If a vehicle has a damage threshold (see “<a href="rules-glossary.html">Rules Glossary</a>”), it’s noted in the table.</p>
+<h4 id="ship-repair">Ship Repair<a class="anchor" href="#ship-repair" aria-label="Link to this section">#</a></h4>
+<p id="p101-b010">Repairs to a damaged ship can be made while the vessel is berthed. Repairing 1 Hit Point of damage requires 1 day and costs 20 GP for materials and labor. If the repairs are made in a location where supplies and skilled labor are abundant, such as a city shipyard, the repair time and cost are halved.</p>
+<h2 id="lifestyle-expenses">Lifestyle Expenses<a class="anchor" href="#lifestyle-expenses" aria-label="Link to this section">#</a></h2>
+<p id="p101-b012">Lifestyle expenses summarize the cost of living in a fantasy world. They cover lodging, food, equipment maintenance, and other necessities.</p>
+<p id="p101-b013">At the start of each week or month (GM’s choice), choose a lifestyle below—Wretched, Squalid, Poor, Modest, Comfortable, Wealthy, or Aristocratic—and pay the price to sustain that lifestyle.</p>
+<p id="p101-b014">Lifestyles have no inherent consequences, but the GM might take them into account when determining risks or how others perceive your character.</p>
+<h3 id="wretched-free">Wretched (Free)<a class="anchor" href="#wretched-free" aria-label="Link to this section">#</a></h3>
+<p id="p101-b016">You survive via chance and charity. You’re often exposed to natural dangers as a result of sleeping outside.</p>
+<h3 id="squalid-1-sp-per-day">Squalid (1 SP per Day)<a class="anchor" href="#squalid-1-sp-per-day" aria-label="Link to this section">#</a></h3>
+<p id="p101-b018">You spend the bare minimum for your necessities. You might be exposed to unhealthy conditions and opportunistic criminals.</p>
+<h3 id="poor-2-sp-per-day">Poor (2 SP per Day)<a class="anchor" href="#poor-2-sp-per-day" aria-label="Link to this section">#</a></h3>
+<p id="p101-b020">You spend frugally for your necessities.</p>
+<h3 id="modest-1-gp-per-day">Modest (1 GP per Day)<a class="anchor" href="#modest-1-gp-per-day" aria-label="Link to this section">#</a></h3>
+<p id="p101-b022">You support yourself at an average level.</p>
+<h3 id="comfortable-2-gp-per-day">Comfortable (2 GP per Day)<a class="anchor" href="#comfortable-2-gp-per-day" aria-label="Link to this section">#</a></h3>
+<p id="p101-b024">You spend modestly for your necessities and enjoy a few luxuries.</p>
+<h3 id="wealthy-4-gp-per-day">Wealthy (4 GP per Day)<a class="anchor" href="#wealthy-4-gp-per-day" aria-label="Link to this section">#</a></h3>
+<p id="p101-b026">You’re accustomed to the finer things in life and might have servants.</p>
+<h3 id="aristocratic-10-gp-per-day">Aristocratic (10 GP per Day)<a class="anchor" href="#aristocratic-10-gp-per-day" aria-label="Link to this section">#</a></h3>
+<p id="p101-b028">You pay for the best and might have a staff that supports your lifestyle. Others notice your wealth and might encourage you to share it, either legally or otherwise.</p>
+<h2 id="food-drink-and-lodging">Food, Drink, and Lodging<a class="anchor" href="#food-drink-and-lodging" aria-label="Link to this section">#</a></h2>
+<p id="p101-b030">The Food, Drink, and Lodging table gives prices for food and a single night’s lodging. Prices for daily lodging and meals are included in your lifestyle’s expenses.</p>
+<div class="t-wrap">
+<table class="t" id="p101-b032">
+<caption id="p101-b031">Food, Drink, and Lodging</caption>
+<thead>
+<tr><th scope="col" id="p101-b032.r1c1">Item</th><th scope="col" id="p101-b032.r1c2">Cost</th></tr>
+</thead>
+<tbody>
+<tr><td id="p101-b032.r2c1">Ale (mug)</td><td id="p101-b032.r2c2">4 CP</td></tr>
+<tr><td id="p101-b032.r3c1">Bread (loaf)</td><td id="p101-b032.r3c2">2 CP</td></tr>
+<tr><td id="p101-b032.r4c1">Cheese (wedge)</td><td id="p101-b032.r4c2">1 SP</td></tr>
+<tr><td id="p101-b032.r5c1"><em>Inn Stay per Day</em></td><td></td></tr>
+<tr><td id="p101-b032.r6c1">Squalid</td><td id="p101-b032.r6c2">7 CP</td></tr>
+<tr><td id="p101-b032.r7c1">Poor</td><td id="p101-b032.r7c2">1 SP</td></tr>
+<tr><td id="p101-b032.r8c1">Modest</td><td id="p101-b032.r8c2">5 SP</td></tr>
+<tr><td id="p101-b033.r2c1">Comfortable</td><td id="p101-b033.r2c2">8 SP</td></tr>
+<tr><td id="p101-b033.r3c1">Wealthy</td><td id="p101-b033.r3c2">2 GP</td></tr>
+<tr><td id="p101-b033.r4c1">Aristocratic</td><td id="p101-b033.r4c2">4 GP</td></tr>
+<tr><td id="p101-b033.r5c1"><em>Meal</em></td><td></td></tr>
+<tr><td id="p101-b033.r6c1">Squalid</td><td id="p101-b033.r6c2">1 CP</td></tr>
+<tr><td id="p101-b033.r7c1">Poor</td><td id="p101-b033.r7c2">2 CP</td></tr>
+<tr><td id="p101-b033.r8c1">Modest</td><td id="p101-b033.r8c2">1 SP</td></tr>
+<tr><td id="p102-b001.r2c1">Comfortable</td><td id="p102-b001.r2c2">2 SP</td></tr>
+<tr><td id="p102-b001.r3c1">Wealthy</td><td id="p102-b001.r3c2">3 SP</td></tr>
+<tr><td id="p102-b001.r4c1">Aristocratic</td><td id="p102-b001.r4c2">6 SP</td></tr>
+<tr><td id="p102-b002.r2c1"><em>Wine (bottle)</em></td><td></td></tr>
+<tr><td id="p102-b002.r3c1">Common</td><td id="p102-b002.r3c2">2 SP</td></tr>
+<tr><td id="p102-b002.r4c1">Fine</td><td id="p102-b002.r4c2">10 GP</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="hirelings">Hirelings<a class="anchor" href="#hirelings" aria-label="Link to this section">#</a></h2>
+<p id="p102-b004">Skilled hirelings include anyone hired to perform a service that involves a proficiency (including weapon, tool, or skill): a mercenary, an artisan, a scribe, or the like. The pay shown on the Hirelings table is a minimum; some expert hirelings require more pay. Untrained hirelings are hired for work that requires no particular proficiencies; they include laborers and porters.</p>
+<div class="t-wrap">
+<table class="t" id="p102-b006">
+<caption id="p102-b005">Hirelings</caption>
+<thead>
+<tr><th scope="col" id="p102-b006.r1c1">Service</th><th scope="col" id="p102-b006.r1c2">Cost</th></tr>
+</thead>
+<tbody>
+<tr><td id="p102-b006.r2c1">Skilled hireling</td><td id="p102-b006.r2c2">2 GP per day</td></tr>
+<tr><td id="p102-b006.r3c1">Untrained hireling</td><td id="p102-b006.r3c2">2 SP per day</td></tr>
+<tr><td id="p102-b006.r4c1">Messenger</td><td id="p102-b006.r4c2">2 CP per mile</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="spellcasting">Spellcasting<a class="anchor" href="#spellcasting" aria-label="Link to this section">#</a></h2>
+<p id="p102-b008">Most settlements contain individuals who are willing to cast spells in exchange for payment. If a spell has expensive components, add the cost of those components to the cost listed in the Spellcasting Services table. The higher the level of a desired spell, the harder it is to find someone to cast it.</p>
+<div class="t-wrap">
+<table class="t" id="p102-b010">
+<caption id="p102-b009">Spellcasting Services</caption>
+<thead>
+<tr><th scope="col" id="p102-b010.r1c1">Spell Level</th><th scope="col" id="p102-b010.r1c2">Availability</th><th scope="col" id="p102-b010.r1c3">Cost</th></tr>
+</thead>
+<tbody>
+<tr><td id="p102-b010.r2c1">Cantrip</td><td id="p102-b010.r2c2">Village, town, or city</td><td id="p102-b010.r2c3">30 GP</td></tr>
+<tr><td id="p102-b010.r3c1">1</td><td id="p102-b010.r3c2">Village, town, or city</td><td id="p102-b010.r3c3">50 GP</td></tr>
+<tr><td id="p102-b010.r4c1">2</td><td id="p102-b010.r4c2">Village, town, or city</td><td id="p102-b010.r4c3">200 GP</td></tr>
+<tr><td id="p102-b010.r5c1">3</td><td id="p102-b010.r5c2">Town or city only</td><td id="p102-b010.r5c3">300 GP</td></tr>
+<tr><td id="p102-b010.r6c1">4–5</td><td id="p102-b010.r6c2">Town or city only</td><td id="p102-b010.r6c3">2,000 GP</td></tr>
+<tr><td id="p102-b010.r7c1">6–8</td><td id="p102-b010.r7c2">City only</td><td id="p102-b010.r7c3">20,000 GP</td></tr>
+<tr><td id="p102-b010.r8c1">9</td><td id="p102-b010.r8c2">City only</td><td id="p102-b010.r8c3">100,000 GP</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="magic-items">Magic Items<a class="anchor" href="#magic-items" aria-label="Link to this section">#</a></h2>
+<p id="p102-b012">Adventures hold the promise—but not a guarantee—of finding magic items. Hundreds of magic items are detailed in “<a href="magic-items.html">Magic Items</a>” later in this document. Here’s what you need to know about using magic items.</p>
+<h3 id="identifying-a-magic-item">Identifying a Magic Item<a class="anchor" href="#identifying-a-magic-item" aria-label="Link to this section">#</a></h3>
+<p id="p102-b014">Some magic items are indistinguishable from their nonmagical counterparts, while others are conspicuously magical. Handling a magic item is enough to give you a sense that it is extraordinary, but learning a magic item’s properties isn’t automatic.</p>
+<p id="p102-b015">The <em>Identify</em> spell is the fastest way to reveal an item’s properties. Alternatively, you can focus on one magic item during a Short Rest while being in physical contact with the item. At the end of the rest, you learn its properties and how to use them (but not any curse the item might bear).</p>
+<p id="p102-b016">Sometimes a magic item carries a clue to its properties. The command word to activate a ring might be etched inside the band, or a feathered design might hint that it’s a <em>Ring of Feather Falling</em>.</p>
+<p id="p102-b017">Wearing or experimenting with an item can also offer hints about its properties. In the specific case of Potions, a little taste is enough to tell the taster what a potion does. Other items might require more experimentation. For example, if your character puts on a <em>Ring of Swimming</em>, the GM might say, “Your movement feels strangely fluid.” Perhaps you then dive into a river to see what happens. The GM would then say you swim unexpectedly well.</p>
+<h3 id="attunement">Attunement<a class="anchor" href="#attunement" aria-label="Link to this section">#</a></h3>
+<p id="p102-b019">Some magic items require a creature to form a bond—called Attunement—with them before the creature can use an item’s magical properties. Without becoming attuned to an item that requires Attunement, you gain only its nonmagical benefits unless its description states otherwise. For example, a magic Shield that requires Attunement provides the benefits of a normal Shield if you aren’t attuned to it, but none of its magical properties.</p>
+<h4 id="attune-during-a-short-rest">Attune during a Short Rest<a class="anchor" href="#attune-during-a-short-rest" aria-label="Link to this section">#</a></h4>
+<p id="p102-b021">Attuning to an item requires you to spend a Short Rest focused on only that item while being in physical contact with it (this can’t be the same Short Rest used to learn the item’s properties). This focus can take the form of weapon practice (for a Weapon), meditation (for a Wand), or some other appropriate activity. If the Short Rest is interrupted, the Attunement attempt fails. Otherwise, at the end of the Short Rest, you’re attuned to the magic item and can access its full magical capabilities.</p>
+<h4 id="no-more-than-three-items">No More Than Three Items<a class="anchor" href="#no-more-than-three-items" aria-label="Link to this section">#</a></h4>
+<p id="p102-b023">You can be attuned to no more than three magic items at a time. Any attempt to attune to a fourth item fails; you must end your Attunement to an item first. Additionally, you can’t attune to more than one copy of an item. For example, you can’t attune to more than one <em>Ring of Protection</em> at a time.</p>
+<h4 id="ending-attunement">Ending Attunement<a class="anchor" href="#ending-attunement" aria-label="Link to this section">#</a></h4>
+<p id="p102-b025">Your Attunement to an item ends if you no longer satisfy the prerequisites for Attunement, if the item has been more than 100 feet away for at least 24 hours, if you die, or if another creature attunes to the item. You can also voluntarily end Attunement by spending another Short Rest focused on the item unless the item is cursed.</p>
+<h3 id="wearing-and-wielding-items">Wearing and Wielding Items<a class="anchor" href="#wearing-and-wielding-items" aria-label="Link to this section">#</a></h3>
+<p id="p103-b002">Using a magic item’s properties might mean wearing or wielding it. A magic item meant to be worn must be donned in the intended fashion: boots go on feet, gloves on hands, hats and helmets on a head, and rings on a finger. Magic armor must be donned, a Shield strapped to the arm, a cloak fastened about the shoulders. A weapon must be held.</p>
+<p id="p103-b003">In most cases, a magic item that’s meant to be worn can fit a creature regardless of size or build. Magic garments are made to be easily adjustable, or they magically adjust themselves to the wearer.</p>
+<h4 id="multiple-items-of-the-same-kind">Multiple Items of the Same Kind<a class="anchor" href="#multiple-items-of-the-same-kind" aria-label="Link to this section">#</a></h4>
+<p id="p103-b005">You can’t wear more than one of certain magic items. You can’t normally wear more than one pair of footwear, one pair of gloves or gauntlets, one pair of bracers, one suit of armor, one item of headwear, or one cloak. The GM might make exceptions.</p>
+<h4 id="paired-items">Paired Items<a class="anchor" href="#paired-items" aria-label="Link to this section">#</a></h4>
+<p id="p103-b007">Items that come in pairs—such as boots, bracers, gauntlets, and gloves—impart their benefits only if both items of the pair are worn. For example, a character wearing a <em>Boot of Striding and Springing</em> on one foot and a <em>Boot of Elvenkind</em> on the other foot gains no benefit from either.</p>
+<h2 id="crafting-nonmagical-items">Crafting Nonmagical Items<a class="anchor" href="#crafting-nonmagical-items" aria-label="Link to this section">#</a></h2>
+<p id="p103-b009">To craft a nonmagical item, you need tools, raw materials, and time, each of which is detailed below. If you meet the requirements, you make the item, and you can use it or sell it at its normal price.</p>
+<h3 id="tools-1">Tools<a class="anchor" href="#tools-1" aria-label="Link to this section">#</a></h3>
+<p id="p103-b011">The “<a href="#tools">Tools</a>” section of “Equipment” lists which tools are required to make certain items. The GM assigns required tools for items not listed there.</p>
+<p id="p103-b012">You must use the required tool to make an item and have proficiency with that tool. Anyone who helps you must also have proficiency with it.</p>
+<h3 id="raw-materials">Raw Materials<a class="anchor" href="#raw-materials" aria-label="Link to this section">#</a></h3>
+<p id="p103-b014">To make an item, you need raw materials worth half its purchase cost (round down). For example, you need 750 GP of raw materials to make Plate Armor, which sells for 1,500 GP. The GM determines whether appropriate raw materials are available.</p>
+<h3 id="time">Time<a class="anchor" href="#time" aria-label="Link to this section">#</a></h3>
+<p id="p103-b016">To determine how many days (working 8 hours a day) it takes to make an item, divide its purchase cost in GP by 10 (round a fraction up to a day). For example, you need 5 days to make a Heavy Crossbow, which sells for 50 GP.</p>
+<p id="p103-b017">If an item requires multiple days, the days needn’t be consecutive.</p>
+<p id="p103-b018">Characters can combine their efforts to shorten the crafting time. Divide the time needed to create an item by the number of characters working on it. Normally, only one other character can assist you, but the GM might allow more assistants.</p>
+<h2 id="brewing-potions-of-healing">Brewing Potions of Healing<a class="anchor" href="#brewing-potions-of-healing" aria-label="Link to this section">#</a></h2>
+<p id="p103-b020">A character who has proficiency with the Herbalism Kit can create a <em>Potion of Healing</em>. Doing so requires using that kit and 25 GP of raw material over the course of 1 day (8 hours of work).</p>
+<h2 id="scribing-spell-scrolls">Scribing Spell Scrolls<a class="anchor" href="#scribing-spell-scrolls" aria-label="Link to this section">#</a></h2>
+<p id="p103-b022">A spellcaster can transfer a spell to a scroll and create a <em>Spell Scroll</em>, using the rules below.</p>
+<h3 id="time-and-cost">Time and Cost<a class="anchor" href="#time-and-cost" aria-label="Link to this section">#</a></h3>
+<p id="p103-b024">Scribing a scroll takes an amount of time and money based on the level of the spell, as shown in the Spell Scroll Costs table. For each day of inscription, you must work for 8 hours. If a scroll requires multiple days, those days needn’t be consecutive.</p>
+<div class="t-wrap">
+<table class="t" id="p103-b030">
+<caption id="p103-b029">Spell Scroll Costs</caption>
+<thead>
+<tr><th scope="col" id="p103-b030.r1c1">Spell Level</th><th scope="col" id="p103-b030.r1c2">Time</th><th scope="col" id="p103-b030.r1c3">Cost</th></tr>
+</thead>
+<tbody>
+<tr><td id="p103-b030.r2c1">Cantrip</td><td id="p103-b030.r2c2">1 day</td><td id="p103-b030.r2c3">15 GP</td></tr>
+<tr><td id="p103-b030.r3c1">1</td><td id="p103-b030.r3c2">1 day</td><td id="p103-b030.r3c3">25 GP</td></tr>
+<tr><td id="p103-b030.r4c1">2</td><td id="p103-b030.r4c2">3 days</td><td id="p103-b030.r4c3">100 GP</td></tr>
+<tr><td id="p103-b030.r5c1">3</td><td id="p103-b030.r5c2">5 days</td><td id="p103-b030.r5c3">150 GP</td></tr>
+<tr><td id="p103-b030.r6c1">4</td><td id="p103-b030.r6c2">10 days</td><td id="p103-b030.r6c3">1,000 GP</td></tr>
+<tr><td id="p103-b030.r7c1">5</td><td id="p103-b030.r7c2">25 days</td><td id="p103-b030.r7c3">1,500 GP</td></tr>
+<tr><td id="p103-b030.r8c1">6</td><td id="p103-b030.r8c2">40 days</td><td id="p103-b030.r8c3">10,000 GP</td></tr>
+<tr><td id="p103-b030.r9c1">7</td><td id="p103-b030.r9c2">50 days</td><td id="p103-b030.r9c3">12,500 GP</td></tr>
+<tr><td id="p103-b030.r10c1">8</td><td id="p103-b030.r10c2">60 days</td><td id="p103-b030.r10c3">15,000 GP</td></tr>
+<tr><td id="p103-b030.r11c1">9</td><td id="p103-b030.r11c2">120 days</td><td id="p103-b030.r11c3">50,000 GP</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="prerequisites-for-the-scribe">Prerequisites for the Scribe<a class="anchor" href="#prerequisites-for-the-scribe" aria-label="Link to this section">#</a></h3>
+<p id="p103-b026">To scribe a scroll, you must have proficiency in the Arcana skill or with Calligrapher’s Supplies and have the spell prepared on each day of the inscription. You must also have at hand any Material components required by the spell; if the spell consumes its Material components, they are consumed only when you complete the scroll. The scroll’s spell uses your spell save DC and spell attack bonus.</p>
+<h3 id="cantrips">Cantrips<a class="anchor" href="#cantrips" aria-label="Link to this section">#</a></h3>
+<p id="p103-b028">If the scribed spell is a cantrip, the version on the scroll works as if the caster were your level.</p>
+</article>
+<nav class="pager" aria-label="Pages"><a class="prev" href="feats.html" rel="prev"><span class="pager-label">Previous</span><span class="pager-title">Feats</span></a><a class="next" href="spells.html" rel="next"><span class="pager-label">Next</span><span class="pager-title">Spells</span></a></nav>
+<footer class="site-footer"><p><span>This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd">https://www.dndbeyond.com/srd</a>. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</span> <span class="modification-notice">This site renders the SRD 5.2.1 original English text as a web document. The wording of the original is unchanged; the printed layout (page numbers, columns, footers) has been reorganized for the web. This site is an unofficial community project.</span> <a href="legal-information.html">Legal Information</a> · <a href="legal-information.html#font-licenses">Font Licenses</a></p></footer>
+</main>
+<aside class="toc" aria-label="On This Page">
+<p class="toc-title">On This Page</p>
+<ul>
+<li class="lvl-0"><a href="#coins">Coins</a></li>
+<li class="lvl-0"><a href="#weapons">Weapons</a></li>
+<li class="lvl-1"><a href="#weapon-proficiency">Weapon Proficiency</a></li>
+<li class="lvl-1"><a href="#properties">Properties</a></li>
+<li class="lvl-1"><a href="#mastery-properties">Mastery Properties</a></li>
+<li class="lvl-0"><a href="#armor">Armor</a></li>
+<li class="lvl-1"><a href="#armor-training">Armor Training</a></li>
+<li class="lvl-1"><a href="#one-at-a-time">One at a Time</a></li>
+<li class="lvl-0"><a href="#tools">Tools</a></li>
+<li class="lvl-1"><a href="#tool-proficiency">Tool Proficiency</a></li>
+<li class="lvl-1"><a href="#artisans-tools">Artisan’s Tools</a></li>
+<li class="lvl-1"><a href="#other-tools">Other Tools</a></li>
+<li class="lvl-0"><a href="#adventuring-gear">Adventuring Gear</a></li>
+<li class="lvl-0"><a href="#mounts-and-vehicles">Mounts and Vehicles</a></li>
+<li class="lvl-1"><a href="#mounts-and-cargo">Mounts and Cargo</a></li>
+<li class="lvl-1"><a href="#barding">Barding</a></li>
+<li class="lvl-1"><a href="#saddles">Saddles</a></li>
+<li class="lvl-1"><a href="#large-vehicles">Large Vehicles</a></li>
+<li class="lvl-0"><a href="#lifestyle-expenses">Lifestyle Expenses</a></li>
+<li class="lvl-1"><a href="#wretched-free">Wretched (Free)</a></li>
+<li class="lvl-1"><a href="#squalid-1-sp-per-day">Squalid (1 SP per Day)</a></li>
+<li class="lvl-1"><a href="#poor-2-sp-per-day">Poor (2 SP per Day)</a></li>
+<li class="lvl-1"><a href="#modest-1-gp-per-day">Modest (1 GP per Day)</a></li>
+<li class="lvl-1"><a href="#comfortable-2-gp-per-day">Comfortable (2 GP per Day)</a></li>
+<li class="lvl-1"><a href="#wealthy-4-gp-per-day">Wealthy (4 GP per Day)</a></li>
+<li class="lvl-1"><a href="#aristocratic-10-gp-per-day">Aristocratic (10 GP per Day)</a></li>
+<li class="lvl-0"><a href="#food-drink-and-lodging">Food, Drink, and Lodging</a></li>
+<li class="lvl-0"><a href="#hirelings">Hirelings</a></li>
+<li class="lvl-0"><a href="#spellcasting">Spellcasting</a></li>
+<li class="lvl-0"><a href="#magic-items">Magic Items</a></li>
+<li class="lvl-1"><a href="#identifying-a-magic-item">Identifying a Magic Item</a></li>
+<li class="lvl-1"><a href="#attunement">Attunement</a></li>
+<li class="lvl-1"><a href="#wearing-and-wielding-items">Wearing and Wielding Items</a></li>
+<li class="lvl-0"><a href="#crafting-nonmagical-items">Crafting Nonmagical Items</a></li>
+<li class="lvl-1"><a href="#tools-1">Tools</a></li>
+<li class="lvl-1"><a href="#raw-materials">Raw Materials</a></li>
+<li class="lvl-1"><a href="#time">Time</a></li>
+<li class="lvl-0"><a href="#brewing-potions-of-healing">Brewing Potions of Healing</a></li>
+<li class="lvl-0"><a href="#scribing-spell-scrolls">Scribing Spell Scrolls</a></li>
+<li class="lvl-1"><a href="#time-and-cost">Time and Cost</a></li>
+<li class="lvl-1"><a href="#prerequisites-for-the-scribe">Prerequisites for the Scribe</a></li>
+<li class="lvl-1"><a href="#cantrips">Cantrips</a></li>
+</ul>
+</aside>
+</div>
+</body>
+</html>

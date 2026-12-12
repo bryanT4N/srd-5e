@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>术士 · 系统参考文档5.2.1</title>
+<script>if(location.search!=="?static"&&!!(window.MessageChannel&&window.ResizeObserver&&window.WeakRef&&window.CSS&&CSS.escape&&CSS.supports&&Element.prototype.replaceChildren)){location.replace("../index.html#classes/sorcerer.html"+location.hash);document.write("<style>html{display:none}<\/style>")}</script>
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/srd.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/shell.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar">
+<div class="topbar-inner">
+<button class="menu" type="button" aria-controls="sitenav" aria-expanded="false" aria-label="章节"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<a class="brand" href="../index.html">系统参考文档5.2.1</a>
+<div class="search" id="site-search" role="search">
+<label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="search-input" type="search" placeholder="搜索" aria-label="搜索" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><kbd class="search-key">/</kbd></label>
+<div id="search-results" class="search-results" role="listbox"></div>
+</div>
+<button class="search-toggle" type="button" aria-controls="site-search" aria-expanded="false" aria-label="搜索"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+</div>
+</header>
+<div class="layout">
+<nav id="sitenav" class="sitenav" aria-label="章节">
+<ul class="nav">
+<li class="chapter"><a href="../playing-the-game.html">进行游戏</a><details><summary aria-label="进行游戏"></summary><ul><li><a href="../playing-the-game.html#rhythm-of-play">游戏节奏</a></li><li><a href="../playing-the-game.html#the-six-abilities">六项属性</a></li><li><a href="../playing-the-game.html#d20-tests">D20检定</a><details><summary aria-label="D20检定"></summary><ul><li><a href="../playing-the-game.html#ability-checks">属性检定</a></li><li><a href="../playing-the-game.html#saving-throws">豁免检定</a></li><li><a href="../playing-the-game.html#attack-rolls">攻击检定</a></li><li><a href="../playing-the-game.html#advantage-disadvantage">优势/劣势</a></li></ul></details></li><li><a href="../playing-the-game.html#proficiency">熟练</a></li><li><a href="../playing-the-game.html#actions">动作</a><details><summary aria-label="动作"></summary><ul><li><a href="../playing-the-game.html#bonus-actions">附赠动作</a></li><li><a href="../playing-the-game.html#reactions">反应</a></li></ul></details></li><li><a href="../playing-the-game.html#social-interaction">交涉</a></li><li><a href="../playing-the-game.html#exploration">探索</a><details><summary aria-label="探索"></summary><ul><li><a href="../playing-the-game.html#vision-and-light">视野与光照</a></li><li><a href="../playing-the-game.html#hiding">躲藏</a></li><li><a href="../playing-the-game.html#interacting-with-objects">与物件交互</a></li><li><a href="../playing-the-game.html#hazards">危害</a></li><li><a href="../playing-the-game.html#travel">旅行</a></li></ul></details></li><li><a href="../playing-the-game.html#combat">战斗</a><details><summary aria-label="战斗"></summary><ul><li><a href="../playing-the-game.html#the-order-of-combat">战斗流程</a></li><li><a href="../playing-the-game.html#movement-and-position">移动和位置</a></li><li><a href="../playing-the-game.html#making-an-attack">发动攻击</a></li><li><a href="../playing-the-game.html#cover">掩护</a></li><li><a href="../playing-the-game.html#ranged-attacks">远程攻击</a></li><li><a href="../playing-the-game.html#melee-attacks">近战攻击</a></li><li><a href="../playing-the-game.html#mounted-combat">骑乘战斗</a></li><li><a href="../playing-the-game.html#underwater-combat">水下战斗</a></li></ul></details></li><li><a href="../playing-the-game.html#damage-and-healing">伤害与治疗</a><details><summary aria-label="伤害与治疗"></summary><ul><li><a href="../playing-the-game.html#hit-points">生命值</a></li><li><a href="../playing-the-game.html#damage-rolls">伤害掷骰</a></li><li><a href="../playing-the-game.html#critical-hits">重击</a></li><li><a href="../playing-the-game.html#saving-throws-and-damage">豁免检定与伤害</a></li><li><a href="../playing-the-game.html#damage-types">伤害类型</a></li><li><a href="../playing-the-game.html#resistance-and-vulnerability">抗性和易伤</a></li><li><a href="../playing-the-game.html#immunity">免疫</a></li><li><a href="../playing-the-game.html#healing">治疗</a></li><li><a href="../playing-the-game.html#dropping-to-0-hit-points">生命值降至0点</a></li><li><a href="../playing-the-game.html#temporary-hit-points">临时生命值</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../character-creation.html">创建角色</a><details><summary aria-label="创建角色"></summary><ul><li><a href="../character-creation.html#choose-a-character-sheet">选择一张角色卡</a></li><li><a href="../character-creation.html#create-your-character">创建你的角色</a><details><summary aria-label="创建你的角色"></summary><ul><li><a href="../character-creation.html#step-1-choose-class">第一步：选择职业</a></li><li><a href="../character-creation.html#step-2-character-origin">第二步：角色起源</a></li><li><a href="../character-creation.html#step-3-ability-scores">第三步：属性值</a></li><li><a href="../character-creation.html#step-4-alignment">第四步：阵营</a></li><li><a href="../character-creation.html#step-5-character-creation-details">第五步：创建角色细节</a></li></ul></details></li><li><a href="../character-creation.html#level-advancement">等级提升</a></li><li><a href="../character-creation.html#starting-at-higher-levels">以更高等级开始</a></li><li><a href="../character-creation.html#multiclassing">兼职</a></li><li><a href="../character-creation.html#trinkets">饰品</a></li></ul></details></li>
+<li class="chapter current"><a href="../classes.html">职业</a><details open><summary aria-label="职业"></summary><ul><li><a href="barbarian.html">野蛮人</a><details><summary aria-label="野蛮人"></summary><ul><li><a href="barbarian.html#barbarian-subclass-path-of-the-berserker">野蛮人子职：狂战士道途</a></li></ul></details></li><li><a href="bard.html">吟游诗人</a><details><summary aria-label="吟游诗人"></summary><ul><li><a href="bard.html#bard-spell-list">吟游诗人法术列表</a></li><li><a href="bard.html#bard-subclass-college-of-lore">吟游诗人子职：逸闻学院</a></li></ul></details></li><li><a href="cleric.html">牧师</a><details><summary aria-label="牧师"></summary><ul><li><a href="cleric.html#cleric-spell-list">牧师法术列表</a></li><li><a href="cleric.html#cleric-subclass-life-domain">牧师子职：生命领域</a></li></ul></details></li><li><a href="druid.html">德鲁伊</a><details><summary aria-label="德鲁伊"></summary><ul><li><a href="druid.html#druid-spell-list">德鲁伊法术列表</a></li><li><a href="druid.html#druid-subclass-circle-of-the-land">德鲁伊子职：大地结社</a></li></ul></details></li><li><a href="fighter.html">战士</a><details><summary aria-label="战士"></summary><ul><li><a href="fighter.html#fighter-subclass-champion">战士子职：勇士</a></li></ul></details></li><li><a href="monk.html">武僧</a><details><summary aria-label="武僧"></summary><ul><li><a href="monk.html#monk-subclass-warrior-of-the-open-hand">武僧子职：散打武者</a></li></ul></details></li><li><a href="paladin.html">圣武士</a><details><summary aria-label="圣武士"></summary><ul><li><a href="paladin.html#paladin-spell-list">圣武士法术列表</a></li><li><a href="paladin.html#paladin-subclass-oath-of-devotion">圣武士子职：奉献之誓</a></li></ul></details></li><li><a href="ranger.html">游侠</a><details><summary aria-label="游侠"></summary><ul><li><a href="ranger.html#ranger-spell-list">游侠法术列表</a></li><li><a href="ranger.html#ranger-subclass-hunter">游侠子职：猎人</a></li></ul></details></li><li><a href="rogue.html">游荡者</a><details><summary aria-label="游荡者"></summary><ul><li><a href="rogue.html#rogue-subclass-thief">游荡者子职：盗贼</a></li></ul></details></li><li><a href="sorcerer.html" aria-current="page">术士</a><details open><summary aria-label="术士"></summary><ul><li><a href="#metamagic-options">超魔法选项</a></li><li><a href="#sorcerer-spell-list">术士法术列表</a></li><li><a href="#sorcerer-subclass-draconic-sorcery">术士子职：龙族术法</a></li></ul></details></li><li><a href="warlock.html">魔契师</a><details><summary aria-label="魔契师"></summary><ul><li><a href="warlock.html#eldritch-invocation-options">魔能祈唤选项</a></li><li><a href="warlock.html#warlock-spell-list">魔契师法术列表</a></li><li><a href="warlock.html#warlock-subclass-fiend-patron">魔契师子职：邪魔宗主</a></li></ul></details></li><li><a href="wizard.html">法师</a><details><summary aria-label="法师"></summary><ul><li><a href="wizard.html#wizard-spell-list">法师法术列表</a></li><li><a href="wizard.html#wizard-subclass-evoker">法师子职：塑能师</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../character-origins.html">角色起源</a><details><summary aria-label="角色起源"></summary><ul><li><a href="../character-origins.html#character-backgrounds">角色背景</a><details><summary aria-label="角色背景"></summary><ul><li><a href="../character-origins.html#acolyte">侍僧</a></li><li><a href="../character-origins.html#criminal">罪犯</a></li><li><a href="../character-origins.html#sage">智者</a></li><li><a href="../character-origins.html#soldier">士兵</a></li></ul></details></li><li><a href="../character-origins.html#character-species">角色种族</a><details><summary aria-label="角色种族"></summary><ul><li><a href="../character-origins.html#dragonborn">龙裔</a></li><li><a href="../character-origins.html#dwarf">矮人</a></li><li><a href="../character-origins.html#elf">精灵</a></li><li><a href="../character-origins.html#gnome">侏儒</a></li><li><a href="../character-origins.html#goliath">歌利亚</a></li><li><a href="../character-origins.html#halfling">半身人</a></li><li><a href="../character-origins.html#human">人类</a></li><li><a href="../character-origins.html#orc">兽人</a></li><li><a href="../character-origins.html#tiefling">提夫林</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../feats.html">专长</a><details><summary aria-label="专长"></summary><ul><li><a href="../feats.html#feat-descriptions">专长描述</a><details><summary aria-label="专长描述"></summary><ul><li><a href="../feats.html#origin-feats">起源专长</a></li><li><a href="../feats.html#general-feats">通用专长</a></li><li><a href="../feats.html#fighting-style-feats">战斗风格专长</a></li><li><a href="../feats.html#epic-boon-feats">传奇恩惠专长</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../equipment.html">装备</a><details><summary aria-label="装备"></summary><ul><li><a href="../equipment.html#coins">钱币</a></li><li><a href="../equipment.html#weapons">武器</a><details><summary aria-label="武器"></summary><ul><li><a href="../equipment.html#properties">词条</a></li><li><a href="../equipment.html#mastery-properties">精通词条</a></li></ul></details></li><li><a href="../equipment.html#armor">护甲</a></li><li><a href="../equipment.html#tools">工具</a></li><li><a href="../equipment.html#adventuring-gear">冒险装备</a></li><li><a href="../equipment.html#mounts-and-vehicles">坐骑与载具</a></li><li><a href="../equipment.html#lifestyle-expenses">生活开支</a></li><li><a href="../equipment.html#food-drink-and-lodging">饮食与住宿</a></li><li><a href="../equipment.html#hirelings">雇工</a></li><li><a href="../equipment.html#spellcasting">施法</a></li><li><a href="../equipment.html#magic-items">魔法物品</a></li><li><a href="../equipment.html#crafting-nonmagical-items">制造非魔法物品</a></li><li><a href="../equipment.html#brewing-potions-of-healing">酿造治疗药水</a></li><li><a href="../equipment.html#scribing-spell-scrolls">抄录法术卷轴</a></li></ul></details></li>
+<li class="chapter"><a href="../spells.html">法术</a><details><summary aria-label="法术"></summary><ul><li><a href="../spells.html#gaining-spells">获得法术</a></li><li><a href="../spells.html#casting-spells">施展法术</a></li><li><a href="../spells.html#spell-descriptions">法术详述</a><details><summary aria-label="法术详述"></summary><ul><li><ul class="letters"><li class="browse"><a href="../spells/list.html">法术一览</a></li><li><a href="../spells/a.html">A</a></li><li><a href="../spells/b.html">B</a></li><li><a href="../spells/c.html">C</a></li><li><a href="../spells/d.html">D</a></li><li><a href="../spells/e.html">E</a></li><li><a href="../spells/f.html">F</a></li><li><a href="../spells/g.html">G</a></li><li><a href="../spells/h.html">H</a></li><li><a href="../spells/i.html">I</a></li><li><a href="../spells/j.html">J</a></li><li><a href="../spells/k.html">K</a></li><li><a href="../spells/l.html">L</a></li><li><a href="../spells/m.html">M</a></li><li><a href="../spells/n.html">N</a></li><li><a href="../spells/p.html">P</a></li><li><a href="../spells/r.html">R</a></li><li><a href="../spells/s.html">S</a></li><li><a href="../spells/t.html">T</a></li><li><a href="../spells/u.html">U</a></li><li><a href="../spells/v.html">V</a></li><li><a href="../spells/w.html">W</a></li><li><a href="../spells/z.html">Z</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../rules-glossary.html">术语汇编</a><details><summary aria-label="术语汇编"></summary><ul><li><ul class="letters"><li class="browse"><a href="../rules-glossary/list.html">术语一览</a></li><li><a href="../rules-glossary/a.html">A</a></li><li><a href="../rules-glossary/b.html">B</a></li><li><a href="../rules-glossary/c.html">C</a></li><li><a href="../rules-glossary/d.html">D</a></li><li><a href="../rules-glossary/e.html">E</a></li><li><a href="../rules-glossary/f.html">F</a></li><li><a href="../rules-glossary/g.html">G</a></li><li><a href="../rules-glossary/h.html">H</a></li><li><a href="../rules-glossary/i.html">I</a></li><li><a href="../rules-glossary/j.html">J</a></li><li><a href="../rules-glossary/k.html">K</a></li><li><a href="../rules-glossary/l.html">L</a></li><li><a href="../rules-glossary/m.html">M</a></li><li><a href="../rules-glossary/n.html">N</a></li><li><a href="../rules-glossary/o.html">O</a></li><li><a href="../rules-glossary/p.html">P</a></li><li><a href="../rules-glossary/r.html">R</a></li><li><a href="../rules-glossary/s.html">S</a></li><li><a href="../rules-glossary/t.html">T</a></li><li><a href="../rules-glossary/u.html">U</a></li><li><a href="../rules-glossary/v.html">V</a></li><li><a href="../rules-glossary/w.html">W</a></li></ul></li></ul></details></li>
+<li class="chapter"><a href="../gameplay-toolbox.html">Gameplay 工具箱</a><details><summary aria-label="Gameplay 工具箱"></summary><ul><li><a href="../gameplay-toolbox.html#travel-pace">旅行步调</a></li><li><a href="../gameplay-toolbox.html#creating-a-background">创建背景</a></li><li><a href="../gameplay-toolbox.html#curses-and-magical-contagions">诅咒与魔法疫病</a><details><summary aria-label="诅咒与魔法疫病"></summary><ul><li><a href="../gameplay-toolbox.html#curses">诅咒</a></li><li><a href="../gameplay-toolbox.html#magical-contagions">魔法疫病</a></li></ul></details></li><li><a href="../gameplay-toolbox.html#environmental-effects">环境影响</a></li><li><a href="../gameplay-toolbox.html#fear-and-mental-stress">恐惧与精神压力</a><details><summary aria-label="恐惧与精神压力"></summary><ul><li><a href="../gameplay-toolbox.html#fear-effects">恐惧效应</a></li><li><a href="../gameplay-toolbox.html#mental-stress-effects">精神压力效应</a></li></ul></details></li><li><a href="../gameplay-toolbox.html#poison">毒药</a></li><li><a href="../gameplay-toolbox.html#traps">陷阱</a></li><li><a href="../gameplay-toolbox.html#combat-encounters">战斗遭遇</a></li></ul></details></li>
+<li class="chapter"><a href="../magic-items.html">魔法物品</a><details><summary aria-label="魔法物品"></summary><ul><li><a href="../magic-items.html#magic-item-categories">魔法物品的类别</a></li><li><a href="../magic-items.html#magic-item-rarity">魔法物品的稀有度</a></li><li><a href="../magic-items.html#activating-a-magic-item">激活魔法物品</a></li><li><a href="../magic-items.html#the-next-dawn">“下个黎明”</a></li><li><a href="../magic-items.html#cursed-items">被诅咒的物品</a></li><li><a href="../magic-items.html#magic-item-resilience">魔法物品的耐久</a></li><li><a href="../magic-items.html#crafting-magic-items">制造魔法物品</a></li><li><a href="../magic-items.html#sentient-magic-items">智能魔法物品</a></li><li><a href="../magic-items.html#magic-items-a-z">魔法物品详述</a><details><summary aria-label="魔法物品详述"></summary><ul><li><ul class="letters"><li class="browse"><a href="../magic-items/list.html">魔法物品一览</a></li><li><a href="../magic-items/a.html">A</a></li><li><a href="../magic-items/b.html">B</a></li><li><a href="../magic-items/c.html">C</a></li><li><a href="../magic-items/d.html">D</a></li><li><a href="../magic-items/e.html">E</a></li><li><a href="../magic-items/f.html">F</a></li><li><a href="../magic-items/g.html">G</a></li><li><a href="../magic-items/h.html">H</a></li><li><a href="../magic-items/i.html">I</a></li><li><a href="../magic-items/j.html">J</a></li><li><a href="../magic-items/l.html">L</a></li><li><a href="../magic-items/m.html">M</a></li><li><a href="../magic-items/n.html">N</a></li><li><a href="../magic-items/o.html">O</a></li><li><a href="../magic-items/p.html">P</a></li><li><a href="../magic-items/q.html">Q</a></li><li><a href="../magic-items/r.html">R</a></li><li><a href="../magic-items/s.html">S</a></li><li><a href="../magic-items/t.html">T</a></li><li><a href="../magic-items/u.html">U</a></li><li><a href="../magic-items/v.html">V</a></li><li><a href="../magic-items/w.html">W</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../monsters.html">怪物</a><details><summary aria-label="怪物"></summary><ul><li><a href="../monsters.html#stat-block-overview">数据卡概览</a></li><li><a href="../monsters.html#parts-of-a-stat-block">数据卡的组成部分</a></li><li><a href="../monsters.html#running-a-monster">运作怪物</a></li></ul></details></li>
+<li class="chapter"><a href="../monsters-a-z.html">怪物 A–Z</a><details><summary aria-label="怪物 A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="../index-of-stat-blocks.html#source=monsters">怪物一览</a></li><li><a href="../monsters-a-z/a.html">A</a></li><li><a href="../monsters-a-z/b.html">B</a></li><li><a href="../monsters-a-z/c.html">C</a></li><li><a href="../monsters-a-z/d.html">D</a></li><li><a href="../monsters-a-z/e.html">E</a></li><li><a href="../monsters-a-z/f.html">F</a></li><li><a href="../monsters-a-z/g.html">G</a></li><li><a href="../monsters-a-z/h.html">H</a></li><li><a href="../monsters-a-z/i.html">I</a></li><li><a href="../monsters-a-z/k.html">K</a></li><li><a href="../monsters-a-z/l.html">L</a></li><li><a href="../monsters-a-z/m.html">M</a></li><li><a href="../monsters-a-z/n.html">N</a></li><li><a href="../monsters-a-z/o.html">O</a></li><li><a href="../monsters-a-z/p.html">P</a></li><li><a href="../monsters-a-z/q.html">Q</a></li><li><a href="../monsters-a-z/r.html">R</a></li><li><a href="../monsters-a-z/s.html">S</a></li><li><a href="../monsters-a-z/t.html">T</a></li><li><a href="../monsters-a-z/u.html">U</a></li><li><a href="../monsters-a-z/v.html">V</a></li><li><a href="../monsters-a-z/w.html">W</a></li><li><a href="../monsters-a-z/x.html">X</a></li><li><a href="../monsters-a-z/z.html">Z</a></li></ul></li><li><a href="../monsters-a-z/a.html#aboleth">底栖魔鱼</a></li><li><a href="../monsters-a-z/a.html#air-elemental">气元素</a></li><li><a href="../monsters-a-z/a.html#animated-objects">活化物件</a><details><summary aria-label="活化物件"></summary><ul><li><a href="../monsters-a-z/a.html#animated-armor">活化盔甲</a></li><li><a href="../monsters-a-z/a.html#animated-flying-sword">活化凌空剑</a></li><li><a href="../monsters-a-z/a.html#animated-rug-of-smothering">活化闷人毯</a></li></ul></details></li><li><a href="../monsters-a-z/a.html#ankheg">掘地虫</a></li><li><a href="../monsters-a-z/a.html#assassin">刺客</a></li><li><a href="../monsters-a-z/a.html#awakened-plants">启蒙植物</a><details><summary aria-label="启蒙植物"></summary><ul><li><a href="../monsters-a-z/a.html#awakened-shrub">启蒙灌木</a></li><li><a href="../monsters-a-z/a.html#awakened-tree">启蒙大树</a></li></ul></details></li><li><a href="../monsters-a-z/a.html#axe-beak">斧嘴鸟</a></li><li><a href="../monsters-a-z/a.html#azer-sentinel">火矮人哨兵</a></li><li><a href="../monsters-a-z/b.html#balor">炎魔</a></li><li><a href="../monsters-a-z/b.html#bandits">匪徒</a><details><summary aria-label="匪徒"></summary><ul><li><a href="../monsters-a-z/b.html#bandit">匪徒</a></li><li><a href="../monsters-a-z/b.html#bandit-captain">匪帮队长</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#barbed-devil">猬魔</a></li><li><a href="../monsters-a-z/b.html#basilisk">石化蜥蜴</a></li><li><a href="../monsters-a-z/b.html#bearded-devil">须魔</a></li><li><a href="../monsters-a-z/b.html#behir">青足龙蛇</a></li><li><a href="../monsters-a-z/b.html#berserker">狂战士</a></li><li><a href="../monsters-a-z/b.html#black-dragons">黑龙</a><details><summary aria-label="黑龙"></summary><ul><li><a href="../monsters-a-z/b.html#black-dragon-wyrmling">黑龙雏龙</a></li><li><a href="../monsters-a-z/b.html#young-black-dragon">青年黑龙</a></li><li><a href="../monsters-a-z/b.html#adult-black-dragon">成年黑龙</a></li><li><a href="../monsters-a-z/b.html#ancient-black-dragon">远古黑龙</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#black-pudding">黑布丁</a></li><li><a href="../monsters-a-z/b.html#blink-dog">闪现犬</a></li><li><a href="../monsters-a-z/b.html#blue-dragons">蓝龙</a><details><summary aria-label="蓝龙"></summary><ul><li><a href="../monsters-a-z/b.html#blue-dragon-wyrmling">蓝龙雏龙</a></li><li><a href="../monsters-a-z/b.html#young-blue-dragon">青年蓝龙</a></li><li><a href="../monsters-a-z/b.html#adult-blue-dragon">成年蓝龙</a></li><li><a href="../monsters-a-z/b.html#ancient-blue-dragon">远古蓝龙</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#bone-devil">骨魔</a></li><li><a href="../monsters-a-z/b.html#brass-dragons">黄铜龙</a><details><summary aria-label="黄铜龙"></summary><ul><li><a href="../monsters-a-z/b.html#brass-dragon-wyrmling">黄铜龙雏龙</a></li><li><a href="../monsters-a-z/b.html#young-brass-dragon">青年黄铜龙</a></li><li><a href="../monsters-a-z/b.html#adult-brass-dragon">成年黄铜龙</a></li><li><a href="../monsters-a-z/b.html#ancient-brass-dragon">远古黄铜龙</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#bronze-dragons">青铜龙</a><details><summary aria-label="青铜龙"></summary><ul><li><a href="../monsters-a-z/b.html#bronze-dragon-wyrmling">青铜龙雏龙</a></li><li><a href="../monsters-a-z/b.html#young-bronze-dragon">青年青铜龙</a></li><li><a href="../monsters-a-z/b.html#adult-bronze-dragon">成年青铜龙</a></li><li><a href="../monsters-a-z/b.html#ancient-bronze-dragon">远古青铜龙</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#bugbears">熊地精</a><details><summary aria-label="熊地精"></summary><ul><li><a href="../monsters-a-z/b.html#bugbear-stalker">熊地精追猎者</a></li><li><a href="../monsters-a-z/b.html#bugbear-warrior">熊地精武者</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#bulette">鲨蜥</a></li><li><a href="../monsters-a-z/c.html#centaur-trooper">人马骠骑</a></li><li><a href="../monsters-a-z/c.html#chain-devil">链魔</a></li><li><a href="../monsters-a-z/c.html#chimera">奇美拉</a></li><li><a href="../monsters-a-z/c.html#chuul">甲伏怪</a></li><li><a href="../monsters-a-z/c.html#clay-golem">黏土魔像</a></li><li><a href="../monsters-a-z/c.html#cloaker">斗篷怪</a></li><li><a href="../monsters-a-z/c.html#cloud-giant">云巨人</a></li><li><a href="../monsters-a-z/c.html#cockatrice">蛇鸡</a></li><li><a href="../monsters-a-z/c.html#commoner">平民</a></li><li><a href="../monsters-a-z/c.html#copper-dragons">赤铜龙</a><details><summary aria-label="赤铜龙"></summary><ul><li><a href="../monsters-a-z/c.html#copper-dragon-wyrmling">赤铜龙雏龙</a></li><li><a href="../monsters-a-z/c.html#young-copper-dragon">青年赤铜龙</a></li><li><a href="../monsters-a-z/c.html#adult-copper-dragon">成年赤铜龙</a></li><li><a href="../monsters-a-z/c.html#ancient-copper-dragon">远古赤铜龙</a></li></ul></details></li><li><a href="../monsters-a-z/c.html#couatl">羽蛇</a></li><li><a href="../monsters-a-z/c.html#swarm-of-crawling-claws">蠕行之爪集群</a></li><li><a href="../monsters-a-z/c.html#cultists">邪教徒</a><details><summary aria-label="邪教徒"></summary><ul><li><a href="../monsters-a-z/c.html#cultist">邪教徒</a></li><li><a href="../monsters-a-z/c.html#cultist-fanatic">邪教狂信者</a></li></ul></details></li><li><a href="../monsters-a-z/d.html#darkmantle">暗幕魔兽</a></li><li><a href="../monsters-a-z/d.html#death-dog">亡命恶犬</a></li><li><a href="../monsters-a-z/d.html#deva">天神使徒</a></li><li><a href="../monsters-a-z/d.html#djinni">气巨灵</a></li><li><a href="../monsters-a-z/d.html#doppelganger">变形怪</a></li><li><a href="../monsters-a-z/d.html#dragon-turtle">龙龟</a></li><li><a href="../monsters-a-z/d.html#dretch">怯魔</a></li><li><a href="../monsters-a-z/d.html#drider">蛛化卓尔</a></li><li><a href="../monsters-a-z/d.html#druid">德鲁伊</a></li><li><a href="../monsters-a-z/d.html#dryad">树精</a></li><li><a href="../monsters-a-z/e.html#earth-elemental">土元素</a></li><li><a href="../monsters-a-z/e.html#efreeti">火巨灵</a></li><li><a href="../monsters-a-z/e.html#erinyes">罪魔</a></li><li><a href="../monsters-a-z/e.html#ettercap">伊特怪</a></li><li><a href="../monsters-a-z/e.html#ettin">双头巨人</a></li><li><a href="../monsters-a-z/f.html#fire-elemental">火元素</a></li><li><a href="../monsters-a-z/f.html#fire-giant">火巨人</a></li><li><a href="../monsters-a-z/f.html#flesh-golem">血肉魔像</a></li><li><a href="../monsters-a-z/f.html#frost-giant">霜巨人</a></li><li><a href="../monsters-a-z/f.html#fungi">真菌</a><details><summary aria-label="真菌"></summary><ul><li><a href="../monsters-a-z/f.html#shrieker-fungus">尖叫菌</a></li><li><a href="../monsters-a-z/f.html#violet-fungus">紫腐菌</a></li></ul></details></li><li><a href="../monsters-a-z/g.html#gargoyle">石像鬼</a></li><li><a href="../monsters-a-z/g.html#gelatinous-cube">凝胶方块</a></li><li><a href="../monsters-a-z/g.html#ghast">妖鬼</a></li><li><a href="../monsters-a-z/g.html#ghost">幽魂</a></li><li><a href="../monsters-a-z/g.html#ghoul">食尸鬼</a></li><li><a href="../monsters-a-z/g.html#gibbering-mouther">呓语之口</a></li><li><a href="../monsters-a-z/g.html#glabrezu">迷诱魔</a></li><li><a href="../monsters-a-z/g.html#gladiator">角斗士</a></li><li><a href="../monsters-a-z/g.html#gnoll-warrior">鬣狗人武者</a></li><li><a href="../monsters-a-z/g.html#goblins">地精</a><details><summary aria-label="地精"></summary><ul><li><a href="../monsters-a-z/g.html#goblin-minion">地精喽啰</a></li><li><a href="../monsters-a-z/g.html#goblin-warrior">地精武者</a></li><li><a href="../monsters-a-z/g.html#goblin-boss">地精老大</a></li></ul></details></li><li><a href="../monsters-a-z/g.html#gold-dragons">金龙</a><details><summary aria-label="金龙"></summary><ul><li><a href="../monsters-a-z/g.html#gold-dragon-wyrmling">金龙雏龙</a></li><li><a href="../monsters-a-z/g.html#young-gold-dragon">青年金龙</a></li><li><a href="../monsters-a-z/g.html#adult-gold-dragon">成年金龙</a></li><li><a href="../monsters-a-z/g.html#ancient-gold-dragon">远古金龙</a></li></ul></details></li><li><a href="../monsters-a-z/g.html#gorgon">石化铁牛</a></li><li><a href="../monsters-a-z/g.html#gray-ooze">灰泥怪</a></li><li><a href="../monsters-a-z/g.html#green-dragons">绿龙</a><details><summary aria-label="绿龙"></summary><ul><li><a href="../monsters-a-z/g.html#green-dragon-wyrmling">绿龙雏龙</a></li><li><a href="../monsters-a-z/g.html#young-green-dragon">青年绿龙</a></li><li><a href="../monsters-a-z/g.html#adult-green-dragon">成年绿龙</a></li><li><a href="../monsters-a-z/g.html#ancient-green-dragon">远古绿龙</a></li></ul></details></li><li><a href="../monsters-a-z/g.html#green-hag">绿鬼婆</a></li><li><a href="../monsters-a-z/g.html#grick">穴居攫怪</a></li><li><a href="../monsters-a-z/g.html#griffon">狮鹫</a></li><li><a href="../monsters-a-z/g.html#grimlock">幽邃盲族</a></li><li><a href="../monsters-a-z/g.html#guardian-naga">守秘纳迦</a></li><li><a href="../monsters-a-z/g.html#guards">警卫</a><details><summary aria-label="警卫"></summary><ul><li><a href="../monsters-a-z/g.html#guard">警卫</a></li><li><a href="../monsters-a-z/g.html#guard-captain">警卫队长</a></li></ul></details></li><li><a href="../monsters-a-z/h.html#half-dragon">半龙</a></li><li><a href="../monsters-a-z/h.html#harpy">鸟妖</a></li><li><a href="../monsters-a-z/h.html#hell-hound">地狱犬</a></li><li><a href="../monsters-a-z/h.html#hezrou">狂蟾魔</a></li><li><a href="../monsters-a-z/h.html#hill-giant">山丘巨人</a></li><li><a href="../monsters-a-z/h.html#hippogriff">骏鹰</a></li><li><a href="../monsters-a-z/h.html#hobgoblins">大地精</a><details><summary aria-label="大地精"></summary><ul><li><a href="../monsters-a-z/h.html#hobgoblin-warrior">大地精武者</a></li><li><a href="../monsters-a-z/h.html#hobgoblin-captain">大地精长官</a></li></ul></details></li><li><a href="../monsters-a-z/h.html#homunculus">人工生命体</a></li><li><a href="../monsters-a-z/h.html#horned-devil">角魔</a></li><li><a href="../monsters-a-z/h.html#hydra">多头蛇</a></li><li><a href="../monsters-a-z/i.html#ice-devil">冰魔</a></li><li><a href="../monsters-a-z/i.html#imp">小魔鬼</a></li><li><a href="../monsters-a-z/i.html#incubus">梦魔</a></li><li><a href="../monsters-a-z/i.html#invisible-stalker">隐形追猎者</a></li><li><a href="../monsters-a-z/i.html#iron-golem">铁魔像</a></li><li><a href="../monsters-a-z/k.html#knight">骑士</a></li><li><a href="../monsters-a-z/k.html#kobold-warrior">狗头人武者</a></li><li><a href="../monsters-a-z/k.html#kraken">克拉肯</a></li><li><a href="../monsters-a-z/l.html#lamia">拉迷亚</a></li><li><a href="../monsters-a-z/l.html#lemure">劣魔</a></li><li><a href="../monsters-a-z/l.html#lich">巫妖</a></li><li><a href="../monsters-a-z/m.html#mages">魔法师</a><details><summary aria-label="魔法师"></summary><ul><li><a href="../monsters-a-z/m.html#mage">魔法师</a></li><li><a href="../monsters-a-z/m.html#archmage">大法师</a></li></ul></details></li><li><a href="../monsters-a-z/m.html#magmin">火童</a></li><li><a href="../monsters-a-z/m.html#manticore">刺尾狮</a></li><li><a href="../monsters-a-z/m.html#marilith">六臂蛇魔</a></li><li><a href="../monsters-a-z/m.html#medusa">美杜莎</a></li><li><a href="../monsters-a-z/m.html#mephits">魔蝠</a><details><summary aria-label="魔蝠"></summary><ul><li><a href="../monsters-a-z/m.html#dust-mephit">尘魔蝠</a></li><li><a href="../monsters-a-z/m.html#ice-mephit">冰魔蝠</a></li><li><a href="../monsters-a-z/m.html#magma-mephit">熔岩魔蝠</a></li><li><a href="../monsters-a-z/m.html#steam-mephit">蒸汽魔蝠</a></li></ul></details></li><li><a href="../monsters-a-z/m.html#merfolk-skirmisher">巡海人鱼</a></li><li><a href="../monsters-a-z/m.html#merrow">梅洛</a></li><li><a href="../monsters-a-z/m.html#mimic">拟身怪</a></li><li><a href="../monsters-a-z/m.html#minotaur-of-baphomet">巴弗灭的牛头人</a></li><li><a href="../monsters-a-z/m.html#mummies">木乃伊</a><details><summary aria-label="木乃伊"></summary><ul><li><a href="../monsters-a-z/m.html#mummy">木乃伊</a></li><li><a href="../monsters-a-z/m.html#mummy-lord">木乃伊领主</a></li></ul></details></li><li><a href="../monsters-a-z/n.html#nalfeshnee">判魂魔</a></li><li><a href="../monsters-a-z/n.html#night-hag">夜鬼婆</a></li><li><a href="../monsters-a-z/n.html#nightmare">梦魇</a></li><li><a href="../monsters-a-z/n.html#noble">贵族</a></li><li><a href="../monsters-a-z/o.html#ochre-jelly">赭果冻</a></li><li><a href="../monsters-a-z/o.html#ogre">食人魔</a></li><li><a href="../monsters-a-z/o.html#oni">恶鬼</a></li><li><a href="../monsters-a-z/o.html#otyugh">食腐兽</a></li><li><a href="../monsters-a-z/o.html#owlbear">枭熊</a></li><li><a href="../monsters-a-z/p.html#pegasus">天马</a></li><li><a href="../monsters-a-z/p.html#phase-spider">相位蜘蛛</a></li><li><a href="../monsters-a-z/p.html#pirates">海盗</a><details><summary aria-label="海盗"></summary><ul><li><a href="../monsters-a-z/p.html#pirate">海盗</a></li><li><a href="../monsters-a-z/p.html#pirate-captain">海盗船长</a></li></ul></details></li><li><a href="../monsters-a-z/p.html#pit-fiend">深狱炼魔</a></li><li><a href="../monsters-a-z/p.html#planetar">星天神使</a></li><li><a href="../monsters-a-z/p.html#priests">祭司</a><details><summary aria-label="祭司"></summary><ul><li><a href="../monsters-a-z/p.html#priest-acolyte">侍祭僧侣</a></li><li><a href="../monsters-a-z/p.html#priest">祭司</a></li></ul></details></li><li><a href="../monsters-a-z/p.html#pseudodragon">伪龙</a></li><li><a href="../monsters-a-z/p.html#purple-worm">紫虫</a></li><li><a href="../monsters-a-z/q.html#quasit">小恶魔</a></li><li><a href="../monsters-a-z/r.html#rakshasa">罗刹</a></li><li><a href="../monsters-a-z/r.html#red-dragons">红龙</a><details><summary aria-label="红龙"></summary><ul><li><a href="../monsters-a-z/r.html#red-dragon-wyrmling">红龙雏龙</a></li><li><a href="../monsters-a-z/r.html#young-red-dragon">青年红龙</a></li><li><a href="../monsters-a-z/r.html#adult-red-dragon">成年红龙</a></li><li><a href="../monsters-a-z/r.html#ancient-red-dragon">远古红龙</a></li></ul></details></li><li><a href="../monsters-a-z/r.html#remorhaz">百足魔兽</a></li><li><a href="../monsters-a-z/r.html#roc">鹏鸟</a></li><li><a href="../monsters-a-z/r.html#roper">石绳怪</a></li><li><a href="../monsters-a-z/r.html#rust-monster">锈蚀怪</a></li><li><a href="../monsters-a-z/s.html#sahuagin-warrior">鲨华武者</a></li><li><a href="../monsters-a-z/s.html#salamander">火蜥蜴</a></li><li><a href="../monsters-a-z/s.html#satyr">半羊人</a></li><li><a href="../monsters-a-z/s.html#scout">斥候</a></li><li><a href="../monsters-a-z/s.html#sea-hag">海鬼婆</a></li><li><a href="../monsters-a-z/s.html#shadow">幽影</a></li><li><a href="../monsters-a-z/s.html#shambling-mound">蔓生怪</a></li><li><a href="../monsters-a-z/s.html#shield-guardian">盾卫</a></li><li><a href="../monsters-a-z/s.html#silver-dragons">银龙</a><details><summary aria-label="银龙"></summary><ul><li><a href="../monsters-a-z/s.html#silver-dragon-wyrmling">银龙雏龙</a></li><li><a href="../monsters-a-z/s.html#young-silver-dragon">青年银龙</a></li><li><a href="../monsters-a-z/s.html#adult-silver-dragon">成年银龙</a></li><li><a href="../monsters-a-z/s.html#ancient-silver-dragon">远古银龙</a></li></ul></details></li><li><a href="../monsters-a-z/s.html#skeletons">骷髅</a><details><summary aria-label="骷髅"></summary><ul><li><a href="../monsters-a-z/s.html#skeleton">骷髅</a></li><li><a href="../monsters-a-z/s.html#warhorse-skeleton">战马骷髅</a></li><li><a href="../monsters-a-z/s.html#minotaur-skeleton">牛头人骷髅</a></li></ul></details></li><li><a href="../monsters-a-z/s.html#solar">炽天神使</a></li><li><a href="../monsters-a-z/s.html#specter">恶灵</a></li><li><a href="../monsters-a-z/s.html#sphinxes">斯芬克斯</a><details><summary aria-label="斯芬克斯"></summary><ul><li><a href="../monsters-a-z/s.html#sphinx-of-wonder">求索斯芬克斯</a></li><li><a href="../monsters-a-z/s.html#sphinx-of-lore">晓谕斯芬克斯</a></li><li><a href="../monsters-a-z/s.html#sphinx-of-valor">勇气斯芬克斯</a></li></ul></details></li><li><a href="../monsters-a-z/s.html#spirit-naga">阴魂纳迦</a></li><li><a href="../monsters-a-z/s.html#sprite">小仙灵</a></li><li><a href="../monsters-a-z/s.html#spy">间谍</a></li><li><a href="../monsters-a-z/s.html#stirge">蚊蝠</a></li><li><a href="../monsters-a-z/s.html#stone-giant">石巨人</a></li><li><a href="../monsters-a-z/s.html#stone-golem">石魔像</a></li><li><a href="../monsters-a-z/s.html#storm-giant">风暴巨人</a></li><li><a href="../monsters-a-z/s.html#succubus">魅魔</a></li><li><a href="../monsters-a-z/t.html#tarrasque">泰拉斯奎</a></li><li><a href="../monsters-a-z/t.html#toughs">打手</a><details><summary aria-label="打手"></summary><ul><li><a href="../monsters-a-z/t.html#tough">打手</a></li><li><a href="../monsters-a-z/t.html#tough-boss">打手老大</a></li></ul></details></li><li><a href="../monsters-a-z/t.html#treant">树人</a></li><li><a href="../monsters-a-z/t.html#troll">巨魔</a></li><li><a href="../monsters-a-z/t.html#troll-limb">巨魔断肢</a></li><li><a href="../monsters-a-z/u.html#unicorn">独角兽</a></li><li><a href="../monsters-a-z/v.html#vampires">吸血鬼</a><details><summary aria-label="吸血鬼"></summary><ul><li><a href="../monsters-a-z/v.html#vampire-familiar">血仆</a></li><li><a href="../monsters-a-z/v.html#vampire-spawn">初生吸血鬼</a></li><li><a href="../monsters-a-z/v.html#vampire">吸血鬼</a></li></ul></details></li><li><a href="../monsters-a-z/v.html#vrock">鹫魔</a></li><li><a href="../monsters-a-z/w.html#warriors">武者</a></li><li><a href="../monsters-a-z/w.html#warrior-infantry">新晋武者</a></li><li><a href="../monsters-a-z/w.html#warrior-veteran">历战武者</a></li><li><a href="../monsters-a-z/w.html#water-elemental">水元素</a></li><li><a href="../monsters-a-z/w.html#werebear">熊人</a></li><li><a href="../monsters-a-z/w.html#wereboar">野猪人</a></li><li><a href="../monsters-a-z/w.html#wererat">鼠人</a></li><li><a href="../monsters-a-z/w.html#weretiger">虎人</a></li><li><a href="../monsters-a-z/w.html#werewolf">狼人</a></li><li><a href="../monsters-a-z/w.html#white-dragons">白龙</a><details><summary aria-label="白龙"></summary><ul><li><a href="../monsters-a-z/w.html#white-dragon-wyrmling">白龙雏龙</a></li><li><a href="../monsters-a-z/w.html#young-white-dragon">青年白龙</a></li><li><a href="../monsters-a-z/w.html#adult-white-dragon">成年白龙</a></li><li><a href="../monsters-a-z/w.html#ancient-white-dragon">远古白龙</a></li></ul></details></li><li><a href="../monsters-a-z/w.html#wight">尸妖</a></li><li><a href="../monsters-a-z/w.html#will-o-wisp">鬼火</a></li><li><a href="../monsters-a-z/w.html#winter-wolf">冬狼</a></li><li><a href="../monsters-a-z/w.html#worg">座狼</a></li><li><a href="../monsters-a-z/w.html#wraith">邪灵</a></li><li><a href="../monsters-a-z/w.html#wyvern">飞龙</a></li><li><a href="../monsters-a-z/x.html#xorn">石鼎兽</a></li><li><a href="../monsters-a-z/z.html#zombies">丧尸</a><details><summary aria-label="丧尸"></summary><ul><li><a href="../monsters-a-z/z.html#zombie">丧尸</a></li><li><a href="../monsters-a-z/z.html#ogre-zombie">食人魔丧尸</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../animals.html">动物 A–Z</a><details><summary aria-label="动物 A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="../index-of-stat-blocks.html#source=animals">动物一览</a></li><li><a href="../animals/a.html">A</a></li><li><a href="../animals/b.html">B</a></li><li><a href="../animals/c.html">C</a></li><li><a href="../animals/d.html">D</a></li><li><a href="../animals/e.html">E</a></li><li><a href="../animals/f.html">F</a></li><li><a href="../animals/g.html">G</a></li><li><a href="../animals/h.html">H</a></li><li><a href="../animals/j.html">J</a></li><li><a href="../animals/k.html">K</a></li><li><a href="../animals/l.html">L</a></li><li><a href="../animals/m.html">M</a></li><li><a href="../animals/o.html">O</a></li><li><a href="../animals/p.html">P</a></li><li><a href="../animals/r.html">R</a></li><li><a href="../animals/s.html">S</a></li><li><a href="../animals/t.html">T</a></li><li><a href="../animals/v.html">V</a></li><li><a href="../animals/w.html">W</a></li></ul></li><li><a href="../animals/a.html#allosaurus">异特龙</a></li><li><a href="../animals/a.html#ankylosaurus">甲龙</a></li><li><a href="../animals/a.html#ape">猿</a></li><li><a href="../animals/a.html#archelon">帝龟</a></li><li><a href="../animals/b.html#baboon">狒狒</a></li><li><a href="../animals/b.html#badger">獾</a></li><li><a href="../animals/b.html#bat">蝙蝠</a></li><li><a href="../animals/b.html#black-bear">黑熊</a></li><li><a href="../animals/b.html#blood-hawk">血鹰</a></li><li><a href="../animals/b.html#boar">野猪</a></li><li><a href="../animals/b.html#brown-bear">棕熊</a></li><li><a href="../animals/c.html#camel">骆驼</a></li><li><a href="../animals/c.html#cat">猫</a></li><li><a href="../animals/c.html#constrictor-snake">蟒蛇</a></li><li><a href="../animals/c.html#crab">蟹</a></li><li><a href="../animals/c.html#crocodile">鳄鱼</a></li><li><a href="../animals/d.html#deer">鹿</a></li><li><a href="../animals/d.html#dire-wolf">恐狼</a></li><li><a href="../animals/d.html#draft-horse">驮用马</a></li><li><a href="../animals/e.html#eagle">鹰</a></li><li><a href="../animals/e.html#elephant">象</a></li><li><a href="../animals/e.html#elk">赤鹿</a></li><li><a href="../animals/f.html#flying-snake">飞蛇</a></li><li><a href="../animals/f.html#frog">蛙</a></li><li><a href="../animals/g.html#giant-ape">巨猿</a></li><li><a href="../animals/g.html#giant-badger">巨獾</a></li><li><a href="../animals/g.html#giant-bat">巨蝙蝠</a></li><li><a href="../animals/g.html#giant-boar">巨野猪</a></li><li><a href="../animals/g.html#giant-centipede">巨蜈蚣</a></li><li><a href="../animals/g.html#giant-constrictor-snake">巨蟒蛇</a></li><li><a href="../animals/g.html#giant-crab">巨蟹</a></li><li><a href="../animals/g.html#giant-crocodile">巨鳄鱼</a></li><li><a href="../animals/g.html#giant-eagle">巨鹰</a></li><li><a href="../animals/g.html#giant-elk">巨赤鹿</a></li><li><a href="../animals/g.html#giant-fire-beetle">巨火甲虫</a></li><li><a href="../animals/g.html#giant-frog">巨蛙</a></li><li><a href="../animals/g.html#giant-goat">巨山羊</a></li><li><a href="../animals/g.html#giant-hyena">巨鬣狗</a></li><li><a href="../animals/g.html#giant-lizard">巨蜥蜴</a></li><li><a href="../animals/g.html#giant-octopus">巨章鱼</a></li><li><a href="../animals/g.html#giant-owl">巨猫头鹰</a></li><li><a href="../animals/g.html#giant-rat">巨鼠</a></li><li><a href="../animals/g.html#giant-scorpion">巨蝎</a></li><li><a href="../animals/g.html#giant-seahorse">巨海马</a></li><li><a href="../animals/g.html#giant-shark">巨鲨</a></li><li><a href="../animals/g.html#giant-spider">巨蜘蛛</a></li><li><a href="../animals/g.html#giant-toad">巨蟾蜍</a></li><li><a href="../animals/g.html#giant-venomous-snake">巨毒蛇</a></li><li><a href="../animals/g.html#giant-vulture">巨秃鹫</a></li><li><a href="../animals/g.html#giant-wasp">巨黄蜂</a></li><li><a href="../animals/g.html#giant-weasel">巨鼬</a></li><li><a href="../animals/g.html#giant-wolf-spider">巨狼蛛</a></li><li><a href="../animals/g.html#goat">山羊</a></li><li><a href="../animals/h.html#hawk">隼</a></li><li><a href="../animals/h.html#hippopotamus">河马</a></li><li><a href="../animals/h.html#hunter-shark">寻猎鲨</a></li><li><a href="../animals/h.html#hyena">鬣狗</a></li><li><a href="../animals/j.html#jackal">胡狼</a></li><li><a href="../animals/k.html#killer-whale">虎鲸</a></li><li><a href="../animals/l.html#lion">狮子</a></li><li><a href="../animals/l.html#lizard">蜥蜴</a></li><li><a href="../animals/m.html#mammoth">猛犸</a></li><li><a href="../animals/m.html#mastiff">獒犬</a></li><li><a href="../animals/m.html#mule">骡</a></li><li><a href="../animals/o.html#octopus">章鱼</a></li><li><a href="../animals/o.html#owl">猫头鹰</a></li><li><a href="../animals/p.html#panther">豹</a></li><li><a href="../animals/p.html#piranha">食人鱼</a></li><li><a href="../animals/p.html#plesiosaurus">蛇颈龙</a></li><li><a href="../animals/p.html#polar-bear">白熊</a></li><li><a href="../animals/p.html#pony">矮种马</a></li><li><a href="../animals/p.html#pteranodon">无齿翼龙</a></li><li><a href="../animals/r.html#rat">鼠</a></li><li><a href="../animals/r.html#raven">渡鸦</a></li><li><a href="../animals/r.html#reef-shark">礁鲨</a></li><li><a href="../animals/r.html#rhinoceros">犀牛</a></li><li><a href="../animals/r.html#riding-horse">乘用马</a></li><li><a href="../animals/s.html#saber-toothed-tiger">剑齿虎</a></li><li><a href="../animals/s.html#scorpion">蝎</a></li><li><a href="../animals/s.html#seahorse">海马</a></li><li><a href="../animals/s.html#spider">蜘蛛</a></li><li><a href="../animals/s.html#swarm-of-bats">蝙蝠集群</a></li><li><a href="../animals/s.html#swarm-of-insects">昆虫集群</a></li><li><a href="../animals/s.html#swarm-of-piranhas">食人鱼集群</a></li><li><a href="../animals/s.html#swarm-of-rats">鼠集群</a></li><li><a href="../animals/s.html#swarm-of-ravens">渡鸦集群</a></li><li><a href="../animals/s.html#swarm-of-venomous-snakes">毒蛇集群</a></li><li><a href="../animals/t.html#tiger">虎</a></li><li><a href="../animals/t.html#triceratops">三角龙</a></li><li><a href="../animals/t.html#tyrannosaurus-rex">霸王龙</a></li><li><a href="../animals/v.html#venomous-snake">毒蛇</a></li><li><a href="../animals/v.html#vulture">秃鹫</a></li><li><a href="../animals/w.html#warhorse">战马</a></li><li><a href="../animals/w.html#weasel">鼬</a></li><li><a href="../animals/w.html#wolf">狼</a></li></ul></details></li>
+<li class="chapter"><a href="../index-of-stat-blocks.html">数据卡一览</a></li>
+</ul>
+</nav>
+<div class="scrim"></div>
+<main id="main" class="main">
+<article class="doc">
+<p class="eyebrow"><a href="../classes.html">职业</a></p>
+<h1 class="chapter" id="sorcerer">术士<span class="en" lang="en">Sorcerer</span><a class="anchor" href="#sorcerer" aria-label="本节链接">#</a></h1>
+<details class="toc-inline">
+<summary>本页目录</summary>
+<ul>
+<li class="lvl-0"><a href="#becoming-a-sorcerer">成为一名术士…</a></li>
+<li class="lvl-1"><a href="#as-a-level-1-character">作为1级角色</a></li>
+<li class="lvl-1"><a href="#as-a-multiclass-character">作为兼职角色</a></li>
+<li class="lvl-0"><a href="#sorcerer-class-features">术士职业特性</a></li>
+<li class="lvl-1"><a href="#level-1-spellcasting">1级：施法</a></li>
+<li class="lvl-1"><a href="#level-1-innate-sorcery">1级：先天术法</a></li>
+<li class="lvl-1"><a href="#level-2-font-of-magic">2级：魔力泉涌</a></li>
+<li class="lvl-1"><a href="#level-2-metamagic">2级：超魔法</a></li>
+<li class="lvl-1"><a href="#level-3-sorcerer-subclass">3级：术士子职</a></li>
+<li class="lvl-1"><a href="#level-4-ability-score-improvement">4级：属性值提升</a></li>
+<li class="lvl-1"><a href="#level-5-sorcerous-restoration">5级：术法复苏</a></li>
+<li class="lvl-1"><a href="#level-7-sorcery-incarnate">7级：术法化身</a></li>
+<li class="lvl-1"><a href="#level-19-epic-boon">19级：传奇恩惠</a></li>
+<li class="lvl-1"><a href="#level-20-arcane-apotheosis">20级：奥术化神</a></li>
+<li class="lvl-0"><a href="#metamagic-options">超魔法选项</a></li>
+<li class="lvl-1"><a href="#careful-spell">谨慎法术</a></li>
+<li class="lvl-1"><a href="#distant-spell">远程法术</a></li>
+<li class="lvl-1"><a href="#empowered-spell">强效法术</a></li>
+<li class="lvl-1"><a href="#extended-spell">延效法术</a></li>
+<li class="lvl-1"><a href="#heightened-spell">升阶法术</a></li>
+<li class="lvl-1"><a href="#quickened-spell">瞬发法术</a></li>
+<li class="lvl-1"><a href="#seeking-spell">追踪法术</a></li>
+<li class="lvl-1"><a href="#subtle-spell">精妙法术</a></li>
+<li class="lvl-1"><a href="#transmuted-spell">转化法术</a></li>
+<li class="lvl-1"><a href="#twinned-spell">孪生法术</a></li>
+<li class="lvl-0"><a href="#sorcerer-spell-list">术士法术列表</a></li>
+<li class="lvl-0"><a href="#sorcerer-subclass-draconic-sorcery">术士子职：龙族术法</a></li>
+<li class="lvl-1"><a href="#level-3-draconic-resilience">3级：龙族体魄</a></li>
+<li class="lvl-1"><a href="#level-3-draconic-spells">3级：龙族法术</a></li>
+<li class="lvl-1"><a href="#level-6-elemental-affinity">6级：元素亲和</a></li>
+<li class="lvl-1"><a href="#level-14-dragon-wings">14级：龙翼</a></li>
+<li class="lvl-1"><a href="#level-18-dragon-companion">18级：龙族伙伴</a></li>
+</ul>
+</details>
+<div class="t-wrap">
+<table class="t" id="p064-b024">
+<caption id="p064-b023">术士核心特质<span class="en" lang="en">Core Sorcerer Traits</span></caption>
+<tbody>
+<tr><th scope="row" id="p064-b024.r1c1"><strong>主要属性</strong></th><td class="w" id="p064-b024.r1c2">魅力</td></tr>
+<tr><th scope="row" id="p064-b024.r2c1"><strong>生命值骰</strong></th><td class="w" id="p064-b024.r2c2">每术士等级D6</td></tr>
+<tr><th scope="row" id="p064-b024.r3c1"><strong>豁免熟练</strong></th><td class="w" id="p064-b024.r3c2">体质与魅力</td></tr>
+<tr><th scope="row" id="p064-b024.r4c1"><strong>技能熟练</strong></th><td class="w" id="p064-b024.r4c2"><em>选择2项：</em>奥秘、欺瞒、洞悉、威吓、游说或宗教</td></tr>
+<tr><th scope="row" id="p064-b024.r5c1"><strong>武器熟练</strong></th><td class="w" id="p064-b024.r5c2">简易武器</td></tr>
+<tr><th scope="row" id="p064-b024.r6c1"><strong>护甲受训</strong></th><td class="w" id="p064-b024.r6c2">无</td></tr>
+<tr><th scope="row" id="p064-b024.r7c1"><strong>起始装备</strong></th><td class="w" id="p064-b024.r7c2"><em>选择A或B：</em>（A）矛、2把匕首、奥术法器（水晶）、地城套组、28GP；或（B）50GP</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="becoming-a-sorcerer">成为一名术士…<span class="en" lang="en">Becoming a Sorcerer …</span><a class="anchor" href="#becoming-a-sorcerer" aria-label="本节链接">#</a></h3>
+<h4 id="as-a-level-1-character">作为1级角色<span class="en" lang="en">As a Level 1 Character</span><a class="anchor" href="#as-a-level-1-character" aria-label="本节链接">#</a></h4>
+<ul class="bullets">
+<li id="p064-b027">获得“术士核心特质”表里的所有特质。</li>
+<li id="p064-b028">获得术士的1级特性（见“术士特性”表）。</li>
+</ul>
+<h4 id="as-a-multiclass-character">作为兼职角色<span class="en" lang="en">As a Multiclass Character</span><a class="anchor" href="#as-a-multiclass-character" aria-label="本节链接">#</a></h4>
+<ul class="bullets">
+<li id="p064-b030">获得“术士核心特质”表里的生命值骰。</li>
+<li id="p064-b031">获得术士的1级特性（见“术士特性”表）。你可用的法术位见“<a href="../character-creation.html">创建角色</a>”中的兼职规则。</li>
+</ul>
+<h3 id="sorcerer-class-features">术士职业特性<span class="en" lang="en">Sorcerer Class Features</span><a class="anchor" href="#sorcerer-class-features" aria-label="本节链接">#</a></h3>
+<p id="p064-b033">作为术士，你在到达特定术士等级时会获得下述职业特性，如“术士特性”表中所示。</p>
+<div class="t-wrap wide">
+<table class="t" id="p065-b002">
+<caption id="p065-b001">术士特性<span class="en" lang="en">Sorcerer Features</span></caption>
+<thead>
+<tr class="groups"><td></td><td></td><td></td><td></td><td></td><td></td><th scope="colgroup" colspan="9" id="p065-b002.g1">——每环法术位——</th></tr>
+<tr><th scope="col" class="c" id="p065-b002.r1c1">等级</th><th scope="col" class="c" id="p065-b002.r1c2">熟练加值</th><th scope="col" id="p065-b002.r1c3">职业特性</th><th scope="col" class="c" id="p065-b002.r1c4">术法点</th><th scope="col" class="c" id="p065-b002.r1c5">戏法</th><th scope="col" class="c" id="p065-b002.r1c6">准备法术</th><th scope="col" class="c" id="p065-b002.r1c7">1</th><th scope="col" class="c" id="p065-b002.r1c8">2</th><th scope="col" class="c" id="p065-b002.r1c9">3</th><th scope="col" class="c" id="p065-b002.r1c10">4</th><th scope="col" class="c" id="p065-b002.r1c11">5</th><th scope="col" class="c" id="p065-b002.r1c12">6</th><th scope="col" class="c" id="p065-b002.r1c13">7</th><th scope="col" class="c" id="p065-b002.r1c14">8</th><th scope="col" class="c" id="p065-b002.r1c15">9</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p065-b002.r2c1">1</td><td class="c" id="p065-b002.r2c2">+2</td><td id="p065-b002.r2c3">施法、先天术法</td><td class="c" id="p065-b002.r2c4">—</td><td class="c" id="p065-b002.r2c5">4</td><td class="c" id="p065-b002.r2c6">2</td><td class="c" id="p065-b002.r2c7">2</td><td class="c" id="p065-b002.r2c8">—</td><td class="c" id="p065-b002.r2c9">—</td><td class="c" id="p065-b002.r2c10">—</td><td class="c" id="p065-b002.r2c11">—</td><td class="c" id="p065-b002.r2c12">—</td><td class="c" id="p065-b002.r2c13">—</td><td class="c" id="p065-b002.r2c14">—</td><td class="c" id="p065-b002.r2c15">—</td></tr>
+<tr><td class="c" id="p065-b002.r3c1">2</td><td class="c" id="p065-b002.r3c2">+2</td><td id="p065-b002.r3c3">魔力泉涌、超魔法</td><td class="c" id="p065-b002.r3c4">2</td><td class="c" id="p065-b002.r3c5">4</td><td class="c" id="p065-b002.r3c6">4</td><td class="c" id="p065-b002.r3c7">3</td><td class="c" id="p065-b002.r3c8">—</td><td class="c" id="p065-b002.r3c9">—</td><td class="c" id="p065-b002.r3c10">—</td><td class="c" id="p065-b002.r3c11">—</td><td class="c" id="p065-b002.r3c12">—</td><td class="c" id="p065-b002.r3c13">—</td><td class="c" id="p065-b002.r3c14">—</td><td class="c" id="p065-b002.r3c15">—</td></tr>
+<tr><td class="c" id="p065-b002.r4c1">3</td><td class="c" id="p065-b002.r4c2">+2</td><td id="p065-b002.r4c3">术士子职</td><td class="c" id="p065-b002.r4c4">3</td><td class="c" id="p065-b002.r4c5">4</td><td class="c" id="p065-b002.r4c6">6</td><td class="c" id="p065-b002.r4c7">4</td><td class="c" id="p065-b002.r4c8">2</td><td class="c" id="p065-b002.r4c9">—</td><td class="c" id="p065-b002.r4c10">—</td><td class="c" id="p065-b002.r4c11">—</td><td class="c" id="p065-b002.r4c12">—</td><td class="c" id="p065-b002.r4c13">—</td><td class="c" id="p065-b002.r4c14">—</td><td class="c" id="p065-b002.r4c15">—</td></tr>
+<tr><td class="c" id="p065-b002.r5c1">4</td><td class="c" id="p065-b002.r5c2">+2</td><td id="p065-b002.r5c3">属性值提升</td><td class="c" id="p065-b002.r5c4">4</td><td class="c" id="p065-b002.r5c5">5</td><td class="c" id="p065-b002.r5c6">7</td><td class="c" id="p065-b002.r5c7">4</td><td class="c" id="p065-b002.r5c8">3</td><td class="c" id="p065-b002.r5c9">—</td><td class="c" id="p065-b002.r5c10">—</td><td class="c" id="p065-b002.r5c11">—</td><td class="c" id="p065-b002.r5c12">—</td><td class="c" id="p065-b002.r5c13">—</td><td class="c" id="p065-b002.r5c14">—</td><td class="c" id="p065-b002.r5c15">—</td></tr>
+<tr><td class="c" id="p065-b002.r6c1">5</td><td class="c" id="p065-b002.r6c2">+3</td><td id="p065-b002.r6c3">术法复苏</td><td class="c" id="p065-b002.r6c4">5</td><td class="c" id="p065-b002.r6c5">5</td><td class="c" id="p065-b002.r6c6">9</td><td class="c" id="p065-b002.r6c7">4</td><td class="c" id="p065-b002.r6c8">3</td><td class="c" id="p065-b002.r6c9">2</td><td class="c" id="p065-b002.r6c10">—</td><td class="c" id="p065-b002.r6c11">—</td><td class="c" id="p065-b002.r6c12">—</td><td class="c" id="p065-b002.r6c13">—</td><td class="c" id="p065-b002.r6c14">—</td><td class="c" id="p065-b002.r6c15">—</td></tr>
+<tr><td class="c" id="p065-b002.r7c1">6</td><td class="c" id="p065-b002.r7c2">+3</td><td id="p065-b002.r7c3">子职特性</td><td class="c" id="p065-b002.r7c4">6</td><td class="c" id="p065-b002.r7c5">5</td><td class="c" id="p065-b002.r7c6">10</td><td class="c" id="p065-b002.r7c7">4</td><td class="c" id="p065-b002.r7c8">3</td><td class="c" id="p065-b002.r7c9">3</td><td class="c" id="p065-b002.r7c10">—</td><td class="c" id="p065-b002.r7c11">—</td><td class="c" id="p065-b002.r7c12">—</td><td class="c" id="p065-b002.r7c13">—</td><td class="c" id="p065-b002.r7c14">—</td><td class="c" id="p065-b002.r7c15">—</td></tr>
+<tr><td class="c" id="p065-b002.r8c1">7</td><td class="c" id="p065-b002.r8c2">+3</td><td id="p065-b002.r8c3">术法化身</td><td class="c" id="p065-b002.r8c4">7</td><td class="c" id="p065-b002.r8c5">5</td><td class="c" id="p065-b002.r8c6">11</td><td class="c" id="p065-b002.r8c7">4</td><td class="c" id="p065-b002.r8c8">3</td><td class="c" id="p065-b002.r8c9">3</td><td class="c" id="p065-b002.r8c10">1</td><td class="c" id="p065-b002.r8c11">—</td><td class="c" id="p065-b002.r8c12">—</td><td class="c" id="p065-b002.r8c13">—</td><td class="c" id="p065-b002.r8c14">—</td><td class="c" id="p065-b002.r8c15">—</td></tr>
+<tr><td class="c" id="p065-b002.r9c1">8</td><td class="c" id="p065-b002.r9c2">+3</td><td id="p065-b002.r9c3">属性值提升</td><td class="c" id="p065-b002.r9c4">8</td><td class="c" id="p065-b002.r9c5">5</td><td class="c" id="p065-b002.r9c6">12</td><td class="c" id="p065-b002.r9c7">4</td><td class="c" id="p065-b002.r9c8">3</td><td class="c" id="p065-b002.r9c9">3</td><td class="c" id="p065-b002.r9c10">2</td><td class="c" id="p065-b002.r9c11">—</td><td class="c" id="p065-b002.r9c12">—</td><td class="c" id="p065-b002.r9c13">—</td><td class="c" id="p065-b002.r9c14">—</td><td class="c" id="p065-b002.r9c15">—</td></tr>
+<tr><td class="c" id="p065-b002.r10c1">9</td><td class="c" id="p065-b002.r10c2">+4</td><td id="p065-b002.r10c3">—</td><td class="c" id="p065-b002.r10c4">9</td><td class="c" id="p065-b002.r10c5">5</td><td class="c" id="p065-b002.r10c6">14</td><td class="c" id="p065-b002.r10c7">4</td><td class="c" id="p065-b002.r10c8">3</td><td class="c" id="p065-b002.r10c9">3</td><td class="c" id="p065-b002.r10c10">3</td><td class="c" id="p065-b002.r10c11">1</td><td class="c" id="p065-b002.r10c12">—</td><td class="c" id="p065-b002.r10c13">—</td><td class="c" id="p065-b002.r10c14">—</td><td class="c" id="p065-b002.r10c15">—</td></tr>
+<tr><td class="c" id="p065-b002.r11c1">10</td><td class="c" id="p065-b002.r11c2">+4</td><td id="p065-b002.r11c3">超魔法</td><td class="c" id="p065-b002.r11c4">10</td><td class="c" id="p065-b002.r11c5">6</td><td class="c" id="p065-b002.r11c6">15</td><td class="c" id="p065-b002.r11c7">4</td><td class="c" id="p065-b002.r11c8">3</td><td class="c" id="p065-b002.r11c9">3</td><td class="c" id="p065-b002.r11c10">3</td><td class="c" id="p065-b002.r11c11">2</td><td class="c" id="p065-b002.r11c12">—</td><td class="c" id="p065-b002.r11c13">—</td><td class="c" id="p065-b002.r11c14">—</td><td class="c" id="p065-b002.r11c15">—</td></tr>
+<tr><td class="c" id="p065-b002.r12c1">11</td><td class="c" id="p065-b002.r12c2">+4</td><td id="p065-b002.r12c3">—</td><td class="c" id="p065-b002.r12c4">11</td><td class="c" id="p065-b002.r12c5">6</td><td class="c" id="p065-b002.r12c6">16</td><td class="c" id="p065-b002.r12c7">4</td><td class="c" id="p065-b002.r12c8">3</td><td class="c" id="p065-b002.r12c9">3</td><td class="c" id="p065-b002.r12c10">3</td><td class="c" id="p065-b002.r12c11">2</td><td class="c" id="p065-b002.r12c12">1</td><td class="c" id="p065-b002.r12c13">—</td><td class="c" id="p065-b002.r12c14">—</td><td class="c" id="p065-b002.r12c15">—</td></tr>
+<tr><td class="c" id="p065-b002.r13c1">12</td><td class="c" id="p065-b002.r13c2">+4</td><td id="p065-b002.r13c3">属性值提升</td><td class="c" id="p065-b002.r13c4">12</td><td class="c" id="p065-b002.r13c5">6</td><td class="c" id="p065-b002.r13c6">16</td><td class="c" id="p065-b002.r13c7">4</td><td class="c" id="p065-b002.r13c8">3</td><td class="c" id="p065-b002.r13c9">3</td><td class="c" id="p065-b002.r13c10">3</td><td class="c" id="p065-b002.r13c11">2</td><td class="c" id="p065-b002.r13c12">1</td><td class="c" id="p065-b002.r13c13">—</td><td class="c" id="p065-b002.r13c14">—</td><td class="c" id="p065-b002.r13c15">—</td></tr>
+<tr><td class="c" id="p065-b002.r14c1">13</td><td class="c" id="p065-b002.r14c2">+5</td><td id="p065-b002.r14c3">—</td><td class="c" id="p065-b002.r14c4">13</td><td class="c" id="p065-b002.r14c5">6</td><td class="c" id="p065-b002.r14c6">17</td><td class="c" id="p065-b002.r14c7">4</td><td class="c" id="p065-b002.r14c8">3</td><td class="c" id="p065-b002.r14c9">3</td><td class="c" id="p065-b002.r14c10">3</td><td class="c" id="p065-b002.r14c11">2</td><td class="c" id="p065-b002.r14c12">1</td><td class="c" id="p065-b002.r14c13">1</td><td class="c" id="p065-b002.r14c14">—</td><td class="c" id="p065-b002.r14c15">—</td></tr>
+<tr><td class="c" id="p065-b002.r15c1">14</td><td class="c" id="p065-b002.r15c2">+5</td><td id="p065-b002.r15c3">子职特性</td><td class="c" id="p065-b002.r15c4">14</td><td class="c" id="p065-b002.r15c5">6</td><td class="c" id="p065-b002.r15c6">17</td><td class="c" id="p065-b002.r15c7">4</td><td class="c" id="p065-b002.r15c8">3</td><td class="c" id="p065-b002.r15c9">3</td><td class="c" id="p065-b002.r15c10">3</td><td class="c" id="p065-b002.r15c11">2</td><td class="c" id="p065-b002.r15c12">1</td><td class="c" id="p065-b002.r15c13">1</td><td class="c" id="p065-b002.r15c14">—</td><td class="c" id="p065-b002.r15c15">—</td></tr>
+<tr><td class="c" id="p065-b002.r16c1">15</td><td class="c" id="p065-b002.r16c2">+5</td><td id="p065-b002.r16c3">—</td><td class="c" id="p065-b002.r16c4">15</td><td class="c" id="p065-b002.r16c5">6</td><td class="c" id="p065-b002.r16c6">18</td><td class="c" id="p065-b002.r16c7">4</td><td class="c" id="p065-b002.r16c8">3</td><td class="c" id="p065-b002.r16c9">3</td><td class="c" id="p065-b002.r16c10">3</td><td class="c" id="p065-b002.r16c11">2</td><td class="c" id="p065-b002.r16c12">1</td><td class="c" id="p065-b002.r16c13">1</td><td class="c" id="p065-b002.r16c14">1</td><td class="c" id="p065-b002.r16c15">—</td></tr>
+<tr><td class="c" id="p065-b002.r17c1">16</td><td class="c" id="p065-b002.r17c2">+5</td><td id="p065-b002.r17c3">属性值提升</td><td class="c" id="p065-b002.r17c4">16</td><td class="c" id="p065-b002.r17c5">6</td><td class="c" id="p065-b002.r17c6">18</td><td class="c" id="p065-b002.r17c7">4</td><td class="c" id="p065-b002.r17c8">3</td><td class="c" id="p065-b002.r17c9">3</td><td class="c" id="p065-b002.r17c10">3</td><td class="c" id="p065-b002.r17c11">2</td><td class="c" id="p065-b002.r17c12">1</td><td class="c" id="p065-b002.r17c13">1</td><td class="c" id="p065-b002.r17c14">1</td><td class="c" id="p065-b002.r17c15">—</td></tr>
+<tr><td class="c" id="p065-b002.r18c1">17</td><td class="c" id="p065-b002.r18c2">+6</td><td id="p065-b002.r18c3">超魔法</td><td class="c" id="p065-b002.r18c4">17</td><td class="c" id="p065-b002.r18c5">6</td><td class="c" id="p065-b002.r18c6">19</td><td class="c" id="p065-b002.r18c7">4</td><td class="c" id="p065-b002.r18c8">3</td><td class="c" id="p065-b002.r18c9">3</td><td class="c" id="p065-b002.r18c10">3</td><td class="c" id="p065-b002.r18c11">2</td><td class="c" id="p065-b002.r18c12">1</td><td class="c" id="p065-b002.r18c13">1</td><td class="c" id="p065-b002.r18c14">1</td><td class="c" id="p065-b002.r18c15">1</td></tr>
+<tr><td class="c" id="p065-b002.r19c1">18</td><td class="c" id="p065-b002.r19c2">+6</td><td id="p065-b002.r19c3">子职特性</td><td class="c" id="p065-b002.r19c4">18</td><td class="c" id="p065-b002.r19c5">6</td><td class="c" id="p065-b002.r19c6">20</td><td class="c" id="p065-b002.r19c7">4</td><td class="c" id="p065-b002.r19c8">3</td><td class="c" id="p065-b002.r19c9">3</td><td class="c" id="p065-b002.r19c10">3</td><td class="c" id="p065-b002.r19c11">3</td><td class="c" id="p065-b002.r19c12">1</td><td class="c" id="p065-b002.r19c13">1</td><td class="c" id="p065-b002.r19c14">1</td><td class="c" id="p065-b002.r19c15">1</td></tr>
+<tr><td class="c" id="p065-b002.r20c1">19</td><td class="c" id="p065-b002.r20c2">+6</td><td id="p065-b002.r20c3">传奇恩惠</td><td class="c" id="p065-b002.r20c4">19</td><td class="c" id="p065-b002.r20c5">6</td><td class="c" id="p065-b002.r20c6">21</td><td class="c" id="p065-b002.r20c7">4</td><td class="c" id="p065-b002.r20c8">3</td><td class="c" id="p065-b002.r20c9">3</td><td class="c" id="p065-b002.r20c10">3</td><td class="c" id="p065-b002.r20c11">3</td><td class="c" id="p065-b002.r20c12">2</td><td class="c" id="p065-b002.r20c13">1</td><td class="c" id="p065-b002.r20c14">1</td><td class="c" id="p065-b002.r20c15">1</td></tr>
+<tr><td class="c" id="p065-b002.r21c1">20</td><td class="c" id="p065-b002.r21c2">+6</td><td id="p065-b002.r21c3">奥术化神</td><td class="c" id="p065-b002.r21c4">20</td><td class="c" id="p065-b002.r21c5">6</td><td class="c" id="p065-b002.r21c6">22</td><td class="c" id="p065-b002.r21c7">4</td><td class="c" id="p065-b002.r21c8">3</td><td class="c" id="p065-b002.r21c9">3</td><td class="c" id="p065-b002.r21c10">3</td><td class="c" id="p065-b002.r21c11">3</td><td class="c" id="p065-b002.r21c12">2</td><td class="c" id="p065-b002.r21c13">2</td><td class="c" id="p065-b002.r21c14">1</td><td class="c" id="p065-b002.r21c15">1</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="level-1-spellcasting">1级：施法<span class="en" lang="en">Spellcasting</span><a class="anchor" href="#level-1-spellcasting" aria-label="本节链接">#</a></h4>
+<p id="p064-b035">你可以从你的天生魔法中汲取力量来施展法术。施法规则见“<a href="../spells.html">法术</a>”。下文详述如何将这些规则运用于术士法术；术士法术见本职业描述后文的术士法术列表。</p>
+<p id="p064-b036"><strong><em>戏法<span class="en" lang="en">Cantrips</span>。</em></strong>你知晓四道自选的术士戏法。推荐选择<em>光亮术Light</em>、<em>魔法伎俩Prestidigitation</em>、<em>电爪Shocking Grasp</em>和<em>术法爆发Sorcerous Burst</em>。每当你获得一个术士等级时，你可以将你通过此特性知晓的一道戏法替换为另一道自选的术士戏法。</p>
+<p id="p064-b037">当你的术士等级达到4级和10级时，你都会再习得一道自选的术士戏法，如“术士特性”表中戏法一栏所示。</p>
+<p id="p064-b038"><strong><em>法术位<span class="en" lang="en">Spell Slots</span>。</em></strong>“术士特性”表显示了你可用于施展一环及以上法术的法术位数量。当你完成一次长休时，你重获所有已消耗的法术位。</p>
+<p id="p065-b003"><strong><em>一环及以上的准备法术<span class="en" lang="en">Prepared Spells of Level 1+</span>。</em></strong>你准备一份可供你以此特性施展的一环及以上法术列表。最初，选择两道一环术士法术。推荐选择<em>燃烧之手Burning Hands</em>和<em>侦测魔法Detect Magic</em>。</p>
+<p id="p065-b004">你列表上的法术数量会随你术士等级的提升而增加，如“术士特性”表中准备法术一栏所示。每当该数字增加时，选择额外的术士法术，直至你列表上的法术数量与“术士特性”表中的数字一致。所选法术的环阶必须是你拥有法术位的环阶。例如，如果你是一名3级术士，你的准备法术列表可以包含六道一环或二环的术士法术，可任意组合。</p>
+<p id="p065-b005">如果其他术士特性给予你始终准备着的法术，这些法术不计入你能以此特性准备的法术数量，但除此之外，这些法术对你而言均视为术士法术。</p>
+<p id="p065-b006"><strong><em>改变你的准备法术<span class="en" lang="en">Changing Your Prepared Spells</span>。</em></strong>每当你获得一个术士等级时，你可以将你列表上的一道法术替换为另一道你拥有相应法术位的术士法术。</p>
+<p id="p065-b007"><strong><em>施法属性<span class="en" lang="en">Spellcasting Ability</span>。</em></strong>你术士法术的施法属性是魅力。</p>
+<p id="p065-b008"><strong><em>施法法器<span class="en" lang="en">Spellcasting Focus</span>。</em></strong>你可以使用奥术法器作为你术士法术的施法法器。</p>
+<h4 id="level-1-innate-sorcery">1级：先天术法<span class="en" lang="en">Innate Sorcery</span><a class="anchor" href="#level-1-innate-sorcery" aria-label="本节链接">#</a></h4>
+<p id="p065-b010">你过去经历的某个事件在你身上留下了不可磨灭的印记，为你注入了暗涌的魔力。以一个附赠动作，你可以释放这股魔力，持续1分钟，在此期间你获得以下增益：</p>
+<ul class="bullets">
+<li id="p066-b001">你术士法术的法术豁免DC提升1。</li>
+<li id="p066-b002">你施展的术士法术的攻击检定具有优势。</li>
+</ul>
+<p id="p066-b003">你可以使用此特性两次；当你完成一次长休时，你重获所有已消耗的使用次数。</p>
+<h4 id="level-2-font-of-magic">2级：魔力泉涌<span class="en" lang="en">Font of Magic</span><a class="anchor" href="#level-2-font-of-magic" aria-label="本节链接">#</a></h4>
+<p id="p066-b005">你可以汲取你体内的魔力之泉。这股泉源以术法点表示，借助术法点，你可以创造各种魔法效应。</p>
+<p id="p066-b006">你拥有2术法点，并会在到达更高等级时获得更多术法点，如“术士特性”表中术法点一栏所示。你拥有的术法点不能超过该表中你等级对应的数值。当你完成一次长休时，你重获所有已消耗的术法点。</p>
+<p id="p066-b007">你可以使用你的术法点来驱动下列选项，以及其他使用术法点的特性，例如超魔法。</p>
+<p id="p066-b008"><strong><em>法术位转化为术法点<span class="en" lang="en">Converting Spell Slots to Sorcery Points</span>。</em></strong>你可以消耗一个法术位，获得数量等于该法术位环阶的术法点（无需动作）。</p>
+<p id="p066-b009"><strong><em>创造法术位<span class="en" lang="en">Creating Spell Slots</span>。</em></strong>以一个附赠动作，你可以将未消耗的术法点转化为一个法术位。“创造法术位”表显示了创造特定环阶的法术位所需的消耗，并列出了你创造该法术位时必须达到的最小术士等级。你创造的法术位不能高于五环。</p>
+<p id="p066-b010">你以此特性创造的任何法术位都会在你完成一次长休时消失。</p>
+<div class="t-wrap">
+<table class="t" id="p066-b012">
+<caption id="p066-b011">创造法术位<span class="en" lang="en">Creating Spell Slots</span></caption>
+<thead>
+<tr><th scope="col" class="c" id="p066-b012.r1c1">法术位环阶</th><th scope="col" class="c" id="p066-b012.r1c2">术法点消耗</th><th scope="col" class="c" id="p066-b012.r1c3">最小术士等级</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p066-b012.r2c1">1</td><td class="c" id="p066-b012.r2c2">2</td><td class="c" id="p066-b012.r2c3">2</td></tr>
+<tr><td class="c" id="p066-b012.r3c1">2</td><td class="c" id="p066-b012.r3c2">3</td><td class="c" id="p066-b012.r3c3">3</td></tr>
+<tr><td class="c" id="p066-b012.r4c1">3</td><td class="c" id="p066-b012.r4c2">5</td><td class="c" id="p066-b012.r4c3">5</td></tr>
+<tr><td class="c" id="p066-b012.r5c1">4</td><td class="c" id="p066-b012.r5c2">6</td><td class="c" id="p066-b012.r5c3">7</td></tr>
+<tr><td class="c" id="p066-b012.r6c1">5</td><td class="c" id="p066-b012.r6c2">7</td><td class="c" id="p066-b012.r6c3">9</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="level-2-metamagic">2级：超魔法<span class="en" lang="en">Metamagic</span><a class="anchor" href="#level-2-metamagic" aria-label="本节链接">#</a></h4>
+<p id="p066-b014">由于你的魔法自你体内流出，你可以改变你的法术以满足自己的需要；你从本职业描述后文的“<a href="#metamagic-options">超魔法选项</a>”中获得两项自选的超魔法选项。你以所选的选项来临时修改你施展的法术。要使用一项选项，你必须消耗该选项所需数量的术法点。</p>
+<p id="p066-b015">当你施展一道法术时，你只能对其使用一项超魔法选项，除非某项超魔法选项中另有说明。</p>
+<p id="p066-b016">每当你获得一个术士等级时，你可以将你的一项超魔法选项替换为一项你尚未知晓的选项。你会在术士等级达到10级时再获得两项选项，达到17级时再获得两项。</p>
+<h4 id="level-3-sorcerer-subclass">3级：术士子职<span class="en" lang="en">Sorcerer Subclass</span><a class="anchor" href="#level-3-sorcerer-subclass" aria-label="本节链接">#</a></h4>
+<p id="p066-b018">你获得一项你选择的术士子职。龙族术法子职在本职业的描述之后详述。子职是一种特化，会在特定的术士等级给予你特性。在此后的冒险生涯中，你会获得你子职中所需等级不超过你术士等级的每一项特性。</p>
+<h4 id="level-4-ability-score-improvement">4级：属性值提升<span class="en" lang="en">Ability Score Improvement</span><a class="anchor" href="#level-4-ability-score-improvement" aria-label="本节链接">#</a></h4>
+<p id="p066-b020">你获得属性值提升专长（见“<a href="../feats.html">专长</a>”）或其他一项你满足条件的自选专长。你会在术士等级达到8级、12级和16级时再次获得此特性。</p>
+<h4 id="level-5-sorcerous-restoration">5级：术法复苏<span class="en" lang="en">Sorcerous Restoration</span><a class="anchor" href="#level-5-sorcerous-restoration" aria-label="本节链接">#</a></h4>
+<p id="p066-b022">当你完成一次短休时，你可以重获已消耗的术法点，但数量不超过你术士等级的一半（向下取整）。此特性一经使用，直至完成长休你都无法再次使用。</p>
+<h4 id="level-7-sorcery-incarnate">7级：术法化身<span class="en" lang="en">Sorcery Incarnate</span><a class="anchor" href="#level-7-sorcery-incarnate" aria-label="本节链接">#</a></h4>
+<p id="p066-b024">如果你已用尽先天术法的使用次数，那么只要你在使用附赠动作激活它时消耗2术法点，你就可以使用它。</p>
+<p id="p066-b025">此外，在你的先天术法特性激活期间，你可以对你施展的每道法术使用至多两项超魔法选项。</p>
+<h4 id="level-19-epic-boon">19级：传奇恩惠<span class="en" lang="en">Epic Boon</span><a class="anchor" href="#level-19-epic-boon" aria-label="本节链接">#</a></h4>
+<p id="p066-b027">你获得一项传奇恩惠专长（见“<a href="../feats.html">专长</a>”）或其他一项你满足条件的自选专长。推荐选择次元旅行之恩惠。</p>
+<h4 id="level-20-arcane-apotheosis">20级：奥术化神<span class="en" lang="en">Arcane Apotheosis</span><a class="anchor" href="#level-20-arcane-apotheosis" aria-label="本节链接">#</a></h4>
+<p id="p066-b029">在你的先天术法特性激活期间，你可以在你的每个回合使用一项超魔法选项，且无需为其消耗术法点。</p>
+<h3 id="metamagic-options">超魔法选项<span class="en" lang="en">Metamagic Options</span><a class="anchor" href="#metamagic-options" aria-label="本节链接">#</a></h3>
+<p id="p066-b031">你的超魔法特性可以使用以下选项。这些选项按英文名的字母顺序排列。</p>
+<h4 id="careful-spell">谨慎法术<span class="en" lang="en">Careful Spell</span><a class="anchor" href="#careful-spell" aria-label="本节链接">#</a></h4>
+<p class="meta" id="p066-b033"><em>消耗：1术法点</em></p>
+<p id="p066-b034">当你施展一道迫使其他生物进行豁免检定的法术时，你可以保护其中一些生物免受该法术的全部威力。为此，你消耗1术法点，并选择至多等于你魅力调整值数量的此类生物（至少一名生物）。被选中的生物对该法术的豁免检定自动成功，并且如果它在豁免成功时通常会受到一半伤害，则改为不受伤害。</p>
+<h4 id="distant-spell">远程法术<span class="en" lang="en">Distant Spell</span><a class="anchor" href="#distant-spell" aria-label="本节链接">#</a></h4>
+<p class="meta" id="p067-b002"><em>消耗：1术法点</em></p>
+<p id="p067-b003">当你施展一道施法距离至少为5尺的法术时，你可以消耗1术法点，使该法术的施法距离翻倍。或者，当你施展一道施法距离为触碰的法术时，你可以消耗1术法点，使该法术的施法距离变为30尺。</p>
+<h4 id="empowered-spell">强效法术<span class="en" lang="en">Empowered Spell</span><a class="anchor" href="#empowered-spell" aria-label="本节链接">#</a></h4>
+<p class="meta" id="p067-b005"><em>消耗：1术法点</em></p>
+<p id="p067-b006">当你为一道法术投掷伤害时，你可以消耗1术法点，重骰至多等于你魅力调整值数量的伤害骰（至少一个），并且你必须采用新的掷骰结果。</p>
+<p id="p067-b007">即使你在施展该法术时已经使用了另一项超魔法选项，你仍可以使用强效法术。</p>
+<h4 id="extended-spell">延效法术<span class="en" lang="en">Extended Spell</span><a class="anchor" href="#extended-spell" aria-label="本节链接">#</a></h4>
+<p class="meta" id="p067-b009"><em>消耗：1术法点</em></p>
+<p id="p067-b010">当你施展一道持续时间为1分钟或更长的法术时，你可以消耗1术法点使其持续时间翻倍，持续时间至多为24小时。</p>
+<p id="p067-b011">如果受影响的法术需要专注，你为维持该专注而进行的任何豁免检定都具有优势。</p>
+<h4 id="heightened-spell">升阶法术<span class="en" lang="en">Heightened Spell</span><a class="anchor" href="#heightened-spell" aria-label="本节链接">#</a></h4>
+<p class="meta" id="p067-b013"><em>消耗：2术法点</em></p>
+<p id="p067-b014">当你施展一道迫使一名生物进行豁免检定的法术时，你可以消耗2术法点，使该法术的一个目标在对抗该法术的豁免中具有劣势。</p>
+<h4 id="quickened-spell">瞬发法术<span class="en" lang="en">Quickened Spell</span><a class="anchor" href="#quickened-spell" aria-label="本节链接">#</a></h4>
+<p class="meta" id="p067-b016"><em>消耗：2术法点</em></p>
+<p id="p067-b017">当你施展一道施法时间为动作的法术时，你可以消耗2术法点，将此次施法的施法时间改为附赠动作。如果你在当前回合已经施展过一环及以上的法术，你便不能以此方式修改法术；在以此方式修改法术后，你在本回合也不能施展一环及以上的法术。</p>
+<h4 id="seeking-spell">追踪法术<span class="en" lang="en">Seeking Spell</span><a class="anchor" href="#seeking-spell" aria-label="本节链接">#</a></h4>
+<p class="meta" id="p067-b019"><em>消耗：1术法点</em></p>
+<p id="p067-b020">如果你为一道法术进行攻击检定但未命中，你可以消耗1术法点重骰该d20，并且你必须采用新的掷骰结果。</p>
+<p id="p067-b021">即使你在施展该法术时已经使用了另一项超魔法选项，你仍可以使用追踪法术。</p>
+<h4 id="subtle-spell">精妙法术<span class="en" lang="en">Subtle Spell</span><a class="anchor" href="#subtle-spell" aria-label="本节链接">#</a></h4>
+<p class="meta" id="p067-b023"><em>消耗：1术法点</em></p>
+<p id="p067-b024">当你施展一道法术时，你可以消耗1术法点，在无需任何言语、姿势或材料成分的情况下施展该法术，但会被该法术消耗的材料成分以及法术中注明了价值的材料成分除外。</p>
+<h4 id="transmuted-spell">转化法术<span class="en" lang="en">Transmuted Spell</span><a class="anchor" href="#transmuted-spell" aria-label="本节链接">#</a></h4>
+<p class="meta" id="p067-b026"><em>消耗：1术法点</em></p>
+<p id="p067-b027">当你施展一道造成下列某种伤害类型的法术时，你可以消耗1术法点，将该伤害类型改为所列的另一种类型：强酸、寒冷、火焰、闪电、毒素、雷鸣。</p>
+<h4 id="twinned-spell">孪生法术<span class="en" lang="en">Twinned Spell</span><a class="anchor" href="#twinned-spell" aria-label="本节链接">#</a></h4>
+<p class="meta" id="p067-b029"><em>消耗：1术法点</em></p>
+<p id="p067-b030">当你施展一道能以更高环阶的法术位施展、从而额外指定一名生物为目标的法术（例如<em>魅惑类人Charm Person</em>）时，你可以消耗1术法点，使该法术的有效环阶提升一环。</p>
+<h3 id="sorcerer-spell-list">术士法术列表<span class="en" lang="en">Sorcerer Spell List</span><a class="anchor" href="#sorcerer-spell-list" aria-label="本节链接">#</a></h3>
+<p id="p067-b032">本节给出术士法术列表。其中的法术先按环阶、再按英文名的字母顺序排列，并列出每道法术的魔法学派。特殊一栏中，<em>C</em>代表该法术需要专注，<em>R</em>代表该法术是仪式法术，<em>M</em>代表该法术需要特定的材料成分。</p>
+<div class="t-wrap">
+<table class="t" id="p067-b034">
+<caption id="p067-b033">戏法（零环术士法术）<span class="en" lang="en">Cantrips (Level 0 Sorcerer Spells)</span></caption>
+<thead>
+<tr><th scope="col" id="p067-b034.r1c1">法术</th><th scope="col" id="p067-b034.r1c2">学派</th><th scope="col" id="p067-b034.r1c3">特殊</th></tr>
+</thead>
+<tbody>
+<tr><td id="p067-b034.r2c1"><em>酸液飞溅Acid Splash</em></td><td id="p067-b034.r2c2">塑能</td><td id="p067-b034.r2c3">—</td></tr>
+<tr><td id="p067-b034.r3c1"><em>颤栗之触Chill Touch</em></td><td id="p067-b034.r3c2">死灵</td><td id="p067-b034.r3c3">—</td></tr>
+<tr><td id="p067-b034.r4c1"><em>舞光术Dancing Lights</em></td><td id="p067-b034.r4c2">幻术</td><td id="p067-b034.r4c3">C</td></tr>
+<tr><td id="p067-b034.r5c1"><em>四象法门Elementalism</em></td><td id="p067-b034.r5c2">变化</td><td id="p067-b034.r5c3">—</td></tr>
+<tr><td id="p067-b034.r6c1"><em>火焰箭Fire Bolt</em></td><td id="p067-b034.r6c2">塑能</td><td id="p067-b034.r6c3">—</td></tr>
+<tr><td id="p067-b034.r7c1"><em>光亮术Light</em></td><td id="p067-b034.r7c2">塑能</td><td id="p067-b034.r7c3">—</td></tr>
+<tr><td id="p067-b034.r8c1"><em>法师之手Mage Hand</em></td><td id="p067-b034.r8c2">咒法</td><td id="p067-b034.r8c3">—</td></tr>
+<tr><td id="p067-b034.r9c1"><em>修复术Mending</em></td><td id="p067-b034.r9c2">变化</td><td id="p067-b034.r9c3">—</td></tr>
+<tr><td id="p067-b034.r10c1"><em>传讯术Message</em></td><td id="p067-b034.r10c2">变化</td><td id="p067-b034.r10c3">—</td></tr>
+<tr><td id="p067-b034.r11c1"><em>次级幻象Minor Illusion</em></td><td id="p067-b034.r11c2">幻术</td><td id="p067-b034.r11c3">—</td></tr>
+<tr><td id="p067-b034.r12c1"><em>毒气喷涌Poison Spray</em></td><td id="p067-b034.r12c2">死灵</td><td id="p067-b034.r12c3">—</td></tr>
+<tr><td id="p067-b034.r13c1"><em>魔法伎俩Prestidigitation</em></td><td id="p067-b034.r13c2">变化</td><td id="p067-b034.r13c3">—</td></tr>
+<tr><td id="p067-b034.r14c1"><em>冷冻射线Ray of Frost</em></td><td id="p067-b034.r14c2">塑能</td><td id="p067-b034.r14c3">—</td></tr>
+<tr><td id="p067-b034.r15c1"><em>电爪Shocking Grasp</em></td><td id="p067-b034.r15c2">塑能</td><td id="p067-b034.r15c3">—</td></tr>
+<tr><td id="p067-b034.r16c1"><em>术法爆发Sorcerous Burst</em></td><td id="p067-b034.r16c2">塑能</td><td id="p067-b034.r16c3">—</td></tr>
+<tr><td id="p067-b034.r17c1"><em>克敌先击True Strike</em></td><td id="p067-b034.r17c2">预言</td><td id="p067-b034.r17c3">—</td></tr>
+</tbody>
+</table>
+</div>
+<div class="t-wrap">
+<table class="t" id="p068-b002">
+<caption id="p068-b001">一环术士法术<span class="en" lang="en">Level 1 Sorcerer Spells</span></caption>
+<thead>
+<tr><th scope="col" id="p068-b002.r1c1">法术</th><th scope="col" id="p068-b002.r1c2">学派</th><th scope="col" id="p068-b002.r1c3">特殊</th></tr>
+</thead>
+<tbody>
+<tr><td id="p068-b002.r2c1"><em>燃烧之手Burning Hands</em></td><td id="p068-b002.r2c2">塑能</td><td id="p068-b002.r2c3">—</td></tr>
+<tr><td id="p068-b002.r3c1"><em>魅惑类人Charm Person</em></td><td id="p068-b002.r3c2">惑控</td><td id="p068-b002.r3c3">—</td></tr>
+<tr><td id="p068-b002.r4c1"><em>繁彩球Chromatic Orb</em></td><td id="p068-b002.r4c2">塑能</td><td id="p068-b002.r4c3">M</td></tr>
+<tr><td id="p068-b002.r5c1"><em>七彩喷射Color Spray</em></td><td id="p068-b002.r5c2">幻术</td><td id="p068-b002.r5c3">—</td></tr>
+<tr><td id="p068-b002.r6c1"><em>通晓语言Comprehend Languages</em></td><td id="p068-b002.r6c2">预言</td><td id="p068-b002.r6c3">R</td></tr>
+<tr><td id="p068-b002.r7c1"><em>侦测魔法Detect Magic</em></td><td id="p068-b002.r7c2">预言</td><td id="p068-b002.r7c3">C、R</td></tr>
+<tr><td id="p068-b002.r8c1"><em>易容术Disguise Self</em></td><td id="p068-b002.r8c2">幻术</td><td id="p068-b002.r8c3">—</td></tr>
+<tr><td id="p068-b002.r9c1"><em>脚底抹油Expeditious Retreat</em></td><td id="p068-b002.r9c2">变化</td><td id="p068-b002.r9c3">C</td></tr>
+<tr><td id="p068-b002.r10c1"><em>虚假生命False Life</em></td><td id="p068-b002.r10c2">死灵</td><td id="p068-b002.r10c3">—</td></tr>
+<tr><td id="p068-b002.r11c1"><em>羽落术Feather Fall</em></td><td id="p068-b002.r11c2">变化</td><td id="p068-b002.r11c3">—</td></tr>
+<tr><td id="p068-b002.r12c1"><em>云雾术Fog Cloud</em></td><td id="p068-b002.r12c2">咒法</td><td id="p068-b002.r12c3">C</td></tr>
+<tr><td id="p068-b002.r13c1"><em>油腻术Grease</em></td><td id="p068-b002.r13c2">咒法</td><td id="p068-b002.r13c3">—</td></tr>
+<tr><td id="p068-b002.r14c1"><em>冰刃Ice Knife</em></td><td id="p068-b002.r14c2">咒法</td><td id="p068-b002.r14c3">—</td></tr>
+<tr><td id="p068-b002.r15c1"><em>跳跃术Jump</em></td><td id="p068-b002.r15c2">变化</td><td id="p068-b002.r15c3">—</td></tr>
+<tr><td id="p068-b002.r16c1"><em>法师护甲Mage Armor</em></td><td id="p068-b002.r16c2">防护</td><td id="p068-b002.r16c3">—</td></tr>
+<tr><td id="p068-b002.r17c1"><em>魔法飞弹Magic Missile</em></td><td id="p068-b002.r17c2">塑能</td><td id="p068-b002.r17c3">—</td></tr>
+<tr><td id="p068-b002.r18c1"><em>致病射线Ray of Sickness</em></td><td id="p068-b002.r18c2">死灵</td><td id="p068-b002.r18c3">—</td></tr>
+<tr><td id="p068-b002.r19c1"><em>护盾术Shield</em></td><td id="p068-b002.r19c2">防护</td><td id="p068-b002.r19c3">—</td></tr>
+<tr><td id="p068-b002.r20c1"><em>无声幻影Silent Image</em></td><td id="p068-b002.r20c2">幻术</td><td id="p068-b002.r20c3">C</td></tr>
+<tr><td id="p068-b002.r21c1"><em>睡眠术Sleep</em></td><td id="p068-b002.r21c2">惑控</td><td id="p068-b002.r21c3">C</td></tr>
+<tr><td id="p068-b002.r22c1"><em>雷鸣波Thunderwave</em></td><td id="p068-b002.r22c2">塑能</td><td id="p068-b002.r22c3">—</td></tr>
+</tbody>
+</table>
+</div>
+<div class="t-wrap">
+<table class="t" id="p068-b004">
+<caption id="p068-b003">二环术士法术<span class="en" lang="en">Level 2 Sorcerer Spells</span></caption>
+<thead>
+<tr><th scope="col" class="w" id="p068-b004.r1c1">法术</th><th scope="col" id="p068-b004.r1c2">学派</th><th scope="col" id="p068-b004.r1c3">特殊</th></tr>
+</thead>
+<tbody>
+<tr><td class="w" id="p068-b004.r2c1"><em>变身术Alter Self</em></td><td id="p068-b004.r2c2">变化</td><td id="p068-b004.r2c3">C</td></tr>
+<tr><td class="w" id="p068-b004.r3c1"><em>目盲术/耳聋术Blindness/Deafness</em></td><td id="p068-b004.r3c2">变化</td><td id="p068-b004.r3c3">—</td></tr>
+<tr><td class="w" id="p068-b004.r4c1"><em>朦胧术Blur</em></td><td id="p068-b004.r4c2">幻术</td><td id="p068-b004.r4c3">C</td></tr>
+<tr><td class="w" id="p068-b004.r5c1"><em>黑暗术Darkness</em></td><td id="p068-b004.r5c2">塑能</td><td id="p068-b004.r5c3">C</td></tr>
+<tr><td class="w" id="p068-b004.r6c1"><em>黑暗视觉Darkvision</em></td><td id="p068-b004.r6c2">变化</td><td id="p068-b004.r6c3">—</td></tr>
+<tr><td class="w" id="p068-b004.r7c1"><em>侦测思想Detect Thoughts</em></td><td id="p068-b004.r7c2">预言</td><td id="p068-b004.r7c3">C</td></tr>
+<tr><td class="w" id="p068-b004.r8c1"><em>龙息术Dragon’s Breath</em></td><td id="p068-b004.r8c2">变化</td><td id="p068-b004.r8c3">C</td></tr>
+<tr><td class="w" id="p068-b004.r9c1"><em>强化属性Enhance Ability</em></td><td id="p068-b004.r9c2">变化</td><td id="p068-b004.r9c3">C</td></tr>
+<tr><td class="w" id="p068-b004.r10c1"><em>变巨术/缩小术Enlarge/Reduce</em></td><td id="p068-b004.r10c2">变化</td><td id="p068-b004.r10c3">C</td></tr>
+<tr><td class="w" id="p068-b004.r11c1"><em>火焰刀Flame Blade</em></td><td id="p068-b004.r11c2">塑能</td><td id="p068-b004.r11c3">C</td></tr>
+<tr><td class="w" id="p068-b004.r12c1"><em>炽焰法球Flaming Sphere</em></td><td id="p068-b004.r12c2">塑能</td><td id="p068-b004.r12c3">C</td></tr>
+<tr><td class="w" id="p068-b004.r13c1"><em>造风术Gust of Wind</em></td><td id="p068-b004.r13c2">塑能</td><td id="p068-b004.r13c3">C</td></tr>
+<tr><td class="w" id="p068-b005.r2c1"><em>定身类人Hold Person</em></td><td id="p068-b005.r2c2">惑控</td><td id="p068-b005.r2c3">C</td></tr>
+<tr><td class="w" id="p068-b005.r3c1"><em>隐形术Invisibility</em></td><td id="p068-b005.r3c2">幻术</td><td id="p068-b005.r3c3">C</td></tr>
+<tr><td class="w" id="p068-b005.r4c1"><em>敲击术Knock</em></td><td id="p068-b005.r4c2">变化</td><td id="p068-b005.r4c3">—</td></tr>
+<tr><td class="w" id="p068-b005.r5c1"><em>浮空术Levitate</em></td><td id="p068-b005.r5c2">变化</td><td id="p068-b005.r5c3">C</td></tr>
+<tr><td class="w" id="p068-b005.r6c1"><em>魔化武器Magic Weapon</em></td><td id="p068-b005.r6c2">变化</td><td id="p068-b005.r6c3">—</td></tr>
+<tr><td class="w" id="p068-b005.r7c1"><em>镜影术Mirror Image</em></td><td id="p068-b005.r7c2">幻术</td><td id="p068-b005.r7c3">—</td></tr>
+<tr><td class="w" id="p068-b005.r8c1"><em>迷踪步Misty Step</em></td><td id="p068-b005.r8c2">咒法</td><td id="p068-b005.r8c3">—</td></tr>
+<tr><td class="w" id="p068-b005.r9c1"><em>灼热射线Scorching Ray</em></td><td id="p068-b005.r9c2">塑能</td><td id="p068-b005.r9c3">—</td></tr>
+<tr><td class="w" id="p068-b005.r10c1"><em>识破隐形See Invisibility</em></td><td id="p068-b005.r10c2">预言</td><td id="p068-b005.r10c3">—</td></tr>
+<tr><td class="w" id="p068-b005.r11c1"><em>粉碎音波Shatter</em></td><td id="p068-b005.r11c2">塑能</td><td id="p068-b005.r11c3">—</td></tr>
+<tr><td class="w" id="p068-b005.r12c1"><em>蛛行术Spider Climb</em></td><td id="p068-b005.r12c2">变化</td><td id="p068-b005.r12c3">C</td></tr>
+<tr><td class="w" id="p068-b005.r13c1"><em>暗示术Suggestion</em></td><td id="p068-b005.r13c2">惑控</td><td id="p068-b005.r13c3">C</td></tr>
+<tr><td class="w" id="p068-b005.r14c1"><em>蛛网术Web</em></td><td id="p068-b005.r14c2">咒法</td><td id="p068-b005.r14c3">C</td></tr>
+</tbody>
+</table>
+</div>
+<div class="t-wrap">
+<table class="t" id="p068-b007">
+<caption id="p068-b006">三环术士法术<span class="en" lang="en">Level 3 Sorcerer Spells</span></caption>
+<thead>
+<tr><th scope="col" class="w" id="p068-b007.r1c1">法术</th><th scope="col" id="p068-b007.r1c2">学派</th><th scope="col" id="p068-b007.r1c3">特殊</th></tr>
+</thead>
+<tbody>
+<tr><td class="w" id="p068-b007.r2c1"><em>闪现术Blink</em></td><td id="p068-b007.r2c2">变化</td><td id="p068-b007.r2c3">—</td></tr>
+<tr><td class="w" id="p068-b007.r3c1"><em>鹰眼术Clairvoyance</em></td><td id="p068-b007.r3c2">预言</td><td id="p068-b007.r3c3">C、M</td></tr>
+<tr><td class="w" id="p068-b007.r4c1"><em>法术反制Counterspell</em></td><td id="p068-b007.r4c2">防护</td><td id="p068-b007.r4c3">—</td></tr>
+<tr><td class="w" id="p068-b007.r5c1"><em>昼明术Daylight</em></td><td id="p068-b007.r5c2">塑能</td><td id="p068-b007.r5c3">—</td></tr>
+<tr><td class="w" id="p068-b007.r6c1"><em>解除魔法Dispel Magic</em></td><td id="p068-b007.r6c2">防护</td><td id="p068-b007.r6c3">—</td></tr>
+<tr><td class="w" id="p068-b007.r7c1"><em>恐惧术Fear</em></td><td id="p068-b007.r7c2">幻术</td><td id="p068-b007.r7c3">C</td></tr>
+<tr><td class="w" id="p068-b007.r8c1"><em>火球术Fireball</em></td><td id="p068-b007.r8c2">塑能</td><td id="p068-b007.r8c3">—</td></tr>
+<tr><td class="w" id="p068-b007.r9c1"><em>飞行术Fly</em></td><td id="p068-b007.r9c2">变化</td><td id="p068-b007.r9c3">C</td></tr>
+<tr><td class="w" id="p068-b007.r10c1"><em>气化形体Gaseous Form</em></td><td id="p068-b007.r10c2">变化</td><td id="p068-b007.r10c3">C</td></tr>
+<tr><td class="w" id="p068-b007.r11c1"><em>加速术Haste</em></td><td id="p068-b007.r11c2">变化</td><td id="p068-b007.r11c3">C</td></tr>
+<tr><td class="w" id="p068-b007.r12c1"><em>催眠图纹Hypnotic Pattern</em></td><td id="p068-b007.r12c2">幻术</td><td id="p068-b007.r12c3">C</td></tr>
+<tr><td class="w" id="p068-b007.r13c1"><em>闪电束Lightning Bolt</em></td><td id="p068-b007.r13c2">塑能</td><td id="p068-b007.r13c3">—</td></tr>
+<tr><td class="w" id="p068-b007.r14c1"><em>高级幻影Major Image</em></td><td id="p068-b007.r14c2">幻术</td><td id="p068-b007.r14c3">C</td></tr>
+<tr><td class="w" id="p068-b007.r15c1"><em>防护能量Protection from Energy</em></td><td id="p068-b007.r15c2">防护</td><td id="p068-b007.r15c3">C</td></tr>
+<tr><td class="w" id="p068-b007.r16c1"><em>雪雨暴Sleet Storm</em></td><td id="p068-b007.r16c2">咒法</td><td id="p068-b007.r16c3">C</td></tr>
+<tr><td class="w" id="p068-b007.r17c1"><em>缓慢术Slow</em></td><td id="p068-b007.r17c2">变化</td><td id="p068-b007.r17c3">C</td></tr>
+<tr><td class="w" id="p068-b007.r18c1"><em>臭云术Stinking Cloud</em></td><td id="p068-b007.r18c2">咒法</td><td id="p068-b007.r18c3">C</td></tr>
+<tr><td class="w" id="p068-b007.r19c1"><em>巧言术Tongues</em></td><td id="p068-b007.r19c2">预言</td><td id="p068-b007.r19c3">—</td></tr>
+<tr><td class="w" id="p068-b007.r20c1"><em>汲血之触Vampiric Touch</em></td><td id="p068-b007.r20c2">死灵</td><td id="p068-b007.r20c3">C</td></tr>
+<tr><td class="w" id="p068-b007.r21c1"><em>水下呼吸Water Breathing</em></td><td id="p068-b007.r21c2">变化</td><td id="p068-b007.r21c3">R</td></tr>
+<tr><td class="w" id="p068-b007.r22c1"><em>水上行走Water Walk</em></td><td id="p068-b007.r22c2">变化</td><td id="p068-b007.r22c3">R</td></tr>
+</tbody>
+</table>
+</div>
+<div class="t-wrap">
+<table class="t" id="p069-b002">
+<caption id="p069-b001">四环术士法术<span class="en" lang="en">Level 4 Sorcerer Spells</span></caption>
+<thead>
+<tr><th scope="col" class="w" id="p069-b002.r1c1">法术</th><th scope="col" id="p069-b002.r1c2">学派</th><th scope="col" id="p069-b002.r1c3">特殊</th></tr>
+</thead>
+<tbody>
+<tr><td class="w" id="p069-b002.r2c1"><em>放逐术Banishment</em></td><td id="p069-b002.r2c2">防护</td><td id="p069-b002.r2c3">C</td></tr>
+<tr><td class="w" id="p069-b002.r3c1"><em>枯萎术Blight</em></td><td id="p069-b002.r3c2">死灵</td><td id="p069-b002.r3c3">—</td></tr>
+<tr><td class="w" id="p069-b002.r4c1"><em>魅惑怪物Charm Monster</em></td><td id="p069-b002.r4c2">惑控</td><td id="p069-b002.r4c3">—</td></tr>
+<tr><td class="w" id="p069-b002.r5c1"><em>困惑术Confusion</em></td><td id="p069-b002.r5c2">惑控</td><td id="p069-b002.r5c3">C</td></tr>
+<tr><td class="w" id="p069-b002.r6c1"><em>任意门Dimension Door</em></td><td id="p069-b002.r6c2">咒法</td><td id="p069-b002.r6c3">—</td></tr>
+<tr><td class="w" id="p069-b002.r7c1"><em>支配野兽Dominate Beast</em></td><td id="p069-b002.r7c2">惑控</td><td id="p069-b002.r7c3">C</td></tr>
+<tr><td class="w" id="p069-b002.r8c1"><em>火焰护盾Fire Shield</em></td><td id="p069-b002.r8c2">塑能</td><td id="p069-b002.r8c3">—</td></tr>
+<tr><td class="w" id="p069-b002.r9c1"><em>高等隐形术Greater Invisibility</em></td><td id="p069-b002.r9c2">幻术</td><td id="p069-b002.r9c3">C</td></tr>
+<tr><td class="w" id="p069-b002.r10c1"><em>冰风暴Ice Storm</em></td><td id="p069-b002.r10c2">塑能</td><td id="p069-b002.r10c3">—</td></tr>
+<tr><td class="w" id="p069-b002.r11c1"><em>变形术Polymorph</em></td><td id="p069-b002.r11c2">变化</td><td id="p069-b002.r11c3">C</td></tr>
+<tr><td class="w" id="p069-b002.r12c1"><em>石肤术Stoneskin</em></td><td id="p069-b002.r12c2">变化</td><td id="p069-b002.r12c3">C、M</td></tr>
+<tr><td class="w" id="p069-b002.r13c1"><em>浓酸球Vitriolic Sphere</em></td><td id="p069-b002.r13c2">塑能</td><td id="p069-b002.r13c3">—</td></tr>
+<tr><td class="w" id="p069-b002.r14c1"><em>火墙术Wall of Fire</em></td><td id="p069-b002.r14c2">塑能</td><td id="p069-b002.r14c3">C</td></tr>
+</tbody>
+</table>
+</div>
+<div class="t-wrap">
+<table class="t" id="p069-b004">
+<caption id="p069-b003">五环术士法术<span class="en" lang="en">Level 5 Sorcerer Spells</span></caption>
+<thead>
+<tr><th scope="col" id="p069-b004.r1c1">法术</th><th scope="col" id="p069-b004.r1c2">学派</th><th scope="col" id="p069-b004.r1c3">特殊</th></tr>
+</thead>
+<tbody>
+<tr><td id="p069-b004.r2c1"><em>活化物件Animate Objects</em></td><td id="p069-b004.r2c2">变化</td><td id="p069-b004.r2c3">C</td></tr>
+<tr><td id="p069-b004.r3c1"><em>⁻奥术之掌Arcane Hand</em></td><td id="p069-b004.r3c2">塑能</td><td id="p069-b004.r3c3">C</td></tr>
+<tr><td id="p069-b004.r4c1"><em>死云术Cloudkill</em></td><td id="p069-b004.r4c2">咒法</td><td id="p069-b004.r4c3">C</td></tr>
+<tr><td id="p069-b004.r5c1"><em>寒冰锥Cone of Cold</em></td><td id="p069-b004.r5c2">塑能</td><td id="p069-b004.r5c3">—</td></tr>
+<tr><td id="p069-b004.r6c1"><em>造物术Creation</em></td><td id="p069-b004.r6c2">幻术</td><td id="p069-b004.r6c3">—</td></tr>
+<tr><td id="p069-b004.r7c1"><em>支配类人Dominate Person</em></td><td id="p069-b004.r7c2">惑控</td><td id="p069-b004.r7c3">C</td></tr>
+<tr><td id="p069-b004.r8c1"><em>定身怪物Hold Monster</em></td><td id="p069-b004.r8c2">惑控</td><td id="p069-b004.r8c3">C</td></tr>
+<tr><td id="p069-b004.r9c1"><em>疫病虫群Insect Plague</em></td><td id="p069-b004.r9c2">咒法</td><td id="p069-b004.r9c3">C</td></tr>
+<tr><td id="p069-b004.r10c1"><em>伪装术Seeming</em></td><td id="p069-b004.r10c2">幻术</td><td id="p069-b004.r10c3">—</td></tr>
+<tr><td id="p069-b004.r11c1"><em>心灵遥控Telekinesis</em></td><td id="p069-b004.r11c2">变化</td><td id="p069-b004.r11c3">C</td></tr>
+<tr><td id="p069-b004.r12c1"><em>传送法阵Teleportation Circle</em></td><td id="p069-b004.r12c2">咒法</td><td id="p069-b004.r12c3">M</td></tr>
+<tr><td id="p069-b004.r13c1"><em>石墙术Wall of Stone</em></td><td id="p069-b004.r13c2">塑能</td><td id="p069-b004.r13c3">C</td></tr>
+</tbody>
+</table>
+</div>
+<div class="t-wrap">
+<table class="t" id="p069-b006">
+<caption id="p069-b005">六环术士法术<span class="en" lang="en">Level 6 Sorcerer Spells</span></caption>
+<thead>
+<tr><th scope="col" class="w" id="p069-b006.r1c1">法术</th><th scope="col" id="p069-b006.r1c2">学派</th><th scope="col" id="p069-b006.r1c3">特殊</th></tr>
+</thead>
+<tbody>
+<tr><td class="w" id="p069-b006.r2c1"><em>连锁闪电Chain Lightning</em></td><td id="p069-b006.r2c2">塑能</td><td id="p069-b006.r2c3">—</td></tr>
+<tr><td class="w" id="p069-b006.r3c1"><em>死亡法阵Circle of Death</em></td><td id="p069-b006.r3c2">死灵</td><td id="p069-b006.r3c3">M</td></tr>
+<tr><td class="w" id="p069-b006.r4c1"><em>解离术Disintegrate</em></td><td id="p069-b006.r4c2">变化</td><td id="p069-b006.r4c3">—</td></tr>
+<tr><td class="w" id="p069-b006.r5c1"><em>摄心目光Eyebite</em></td><td id="p069-b006.r5c2">死灵</td><td id="p069-b006.r5c3">C</td></tr>
+<tr><td class="w" id="p069-b006.r6c1"><em>石化术Flesh to Stone</em></td><td id="p069-b006.r6c2">变化</td><td id="p069-b006.r6c3">C</td></tr>
+<tr><td class="w" id="p069-b006.r7c1"><em>°冰封法球Freezing Sphere</em></td><td id="p069-b006.r7c2">塑能</td><td id="p069-b006.r7c3">—</td></tr>
+<tr><td class="w" id="p069-b006.r8c1"><em>法术无效结界Globe of Invulnerability</em></td><td id="p069-b006.r8c2">防护</td><td id="p069-b006.r8c3">C</td></tr>
+<tr><td class="w" id="p069-b006.r9c1"><em>群体暗示术Mass Suggestion</em></td><td id="p069-b006.r9c2">惑控</td><td id="p069-b006.r9c3">—</td></tr>
+<tr><td class="w" id="p069-b006.r10c1"><em>地动术Move Earth</em></td><td id="p069-b006.r10c2">变化</td><td id="p069-b006.r10c3">C</td></tr>
+<tr><td class="w" id="p069-b006.r11c1"><em>阳炎射线Sunbeam</em></td><td id="p069-b006.r11c2">塑能</td><td id="p069-b006.r11c3">C</td></tr>
+<tr><td class="w" id="p069-b006.r12c1"><em>真知术True Seeing</em></td><td id="p069-b006.r12c2">预言</td><td id="p069-b006.r12c3">M</td></tr>
+</tbody>
+</table>
+</div>
+<div class="t-wrap">
+<table class="t" id="p069-b008">
+<caption id="p069-b007">七环术士法术<span class="en" lang="en">Level 7 Sorcerer Spells</span></caption>
+<thead>
+<tr><th scope="col" class="w" id="p069-b008.r1c1">法术</th><th scope="col" id="p069-b008.r1c2">学派</th><th scope="col" id="p069-b008.r1c3">特殊</th></tr>
+</thead>
+<tbody>
+<tr><td class="w" id="p069-b008.r2c1"><em>延迟爆裂火球Delayed Blast Fireball</em></td><td id="p069-b008.r2c2">塑能</td><td id="p069-b008.r2c3">C</td></tr>
+<tr><td class="w" id="p069-b008.r3c1"><em>以太化Etherealness</em></td><td id="p069-b008.r3c2">咒法</td><td id="p069-b008.r3c3">—</td></tr>
+<tr><td class="w" id="p069-b008.r4c1"><em>死亡一指Finger of Death</em></td><td id="p069-b008.r4c2">死灵</td><td id="p069-b008.r4c3">—</td></tr>
+<tr><td class="w" id="p069-b008.r5c1"><em>火焰风暴Fire Storm</em></td><td id="p069-b008.r5c2">塑能</td><td id="p069-b008.r5c3">—</td></tr>
+<tr><td class="w" id="p069-b008.r6c1"><em>位面转移Plane Shift</em></td><td id="p069-b008.r6c2">咒法</td><td id="p069-b008.r6c3">M</td></tr>
+<tr><td class="w" id="p069-b008.r7c1"><em>虹光喷射Prismatic Spray</em></td><td id="p069-b008.r7c2">塑能</td><td id="p069-b008.r7c3">—</td></tr>
+<tr><td class="w" id="p069-b008.r8c1"><em>反转重力Reverse Gravity</em></td><td id="p069-b008.r8c2">变化</td><td id="p069-b008.r8c3">C</td></tr>
+<tr><td class="w" id="p069-b008.r9c1"><em>传送术Teleport</em></td><td id="p069-b008.r9c2">咒法</td><td id="p069-b008.r9c3">—</td></tr>
+</tbody>
+</table>
+</div>
+<div class="t-wrap">
+<table class="t" id="p069-b010">
+<caption id="p069-b009">八环术士法术<span class="en" lang="en">Level 8 Sorcerer Spells</span></caption>
+<thead>
+<tr><th scope="col" id="p069-b010.r1c1">法术</th><th scope="col" id="p069-b010.r1c2">学派</th><th scope="col" id="p069-b010.r1c3">特殊</th></tr>
+</thead>
+<tbody>
+<tr><td id="p069-b010.r2c1"><em>半位面Demiplane</em></td><td id="p069-b010.r2c2">咒法</td><td id="p069-b010.r2c3">—</td></tr>
+<tr><td id="p069-b010.r3c1"><em>支配怪物Dominate Monster</em></td><td id="p069-b010.r3c2">惑控</td><td id="p069-b010.r3c3">C</td></tr>
+<tr><td id="p069-b010.r4c1"><em>地震术Earthquake</em></td><td id="p069-b010.r4c2">变化</td><td id="p069-b010.r4c3">C</td></tr>
+<tr><td id="p069-b010.r5c1"><em>焚云术Incendiary Cloud</em></td><td id="p069-b010.r5c2">咒法</td><td id="p069-b010.r5c3">C</td></tr>
+<tr><td id="p069-b010.r6c1"><em>律令震慑Power Word Stun</em></td><td id="p069-b010.r6c2">惑控</td><td id="p069-b010.r6c3">—</td></tr>
+<tr><td id="p069-b010.r7c1"><em>阳炎爆Sunburst</em></td><td id="p069-b010.r7c2">塑能</td><td id="p069-b010.r7c3">—</td></tr>
+</tbody>
+</table>
+</div>
+<div class="t-wrap">
+<table class="t" id="p069-b012">
+<caption id="p069-b011">九环术士法术<span class="en" lang="en">Level 9 Sorcerer Spells</span></caption>
+<thead>
+<tr><th scope="col" id="p069-b012.r1c1">法术</th><th scope="col" id="p069-b012.r1c2">学派</th><th scope="col" id="p069-b012.r1c3">特殊</th></tr>
+</thead>
+<tbody>
+<tr><td id="p069-b012.r2c1"><em>异界之门Gate</em></td><td id="p069-b012.r2c2">咒法</td><td id="p069-b012.r2c3">C、M</td></tr>
+<tr><td id="p069-b012.r3c1"><em>流星爆Meteor Swarm</em></td><td id="p069-b012.r3c2">塑能</td><td id="p069-b012.r3c3">—</td></tr>
+<tr><td id="p069-b012.r4c1"><em>律令死亡Power Word Kill</em></td><td id="p069-b012.r4c2">惑控</td><td id="p069-b012.r4c3">—</td></tr>
+<tr><td id="p069-b012.r5c1"><em>时间停止Time Stop</em></td><td id="p069-b012.r5c2">变化</td><td id="p069-b012.r5c3">—</td></tr>
+<tr><td id="p069-b012.r6c1"><em>祈愿术Wish</em></td><td id="p069-b012.r6c2">咒法</td><td id="p069-b012.r6c3">—</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="sorcerer-subclass-draconic-sorcery">术士子职：龙族术法<span class="en" lang="en">Draconic Sorcery</span><a class="anchor" href="#sorcerer-subclass-draconic-sorcery" aria-label="本节链接">#</a></h3>
+<p class="meta" id="p069-b014"><em>吐纳巨龙魔法</em></p>
+<p id="p069-b015">你的天生魔法来自巨龙的赠礼。也许一条濒死的远古龙将它的一部分魔力赐予了你或你的祖先。你也可能从一处满溢着巨龙之力的地点吸收了魔力。又或者，你曾经手一件取自巨龙宝库的宝藏，它浸透了龙族的力量。又或者，你有一位先祖是龙。</p>
+<h4 id="level-3-draconic-resilience">3级：龙族体魄<span class="en" lang="en">Draconic Resilience</span><a class="anchor" href="#level-3-draconic-resilience" aria-label="本节链接">#</a></h4>
+<p id="p069-b017">你体内的魔法使你的龙族赠礼外显为身体特征。你的生命值上限提升3，并且每当你再获得一个术士等级时，你的生命值上限都会再提升1。</p>
+<p id="p069-b018">你身体的部分区域还覆盖着龙鳞般的鳞片。当你未着装护甲时，你的基础护甲等级等于10+你的敏捷调整值+你的魅力调整值。</p>
+<h4 id="level-3-draconic-spells">3级：龙族法术<span class="en" lang="en">Draconic Spells</span><a class="anchor" href="#level-3-draconic-spells" aria-label="本节链接">#</a></h4>
+<p id="p070-b002">当你到达“龙族法术”表中指定的术士等级时，你此后始终准备着该表所列的法术。</p>
+<div class="t-wrap">
+<table class="t" id="p070-b004">
+<caption id="p070-b003">龙族法术<span class="en" lang="en">Draconic Spells</span></caption>
+<thead>
+<tr><th scope="col" class="c" id="p070-b004.r1c1">术士等级</th><th scope="col" class="w" id="p070-b004.r1c2">法术</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p070-b004.r2c1">3</td><td class="w" id="p070-b004.r2c2"><em>变身术Alter Self</em>、<em>繁彩球Chromatic Orb</em>、<em>命令术Command</em>、<em>龙息术Dragon’s Breath</em></td></tr>
+<tr><td class="c" id="p070-b004.r3c1">5</td><td class="w" id="p070-b004.r3c2"><em>恐惧术Fear</em>、<em>飞行术Fly</em></td></tr>
+<tr><td class="c" id="p070-b004.r4c1">7</td><td class="w" id="p070-b004.r4c2"><em>秘法眼Arcane Eye</em>、<em>魅惑怪物Charm Monster</em></td></tr>
+<tr><td class="c" id="p070-b004.r5c1">9</td><td class="w" id="p070-b004.r5c2"><em>通晓传奇Legend Lore</em>、<em>龙类召唤术Summon Dragon</em></td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="level-6-elemental-affinity">6级：元素亲和<span class="en" lang="en">Elemental Affinity</span><a class="anchor" href="#level-6-elemental-affinity" aria-label="本节链接">#</a></h4>
+<p id="p070-b006">你的龙族魔法与一种和龙相关的伤害类型具有亲和力。从这些类型中选择一种：强酸、寒冷、火焰、闪电或毒素。</p>
+<p id="p070-b007">你具有对该伤害类型的抗性，并且当你施展一道造成该类型伤害的法术时，你可以将你的魅力调整值加到该法术的其中一次伤害掷骰上。</p>
+<h4 id="level-14-dragon-wings">14级：龙翼<span class="en" lang="en">Dragon Wings</span><a class="anchor" href="#level-14-dragon-wings" aria-label="本节链接">#</a></h4>
+<p id="p070-b009">以一个附赠动作，你可以使一对龙翼在你背后显现。龙翼持续1小时，或直至你将其解散（无需动作）。在此期间，你具有60尺的飞行速度。</p>
+<p id="p070-b010">此特性一经使用，直至完成长休你都无法再次使用，除非你消耗3术法点（无需动作）来恢复此特性的使用。</p>
+<h4 id="level-18-dragon-companion">18级：龙族伙伴<span class="en" lang="en">Dragon Companion</span><a class="anchor" href="#level-18-dragon-companion" aria-label="本节链接">#</a></h4>
+<p id="p070-b012">你可以无需材料成分施展<em>龙类召唤术Summon Dragon</em>。你还可以不消耗法术位施展该法术一次；当你完成一次长休时，你重获以此法施展该法术的能力。</p>
+<p id="p070-b013">每当你开始施展此法术时，你都可以修改此法术，使其无需专注。如果你这样做，此法术在该次施展中的持续时间变为1分钟。</p>
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="rogue.html" rel="prev"><span class="pager-label">上一页</span><span class="pager-title">游荡者</span></a><a class="next" href="warlock.html" rel="next"><span class="pager-label">下一页</span><span class="pager-title">魔契师</span></a></nav>
+<footer class="site-footer"><p><span lang="en">This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd">https://www.dndbeyond.com/srd</a>. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</span> <span class="modification-notice">本站是SRD 5.2.1的非官方中文译本，由英文原文翻译并重新编排而成；译文按CC-BY-4.0发布。</span> <a href="../legal-information.html">法律信息</a> · <a href="../legal-information.html#font-licenses">字体许可证</a></p></footer>
+</main>
+<aside class="toc" aria-label="本页目录">
+<p class="toc-title">本页目录</p>
+<ul>
+<li class="lvl-0"><a href="#becoming-a-sorcerer">成为一名术士…</a></li>
+<li class="lvl-1"><a href="#as-a-level-1-character">作为1级角色</a></li>
+<li class="lvl-1"><a href="#as-a-multiclass-character">作为兼职角色</a></li>
+<li class="lvl-0"><a href="#sorcerer-class-features">术士职业特性</a></li>
+<li class="lvl-1"><a href="#level-1-spellcasting">1级：施法</a></li>
+<li class="lvl-1"><a href="#level-1-innate-sorcery">1级：先天术法</a></li>
+<li class="lvl-1"><a href="#level-2-font-of-magic">2级：魔力泉涌</a></li>
+<li class="lvl-1"><a href="#level-2-metamagic">2级：超魔法</a></li>
+<li class="lvl-1"><a href="#level-3-sorcerer-subclass">3级：术士子职</a></li>
+<li class="lvl-1"><a href="#level-4-ability-score-improvement">4级：属性值提升</a></li>
+<li class="lvl-1"><a href="#level-5-sorcerous-restoration">5级：术法复苏</a></li>
+<li class="lvl-1"><a href="#level-7-sorcery-incarnate">7级：术法化身</a></li>
+<li class="lvl-1"><a href="#level-19-epic-boon">19级：传奇恩惠</a></li>
+<li class="lvl-1"><a href="#level-20-arcane-apotheosis">20级：奥术化神</a></li>
+<li class="lvl-0"><a href="#metamagic-options">超魔法选项</a></li>
+<li class="lvl-1"><a href="#careful-spell">谨慎法术</a></li>
+<li class="lvl-1"><a href="#distant-spell">远程法术</a></li>
+<li class="lvl-1"><a href="#empowered-spell">强效法术</a></li>
+<li class="lvl-1"><a href="#extended-spell">延效法术</a></li>
+<li class="lvl-1"><a href="#heightened-spell">升阶法术</a></li>
+<li class="lvl-1"><a href="#quickened-spell">瞬发法术</a></li>
+<li class="lvl-1"><a href="#seeking-spell">追踪法术</a></li>
+<li class="lvl-1"><a href="#subtle-spell">精妙法术</a></li>
+<li class="lvl-1"><a href="#transmuted-spell">转化法术</a></li>
+<li class="lvl-1"><a href="#twinned-spell">孪生法术</a></li>
+<li class="lvl-0"><a href="#sorcerer-spell-list">术士法术列表</a></li>
+<li class="lvl-0"><a href="#sorcerer-subclass-draconic-sorcery">术士子职：龙族术法</a></li>
+<li class="lvl-1"><a href="#level-3-draconic-resilience">3级：龙族体魄</a></li>
+<li class="lvl-1"><a href="#level-3-draconic-spells">3级：龙族法术</a></li>
+<li class="lvl-1"><a href="#level-6-elemental-affinity">6级：元素亲和</a></li>
+<li class="lvl-1"><a href="#level-14-dragon-wings">14级：龙翼</a></li>
+<li class="lvl-1"><a href="#level-18-dragon-companion">18级：龙族伙伴</a></li>
+</ul>
+</aside>
+</div>
+</body>
+</html>

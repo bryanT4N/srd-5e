@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playing the Game · System Reference Document 5.2.1</title>
+<script>if(location.search!=="?static"&&!!(window.MessageChannel&&window.ResizeObserver&&window.WeakRef&&window.CSS&&CSS.escape&&CSS.supports&&Element.prototype.replaceChildren)){location.replace("index.html#playing-the-game.html"+location.hash);document.write("<style>html{display:none}<\/style>")}</script>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/srd.css">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/shell.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+<div class="topbar-inner">
+<button class="menu" type="button" aria-controls="sitenav" aria-expanded="false" aria-label="Chapters"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<a class="brand" href="index.html">System Reference Document 5.2.1</a>
+<div class="search" id="site-search" role="search">
+<label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="search-input" type="search" placeholder="Search" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><kbd class="search-key">/</kbd></label>
+<div id="search-results" class="search-results" role="listbox"></div>
+</div>
+<button class="search-toggle" type="button" aria-controls="site-search" aria-expanded="false" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+</div>
+</header>
+<div class="layout">
+<nav id="sitenav" class="sitenav" aria-label="Chapters">
+<ul class="nav">
+<li class="chapter current"><a href="playing-the-game.html" aria-current="page">Playing the Game</a><details open><summary aria-label="Playing the Game"></summary><ul><li><a href="#rhythm-of-play">Rhythm of Play</a></li><li><a href="#the-six-abilities">The Six Abilities</a></li><li><a href="#d20-tests">D20 Tests</a><details><summary aria-label="D20 Tests"></summary><ul><li><a href="#ability-checks">Ability Checks</a></li><li><a href="#saving-throws">Saving Throws</a></li><li><a href="#attack-rolls">Attack Rolls</a></li><li><a href="#advantage-disadvantage">Advantage/Disadvantage</a></li></ul></details></li><li><a href="#proficiency">Proficiency</a></li><li><a href="#actions">Actions</a><details><summary aria-label="Actions"></summary><ul><li><a href="#bonus-actions">Bonus Actions</a></li><li><a href="#reactions">Reactions</a></li></ul></details></li><li><a href="#social-interaction">Social Interaction</a></li><li><a href="#exploration">Exploration</a><details><summary aria-label="Exploration"></summary><ul><li><a href="#vision-and-light">Vision and Light</a></li><li><a href="#hiding">Hiding</a></li><li><a href="#interacting-with-objects">Interacting with Objects</a></li><li><a href="#hazards">Hazards</a></li><li><a href="#travel">Travel</a></li></ul></details></li><li><a href="#combat">Combat</a><details><summary aria-label="Combat"></summary><ul><li><a href="#the-order-of-combat">The Order of Combat</a></li><li><a href="#movement-and-position">Movement and Position</a></li><li><a href="#making-an-attack">Making an Attack</a></li><li><a href="#cover">Cover</a></li><li><a href="#ranged-attacks">Ranged Attacks</a></li><li><a href="#melee-attacks">Melee Attacks</a></li><li><a href="#mounted-combat">Mounted Combat</a></li><li><a href="#underwater-combat">Underwater Combat</a></li></ul></details></li><li><a href="#damage-and-healing">Damage and Healing</a><details><summary aria-label="Damage and Healing"></summary><ul><li><a href="#hit-points">Hit Points</a></li><li><a href="#damage-rolls">Damage Rolls</a></li><li><a href="#critical-hits">Critical Hits</a></li><li><a href="#saving-throws-and-damage">Saving Throws and Damage</a></li><li><a href="#damage-types">Damage Types</a></li><li><a href="#resistance-and-vulnerability">Resistance and Vulnerability</a></li><li><a href="#immunity">Immunity</a></li><li><a href="#healing">Healing</a></li><li><a href="#dropping-to-0-hit-points">Dropping to 0 Hit Points</a></li><li><a href="#temporary-hit-points">Temporary Hit Points</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="character-creation.html">Character Creation</a><details><summary aria-label="Character Creation"></summary><ul><li><a href="character-creation.html#choose-a-character-sheet">Choose a Character Sheet</a></li><li><a href="character-creation.html#create-your-character">Create Your Character</a><details><summary aria-label="Create Your Character"></summary><ul><li><a href="character-creation.html#step-1-choose-class">Step 1: Choose Class</a></li><li><a href="character-creation.html#step-2-character-origin">Step 2: Character Origin</a></li><li><a href="character-creation.html#step-3-ability-scores">Step 3: Ability Scores</a></li><li><a href="character-creation.html#step-4-alignment">Step 4: Alignment</a></li><li><a href="character-creation.html#step-5-character-creation-details">Step 5: Character Creation Details</a></li></ul></details></li><li><a href="character-creation.html#level-advancement">Level Advancement</a></li><li><a href="character-creation.html#starting-at-higher-levels">Starting at Higher Levels</a></li><li><a href="character-creation.html#multiclassing">Multiclassing</a></li><li><a href="character-creation.html#trinkets">Trinkets</a></li></ul></details></li>
+<li class="chapter"><a href="classes.html">Classes</a><details><summary aria-label="Classes"></summary><ul><li><a href="classes/barbarian.html">Barbarian</a><details><summary aria-label="Barbarian"></summary><ul><li><a href="classes/barbarian.html#barbarian-subclass-path-of-the-berserker">Barbarian Subclass: Path of the Berserker</a></li></ul></details></li><li><a href="classes/bard.html">Bard</a><details><summary aria-label="Bard"></summary><ul><li><a href="classes/bard.html#bard-spell-list">Bard Spell List</a></li><li><a href="classes/bard.html#bard-subclass-college-of-lore">Bard Subclass: College of Lore</a></li></ul></details></li><li><a href="classes/cleric.html">Cleric</a><details><summary aria-label="Cleric"></summary><ul><li><a href="classes/cleric.html#cleric-spell-list">Cleric Spell List</a></li><li><a href="classes/cleric.html#cleric-subclass-life-domain">Cleric Subclass: Life Domain</a></li></ul></details></li><li><a href="classes/druid.html">Druid</a><details><summary aria-label="Druid"></summary><ul><li><a href="classes/druid.html#druid-spell-list">Druid Spell List</a></li><li><a href="classes/druid.html#druid-subclass-circle-of-the-land">Druid Subclass: Circle of the Land</a></li></ul></details></li><li><a href="classes/fighter.html">Fighter</a><details><summary aria-label="Fighter"></summary><ul><li><a href="classes/fighter.html#fighter-subclass-champion">Fighter Subclass: Champion</a></li></ul></details></li><li><a href="classes/monk.html">Monk</a><details><summary aria-label="Monk"></summary><ul><li><a href="classes/monk.html#monk-subclass-warrior-of-the-open-hand">Monk Subclass: Warrior of the Open Hand</a></li></ul></details></li><li><a href="classes/paladin.html">Paladin</a><details><summary aria-label="Paladin"></summary><ul><li><a href="classes/paladin.html#paladin-spell-list">Paladin Spell List</a></li><li><a href="classes/paladin.html#paladin-subclass-oath-of-devotion">Paladin Subclass: Oath of Devotion</a></li></ul></details></li><li><a href="classes/ranger.html">Ranger</a><details><summary aria-label="Ranger"></summary><ul><li><a href="classes/ranger.html#ranger-spell-list">Ranger Spell List</a></li><li><a href="classes/ranger.html#ranger-subclass-hunter">Ranger Subclass: Hunter</a></li></ul></details></li><li><a href="classes/rogue.html">Rogue</a><details><summary aria-label="Rogue"></summary><ul><li><a href="classes/rogue.html#rogue-subclass-thief">Rogue Subclass: Thief</a></li></ul></details></li><li><a href="classes/sorcerer.html">Sorcerer</a><details><summary aria-label="Sorcerer"></summary><ul><li><a href="classes/sorcerer.html#metamagic-options">Metamagic Options</a></li><li><a href="classes/sorcerer.html#sorcerer-spell-list">Sorcerer Spell List</a></li><li><a href="classes/sorcerer.html#sorcerer-subclass-draconic-sorcery">Sorcerer Subclass: Draconic Sorcery</a></li></ul></details></li><li><a href="classes/warlock.html">Warlock</a><details><summary aria-label="Warlock"></summary><ul><li><a href="classes/warlock.html#eldritch-invocation-options">Eldritch Invocation Options</a></li><li><a href="classes/warlock.html#warlock-spell-list">Warlock Spell List</a></li><li><a href="classes/warlock.html#warlock-subclass-fiend-patron">Warlock Subclass: Fiend Patron</a></li></ul></details></li><li><a href="classes/wizard.html">Wizard</a><details><summary aria-label="Wizard"></summary><ul><li><a href="classes/wizard.html#wizard-spell-list">Wizard Spell List</a></li><li><a href="classes/wizard.html#wizard-subclass-evoker">Wizard Subclass: Evoker</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="character-origins.html">Character Origins</a><details><summary aria-label="Character Origins"></summary><ul><li><a href="character-origins.html#character-backgrounds">Character Backgrounds</a><details><summary aria-label="Character Backgrounds"></summary><ul><li><a href="character-origins.html#acolyte">Acolyte</a></li><li><a href="character-origins.html#criminal">Criminal</a></li><li><a href="character-origins.html#sage">Sage</a></li><li><a href="character-origins.html#soldier">Soldier</a></li></ul></details></li><li><a href="character-origins.html#character-species">Character Species</a><details><summary aria-label="Character Species"></summary><ul><li><a href="character-origins.html#dragonborn">Dragonborn</a></li><li><a href="character-origins.html#dwarf">Dwarf</a></li><li><a href="character-origins.html#elf">Elf</a></li><li><a href="character-origins.html#gnome">Gnome</a></li><li><a href="character-origins.html#goliath">Goliath</a></li><li><a href="character-origins.html#halfling">Halfling</a></li><li><a href="character-origins.html#human">Human</a></li><li><a href="character-origins.html#orc">Orc</a></li><li><a href="character-origins.html#tiefling">Tiefling</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="feats.html">Feats</a><details><summary aria-label="Feats"></summary><ul><li><a href="feats.html#feat-descriptions">Feat Descriptions</a><details><summary aria-label="Feat Descriptions"></summary><ul><li><a href="feats.html#origin-feats">Origin Feats</a></li><li><a href="feats.html#general-feats">General Feats</a></li><li><a href="feats.html#fighting-style-feats">Fighting Style Feats</a></li><li><a href="feats.html#epic-boon-feats">Epic Boon Feats</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="equipment.html">Equipment</a><details><summary aria-label="Equipment"></summary><ul><li><a href="equipment.html#coins">Coins</a></li><li><a href="equipment.html#weapons">Weapons</a><details><summary aria-label="Weapons"></summary><ul><li><a href="equipment.html#properties">Properties</a></li><li><a href="equipment.html#mastery-properties">Mastery Properties</a></li></ul></details></li><li><a href="equipment.html#armor">Armor</a></li><li><a href="equipment.html#tools">Tools</a></li><li><a href="equipment.html#adventuring-gear">Adventuring Gear</a></li><li><a href="equipment.html#mounts-and-vehicles">Mounts and Vehicles</a></li><li><a href="equipment.html#lifestyle-expenses">Lifestyle Expenses</a></li><li><a href="equipment.html#food-drink-and-lodging">Food, Drink, and Lodging</a></li><li><a href="equipment.html#hirelings">Hirelings</a></li><li><a href="equipment.html#spellcasting">Spellcasting</a></li><li><a href="equipment.html#magic-items">Magic Items</a></li><li><a href="equipment.html#crafting-nonmagical-items">Crafting Nonmagical Items</a></li><li><a href="equipment.html#brewing-potions-of-healing">Brewing Potions of Healing</a></li><li><a href="equipment.html#scribing-spell-scrolls">Scribing Spell Scrolls</a></li></ul></details></li>
+<li class="chapter"><a href="spells.html">Spells</a><details><summary aria-label="Spells"></summary><ul><li><a href="spells.html#gaining-spells">Gaining Spells</a></li><li><a href="spells.html#casting-spells">Casting Spells</a></li><li><a href="spells.html#spell-descriptions">Spell Descriptions</a><details><summary aria-label="Spell Descriptions"></summary><ul><li><ul class="letters"><li class="browse"><a href="spells/list.html">Browse Spells</a></li><li><a href="spells/a.html">A</a></li><li><a href="spells/b.html">B</a></li><li><a href="spells/c.html">C</a></li><li><a href="spells/d.html">D</a></li><li><a href="spells/e.html">E</a></li><li><a href="spells/f.html">F</a></li><li><a href="spells/g.html">G</a></li><li><a href="spells/h.html">H</a></li><li><a href="spells/i.html">I</a></li><li><a href="spells/j.html">J</a></li><li><a href="spells/k.html">K</a></li><li><a href="spells/l.html">L</a></li><li><a href="spells/m.html">M</a></li><li><a href="spells/n.html">N</a></li><li><a href="spells/p.html">P</a></li><li><a href="spells/r.html">R</a></li><li><a href="spells/s.html">S</a></li><li><a href="spells/t.html">T</a></li><li><a href="spells/u.html">U</a></li><li><a href="spells/v.html">V</a></li><li><a href="spells/w.html">W</a></li><li><a href="spells/z.html">Z</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="rules-glossary.html">Rules Glossary</a><details><summary aria-label="Rules Glossary"></summary><ul><li><ul class="letters"><li class="browse"><a href="rules-glossary/list.html">Browse Rules Glossary</a></li><li><a href="rules-glossary/a.html">A</a></li><li><a href="rules-glossary/b.html">B</a></li><li><a href="rules-glossary/c.html">C</a></li><li><a href="rules-glossary/d.html">D</a></li><li><a href="rules-glossary/e.html">E</a></li><li><a href="rules-glossary/f.html">F</a></li><li><a href="rules-glossary/g.html">G</a></li><li><a href="rules-glossary/h.html">H</a></li><li><a href="rules-glossary/i.html">I</a></li><li><a href="rules-glossary/j.html">J</a></li><li><a href="rules-glossary/k.html">K</a></li><li><a href="rules-glossary/l.html">L</a></li><li><a href="rules-glossary/m.html">M</a></li><li><a href="rules-glossary/n.html">N</a></li><li><a href="rules-glossary/o.html">O</a></li><li><a href="rules-glossary/p.html">P</a></li><li><a href="rules-glossary/r.html">R</a></li><li><a href="rules-glossary/s.html">S</a></li><li><a href="rules-glossary/t.html">T</a></li><li><a href="rules-glossary/u.html">U</a></li><li><a href="rules-glossary/v.html">V</a></li><li><a href="rules-glossary/w.html">W</a></li></ul></li></ul></details></li>
+<li class="chapter"><a href="gameplay-toolbox.html">Gameplay Toolbox</a><details><summary aria-label="Gameplay Toolbox"></summary><ul><li><a href="gameplay-toolbox.html#travel-pace">Travel Pace</a></li><li><a href="gameplay-toolbox.html#creating-a-background">Creating a Background</a></li><li><a href="gameplay-toolbox.html#curses-and-magical-contagions">Curses and Magical Contagions</a><details><summary aria-label="Curses and Magical Contagions"></summary><ul><li><a href="gameplay-toolbox.html#curses">Curses</a></li><li><a href="gameplay-toolbox.html#magical-contagions">Magical Contagions</a></li></ul></details></li><li><a href="gameplay-toolbox.html#environmental-effects">Environmental Effects</a></li><li><a href="gameplay-toolbox.html#fear-and-mental-stress">Fear and Mental Stress</a><details><summary aria-label="Fear and Mental Stress"></summary><ul><li><a href="gameplay-toolbox.html#fear-effects">Fear Effects</a></li><li><a href="gameplay-toolbox.html#mental-stress-effects">Mental Stress Effects</a></li></ul></details></li><li><a href="gameplay-toolbox.html#poison">Poison</a></li><li><a href="gameplay-toolbox.html#traps">Traps</a></li><li><a href="gameplay-toolbox.html#combat-encounters">Combat Encounters</a></li></ul></details></li>
+<li class="chapter"><a href="magic-items.html">Magic Items</a><details><summary aria-label="Magic Items"></summary><ul><li><a href="magic-items.html#magic-item-categories">Magic Item Categories</a></li><li><a href="magic-items.html#magic-item-rarity">Magic Item Rarity</a></li><li><a href="magic-items.html#activating-a-magic-item">Activating a Magic Item</a></li><li><a href="magic-items.html#the-next-dawn">“The Next Dawn”</a></li><li><a href="magic-items.html#cursed-items">Cursed Items</a></li><li><a href="magic-items.html#magic-item-resilience">Magic Item Resilience</a></li><li><a href="magic-items.html#crafting-magic-items">Crafting Magic Items</a></li><li><a href="magic-items.html#sentient-magic-items">Sentient Magic Items</a></li><li><a href="magic-items.html#magic-items-a-z">Magic Items A–Z</a><details><summary aria-label="Magic Items A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="magic-items/list.html">Browse Magic Items</a></li><li><a href="magic-items/a.html">A</a></li><li><a href="magic-items/b.html">B</a></li><li><a href="magic-items/c.html">C</a></li><li><a href="magic-items/d.html">D</a></li><li><a href="magic-items/e.html">E</a></li><li><a href="magic-items/f.html">F</a></li><li><a href="magic-items/g.html">G</a></li><li><a href="magic-items/h.html">H</a></li><li><a href="magic-items/i.html">I</a></li><li><a href="magic-items/j.html">J</a></li><li><a href="magic-items/l.html">L</a></li><li><a href="magic-items/m.html">M</a></li><li><a href="magic-items/n.html">N</a></li><li><a href="magic-items/o.html">O</a></li><li><a href="magic-items/p.html">P</a></li><li><a href="magic-items/q.html">Q</a></li><li><a href="magic-items/r.html">R</a></li><li><a href="magic-items/s.html">S</a></li><li><a href="magic-items/t.html">T</a></li><li><a href="magic-items/u.html">U</a></li><li><a href="magic-items/v.html">V</a></li><li><a href="magic-items/w.html">W</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="monsters.html">Monsters</a><details><summary aria-label="Monsters"></summary><ul><li><a href="monsters.html#stat-block-overview">Stat Block Overview</a></li><li><a href="monsters.html#parts-of-a-stat-block">Parts of a Stat Block</a></li><li><a href="monsters.html#running-a-monster">Running a Monster</a></li></ul></details></li>
+<li class="chapter"><a href="monsters-a-z.html">Monsters A–Z</a><details><summary aria-label="Monsters A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="index-of-stat-blocks.html#source=monsters">Browse Monsters</a></li><li><a href="monsters-a-z/a.html">A</a></li><li><a href="monsters-a-z/b.html">B</a></li><li><a href="monsters-a-z/c.html">C</a></li><li><a href="monsters-a-z/d.html">D</a></li><li><a href="monsters-a-z/e.html">E</a></li><li><a href="monsters-a-z/f.html">F</a></li><li><a href="monsters-a-z/g.html">G</a></li><li><a href="monsters-a-z/h.html">H</a></li><li><a href="monsters-a-z/i.html">I</a></li><li><a href="monsters-a-z/k.html">K</a></li><li><a href="monsters-a-z/l.html">L</a></li><li><a href="monsters-a-z/m.html">M</a></li><li><a href="monsters-a-z/n.html">N</a></li><li><a href="monsters-a-z/o.html">O</a></li><li><a href="monsters-a-z/p.html">P</a></li><li><a href="monsters-a-z/q.html">Q</a></li><li><a href="monsters-a-z/r.html">R</a></li><li><a href="monsters-a-z/s.html">S</a></li><li><a href="monsters-a-z/t.html">T</a></li><li><a href="monsters-a-z/u.html">U</a></li><li><a href="monsters-a-z/v.html">V</a></li><li><a href="monsters-a-z/w.html">W</a></li><li><a href="monsters-a-z/x.html">X</a></li><li><a href="monsters-a-z/z.html">Z</a></li></ul></li><li><a href="monsters-a-z/a.html#aboleth">Aboleth</a></li><li><a href="monsters-a-z/a.html#air-elemental">Air Elemental</a></li><li><a href="monsters-a-z/a.html#animated-objects">Animated Objects</a><details><summary aria-label="Animated Objects"></summary><ul><li><a href="monsters-a-z/a.html#animated-armor">Animated Armor</a></li><li><a href="monsters-a-z/a.html#animated-flying-sword">Animated Flying Sword</a></li><li><a href="monsters-a-z/a.html#animated-rug-of-smothering">Animated Rug of Smothering</a></li></ul></details></li><li><a href="monsters-a-z/a.html#ankheg">Ankheg</a></li><li><a href="monsters-a-z/a.html#assassin">Assassin</a></li><li><a href="monsters-a-z/a.html#awakened-plants">Awakened Plants</a><details><summary aria-label="Awakened Plants"></summary><ul><li><a href="monsters-a-z/a.html#awakened-shrub">Awakened Shrub</a></li><li><a href="monsters-a-z/a.html#awakened-tree">Awakened Tree</a></li></ul></details></li><li><a href="monsters-a-z/a.html#axe-beak">Axe Beak</a></li><li><a href="monsters-a-z/a.html#azer-sentinel">Azer Sentinel</a></li><li><a href="monsters-a-z/b.html#balor">Balor</a></li><li><a href="monsters-a-z/b.html#bandits">Bandits</a><details><summary aria-label="Bandits"></summary><ul><li><a href="monsters-a-z/b.html#bandit">Bandit</a></li><li><a href="monsters-a-z/b.html#bandit-captain">Bandit Captain</a></li></ul></details></li><li><a href="monsters-a-z/b.html#barbed-devil">Barbed Devil</a></li><li><a href="monsters-a-z/b.html#basilisk">Basilisk</a></li><li><a href="monsters-a-z/b.html#bearded-devil">Bearded Devil</a></li><li><a href="monsters-a-z/b.html#behir">Behir</a></li><li><a href="monsters-a-z/b.html#berserker">Berserker</a></li><li><a href="monsters-a-z/b.html#black-dragons">Black Dragons</a><details><summary aria-label="Black Dragons"></summary><ul><li><a href="monsters-a-z/b.html#black-dragon-wyrmling">Black Dragon Wyrmling</a></li><li><a href="monsters-a-z/b.html#young-black-dragon">Young Black Dragon</a></li><li><a href="monsters-a-z/b.html#adult-black-dragon">Adult Black Dragon</a></li><li><a href="monsters-a-z/b.html#ancient-black-dragon">Ancient Black Dragon</a></li></ul></details></li><li><a href="monsters-a-z/b.html#black-pudding">Black Pudding</a></li><li><a href="monsters-a-z/b.html#blink-dog">Blink Dog</a></li><li><a href="monsters-a-z/b.html#blue-dragons">Blue Dragons</a><details><summary aria-label="Blue Dragons"></summary><ul><li><a href="monsters-a-z/b.html#blue-dragon-wyrmling">Blue Dragon Wyrmling</a></li><li><a href="monsters-a-z/b.html#young-blue-dragon">Young Blue Dragon</a></li><li><a href="monsters-a-z/b.html#adult-blue-dragon">Adult Blue Dragon</a></li><li><a href="monsters-a-z/b.html#ancient-blue-dragon">Ancient Blue Dragon</a></li></ul></details></li><li><a href="monsters-a-z/b.html#bone-devil">Bone Devil</a></li><li><a href="monsters-a-z/b.html#brass-dragons">Brass Dragons</a><details><summary aria-label="Brass Dragons"></summary><ul><li><a href="monsters-a-z/b.html#brass-dragon-wyrmling">Brass Dragon Wyrmling</a></li><li><a href="monsters-a-z/b.html#young-brass-dragon">Young Brass Dragon</a></li><li><a href="monsters-a-z/b.html#adult-brass-dragon">Adult Brass Dragon</a></li><li><a href="monsters-a-z/b.html#ancient-brass-dragon">Ancient Brass Dragon</a></li></ul></details></li><li><a href="monsters-a-z/b.html#bronze-dragons">Bronze Dragons</a><details><summary aria-label="Bronze Dragons"></summary><ul><li><a href="monsters-a-z/b.html#bronze-dragon-wyrmling">Bronze Dragon Wyrmling</a></li><li><a href="monsters-a-z/b.html#young-bronze-dragon">Young Bronze Dragon</a></li><li><a href="monsters-a-z/b.html#adult-bronze-dragon">Adult Bronze Dragon</a></li><li><a href="monsters-a-z/b.html#ancient-bronze-dragon">Ancient Bronze Dragon</a></li></ul></details></li><li><a href="monsters-a-z/b.html#bugbears">Bugbears</a><details><summary aria-label="Bugbears"></summary><ul><li><a href="monsters-a-z/b.html#bugbear-stalker">Bugbear Stalker</a></li><li><a href="monsters-a-z/b.html#bugbear-warrior">Bugbear Warrior</a></li></ul></details></li><li><a href="monsters-a-z/b.html#bulette">Bulette</a></li><li><a href="monsters-a-z/c.html#centaur-trooper">Centaur Trooper</a></li><li><a href="monsters-a-z/c.html#chain-devil">Chain Devil</a></li><li><a href="monsters-a-z/c.html#chimera">Chimera</a></li><li><a href="monsters-a-z/c.html#chuul">Chuul</a></li><li><a href="monsters-a-z/c.html#clay-golem">Clay Golem</a></li><li><a href="monsters-a-z/c.html#cloaker">Cloaker</a></li><li><a href="monsters-a-z/c.html#cloud-giant">Cloud Giant</a></li><li><a href="monsters-a-z/c.html#cockatrice">Cockatrice</a></li><li><a href="monsters-a-z/c.html#commoner">Commoner</a></li><li><a href="monsters-a-z/c.html#copper-dragons">Copper Dragons</a><details><summary aria-label="Copper Dragons"></summary><ul><li><a href="monsters-a-z/c.html#copper-dragon-wyrmling">Copper Dragon Wyrmling</a></li><li><a href="monsters-a-z/c.html#young-copper-dragon">Young Copper Dragon</a></li><li><a href="monsters-a-z/c.html#adult-copper-dragon">Adult Copper Dragon</a></li><li><a href="monsters-a-z/c.html#ancient-copper-dragon">Ancient Copper Dragon</a></li></ul></details></li><li><a href="monsters-a-z/c.html#couatl">Couatl</a></li><li><a href="monsters-a-z/c.html#swarm-of-crawling-claws">Swarm of Crawling Claws</a></li><li><a href="monsters-a-z/c.html#cultists">Cultists</a><details><summary aria-label="Cultists"></summary><ul><li><a href="monsters-a-z/c.html#cultist">Cultist</a></li><li><a href="monsters-a-z/c.html#cultist-fanatic">Cultist Fanatic</a></li></ul></details></li><li><a href="monsters-a-z/d.html#darkmantle">Darkmantle</a></li><li><a href="monsters-a-z/d.html#death-dog">Death Dog</a></li><li><a href="monsters-a-z/d.html#deva">Deva</a></li><li><a href="monsters-a-z/d.html#djinni">Djinni</a></li><li><a href="monsters-a-z/d.html#doppelganger">Doppelganger</a></li><li><a href="monsters-a-z/d.html#dragon-turtle">Dragon Turtle</a></li><li><a href="monsters-a-z/d.html#dretch">Dretch</a></li><li><a href="monsters-a-z/d.html#drider">Drider</a></li><li><a href="monsters-a-z/d.html#druid">Druid</a></li><li><a href="monsters-a-z/d.html#dryad">Dryad</a></li><li><a href="monsters-a-z/e.html#earth-elemental">Earth Elemental</a></li><li><a href="monsters-a-z/e.html#efreeti">Efreeti</a></li><li><a href="monsters-a-z/e.html#erinyes">Erinyes</a></li><li><a href="monsters-a-z/e.html#ettercap">Ettercap</a></li><li><a href="monsters-a-z/e.html#ettin">Ettin</a></li><li><a href="monsters-a-z/f.html#fire-elemental">Fire Elemental</a></li><li><a href="monsters-a-z/f.html#fire-giant">Fire Giant</a></li><li><a href="monsters-a-z/f.html#flesh-golem">Flesh Golem</a></li><li><a href="monsters-a-z/f.html#frost-giant">Frost Giant</a></li><li><a href="monsters-a-z/f.html#fungi">Fungi</a><details><summary aria-label="Fungi"></summary><ul><li><a href="monsters-a-z/f.html#shrieker-fungus">Shrieker Fungus</a></li><li><a href="monsters-a-z/f.html#violet-fungus">Violet Fungus</a></li></ul></details></li><li><a href="monsters-a-z/g.html#gargoyle">Gargoyle</a></li><li><a href="monsters-a-z/g.html#gelatinous-cube">Gelatinous Cube</a></li><li><a href="monsters-a-z/g.html#ghast">Ghast</a></li><li><a href="monsters-a-z/g.html#ghost">Ghost</a></li><li><a href="monsters-a-z/g.html#ghoul">Ghoul</a></li><li><a href="monsters-a-z/g.html#gibbering-mouther">Gibbering Mouther</a></li><li><a href="monsters-a-z/g.html#glabrezu">Glabrezu</a></li><li><a href="monsters-a-z/g.html#gladiator">Gladiator</a></li><li><a href="monsters-a-z/g.html#gnoll-warrior">Gnoll Warrior</a></li><li><a href="monsters-a-z/g.html#goblins">Goblins</a><details><summary aria-label="Goblins"></summary><ul><li><a href="monsters-a-z/g.html#goblin-minion">Goblin Minion</a></li><li><a href="monsters-a-z/g.html#goblin-warrior">Goblin Warrior</a></li><li><a href="monsters-a-z/g.html#goblin-boss">Goblin Boss</a></li></ul></details></li><li><a href="monsters-a-z/g.html#gold-dragons">Gold Dragons</a><details><summary aria-label="Gold Dragons"></summary><ul><li><a href="monsters-a-z/g.html#gold-dragon-wyrmling">Gold Dragon Wyrmling</a></li><li><a href="monsters-a-z/g.html#young-gold-dragon">Young Gold Dragon</a></li><li><a href="monsters-a-z/g.html#adult-gold-dragon">Adult Gold Dragon</a></li><li><a href="monsters-a-z/g.html#ancient-gold-dragon">Ancient Gold Dragon</a></li></ul></details></li><li><a href="monsters-a-z/g.html#gorgon">Gorgon</a></li><li><a href="monsters-a-z/g.html#gray-ooze">Gray Ooze</a></li><li><a href="monsters-a-z/g.html#green-dragons">Green Dragons</a><details><summary aria-label="Green Dragons"></summary><ul><li><a href="monsters-a-z/g.html#green-dragon-wyrmling">Green Dragon Wyrmling</a></li><li><a href="monsters-a-z/g.html#young-green-dragon">Young Green Dragon</a></li><li><a href="monsters-a-z/g.html#adult-green-dragon">Adult Green Dragon</a></li><li><a href="monsters-a-z/g.html#ancient-green-dragon">Ancient Green Dragon</a></li></ul></details></li><li><a href="monsters-a-z/g.html#green-hag">Green Hag</a></li><li><a href="monsters-a-z/g.html#grick">Grick</a></li><li><a href="monsters-a-z/g.html#griffon">Griffon</a></li><li><a href="monsters-a-z/g.html#grimlock">Grimlock</a></li><li><a href="monsters-a-z/g.html#guardian-naga">Guardian Naga</a></li><li><a href="monsters-a-z/g.html#guards">Guards</a><details><summary aria-label="Guards"></summary><ul><li><a href="monsters-a-z/g.html#guard">Guard</a></li><li><a href="monsters-a-z/g.html#guard-captain">Guard Captain</a></li></ul></details></li><li><a href="monsters-a-z/h.html#half-dragon">Half-Dragon</a></li><li><a href="monsters-a-z/h.html#harpy">Harpy</a></li><li><a href="monsters-a-z/h.html#hell-hound">Hell Hound</a></li><li><a href="monsters-a-z/h.html#hezrou">Hezrou</a></li><li><a href="monsters-a-z/h.html#hill-giant">Hill Giant</a></li><li><a href="monsters-a-z/h.html#hippogriff">Hippogriff</a></li><li><a href="monsters-a-z/h.html#hobgoblins">Hobgoblins</a><details><summary aria-label="Hobgoblins"></summary><ul><li><a href="monsters-a-z/h.html#hobgoblin-warrior">Hobgoblin Warrior</a></li><li><a href="monsters-a-z/h.html#hobgoblin-captain">Hobgoblin Captain</a></li></ul></details></li><li><a href="monsters-a-z/h.html#homunculus">Homunculus</a></li><li><a href="monsters-a-z/h.html#horned-devil">Horned Devil</a></li><li><a href="monsters-a-z/h.html#hydra">Hydra</a></li><li><a href="monsters-a-z/i.html#ice-devil">Ice Devil</a></li><li><a href="monsters-a-z/i.html#imp">Imp</a></li><li><a href="monsters-a-z/i.html#incubus">Incubus</a></li><li><a href="monsters-a-z/i.html#invisible-stalker">Invisible Stalker</a></li><li><a href="monsters-a-z/i.html#iron-golem">Iron Golem</a></li><li><a href="monsters-a-z/k.html#knight">Knight</a></li><li><a href="monsters-a-z/k.html#kobold-warrior">Kobold Warrior</a></li><li><a href="monsters-a-z/k.html#kraken">Kraken</a></li><li><a href="monsters-a-z/l.html#lamia">Lamia</a></li><li><a href="monsters-a-z/l.html#lemure">Lemure</a></li><li><a href="monsters-a-z/l.html#lich">Lich</a></li><li><a href="monsters-a-z/m.html#mages">Mages</a><details><summary aria-label="Mages"></summary><ul><li><a href="monsters-a-z/m.html#mage">Mage</a></li><li><a href="monsters-a-z/m.html#archmage">Archmage</a></li></ul></details></li><li><a href="monsters-a-z/m.html#magmin">Magmin</a></li><li><a href="monsters-a-z/m.html#manticore">Manticore</a></li><li><a href="monsters-a-z/m.html#marilith">Marilith</a></li><li><a href="monsters-a-z/m.html#medusa">Medusa</a></li><li><a href="monsters-a-z/m.html#mephits">Mephits</a><details><summary aria-label="Mephits"></summary><ul><li><a href="monsters-a-z/m.html#dust-mephit">Dust Mephit</a></li><li><a href="monsters-a-z/m.html#ice-mephit">Ice Mephit</a></li><li><a href="monsters-a-z/m.html#magma-mephit">Magma Mephit</a></li><li><a href="monsters-a-z/m.html#steam-mephit">Steam Mephit</a></li></ul></details></li><li><a href="monsters-a-z/m.html#merfolk-skirmisher">Merfolk Skirmisher</a></li><li><a href="monsters-a-z/m.html#merrow">Merrow</a></li><li><a href="monsters-a-z/m.html#mimic">Mimic</a></li><li><a href="monsters-a-z/m.html#minotaur-of-baphomet">Minotaur of Baphomet</a></li><li><a href="monsters-a-z/m.html#mummies">Mummies</a><details><summary aria-label="Mummies"></summary><ul><li><a href="monsters-a-z/m.html#mummy">Mummy</a></li><li><a href="monsters-a-z/m.html#mummy-lord">Mummy Lord</a></li></ul></details></li><li><a href="monsters-a-z/n.html#nalfeshnee">Nalfeshnee</a></li><li><a href="monsters-a-z/n.html#night-hag">Night Hag</a></li><li><a href="monsters-a-z/n.html#nightmare">Nightmare</a></li><li><a href="monsters-a-z/n.html#noble">Noble</a></li><li><a href="monsters-a-z/o.html#ochre-jelly">Ochre Jelly</a></li><li><a href="monsters-a-z/o.html#ogre">Ogre</a></li><li><a href="monsters-a-z/o.html#oni">Oni</a></li><li><a href="monsters-a-z/o.html#otyugh">Otyugh</a></li><li><a href="monsters-a-z/o.html#owlbear">Owlbear</a></li><li><a href="monsters-a-z/p.html#pegasus">Pegasus</a></li><li><a href="monsters-a-z/p.html#phase-spider">Phase Spider</a></li><li><a href="monsters-a-z/p.html#pirates">Pirates</a><details><summary aria-label="Pirates"></summary><ul><li><a href="monsters-a-z/p.html#pirate">Pirate</a></li><li><a href="monsters-a-z/p.html#pirate-captain">Pirate Captain</a></li></ul></details></li><li><a href="monsters-a-z/p.html#pit-fiend">Pit Fiend</a></li><li><a href="monsters-a-z/p.html#planetar">Planetar</a></li><li><a href="monsters-a-z/p.html#priests">Priests</a><details><summary aria-label="Priests"></summary><ul><li><a href="monsters-a-z/p.html#priest-acolyte">Priest Acolyte</a></li><li><a href="monsters-a-z/p.html#priest">Priest</a></li></ul></details></li><li><a href="monsters-a-z/p.html#pseudodragon">Pseudodragon</a></li><li><a href="monsters-a-z/p.html#purple-worm">Purple Worm</a></li><li><a href="monsters-a-z/q.html#quasit">Quasit</a></li><li><a href="monsters-a-z/r.html#rakshasa">Rakshasa</a></li><li><a href="monsters-a-z/r.html#red-dragons">Red Dragons</a><details><summary aria-label="Red Dragons"></summary><ul><li><a href="monsters-a-z/r.html#red-dragon-wyrmling">Red Dragon Wyrmling</a></li><li><a href="monsters-a-z/r.html#young-red-dragon">Young Red Dragon</a></li><li><a href="monsters-a-z/r.html#adult-red-dragon">Adult Red Dragon</a></li><li><a href="monsters-a-z/r.html#ancient-red-dragon">Ancient Red Dragon</a></li></ul></details></li><li><a href="monsters-a-z/r.html#remorhaz">Remorhaz</a></li><li><a href="monsters-a-z/r.html#roc">Roc</a></li><li><a href="monsters-a-z/r.html#roper">Roper</a></li><li><a href="monsters-a-z/r.html#rust-monster">Rust Monster</a></li><li><a href="monsters-a-z/s.html#sahuagin-warrior">Sahuagin Warrior</a></li><li><a href="monsters-a-z/s.html#salamander">Salamander</a></li><li><a href="monsters-a-z/s.html#satyr">Satyr</a></li><li><a href="monsters-a-z/s.html#scout">Scout</a></li><li><a href="monsters-a-z/s.html#sea-hag">Sea Hag</a></li><li><a href="monsters-a-z/s.html#shadow">Shadow</a></li><li><a href="monsters-a-z/s.html#shambling-mound">Shambling Mound</a></li><li><a href="monsters-a-z/s.html#shield-guardian">Shield Guardian</a></li><li><a href="monsters-a-z/s.html#silver-dragons">Silver Dragons</a><details><summary aria-label="Silver Dragons"></summary><ul><li><a href="monsters-a-z/s.html#silver-dragon-wyrmling">Silver Dragon Wyrmling</a></li><li><a href="monsters-a-z/s.html#young-silver-dragon">Young Silver Dragon</a></li><li><a href="monsters-a-z/s.html#adult-silver-dragon">Adult Silver Dragon</a></li><li><a href="monsters-a-z/s.html#ancient-silver-dragon">Ancient Silver Dragon</a></li></ul></details></li><li><a href="monsters-a-z/s.html#skeletons">Skeletons</a><details><summary aria-label="Skeletons"></summary><ul><li><a href="monsters-a-z/s.html#skeleton">Skeleton</a></li><li><a href="monsters-a-z/s.html#warhorse-skeleton">Warhorse Skeleton</a></li><li><a href="monsters-a-z/s.html#minotaur-skeleton">Minotaur Skeleton</a></li></ul></details></li><li><a href="monsters-a-z/s.html#solar">Solar</a></li><li><a href="monsters-a-z/s.html#specter">Specter</a></li><li><a href="monsters-a-z/s.html#sphinxes">Sphinxes</a><details><summary aria-label="Sphinxes"></summary><ul><li><a href="monsters-a-z/s.html#sphinx-of-wonder">Sphinx of Wonder</a></li><li><a href="monsters-a-z/s.html#sphinx-of-lore">Sphinx of Lore</a></li><li><a href="monsters-a-z/s.html#sphinx-of-valor">Sphinx of Valor</a></li></ul></details></li><li><a href="monsters-a-z/s.html#spirit-naga">Spirit Naga</a></li><li><a href="monsters-a-z/s.html#sprite">Sprite</a></li><li><a href="monsters-a-z/s.html#spy">Spy</a></li><li><a href="monsters-a-z/s.html#stirge">Stirge</a></li><li><a href="monsters-a-z/s.html#stone-giant">Stone Giant</a></li><li><a href="monsters-a-z/s.html#stone-golem">Stone Golem</a></li><li><a href="monsters-a-z/s.html#storm-giant">Storm Giant</a></li><li><a href="monsters-a-z/s.html#succubus">Succubus</a></li><li><a href="monsters-a-z/t.html#tarrasque">Tarrasque</a></li><li><a href="monsters-a-z/t.html#toughs">Toughs</a><details><summary aria-label="Toughs"></summary><ul><li><a href="monsters-a-z/t.html#tough">Tough</a></li><li><a href="monsters-a-z/t.html#tough-boss">Tough Boss</a></li></ul></details></li><li><a href="monsters-a-z/t.html#treant">Treant</a></li><li><a href="monsters-a-z/t.html#troll">Troll</a></li><li><a href="monsters-a-z/t.html#troll-limb">Troll Limb</a></li><li><a href="monsters-a-z/u.html#unicorn">Unicorn</a></li><li><a href="monsters-a-z/v.html#vampires">Vampires</a><details><summary aria-label="Vampires"></summary><ul><li><a href="monsters-a-z/v.html#vampire-familiar">Vampire Familiar</a></li><li><a href="monsters-a-z/v.html#vampire-spawn">Vampire Spawn</a></li><li><a href="monsters-a-z/v.html#vampire">Vampire</a></li></ul></details></li><li><a href="monsters-a-z/v.html#vrock">Vrock</a></li><li><a href="monsters-a-z/w.html#warriors">Warriors</a></li><li><a href="monsters-a-z/w.html#warrior-infantry">Warrior Infantry</a></li><li><a href="monsters-a-z/w.html#warrior-veteran">Warrior Veteran</a></li><li><a href="monsters-a-z/w.html#water-elemental">Water Elemental</a></li><li><a href="monsters-a-z/w.html#werebear">Werebear</a></li><li><a href="monsters-a-z/w.html#wereboar">Wereboar</a></li><li><a href="monsters-a-z/w.html#wererat">Wererat</a></li><li><a href="monsters-a-z/w.html#weretiger">Weretiger</a></li><li><a href="monsters-a-z/w.html#werewolf">Werewolf</a></li><li><a href="monsters-a-z/w.html#white-dragons">White Dragons</a><details><summary aria-label="White Dragons"></summary><ul><li><a href="monsters-a-z/w.html#white-dragon-wyrmling">White Dragon Wyrmling</a></li><li><a href="monsters-a-z/w.html#young-white-dragon">Young White Dragon</a></li><li><a href="monsters-a-z/w.html#adult-white-dragon">Adult White Dragon</a></li><li><a href="monsters-a-z/w.html#ancient-white-dragon">Ancient White Dragon</a></li></ul></details></li><li><a href="monsters-a-z/w.html#wight">Wight</a></li><li><a href="monsters-a-z/w.html#will-o-wisp">Will-o’-Wisp</a></li><li><a href="monsters-a-z/w.html#winter-wolf">Winter Wolf</a></li><li><a href="monsters-a-z/w.html#worg">Worg</a></li><li><a href="monsters-a-z/w.html#wraith">Wraith</a></li><li><a href="monsters-a-z/w.html#wyvern">Wyvern</a></li><li><a href="monsters-a-z/x.html#xorn">Xorn</a></li><li><a href="monsters-a-z/z.html#zombies">Zombies</a><details><summary aria-label="Zombies"></summary><ul><li><a href="monsters-a-z/z.html#zombie">Zombie</a></li><li><a href="monsters-a-z/z.html#ogre-zombie">Ogre Zombie</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="animals.html">Animals</a><details><summary aria-label="Animals"></summary><ul><li><ul class="letters"><li class="browse"><a href="index-of-stat-blocks.html#source=animals">Browse Animals</a></li><li><a href="animals/a.html">A</a></li><li><a href="animals/b.html">B</a></li><li><a href="animals/c.html">C</a></li><li><a href="animals/d.html">D</a></li><li><a href="animals/e.html">E</a></li><li><a href="animals/f.html">F</a></li><li><a href="animals/g.html">G</a></li><li><a href="animals/h.html">H</a></li><li><a href="animals/j.html">J</a></li><li><a href="animals/k.html">K</a></li><li><a href="animals/l.html">L</a></li><li><a href="animals/m.html">M</a></li><li><a href="animals/o.html">O</a></li><li><a href="animals/p.html">P</a></li><li><a href="animals/r.html">R</a></li><li><a href="animals/s.html">S</a></li><li><a href="animals/t.html">T</a></li><li><a href="animals/v.html">V</a></li><li><a href="animals/w.html">W</a></li></ul></li><li><a href="animals/a.html#allosaurus">Allosaurus</a></li><li><a href="animals/a.html#ankylosaurus">Ankylosaurus</a></li><li><a href="animals/a.html#ape">Ape</a></li><li><a href="animals/a.html#archelon">Archelon</a></li><li><a href="animals/b.html#baboon">Baboon</a></li><li><a href="animals/b.html#badger">Badger</a></li><li><a href="animals/b.html#bat">Bat</a></li><li><a href="animals/b.html#black-bear">Black Bear</a></li><li><a href="animals/b.html#blood-hawk">Blood Hawk</a></li><li><a href="animals/b.html#boar">Boar</a></li><li><a href="animals/b.html#brown-bear">Brown Bear</a></li><li><a href="animals/c.html#camel">Camel</a></li><li><a href="animals/c.html#cat">Cat</a></li><li><a href="animals/c.html#constrictor-snake">Constrictor Snake</a></li><li><a href="animals/c.html#crab">Crab</a></li><li><a href="animals/c.html#crocodile">Crocodile</a></li><li><a href="animals/d.html#deer">Deer</a></li><li><a href="animals/d.html#dire-wolf">Dire Wolf</a></li><li><a href="animals/d.html#draft-horse">Draft Horse</a></li><li><a href="animals/e.html#eagle">Eagle</a></li><li><a href="animals/e.html#elephant">Elephant</a></li><li><a href="animals/e.html#elk">Elk</a></li><li><a href="animals/f.html#flying-snake">Flying Snake</a></li><li><a href="animals/f.html#frog">Frog</a></li><li><a href="animals/g.html#giant-ape">Giant Ape</a></li><li><a href="animals/g.html#giant-badger">Giant Badger</a></li><li><a href="animals/g.html#giant-bat">Giant Bat</a></li><li><a href="animals/g.html#giant-boar">Giant Boar</a></li><li><a href="animals/g.html#giant-centipede">Giant Centipede</a></li><li><a href="animals/g.html#giant-constrictor-snake">Giant Constrictor Snake</a></li><li><a href="animals/g.html#giant-crab">Giant Crab</a></li><li><a href="animals/g.html#giant-crocodile">Giant Crocodile</a></li><li><a href="animals/g.html#giant-eagle">Giant Eagle</a></li><li><a href="animals/g.html#giant-elk">Giant Elk</a></li><li><a href="animals/g.html#giant-fire-beetle">Giant Fire Beetle</a></li><li><a href="animals/g.html#giant-frog">Giant Frog</a></li><li><a href="animals/g.html#giant-goat">Giant Goat</a></li><li><a href="animals/g.html#giant-hyena">Giant Hyena</a></li><li><a href="animals/g.html#giant-lizard">Giant Lizard</a></li><li><a href="animals/g.html#giant-octopus">Giant Octopus</a></li><li><a href="animals/g.html#giant-owl">Giant Owl</a></li><li><a href="animals/g.html#giant-rat">Giant Rat</a></li><li><a href="animals/g.html#giant-scorpion">Giant Scorpion</a></li><li><a href="animals/g.html#giant-seahorse">Giant Seahorse</a></li><li><a href="animals/g.html#giant-shark">Giant Shark</a></li><li><a href="animals/g.html#giant-spider">Giant Spider</a></li><li><a href="animals/g.html#giant-toad">Giant Toad</a></li><li><a href="animals/g.html#giant-venomous-snake">Giant Venomous Snake</a></li><li><a href="animals/g.html#giant-vulture">Giant Vulture</a></li><li><a href="animals/g.html#giant-wasp">Giant Wasp</a></li><li><a href="animals/g.html#giant-weasel">Giant Weasel</a></li><li><a href="animals/g.html#giant-wolf-spider">Giant Wolf Spider</a></li><li><a href="animals/g.html#goat">Goat</a></li><li><a href="animals/h.html#hawk">Hawk</a></li><li><a href="animals/h.html#hippopotamus">Hippopotamus</a></li><li><a href="animals/h.html#hunter-shark">Hunter Shark</a></li><li><a href="animals/h.html#hyena">Hyena</a></li><li><a href="animals/j.html#jackal">Jackal</a></li><li><a href="animals/k.html#killer-whale">Killer Whale</a></li><li><a href="animals/l.html#lion">Lion</a></li><li><a href="animals/l.html#lizard">Lizard</a></li><li><a href="animals/m.html#mammoth">Mammoth</a></li><li><a href="animals/m.html#mastiff">Mastiff</a></li><li><a href="animals/m.html#mule">Mule</a></li><li><a href="animals/o.html#octopus">Octopus</a></li><li><a href="animals/o.html#owl">Owl</a></li><li><a href="animals/p.html#panther">Panther</a></li><li><a href="animals/p.html#piranha">Piranha</a></li><li><a href="animals/p.html#plesiosaurus">Plesiosaurus</a></li><li><a href="animals/p.html#polar-bear">Polar Bear</a></li><li><a href="animals/p.html#pony">Pony</a></li><li><a href="animals/p.html#pteranodon">Pteranodon</a></li><li><a href="animals/r.html#rat">Rat</a></li><li><a href="animals/r.html#raven">Raven</a></li><li><a href="animals/r.html#reef-shark">Reef Shark</a></li><li><a href="animals/r.html#rhinoceros">Rhinoceros</a></li><li><a href="animals/r.html#riding-horse">Riding Horse</a></li><li><a href="animals/s.html#saber-toothed-tiger">Saber-Toothed Tiger</a></li><li><a href="animals/s.html#scorpion">Scorpion</a></li><li><a href="animals/s.html#seahorse">Seahorse</a></li><li><a href="animals/s.html#spider">Spider</a></li><li><a href="animals/s.html#swarm-of-bats">Swarm of Bats</a></li><li><a href="animals/s.html#swarm-of-insects">Swarm of Insects</a></li><li><a href="animals/s.html#swarm-of-piranhas">Swarm of Piranhas</a></li><li><a href="animals/s.html#swarm-of-rats">Swarm of Rats</a></li><li><a href="animals/s.html#swarm-of-ravens">Swarm of Ravens</a></li><li><a href="animals/s.html#swarm-of-venomous-snakes">Swarm of Venomous Snakes</a></li><li><a href="animals/t.html#tiger">Tiger</a></li><li><a href="animals/t.html#triceratops">Triceratops</a></li><li><a href="animals/t.html#tyrannosaurus-rex">Tyrannosaurus Rex</a></li><li><a href="animals/v.html#venomous-snake">Venomous Snake</a></li><li><a href="animals/v.html#vulture">Vulture</a></li><li><a href="animals/w.html#warhorse">Warhorse</a></li><li><a href="animals/w.html#weasel">Weasel</a></li><li><a href="animals/w.html#wolf">Wolf</a></li></ul></details></li>
+<li class="chapter"><a href="index-of-stat-blocks.html">Index of Stat Blocks</a></li>
+</ul>
+</nav>
+<div class="scrim"></div>
+<main id="main" class="main">
+<article class="doc">
+<h1 class="chapter" id="playing-the-game">Playing the Game</h1>
+<details class="toc-inline">
+<summary>On This Page</summary>
+<ul>
+<li class="lvl-0"><a href="#rhythm-of-play">Rhythm of Play</a></li>
+<li class="lvl-0"><a href="#the-six-abilities">The Six Abilities</a></li>
+<li class="lvl-1"><a href="#ability-scores">Ability Scores</a></li>
+<li class="lvl-1"><a href="#ability-modifiers">Ability Modifiers</a></li>
+<li class="lvl-0"><a href="#d20-tests">D20 Tests</a></li>
+<li class="lvl-1"><a href="#ability-checks">Ability Checks</a></li>
+<li class="lvl-1"><a href="#saving-throws">Saving Throws</a></li>
+<li class="lvl-1"><a href="#attack-rolls">Attack Rolls</a></li>
+<li class="lvl-1"><a href="#advantage-disadvantage">Advantage/Disadvantage</a></li>
+<li class="lvl-0"><a href="#proficiency">Proficiency</a></li>
+<li class="lvl-1"><a href="#the-bonus-doesnt-stack">The Bonus Doesn’t Stack</a></li>
+<li class="lvl-1"><a href="#skill-proficiencies">Skill Proficiencies</a></li>
+<li class="lvl-1"><a href="#saving-throw-proficiencies">Saving Throw Proficiencies</a></li>
+<li class="lvl-1"><a href="#equipment-proficiencies">Equipment Proficiencies</a></li>
+<li class="lvl-0"><a href="#actions">Actions</a></li>
+<li class="lvl-1"><a href="#one-thing-at-a-time">One Thing at a Time</a></li>
+<li class="lvl-1"><a href="#bonus-actions">Bonus Actions</a></li>
+<li class="lvl-1"><a href="#reactions">Reactions</a></li>
+<li class="lvl-0"><a href="#social-interaction">Social Interaction</a></li>
+<li class="lvl-1"><a href="#roleplaying">Roleplaying</a></li>
+<li class="lvl-1"><a href="#ability-checks-1">Ability Checks</a></li>
+<li class="lvl-0"><a href="#exploration">Exploration</a></li>
+<li class="lvl-1"><a href="#adventuring-equipment">Adventuring Equipment</a></li>
+<li class="lvl-1"><a href="#vision-and-light">Vision and Light</a></li>
+<li class="lvl-1"><a href="#hiding">Hiding</a></li>
+<li class="lvl-1"><a href="#interacting-with-objects">Interacting with Objects</a></li>
+<li class="lvl-1"><a href="#hazards">Hazards</a></li>
+<li class="lvl-1"><a href="#travel">Travel</a></li>
+<li class="lvl-0"><a href="#combat">Combat</a></li>
+<li class="lvl-1"><a href="#the-order-of-combat">The Order of Combat</a></li>
+<li class="lvl-1"><a href="#movement-and-position">Movement and Position</a></li>
+<li class="lvl-1"><a href="#making-an-attack">Making an Attack</a></li>
+<li class="lvl-1"><a href="#cover">Cover</a></li>
+<li class="lvl-1"><a href="#ranged-attacks">Ranged Attacks</a></li>
+<li class="lvl-1"><a href="#melee-attacks">Melee Attacks</a></li>
+<li class="lvl-1"><a href="#mounted-combat">Mounted Combat</a></li>
+<li class="lvl-1"><a href="#underwater-combat">Underwater Combat</a></li>
+<li class="lvl-0"><a href="#damage-and-healing">Damage and Healing</a></li>
+<li class="lvl-1"><a href="#hit-points">Hit Points</a></li>
+<li class="lvl-1"><a href="#damage-rolls">Damage Rolls</a></li>
+<li class="lvl-1"><a href="#critical-hits">Critical Hits</a></li>
+<li class="lvl-1"><a href="#saving-throws-and-damage">Saving Throws and Damage</a></li>
+<li class="lvl-1"><a href="#damage-types">Damage Types</a></li>
+<li class="lvl-1"><a href="#resistance-and-vulnerability">Resistance and Vulnerability</a></li>
+<li class="lvl-1"><a href="#immunity">Immunity</a></li>
+<li class="lvl-1"><a href="#healing">Healing</a></li>
+<li class="lvl-1"><a href="#dropping-to-0-hit-points">Dropping to 0 Hit Points</a></li>
+<li class="lvl-1"><a href="#temporary-hit-points">Temporary Hit Points</a></li>
+</ul>
+</details>
+<h2 id="rhythm-of-play">Rhythm of Play<a class="anchor" href="#rhythm-of-play" aria-label="Link to this section">#</a></h2>
+<p id="p005-b003">The three main pillars of D&amp;D play are social interaction, exploration, and combat. Whichever one you’re experiencing, the game unfolds according to this basic pattern:</p>
+<ol class="numbered">
+<li id="p005-b004"><strong><span class="num">1:</span>The Game Master Describes a Scene.</strong> The GM tells the players where their adventurers are and what’s around them (how many doors lead out of a room, what’s on a table, and so on).</li>
+<li id="p005-b005"><strong><span class="num">2:</span>The Players Describe What Their Characters Do.</strong> Typically, the characters stick together as they travel through a dungeon or another environment. Sometimes different adventurers do different things: one adventurer might search a treasure chest while a second examines a mysterious symbol engraved on a wall and a third keeps watch for monsters. Outside combat, the GM ensures that every character has a chance to act and decides how to resolve their activity. In combat, the characters take turns.</li>
+<li id="p005-b006"><strong><span class="num">3:</span>The GM Narrates the Results of the Adventurers’ Actions.</strong> Sometimes resolving a task is easy. If an adventurer walks across a room and tries to open a door, the GM might say the door opens and describe what lies beyond. But the door might be locked, the floor might hide a trap, or some other circumstance might make it challenging for an adventurer to complete a task. In those cases, the GM might ask the player to roll a die to help determine what happens. Describing the results often leads to another decision point, which brings the game back to step 1.</li>
+</ol>
+<p id="p005-b007">This pattern holds during every game session (each time you sit down to play D&amp;D), whether the adventurers are talking to a noble, exploring a ruin, or fighting a dragon. In certain situations—particularly combat—the action is more structured, and everyone takes turns.</p>
+<aside class="sidebar" id="p005-b008">
+<h5 class="sidebar-title" id="exceptions-supersede-general-rules">Exceptions Supersede General Rules</h5>
+<p id="p005-b008.sd2">General rules govern each part of the game. For example, the combat rules tell you that melee attacks use Strength and ranged attacks use Dexterity. That’s a general rule, and a general rule is in effect as long as something in the game doesn’t explicitly say otherwise.</p>
+<p id="p005-b008.sd3">The game also includes elements—class features, feats, weapon properties, spells, magic items, monster abilities, and the like—that sometimes contradict a general rule. When an exception and a general rule disagree, the exception wins. For example, if a feature says you can make melee attacks using your Charisma, you can do so, even though that statement disagrees with the general rule.</p>
+</aside>
+<h2 id="the-six-abilities">The Six Abilities<a class="anchor" href="#the-six-abilities" aria-label="Link to this section">#</a></h2>
+<p id="p005-b010">All creatures—characters and monsters—have six abilities that measure physical and mental characteristics, as shown on the Ability Descriptions table.</p>
+<div class="t-wrap">
+<table class="t" id="p005-b012">
+<caption id="p005-b011">Ability Descriptions</caption>
+<thead>
+<tr><th scope="col" id="p005-b012.r1c1">Ability</th><th scope="col" class="w" id="p005-b012.r1c2">Score Measures …</th></tr>
+</thead>
+<tbody>
+<tr><td id="p005-b012.r2c1">Strength</td><td class="w" id="p005-b012.r2c2">Physical might</td></tr>
+<tr><td id="p005-b012.r3c1">Dexterity</td><td class="w" id="p005-b012.r3c2">Agility, reflexes, and balance</td></tr>
+<tr><td id="p005-b012.r4c1">Constitution</td><td class="w" id="p005-b012.r4c2">Health and stamina</td></tr>
+<tr><td id="p005-b012.r5c1">Intelligence</td><td class="w" id="p005-b012.r5c2">Reasoning and memory</td></tr>
+<tr><td id="p005-b012.r6c1">Wisdom</td><td class="w" id="p005-b012.r6c2">Perceptiveness and mental fortitude</td></tr>
+<tr><td id="p005-b012.r7c1">Charisma</td><td class="w" id="p005-b012.r7c2">Confidence, poise, and charm</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="ability-scores">Ability Scores<a class="anchor" href="#ability-scores" aria-label="Link to this section">#</a></h3>
+<p id="p005-b014">Each ability has a score from 1 to 20, although some monsters have a score as high as 30. The score represents the magnitude of an ability. The Ability Scores table summarizes what the scores mean.</p>
+<div class="t-wrap">
+<table class="t" id="p005-b016">
+<caption id="p005-b015">Ability Scores</caption>
+<thead>
+<tr><th scope="col" class="c" id="p005-b016.r1c1">Score</th><th scope="col" class="w" id="p005-b016.r1c2">Meaning</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p005-b016.r2c1">1</td><td class="w" id="p005-b016.r2c2">This is the lowest a score can normally go. If an effect reduces a score to 0, that effect explains what happens.</td></tr>
+<tr><td class="c" id="p005-b016.r3c1">2–9</td><td class="w" id="p005-b016.r3c2">This represents a weak capability.</td></tr>
+<tr><td class="c" id="p005-b016.r4c1">10–11</td><td class="w" id="p005-b016.r4c2">This represents the human average.</td></tr>
+<tr><td class="c" id="p005-b016.r5c1">12–19</td><td class="w" id="p005-b016.r5c2">This represents a strong capability.</td></tr>
+<tr><td class="c" id="p005-b016.r6c1">20</td><td class="w" id="p005-b016.r6c2">This is the highest an adventurer’s score can go unless a feature says otherwise.</td></tr>
+<tr><td class="c" id="p005-b016.r7c1">21–29</td><td class="w" id="p005-b016.r7c2">This represents an extraordinary capability.</td></tr>
+<tr><td class="c" id="p005-b016.r8c1">30</td><td class="w" id="p005-b016.r8c2">This is the highest a score can go.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="ability-modifiers">Ability Modifiers<a class="anchor" href="#ability-modifiers" aria-label="Link to this section">#</a></h3>
+<p id="p005-b018">Each ability has a modifier that you apply whenever you make a D20 Test with that ability (explained in “<a href="#d20-tests">D20 Tests</a>”). An ability modifier is derived from its score, as shown in the Ability Modifiers table.</p>
+<aside class="sidebar" id="p005-b019">
+<h5 class="sidebar-title" id="round-down">Round Down</h5>
+<p id="p005-b019.sd2">Whenever you divide or multiply a number in the game, round down if you end up with a fraction, even if the fraction is one-half or greater. Some rules make an exception and tell you to round up.</p>
+</aside>
+<div class="t-wrap">
+<table class="t" id="p006-b002">
+<caption id="p006-b001">Ability Modifiers</caption>
+<thead>
+<tr><th scope="col" class="c" id="p006-b002.r1c1">Score</th><th scope="col" class="c" id="p006-b002.r1c2">Modifier</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p006-b002.r2c1">1</td><td class="c" id="p006-b002.r2c2">−5</td></tr>
+<tr><td class="c" id="p006-b002.r3c1">2–3</td><td class="c" id="p006-b002.r3c2">−4</td></tr>
+<tr><td class="c" id="p006-b002.r4c1">4–5</td><td class="c" id="p006-b002.r4c2">−3</td></tr>
+<tr><td class="c" id="p006-b002.r5c1">6–7</td><td class="c" id="p006-b002.r5c2">−2</td></tr>
+<tr><td class="c" id="p006-b002.r6c1">8–9</td><td class="c" id="p006-b002.r6c2">−1</td></tr>
+<tr><td class="c" id="p006-b002.r7c1">10–11</td><td class="c" id="p006-b002.r7c2">+0</td></tr>
+<tr><td class="c" id="p006-b002.r8c1">12–13</td><td class="c" id="p006-b002.r8c2">+1</td></tr>
+<tr><td class="c" id="p006-b002.r9c1">14–15</td><td class="c" id="p006-b002.r9c2">+2</td></tr>
+<tr><td class="c" id="p006-b003.r2c1">16–17</td><td class="c" id="p006-b003.r2c2">+3</td></tr>
+<tr><td class="c" id="p006-b003.r3c1">18–19</td><td class="c" id="p006-b003.r3c2">+4</td></tr>
+<tr><td class="c" id="p006-b003.r4c1">20–21</td><td class="c" id="p006-b003.r4c2">+5</td></tr>
+<tr><td class="c" id="p006-b003.r5c1">22–23</td><td class="c" id="p006-b003.r5c2">+6</td></tr>
+<tr><td class="c" id="p006-b003.r6c1">24–25</td><td class="c" id="p006-b003.r6c2">+7</td></tr>
+<tr><td class="c" id="p006-b003.r7c1">26–27</td><td class="c" id="p006-b003.r7c2">+8</td></tr>
+<tr><td class="c" id="p006-b003.r8c1">28–29</td><td class="c" id="p006-b003.r8c2">+9</td></tr>
+<tr><td class="c" id="p006-b003.r9c1">30</td><td class="c" id="p006-b003.r9c2">+10</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="d20-tests">D20 Tests<a class="anchor" href="#d20-tests" aria-label="Link to this section">#</a></h2>
+<p id="p006-b005">When the outcome of an action is uncertain, the game uses a d20 roll to determine success or failure. These rolls are called D20 Tests, and they come in three kinds: ability checks, saving throws, and attack rolls. They follow these steps:</p>
+<ol class="numbered">
+<li id="p006-b006"><strong><span class="num">4:</span>Roll 1d20.</strong> You always want to roll high. If the roll has Advantage or Disadvantage (described later in “Playing the Game”), you roll two d20s, but you use the number from only one of them—the higher one if you have Advantage or the lower one if you have Disadvantage.</li>
+<li id="p006-b007"><strong><span class="num">5:</span>Add Modifiers.</strong> Add these modifiers to the number rolled on the d20:
+<ul class="bullets">
+<li id="p006-b008"><strong>The Relevant Ability Modifier.</strong> “Playing the Game” and “<a href="rules-glossary.html">Rules Glossary</a>” explain which ability modifiers to use for various D20 Tests.</li>
+<li id="p006-b009"><strong>Your Proficiency Bonus If Relevant.</strong> Each creature has a Proficiency Bonus, a number added when making a D20 Test that uses something, such as a skill, in which the creature has proficiency. See “<a href="#proficiency">Proficiency</a>” later in “Playing the Game.”</li>
+<li id="p006-b010"><strong>Circumstantial Bonuses and Penalties.</strong> A class feature, a spell, or another rule might give a bonus or penalty to the die roll.</li>
+</ul></li>
+<li id="p006-b011"><strong><span class="num">6:</span>Compare the Total to a Target Number.</strong> If the total of the d20 and its modifiers equals or exceeds the target number, the D20 Test succeeds. Otherwise, it fails. The Game Master determines target numbers and tells players whether their rolls are successful. The target number for an ability check or a saving throw is called a Difficulty Class (DC). The target number for an attack roll is called an Armor Class (AC), which appears on a character sheet or in a stat block (see “<a href="rules-glossary.html">Rules Glossary</a>”).</li>
+</ol>
+<h3 id="ability-checks">Ability Checks<a class="anchor" href="#ability-checks" aria-label="Link to this section">#</a></h3>
+<p id="p006-b013">An ability check represents a creature using talent and training to try to overcome a challenge, such as forcing open a stuck door, picking a lock, entertaining a crowd, or deciphering a cipher. The GM and the rules often call for an ability check when a creature attempts something other than an attack that has a chance of meaningful failure. When the outcome is uncertain and narratively interesting, the dice determine the result.</p>
+<h4 id="ability-modifier">Ability Modifier<a class="anchor" href="#ability-modifier" aria-label="Link to this section">#</a></h4>
+<p id="p006-b015">An ability check is named for the ability modifier it uses: a Strength check, an Intelligence check, and so on. Different ability checks are called for in different situations, depending on which ability is most relevant. See the Ability Check Examples table for examples of each check’s use.</p>
+<div class="t-wrap">
+<table class="t" id="p006-b017">
+<caption id="p006-b016">Ability Check Examples</caption>
+<thead>
+<tr><th scope="col" id="p006-b017.r1c1">Ability</th><th scope="col" class="w" id="p006-b017.r1c2">Make a Check To …</th></tr>
+</thead>
+<tbody>
+<tr><td id="p006-b017.r2c1">Strength</td><td class="w" id="p006-b017.r2c2">Lift, push, pull, or break something</td></tr>
+<tr><td id="p006-b017.r3c1">Dexterity</td><td class="w" id="p006-b017.r3c2">Move nimbly, quickly, or quietly</td></tr>
+<tr><td id="p006-b017.r4c1">Constitution</td><td class="w" id="p006-b017.r4c2">Push your body beyond normal limits</td></tr>
+<tr><td id="p006-b017.r5c1">Intelligence</td><td class="w" id="p006-b017.r5c2">Reason or remember</td></tr>
+<tr><td id="p006-b017.r6c1">Wisdom</td><td class="w" id="p006-b017.r6c2">Notice things in the environment or in creatures’ behavior</td></tr>
+<tr><td id="p006-b017.r7c1">Charisma</td><td class="w" id="p006-b017.r7c2">Influence, entertain, or deceive</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="proficiency-bonus">Proficiency Bonus<a class="anchor" href="#proficiency-bonus" aria-label="Link to this section">#</a></h4>
+<p id="p006-b019">Add your Proficiency Bonus to an ability check when the GM determines that a skill or tool proficiency is relevant to the check and you have that proficiency. For example, if a rule refers to a Strength (Acrobatics or Athletics) check, you can add your Proficiency Bonus to the check if you have proficiency in the Acrobatics or Athletics skill. See “<a href="#proficiency">Proficiency</a>” later in “Playing the Game” for more information about skill and tool proficiencies.</p>
+<h4 id="difficulty-class">Difficulty Class<a class="anchor" href="#difficulty-class" aria-label="Link to this section">#</a></h4>
+<p id="p006-b021">The Difficulty Class of an ability check represents the task’s difficulty. The more difficult the task, the higher its DC. The rules provide DCs for certain checks, but the GM ultimately sets them. The Typical Difficulty Classes table presents a range of possible DCs for ability checks.</p>
+<div class="t-wrap">
+<table class="t" id="p006-b023">
+<caption id="p006-b022">Typical Difficulty Classes</caption>
+<thead>
+<tr><th scope="col" id="p006-b023.r1c1">Task Difficulty</th><th scope="col" class="c" id="p006-b023.r1c2">DC</th></tr>
+</thead>
+<tbody>
+<tr><td id="p006-b023.r2c1">Very easy</td><td class="c" id="p006-b023.r2c2">5</td></tr>
+<tr><td id="p006-b023.r3c1">Easy</td><td class="c" id="p006-b023.r3c2">10</td></tr>
+<tr><td id="p006-b023.r4c1">Medium</td><td class="c" id="p006-b023.r4c2">15</td></tr>
+<tr><td id="p006-b023.r5c1">Hard</td><td class="c" id="p006-b023.r5c2">20</td></tr>
+<tr><td id="p006-b024.r2c1">Very hard</td><td class="c" id="p006-b024.r2c2">25</td></tr>
+<tr><td id="p006-b024.r3c1">Nearly impossible</td><td class="c" id="p006-b024.r3c2">30</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="saving-throws">Saving Throws<a class="anchor" href="#saving-throws" aria-label="Link to this section">#</a></h3>
+<p id="p007-b002">A saving throw—also called a save—represents an attempt to evade or resist a threat, such as a fiery explosion, a blast of poisonous gas, or a spell trying to invade your mind. You don’t normally choose to make a save; you must make one because your character or a monster (if you’re the GM) is at risk. A save’s result is detailed in the effect that caused it.</p>
+<p id="p007-b003">If you don’t want to resist the effect, you can choose to fail the save without rolling.</p>
+<h4 id="ability-modifier-1">Ability Modifier<a class="anchor" href="#ability-modifier-1" aria-label="Link to this section">#</a></h4>
+<p id="p007-b005">Saving throws are named for the ability modifiers they use: a Constitution saving throw, a Wisdom saving throw, and so on. Different saving throws are used to resist different kinds of effects, as shown on the Saving Throw Examples table.</p>
+<div class="t-wrap">
+<table class="t" id="p007-b007">
+<caption id="p007-b006">Saving Throw Examples</caption>
+<thead>
+<tr><th scope="col" id="p007-b007.r1c1">Ability</th><th scope="col" class="w" id="p007-b007.r1c2">Make a Save To …</th></tr>
+</thead>
+<tbody>
+<tr><td id="p007-b007.r2c1">Strength</td><td class="w" id="p007-b007.r2c2">Physically resist direct force</td></tr>
+<tr><td id="p007-b007.r3c1">Dexterity</td><td class="w" id="p007-b007.r3c2">Dodge out of harm’s way</td></tr>
+<tr><td id="p007-b007.r4c1">Constitution</td><td class="w" id="p007-b007.r4c2">Endure a toxic hazard</td></tr>
+<tr><td id="p007-b007.r5c1">Intelligence</td><td class="w" id="p007-b007.r5c2">Recognize an illusion as fake</td></tr>
+<tr><td id="p007-b007.r6c1">Wisdom</td><td class="w" id="p007-b007.r6c2">Resist a mental assault</td></tr>
+<tr><td id="p007-b007.r7c1">Charisma</td><td class="w" id="p007-b007.r7c2">Assert your identity</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="proficiency-bonus-1">Proficiency Bonus<a class="anchor" href="#proficiency-bonus-1" aria-label="Link to this section">#</a></h4>
+<p id="p007-b009">You add your Proficiency Bonus to your saving throw if you have proficiency in that kind of save. See “<a href="#proficiency">Proficiency</a>” later in “Playing the Game.”</p>
+<h4 id="difficulty-class-1">Difficulty Class<a class="anchor" href="#difficulty-class-1" aria-label="Link to this section">#</a></h4>
+<p id="p007-b011">The Difficulty Class for a saving throw is determined by the effect that causes it or by the GM. For example, if a spell forces you to make a save, the DC is determined by the caster’s spellcasting ability and Proficiency Bonus. Monster abilities that call for saves specify the DC.</p>
+<h3 id="attack-rolls">Attack Rolls<a class="anchor" href="#attack-rolls" aria-label="Link to this section">#</a></h3>
+<p id="p007-b013">An attack roll determines whether an attack hits a target. An attack roll hits if the roll equals or exceeds the target’s Armor Class. Attack rolls usually occur in battle, described in “<a href="#combat">Combat</a>” later in “Playing the Game,” but the GM might also ask for an attack roll in other situations, such as an archery competition.</p>
+<h4 id="ability-modifier-2">Ability Modifier<a class="anchor" href="#ability-modifier-2" aria-label="Link to this section">#</a></h4>
+<p id="p007-b015">The Attack Roll Abilities table shows which ability modifier to use for different types of attack rolls.</p>
+<div class="t-wrap">
+<table class="t" id="p007-b017">
+<caption id="p007-b016">Attack Roll Abilities</caption>
+<thead>
+<tr><th scope="col" id="p007-b017.r1c1">Ability</th><th scope="col" class="w" id="p007-b017.r1c2">Attack Type</th></tr>
+</thead>
+<tbody>
+<tr><td id="p007-b017.r2c1">Strength</td><td class="w" id="p007-b017.r2c2">Melee attack with a weapon or an Unarmed Strike (see “<a href="rules-glossary.html">Rules Glossary</a>”)</td></tr>
+<tr><td id="p007-b017.r3c1">Dexterity</td><td class="w" id="p007-b017.r3c2">Ranged attack with a weapon</td></tr>
+<tr><td id="p007-b017.r4c1">Varies</td><td class="w" id="p007-b017.r4c2">Spell attack (the ability used is determined by the spellcaster’s spellcasting feature, as explained in “<a href="spells.html">Spells</a>”)</td></tr>
+</tbody>
+</table>
+</div>
+<p id="p007-b018">Some features let you use different ability modifiers from those listed. For example, the Finesse property (see “<a href="equipment.html">Equipment</a>”) lets you use Strength or Dexterity with a weapon that has that property.</p>
+<h4 id="proficiency-bonus-2">Proficiency Bonus<a class="anchor" href="#proficiency-bonus-2" aria-label="Link to this section">#</a></h4>
+<p id="p007-b020">You add your Proficiency Bonus to your attack roll when you attack using a weapon you have proficiency with, as well as when you attack with a spell. See “<a href="#proficiency">Proficiency</a>” later in “Playing the Game” for more information about weapon proficiencies.</p>
+<h4 id="armor-class">Armor Class<a class="anchor" href="#armor-class" aria-label="Link to this section">#</a></h4>
+<p id="p007-b022">A creature’s Armor Class represents how well the creature avoids being wounded in combat. The AC of a character is determined at character creation (see “<a href="character-creation.html">Character Creation</a>”), whereas the AC of a monster appears in its stat block.</p>
+<p id="p007-b023"><strong><em>Calculating AC.</em></strong> All creatures start with the same base AC calculation:</p>
+<p class="formula" id="p007-b024"><span class="lhs"><strong>Base AC</strong> =</span><span class="rhs">10 + the creature’s Dexterity modifier</span></p>
+<p id="p007-b025">A creature’s AC can then be modified by armor, magic items, spells, and more.</p>
+<p id="p007-b026"><strong><em>Only One Base AC.</em></strong> Some spells and class features give characters a different way to calculate their AC. A character with multiple features that give different ways to calculate AC must choose which one to use; only one base calculation can be in effect for a creature.</p>
+<h4 id="rolling-20-or-1">Rolling 20 or 1<a class="anchor" href="#rolling-20-or-1" aria-label="Link to this section">#</a></h4>
+<p id="p007-b028">If you roll a 20 on the d20 (called a “natural 20”) for an attack roll, the attack hits regardless of any modifiers or the target’s AC. This is called a Critical Hit (see “<a href="#combat">Combat</a>” later in “Playing the Game”).</p>
+<p id="p007-b029">If you roll a 1 on the d20 (a “natural 1”) for an attack roll, the attack misses regardless of any modifiers or the target’s AC.</p>
+<h3 id="advantage-disadvantage">Advantage/Disadvantage<a class="anchor" href="#advantage-disadvantage" aria-label="Link to this section">#</a></h3>
+<p id="p007-b031">Sometimes a D20 Test is modified by Advantage or Disadvantage. Advantage reflects the positive circumstances surrounding a d20 roll, while Disadvantage reflects negative circumstances.</p>
+<p id="p007-b032">You usually acquire Advantage or Disadvantage through the use of special abilities and actions. The GM can also decide that circumstances grant Advantage or impose Disadvantage.</p>
+<h4 id="roll-two-d20s">Roll Two D20s<a class="anchor" href="#roll-two-d20s" aria-label="Link to this section">#</a></h4>
+<p id="p008-b003">When a roll has either Advantage or Disadvantage, roll a second d20 when you make the roll. Use the higher of the two rolls if you have Advantage, and use the lower roll if you have Disadvantage. For example, if you have Disadvantage and roll an 18 and a 3, use the 3. If you instead have Advantage and roll those numbers, use the 18.</p>
+<h4 id="they-dont-stack">They Don’t Stack<a class="anchor" href="#they-dont-stack" aria-label="Link to this section">#</a></h4>
+<p id="p008-b005">If multiple situations affect a roll and they all grant Advantage on it, you still roll only two d20s. Similarly, if multiple situations impose Disadvantage on a roll, you roll only two d20s.</p>
+<p id="p008-b006">If circumstances cause a roll to have both Advantage and Disadvantage, the roll has neither of them, and you roll one d20. This is true even if multiple circumstances impose Disadvantage and only one grants Advantage or vice versa. In such a situation, you have neither Advantage nor Disadvantage.</p>
+<h4 id="interactions-with-rerolls">Interactions with Rerolls<a class="anchor" href="#interactions-with-rerolls" aria-label="Link to this section">#</a></h4>
+<p id="p008-b008">When you have Advantage or Disadvantage and something in the game lets you reroll or replace the d20, you can reroll or replace only one die, not both. You choose which one.</p>
+<p id="p008-b009">For example, if you have Heroic Inspiration (see the sidebar below) and roll a 3 and an 18 on an ability check that has Advantage or Disadvantage, you could expend your Heroic Inspiration to reroll one of those dice, not both of them.</p>
+<aside class="sidebar" id="p008-b001">
+<h5 class="sidebar-title" id="heroic-inspiration">Heroic Inspiration</h5>
+<p id="p008-b001.sd2">Sometimes the GM or a rule gives you Heroic Inspiration. If you have Heroic Inspiration, you can expend it to reroll any die immediately after rolling it, and you must use the new roll.</p>
+<p id="p008-b001.sd3"><strong><em>Only One at a Time.</em></strong> You can never have more than one instance of Heroic Inspiration. If something gives you Heroic Inspiration and you already have it, you can give it to a player character in your group who lacks it.</p>
+<p id="p008-b001.sd4"><strong><em>Gaining Heroic Inspiration.</em></strong> Your GM can give you Heroic Inspiration for a variety of reasons. Typically, GMs award it when you do something particularly heroic, in character, or entertaining. It’s a reward for making the game more fun for everyone playing.</p>
+<p id="p008-b001.sd5">Other rules might allow your character to gain Heroic Inspiration independent of the GM’s decision. For example, Human characters start each day with Heroic Inspiration.</p>
+</aside>
+<h2 id="proficiency">Proficiency<a class="anchor" href="#proficiency" aria-label="Link to this section">#</a></h2>
+<p id="p008-b011">Characters and monsters are good at various things. Some are skilled with many weapons, while others can use only a few. Some are better at understanding people’s motives, and others are better at unlocking the secrets of the multiverse. All creatures have a Proficiency Bonus, which reflects the impact that training has on the creature’s capabilities. A character’s Proficiency Bonus increases as the character gains levels (described in “<a href="character-creation.html">Character Creation</a>”). A monster’s Proficiency Bonus is based on its Challenge Rating (see “<a href="rules-glossary.html">Rules Glossary</a>”). The Proficiency Bonus table shows how the bonus is determined.</p>
+<p id="p008-b012">This bonus is applied to a D20 Test when the creature has proficiency in a skill, in a saving throw, or with an item that the creature uses to make the D20 Test. The bonus is also used for spell attacks and for calculating the DC of saving throws for spells.</p>
+<div class="t-wrap">
+<table class="t" id="p008-b014">
+<caption id="p008-b013">Proficiency Bonus</caption>
+<thead>
+<tr><th scope="col" id="p008-b014.r1c1">Level or CR</th><th scope="col" class="c" id="p008-b014.r1c2">Bonus</th></tr>
+</thead>
+<tbody>
+<tr><td id="p008-b014.r2c1">Up to 4</td><td class="c" id="p008-b014.r2c2">+2</td></tr>
+<tr><td id="p008-b014.r3c1">5–8</td><td class="c" id="p008-b014.r3c2">+3</td></tr>
+<tr><td id="p008-b014.r4c1">9–12</td><td class="c" id="p008-b014.r4c2">+4</td></tr>
+<tr><td id="p008-b014.r5c1">13–16</td><td class="c" id="p008-b014.r5c2">+5</td></tr>
+<tr><td id="p008-b015.r2c1">17–20</td><td class="c" id="p008-b015.r2c2">+6</td></tr>
+<tr><td id="p008-b015.r3c1">21–24</td><td class="c" id="p008-b015.r3c2">+7</td></tr>
+<tr><td id="p008-b015.r4c1">25–28</td><td class="c" id="p008-b015.r4c2">+8</td></tr>
+<tr><td id="p008-b015.r5c1">29–30</td><td class="c" id="p008-b015.r5c2">+9</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="the-bonus-doesnt-stack">The Bonus Doesn’t Stack<a class="anchor" href="#the-bonus-doesnt-stack" aria-label="Link to this section">#</a></h3>
+<p id="p008-b017">Your Proficiency Bonus can’t be added to a die roll or another number more than once. For example, if a rule allows you to make a Charisma (Deception or Persuasion) check, you add your Proficiency Bonus if you’re proficient in either skill, but you don’t add it twice if you’re proficient in both skills.</p>
+<p id="p008-b018">Occasionally, a Proficiency Bonus might be multiplied or divided (doubled or halved, for example) before being added. For example, the Expertise feature (see “<a href="rules-glossary.html">Rules Glossary</a>”) doubles the Proficiency Bonus for certain ability checks. Whenever the bonus is used, it can be multiplied only once and divided only once.</p>
+<h3 id="skill-proficiencies">Skill Proficiencies<a class="anchor" href="#skill-proficiencies" aria-label="Link to this section">#</a></h3>
+<p id="p008-b020">Most ability checks involve using a skill, which represents a category of things creatures try to do with an ability check. The descriptions of the actions you take (see “<a href="#actions">Actions</a>” later in “Playing the Game”) specify which skill applies if you make an ability check for that action, and many other rules note when a skill is relevant. The GM has the ultimate say on whether a skill is relevant in a situation.</p>
+<p id="p008-b021">If a creature is proficient in a skill, the creature applies its Proficiency Bonus to ability checks involving that skill. Without proficiency in a skill, a creature can still make ability checks involving that skill but doesn’t add its Proficiency Bonus. For example, if a character tries to climb a cliff, the GM might ask for a Strength (Athletics) check. If the character has Athletics proficiency, the character adds their Proficiency Bonus to the Strength check. If the character lacks that proficiency, they make the check without adding their Proficiency Bonus.</p>
+<div class="t-wrap wide">
+<table class="t" id="p009-b002">
+<caption id="p009-b001">Skills</caption>
+<thead>
+<tr><th scope="col" id="p009-b002.r1c1">Skill</th><th scope="col" id="p009-b002.r1c2">Ability</th><th scope="col" class="w" id="p009-b002.r1c3">Example Uses</th></tr>
+</thead>
+<tbody>
+<tr><td id="p009-b002.r2c1">Acrobatics</td><td id="p009-b002.r2c2">Dexterity</td><td class="w" id="p009-b002.r2c3">Stay on your feet in a tricky situation, or perform an acrobatic stunt.</td></tr>
+<tr><td id="p009-b002.r3c1">Animal Handling</td><td id="p009-b002.r3c2">Wisdom</td><td class="w" id="p009-b002.r3c3">Calm or train an animal, or get an animal to behave in a certain way.</td></tr>
+<tr><td id="p009-b002.r4c1">Arcana</td><td id="p009-b002.r4c2">Intelligence</td><td class="w" id="p009-b002.r4c3">Recall lore about spells, magic items, and the planes of existence.</td></tr>
+<tr><td id="p009-b002.r5c1">Athletics</td><td id="p009-b002.r5c2">Strength</td><td class="w" id="p009-b002.r5c3">Jump farther than normal, stay afloat in rough water, or break something.</td></tr>
+<tr><td id="p009-b002.r6c1">Deception</td><td id="p009-b002.r6c2">Charisma</td><td class="w" id="p009-b002.r6c3">Tell a convincing lie, or wear a disguise convincingly.</td></tr>
+<tr><td id="p009-b002.r7c1">History</td><td id="p009-b002.r7c2">Intelligence</td><td class="w" id="p009-b002.r7c3">Recall lore about historical events, people, nations, and cultures.</td></tr>
+<tr><td id="p009-b002.r8c1">Insight</td><td id="p009-b002.r8c2">Wisdom</td><td class="w" id="p009-b002.r8c3">Discern a person’s mood and intentions.</td></tr>
+<tr><td id="p009-b002.r9c1">Intimidation</td><td id="p009-b002.r9c2">Charisma</td><td class="w" id="p009-b002.r9c3">Awe or threaten someone into doing what you want.</td></tr>
+<tr><td id="p009-b002.r10c1">Investigation</td><td id="p009-b002.r10c2">Intelligence</td><td class="w" id="p009-b002.r10c3">Find obscure information in books, or deduce how something works.</td></tr>
+<tr><td id="p009-b002.r11c1">Medicine</td><td id="p009-b002.r11c2">Wisdom</td><td class="w" id="p009-b002.r11c3">Diagnose an illness, or determine what killed the recently slain.</td></tr>
+<tr><td id="p009-b002.r12c1">Nature</td><td id="p009-b002.r12c2">Intelligence</td><td class="w" id="p009-b002.r12c3">Recall lore about terrain, plants, animals, and weather.</td></tr>
+<tr><td id="p009-b002.r13c1">Perception</td><td id="p009-b002.r13c2">Wisdom</td><td class="w" id="p009-b002.r13c3">Using a combination of senses, notice something that’s easy to miss.</td></tr>
+<tr><td id="p009-b002.r14c1">Performance</td><td id="p009-b002.r14c2">Charisma</td><td class="w" id="p009-b002.r14c3">Act, tell a story, perform music, or dance.</td></tr>
+<tr><td id="p009-b002.r15c1">Persuasion</td><td id="p009-b002.r15c2">Charisma</td><td class="w" id="p009-b002.r15c3">Honestly and graciously convince someone of something.</td></tr>
+<tr><td id="p009-b002.r16c1">Religion</td><td id="p009-b002.r16c2">Intelligence</td><td class="w" id="p009-b002.r16c3">Recall lore about gods, religious rituals, and holy symbols.</td></tr>
+<tr><td id="p009-b002.r17c1">Sleight of Hand</td><td id="p009-b002.r17c2">Dexterity</td><td class="w" id="p009-b002.r17c3">Pick a pocket, conceal a handheld object, or perform legerdemain.</td></tr>
+<tr><td id="p009-b002.r18c1">Stealth</td><td id="p009-b002.r18c2">Dexterity</td><td class="w" id="p009-b002.r18c3">Escape notice by moving quietly and hiding behind things.</td></tr>
+<tr><td id="p009-b002.r19c1">Survival</td><td id="p009-b002.r19c2">Wisdom</td><td class="w" id="p009-b002.r19c3">Follow tracks, forage, find a trail, or avoid natural hazards.</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="skill-list">Skill List<a class="anchor" href="#skill-list" aria-label="Link to this section">#</a></h4>
+<p id="p009-b004">The skills are shown on the Skills table, which notes example uses for each skill proficiency as well as the ability check the skill most often applies to.</p>
+<h4 id="determining-skills">Determining Skills<a class="anchor" href="#determining-skills" aria-label="Link to this section">#</a></h4>
+<p id="p009-b006">A character’s starting skill proficiencies are determined at character creation, and a monster’s skill proficiencies appear in its stat block.</p>
+<h3 id="saving-throw-proficiencies">Saving Throw Proficiencies<a class="anchor" href="#saving-throw-proficiencies" aria-label="Link to this section">#</a></h3>
+<p id="p009-b008">Proficiency in a saving throw lets a character add their Proficiency Bonus to saves that use a particular ability. For example, proficiency in Wisdom saves lets you add your Proficiency Bonus to your Wisdom saves. Some monsters also have saving throw proficiencies, as noted in their stat blocks.</p>
+<p id="p009-b009">Each class gives proficiency in at least two saving throws, representing that class’s training in evading or resisting certain threats. Wizards, for example, are proficient in Intelligence and Wisdom saves; they train to resist mental assault.</p>
+<h3 id="equipment-proficiencies">Equipment Proficiencies<a class="anchor" href="#equipment-proficiencies" aria-label="Link to this section">#</a></h3>
+<p id="p009-b011">A character gains proficiency with various weapons and tools from their class and background. There are two categories of equipment proficiency:</p>
+<p class="hang" id="p009-b012"><strong>Weapons.</strong> Anyone can wield a weapon, but proficiency makes you better at wielding it. If you have proficiency with a weapon, you add your Proficiency Bonus to attack rolls you make with it.</p>
+<p class="hang" id="p009-b013"><strong>Tools.</strong> If you have proficiency with a tool, you can add your Proficiency Bonus to any ability check you make that uses the tool. If you have proficiency in the skill that’s also used with that check, you have Advantage on the check too. This means you can benefit from both skill proficiency and tool proficiency on the same ability check.</p>
+<h2 id="actions">Actions<a class="anchor" href="#actions" aria-label="Link to this section">#</a></h2>
+<p id="p009-b015">When you do something other than moving or communicating, you typically take an action. The Action table lists the game’s main actions, which are defined in more detail in “<a href="rules-glossary.html">Rules Glossary</a>.”</p>
+<div class="t-wrap">
+<table class="t" id="p009-b017">
+<caption id="p009-b016">Actions</caption>
+<thead>
+<tr><th scope="col" id="p009-b017.r1c1">Action</th><th scope="col" class="w" id="p009-b017.r1c2">Summary</th></tr>
+</thead>
+<tbody>
+<tr><td id="p009-b017.r2c1">Attack</td><td class="w" id="p009-b017.r2c2">Attack with a weapon or an Unarmed Strike.</td></tr>
+<tr><td id="p009-b017.r3c1">Dash</td><td class="w" id="p009-b017.r3c2">For the rest of the turn, give yourself extra movement equal to your Speed.</td></tr>
+<tr><td id="p010-b001.r2c1">Disengage</td><td class="w" id="p010-b001.r2c2">Your movement doesn’t provoke Opportunity Attacks for the rest of the turn.</td></tr>
+<tr><td id="p010-b001.r3c1">Dodge</td><td class="w" id="p010-b001.r3c2">Until the start of your next turn, attack rolls against you have Disadvantage, and you make Dexterity saving throws with Advantage. You lose this benefit if you have the Incapacitated condition or if your Speed is 0.</td></tr>
+<tr><td id="p010-b001.r4c1">Help</td><td class="w" id="p010-b001.r4c2">Help another creature’s ability check or attack roll, or administer first aid.</td></tr>
+<tr><td id="p010-b001.r5c1">Hide</td><td class="w" id="p010-b001.r5c2">Make a Dexterity (Stealth) check.</td></tr>
+<tr><td id="p010-b001.r6c1">Influence</td><td class="w" id="p010-b001.r6c2">Make a Charisma (Deception, Intimidation, Performance, or Persuasion) or Wisdom (Animal Handling) check to alter a creature’s attitude.</td></tr>
+<tr><td id="p010-b001.r7c1">Magic</td><td class="w" id="p010-b001.r7c2">Cast a spell, use a magic item, or use a magical feature.</td></tr>
+<tr><td id="p010-b001.r8c1">Ready</td><td class="w" id="p010-b001.r8c2">Prepare to take an action in response to a trigger you define.</td></tr>
+<tr><td id="p010-b001.r9c1">Search</td><td class="w" id="p010-b001.r9c2">Make a Wisdom (Insight, Medicine, Perception, or Survival) check.</td></tr>
+<tr><td id="p010-b001.r10c1">Study</td><td class="w" id="p010-b001.r10c2">Make an Intelligence (Arcana, History, Investigation, Nature, or Religion) check.</td></tr>
+<tr><td id="p010-b001.r11c1">Utilize</td><td class="w" id="p010-b001.r11c2">Use a nonmagical object.</td></tr>
+</tbody>
+</table>
+</div>
+<p id="p010-b002">Player characters and monsters can also do things not covered by these actions. Many class features and other abilities provide additional action options, and you can improvise other actions. When you describe an action not detailed elsewhere in the rules, the Game Master tells you whether that action is possible and what kind of D20 Test you need to make, if any.</p>
+<h3 id="one-thing-at-a-time">One Thing at a Time<a class="anchor" href="#one-thing-at-a-time" aria-label="Link to this section">#</a></h3>
+<p id="p010-b004">The game uses actions to govern how much you can do at one time. You can take only one action at a time. This principle is most important in combat, as explained in “<a href="#combat">Combat</a>” later in “Playing the Game.”</p>
+<p id="p010-b005">Actions can come up in other situations, too: in a social interaction, you can try to Influence a creature or use the Search action to read the creature’s body language, but you can’t do both at the same time. And when you’re exploring a dungeon, you can’t simultaneously use the Search action to look for traps and use the Help action to aid another character who’s trying to open a stuck door (with the Utilize action).</p>
+<h3 id="bonus-actions">Bonus Actions<a class="anchor" href="#bonus-actions" aria-label="Link to this section">#</a></h3>
+<p id="p010-b007">Various class features, spells, and other abilities let you take an additional action on your turn called a Bonus Action. The Cunning Action feature, for example, allows a Rogue to take a Bonus Action. You can take a Bonus Action only when a special ability, a spell, or another feature of the game states that you can do something as a Bonus Action. You otherwise don’t have a Bonus Action to take.</p>
+<p id="p010-b008">You can take only one Bonus Action on your turn, so you must choose which Bonus Action to use if you have more than one available.</p>
+<p id="p010-b009">You choose when to take a Bonus Action during your turn unless the Bonus Action’s timing is specified. Anything that deprives you of your ability to take actions also prevents you from taking a Bonus Action.</p>
+<h3 id="reactions">Reactions<a class="anchor" href="#reactions" aria-label="Link to this section">#</a></h3>
+<p id="p010-b011">Certain special abilities, spells, and situations allow you to take a special action called a Reaction. A Reaction is an instant response to a trigger of some kind, which can occur on your turn or on someone else’s. The Opportunity Attack, described later in “Playing the Game,” is the most common type of Reaction.</p>
+<p id="p010-b012">When you take a Reaction, you can’t take another one until the start of your next turn. If the reaction interrupts another creature’s turn, that creature can continue its turn right after the Reaction.</p>
+<p id="p010-b013">In terms of timing, a Reaction takes place immediately after its trigger unless the Reaction’s description says otherwise.</p>
+<h2 id="social-interaction">Social Interaction<a class="anchor" href="#social-interaction" aria-label="Link to this section">#</a></h2>
+<p id="p010-b015">During their adventures, player characters meet many different people and face some monsters that would rather talk than fight. In those situations, it’s time for social interaction, which takes many forms. For example, you might try to convince a burglar to confess to wrongdoing or try to flatter a guard. The Game Master assumes the roles of any nonplayer characters who are participating.</p>
+<p id="p010-b016">An NPC’s attitude toward your character is Friendly, Indifferent, or Hostile, as defined in “<a href="rules-glossary.html">Rules Glossary</a>.” Friendly NPCs are predisposed to help, and Hostile ones are inclined to hinder.</p>
+<p id="p010-b017">Social interactions progress in two ways: through roleplaying and ability checks.</p>
+<h3 id="roleplaying">Roleplaying<a class="anchor" href="#roleplaying" aria-label="Link to this section">#</a></h3>
+<p id="p010-b019">Roleplaying is, literally, the act of playing out a role. In this case, it’s you as a player determining how your character thinks, acts, and talks. Roleplaying is part of every aspect of the game, and it comes to the fore during social interactions.</p>
+<p id="p010-b020">As you roleplay, consider whether you prefer an active approach or a descriptive approach.</p>
+<p id="p010-b021">The GM uses an NPC’s personality and your character’s actions and attitudes to determine how an NPC reacts. A cowardly bandit might buckle under threats of imprisonment. A stubborn merchant refuses to help if the characters badger her. A vain dragon laps up flattery.</p>
+<p id="p011-b001">When interacting with an NPC, pay attention to the GM’s portrayal of the NPC’s personality. You might be able to learn an NPC’s goals and then use that information to influence the NPC.</p>
+<p id="p011-b002">If you offer NPCs something they want or play on their sympathies, fears, or goals, you can form friendships, ward off violence, or learn a key piece of information. On the other hand, if you insult a proud warrior or speak ill of a noble’s allies, your efforts to convince or deceive will likely fail.</p>
+<h3 id="ability-checks-1">Ability Checks<a class="anchor" href="#ability-checks-1" aria-label="Link to this section">#</a></h3>
+<p id="p011-b004">Ability checks can be key in determining the outcome of a social interaction. Your roleplaying efforts can alter an NPC’s attitude, but there might still be an element of chance if the GM wants dice to play a role in determining an NPC’s response to you. In such situations, the GM will typically ask you to take the Influence action.</p>
+<p id="p011-b005">Pay attention to your skill proficiencies when thinking of how you will interact with an NPC; use an approach that relies on your group’s skill proficiencies. For example, if the group needs to trick a guard into letting them into a castle, the Rogue who is proficient in Deception should lead the discussion.</p>
+<h2 id="exploration">Exploration<a class="anchor" href="#exploration" aria-label="Link to this section">#</a></h2>
+<p id="p011-b007">Exploration involves delving into places that are dangerous and full of mystery. The rules in this section detail some of the ways adventurers interact with the environment in such places.</p>
+<h3 id="adventuring-equipment">Adventuring Equipment<a class="anchor" href="#adventuring-equipment" aria-label="Link to this section">#</a></h3>
+<p id="p011-b009">As adventurers explore, their equipment can help them in many ways. For example, they can reach out-of-the-way places with a Ladder, perceive things they wouldn’t otherwise notice with a Torch or another light source, bypass locked doors and containers with Thieves’ Tools, and create obstacles for pursuers with Caltrops.</p>
+<p id="p011-b010">See “<a href="equipment.html">Equipment</a>” for rules on many items that are useful on adventures. The items in the“<a href="equipment.html#tools">Tools</a>” and “<a href="equipment.html#adventuring-gear">Adventuring Gear</a>” sections are especially useful. The weapons in “<a href="equipment.html">Equipment</a>” can also be used for more than battle; you could use a Quarterstaff, for example, to push a sinister-looking button that you’re reluctant to touch.</p>
+<h3 id="vision-and-light">Vision and Light<a class="anchor" href="#vision-and-light" aria-label="Link to this section">#</a></h3>
+<p id="p011-b012">Some adventuring tasks—such as noticing danger, hitting an enemy, and targeting certain spells—are affected by sight, so effects that obscure vision can hinder you, as explained below.</p>
+<h4 id="obscured-areas">Obscured Areas<a class="anchor" href="#obscured-areas" aria-label="Link to this section">#</a></h4>
+<p id="p011-b014">An area might be Lightly or Heavily Obscured. In a Lightly Obscured area—such as an area with Dim Light, patchy fog, or moderate foliage—you have Disadvantage on Wisdom (Perception) checks that rely on sight.</p>
+<p id="p011-b015">A Heavily Obscured area—such as an area with Darkness, heavy fog, or dense foliage—is opaque. You have the Blinded condition (see “<a href="rules-glossary.html">Rules Glossary</a>”) when trying to see something there.</p>
+<h4 id="light">Light<a class="anchor" href="#light" aria-label="Link to this section">#</a></h4>
+<p id="p011-b017">The presence or absence of light determines the category of illumination in an area, as defined below.</p>
+<p id="p011-b018"><strong><em>Bright Light.</em></strong> Bright Light lets most creatures see normally. Even gloomy days provide Bright Light, as do torches, lanterns, fires, and other sources of illumination within a specific radius.</p>
+<p id="p011-b019"><strong><em>Dim Light.</em></strong> Dim Light, also called shadows, creates a Lightly Obscured area. An area of Dim Light is usually a boundary between Bright Light and surrounding Darkness. The soft light of twilight and dawn also counts as Dim Light. A full moon might bathe the land in Dim Light.</p>
+<p id="p011-b020"><strong><em>Darkness.</em></strong> Darkness creates a Heavily Obscured area. Characters face Darkness outdoors at night (even most moonlit nights), within the confines of an unlit dungeon, or in an area of magical Darkness.</p>
+<h4 id="special-senses">Special Senses<a class="anchor" href="#special-senses" aria-label="Link to this section">#</a></h4>
+<p id="p011-b022">Some creatures have special senses that help them perceive things in certain situations. “<a href="rules-glossary.html">Rules Glossary</a>” defines the following special senses:</p>
+<ul class="terms">
+<li id="p011-b023">Blindsight</li>
+<li id="p011-b024">Darkvision</li>
+<li id="p011-b025">Tremorsense</li>
+<li id="p011-b026">Truesight</li>
+</ul>
+<h3 id="hiding">Hiding<a class="anchor" href="#hiding" aria-label="Link to this section">#</a></h3>
+<p id="p011-b028">Adventurers and monsters often hide, whether to spy on one another, sneak past a guardian, or set an ambush. The Game Master decides when circumstances are appropriate for hiding. When you try to hide, you take the Hide action.</p>
+<h3 id="interacting-with-objects">Interacting with Objects<a class="anchor" href="#interacting-with-objects" aria-label="Link to this section">#</a></h3>
+<p id="p011-b030">Interacting with objects is often simple to resolve. The player tells the GM that their character is doing something, such as moving a lever or opening a door, and the GM describes what happens. Sometimes, however, rules govern what you can do with an object, as detailed in the following sections.</p>
+<h4 id="what-is-an-object">What Is an Object?<a class="anchor" href="#what-is-an-object" aria-label="Link to this section">#</a></h4>
+<p id="p012-b002">For the purpose of the rules, an object is a discrete, inanimate item like a window, door, sword, book, table, chair, or stone. It isn’t a building or a vehicle, which are composed of many objects.</p>
+<h4 id="time-limited-object-interactions">Time-Limited Object Interactions<a class="anchor" href="#time-limited-object-interactions" aria-label="Link to this section">#</a></h4>
+<p id="p012-b004">When time is short, such as in combat, interactions with objects are limited: one free interaction per turn. That interaction must occur during a creature’s movement or action. Any additional interactions require the Utilize action, as explained in “<a href="#combat">Combat</a>” later in “Playing the Game.”</p>
+<h4 id="finding-hidden-objects">Finding Hidden Objects<a class="anchor" href="#finding-hidden-objects" aria-label="Link to this section">#</a></h4>
+<p id="p012-b006">When your character searches for hidden things, such as a secret door or a trap, the GM typically asks you to make a Wisdom (Perception) check, provided you describe the character searching in the hidden object’s vicinity. On a success, you find the object, other important details, or both.</p>
+<p id="p012-b007">If you describe your character searching nowhere near a hidden object, a Wisdom (Perception) check won’t reveal the object, no matter the check’s total.</p>
+<h4 id="carrying-objects">Carrying Objects<a class="anchor" href="#carrying-objects" aria-label="Link to this section">#</a></h4>
+<p id="p012-b009">You can usually carry your gear and treasure without worrying about the weight of those objects. If you try to haul an unusually heavy object or a massive number of lighter objects, the GM might require you to abide by the rules for carrying capacity in “<a href="rules-glossary.html">Rules Glossary</a>.”</p>
+<h4 id="breaking-objects">Breaking Objects<a class="anchor" href="#breaking-objects" aria-label="Link to this section">#</a></h4>
+<p id="p012-b011">As an action, you can automatically break or otherwise destroy a fragile, nonmagical object, such as a glass container or a piece of paper. If you try to damage something more resilient, the GM might use the rules on breaking objects in “<a href="rules-glossary.html">Rules Glossary</a>.”</p>
+<aside class="sidebar" id="p012-b012">
+<h5 class="sidebar-title" id="marching-order">Marching Order</h5>
+<p id="p012-b012.sd2">The adventurers should establish a marching order while they travel, whether indoors or outdoors. A marching order makes it easier to determine which characters are affected by traps, which ones can spot hidden enemies, and which ones are the closest to those enemies if a fight breaks out. You can change your marching order outside combat and record the order any way you like: write it down, for example, or arrange miniatures to show it.</p>
+</aside>
+<h3 id="hazards">Hazards<a class="anchor" href="#hazards" aria-label="Link to this section">#</a></h3>
+<p id="p012-b014">Monsters are the main perils characters face, but other dangers await. “<a href="rules-glossary.html">Rules Glossary</a>” defines the following hazards:</p>
+<ul class="columns n3" id="p012-b015">
+<li id="p012-b015.r1c1"><a href="rules-glossary/b.html#burning-hazard">Burning</a></li>
+<li id="p012-b015.r2c1"><a href="rules-glossary/d.html#dehydration-hazard">Dehydration</a></li>
+<li id="p012-b015.r1c2"><a href="rules-glossary/f.html#falling-hazard">Falling</a></li>
+<li id="p012-b015.r2c2"><a href="rules-glossary/m.html#malnutrition-hazard">Malnutrition</a></li>
+<li id="p012-b015.r1c3"><a href="rules-glossary/s.html#suffocation-hazard">Suffocation</a></li>
+</ul>
+<h3 id="travel">Travel<a class="anchor" href="#travel" aria-label="Link to this section">#</a></h3>
+<p id="p012-b017">During an adventure, the characters might travel long distances on trips that could take hours or days. The GM can summarize this travel without calculating exact distances or travel times, or the GM might have you use the travel pace rules below.</p>
+<p id="p012-b018">If you need to know how fast you can move when every second matters, see the movement rules in “<a href="#combat">Combat</a>” later in “Playing the Game.”</p>
+<h4 id="travel-pace">Travel Pace<a class="anchor" href="#travel-pace" aria-label="Link to this section">#</a></h4>
+<p id="p012-b020">While traveling outside combat, a group can move at a Fast, Normal, or Slow pace, as shown on the Travel Pace table. The table states how far the party can move in a period of time; if riding horses or other mounts, the group can move twice that distance for 1 hour, after which the mounts need a Short or Long Rest before they can move at that increased pace again (see “<a href="equipment.html">Equipment</a>” for a selection of mounts for sale). “<a href="gameplay-toolbox.html">Gameplay Toolbox</a>” has rules that affect which pace you can choose in certain types of terrain.</p>
+<div class="t-wrap">
+<table class="t" id="p012-b022">
+<caption id="p012-b021">Travel Pace</caption>
+<thead>
+<tr class="groups"><td></td><th scope="colgroup" colspan="3" id="p012-b022.g1">Distance Traveled Per …</th></tr>
+<tr><th scope="col" id="p012-b022.r1c1">Pace</th><th scope="col" class="c" id="p012-b022.r1c2">Minute</th><th scope="col" class="c" id="p012-b022.r1c3">Hour</th><th scope="col" class="c" id="p012-b022.r1c4">Day</th></tr>
+</thead>
+<tbody>
+<tr><td id="p012-b022.r2c1">Fast</td><td class="c" id="p012-b022.r2c2">400 feet</td><td class="c" id="p012-b022.r2c3">4 miles</td><td class="c" id="p012-b022.r2c4">30 miles</td></tr>
+<tr><td id="p012-b022.r3c1">Normal</td><td class="c" id="p012-b022.r3c2">300 feet</td><td class="c" id="p012-b022.r3c3">3 miles</td><td class="c" id="p012-b022.r3c4">24 miles</td></tr>
+<tr><td id="p012-b022.r4c1">Slow</td><td class="c" id="p012-b022.r4c2">200 feet</td><td class="c" id="p012-b022.r4c3">2 miles</td><td class="c" id="p012-b022.r4c4">18 miles</td></tr>
+</tbody>
+</table>
+</div>
+<p id="p012-b023">Each travel pace has a game effect, as defined below.</p>
+<p id="p012-b024"><strong><em>Fast.</em></strong> Traveling at a Fast pace imposes Disadvantage on a traveler’s Wisdom (Perception or Survival) and Dexterity (Stealth) checks.</p>
+<p id="p012-b025"><strong><em>Normal.</em></strong> Traveling at a Normal pace imposes Disadvantage on Dexterity (Stealth) checks.</p>
+<p id="p012-b026"><strong><em>Slow.</em></strong> Traveling at a Slow pace grants Advantage on Wisdom (Perception or Survival) checks.</p>
+<h4 id="vehicles">Vehicles<a class="anchor" href="#vehicles" aria-label="Link to this section">#</a></h4>
+<p id="p012-b028">Travelers in wagons, carriages, or other land vehicles choose a pace as normal. Characters in a waterborne vessel are limited to the speed of the vessel, and they don’t choose a travel pace. Depending on the vessel and the size of the crew, ships might be able to travel for up to 24 hours per day. “<a href="equipment.html">Equipment</a>” includes vehicles for sale.</p>
+<h2 id="combat">Combat<a class="anchor" href="#combat" aria-label="Link to this section">#</a></h2>
+<p id="p013-b002">Adventurers encounter many dangerous monsters and nefarious villains. In those moments, combat often breaks out.</p>
+<h3 id="the-order-of-combat">The Order of Combat<a class="anchor" href="#the-order-of-combat" aria-label="Link to this section">#</a></h3>
+<p id="p013-b004">A typical combat encounter is a clash between two sides: a flurry of weapon swings, feints, parries, footwork, and spellcasting. The game organizes combat into a cycle of rounds and turns. A round represents about 6 seconds in the game world. During a round, each participant in a battle takes a turn. The order of turns is determined at the beginning of combat when everyone rolls Initiative. Once everyone has taken a turn, the fight continues to the next round if neither side is defeated.</p>
+<h4 id="combat-step-by-step">Combat Step by Step<a class="anchor" href="#combat-step-by-step" aria-label="Link to this section">#</a></h4>
+<p id="p013-b006">Combat unfolds in these steps:</p>
+<ol class="numbered">
+<li id="p013-b007"><strong><span class="num">1:</span>Establish Positions.</strong> The Game Master determines where all the characters and monsters are located. Given the adventurers’ marching order or their stated positions in the room or other location, the GM figures out where the adversaries are—how far away and in what direction.</li>
+<li id="p013-b008"><strong><span class="num">2:</span>Roll Initiative.</strong> Everyone involved in the combat encounter rolls Initiative, determining the order of combatants’ turns.</li>
+<li id="p013-b009"><strong><span class="num">3:</span>Take Turns.</strong> Each participant in the battle takes a turn in Initiative order. When everyone involved in the combat has had a turn, the round ends. Repeat this step until the fighting stops.</li>
+</ol>
+<h4 id="initiative">Initiative<a class="anchor" href="#initiative" aria-label="Link to this section">#</a></h4>
+<p id="p013-b011">Initiative determines the order of turns during combat. When combat starts, every participant rolls Initiative; they make a Dexterity check that determines their place in the Initiative order. The GM rolls for monsters. For a group of identical creatures, the GM makes a single roll, so each member of the group has the same Initiative.</p>
+<p id="p013-b012"><strong><em>Surprise.</em></strong> If a combatant is surprised by combat starting, that combatant has Disadvantage on their Initiative roll. For example, if an ambusher starts combat while hidden from a foe who is unaware that combat is starting, that foe is surprised.</p>
+<p id="p013-b013"><strong><em>Initiative Order.</em></strong> A combatant’s check total is called their Initiative count, or Initiative for short. The GM ranks the combatants, from highest to lowest Initiative. This is the order in which they act during each round. The Initiative order remains the same from round to round.</p>
+<p id="p013-b014"><strong><em>Ties.</em></strong> If a tie occurs, the GM decides the order among tied monsters, and the players decide the order among tied characters. The GM decides the order if the tie is between a monster and a player character.</p>
+<h4 id="your-turn">Your Turn<a class="anchor" href="#your-turn" aria-label="Link to this section">#</a></h4>
+<p id="p013-b016">On your turn, you can move a distance up to your Speed and take one action. You decide whether to move first or take your action first.</p>
+<p id="p013-b017">The main actions you can take are listed in “<a href="#actions">Actions</a>” earlier in “Playing the Game.” A character’s features and a monster’s stat block also provide action options. “<a href="#movement-and-position">Movement and Position</a>” later in “Playing the Game” gives the rules for movement.</p>
+<p id="p013-b018"><strong><em>Communicating.</em></strong> You can communicate however you are able—through brief utterances and gestures—as you take your turn. Doing so uses neither your action nor your move.</p>
+<p id="p013-b019">Extended communication, such as a detailed explanation of something or an attempt to persuade a foe, requires an action. The Influence action is the main way you try to influence a monster.</p>
+<p id="p013-b020"><strong><em>Interacting with Things.</em></strong> You can interact with one object or feature of the environment for free, during either your move or action. For example, you could open a door during your move as you stride toward a foe.</p>
+<p id="p013-b021">If you want to interact with a second object, you need to take the Utilize action. Some magic items and other special objects always require an action to use, as stated in their descriptions.</p>
+<p id="p014-b001">The GM might require you to use an action for any of these activities when it needs special care or when it presents an unusual obstacle. For instance, the GM might require you to take the Utilize action to open a stuck door or turn a crank to lower a drawbridge.</p>
+<p id="p014-b002"><strong><em>Doing Nothing on Your Turn.</em></strong> You can forgo moving, taking an action, or doing anything at all on your turn. If you can’t decide what to do, consider taking the defensive Dodge action or the Ready action to delay acting.</p>
+<aside class="sidebar" id="p013-b022">
+<h5 class="sidebar-title" id="playing-on-a-grid">Playing on a Grid</h5>
+<p id="p013-b022.sd2">If you play using a square grid and miniatures or other tokens, follow these rules.</p>
+<p id="p013-b022.sd3"><strong><em>Squares.</em></strong> Each square represents 5 feet.</p>
+<p id="p013-b022.sd4"><strong><em>Speed.</em></strong> Rather than moving foot by foot, move square by square on the grid, using your Speed in 5-foot segments. You can translate your Speed into squares by dividing it by 5. For example, a Speed of 30 feet translates into 6 squares. If you use a grid often, consider writing your Speed in squares on your character sheet.</p>
+<p id="p013-b022.sd5"><strong><em>Entering a Square.</em></strong> To enter a square, you must have enough movement left to pay for entering. It costs 1 square of movement to enter an unoccupied square that’s adjacent to your space (orthogonally or diagonally adjacent). A square of Difficult Terrain costs 2 squares to enter. Other effects might make a square cost even more.</p>
+<p id="p013-b022.sd6"><strong><em>Corners.</em></strong> Diagonal movement can’t cross the corner of a wall, a large tree, or another terrain feature that fills its space.</p>
+<p id="p013-b022.sd7"><strong><em>Ranges.</em></strong> To determine the range on a grid between two things—whether creatures or objects—count squares from a square adjacent to one of them and stop counting in the space of the other one. Count by the shortest route.</p>
+</aside>
+<h4 id="ending-combat">Ending Combat<a class="anchor" href="#ending-combat" aria-label="Link to this section">#</a></h4>
+<p id="p014-b004">Combat ends when one side or the other is defeated, which can mean the creatures are killed or knocked out or have surrendered or fled. Combat can also end when both sides agree to end it.</p>
+<h3 id="movement-and-position">Movement and Position<a class="anchor" href="#movement-and-position" aria-label="Link to this section">#</a></h3>
+<p id="p014-b006">On your turn, you can move a distance equal to your Speed or less. Or you can decide not to move.</p>
+<p id="p014-b007">Your movement can include climbing, crawling, jumping, and swimming (each explained in “<a href="rules-glossary.html">Rules Glossary</a>”). These different modes of movement can be combined with your regular movement, or they can constitute your entire move.</p>
+<p id="p014-b008">However you’re moving with your Speed, you deduct the distance of each part of your move from it until it is used up or until you are done moving, whichever comes first.</p>
+<p id="p014-b009">A character’s Speed is determined during character creation. A monster’s Speed is noted in the monster’s stat block. See “<a href="rules-glossary.html">Rules Glossary</a>” for more about Speed as well as about special speeds, such as a Climb Speed, Fly Speed, or Swim Speed.</p>
+<h4 id="difficult-terrain">Difficult Terrain<a class="anchor" href="#difficult-terrain" aria-label="Link to this section">#</a></h4>
+<p id="p014-b011">Combatants are often slowed down by Difficult Terrain. Low furniture, rubble, undergrowth, steep stairs, snow, and shallow bogs are examples of Difficult Terrain.</p>
+<p id="p014-b012">Every foot of movement in Difficult Terrain costs 1 extra foot, even if multiple things in a space count as Difficult Terrain.</p>
+<h4 id="breaking-up-your-move">Breaking Up Your Move<a class="anchor" href="#breaking-up-your-move" aria-label="Link to this section">#</a></h4>
+<p id="p014-b014">You can break up your move, using some of its movement before and after any action, Bonus Action, or Reaction you take on the same turn. For example, if you have a Speed of 30 feet, you could go 10 feet, take an action, and then go 20 feet.</p>
+<h4 id="dropping-prone">Dropping Prone<a class="anchor" href="#dropping-prone" aria-label="Link to this section">#</a></h4>
+<p id="p014-b016">On your turn, you can give yourself the Prone condition (see “<a href="rules-glossary.html">Rules Glossary</a>”) without using an action or any of your Speed, but you can’t do so if your Speed is 0.</p>
+<h4 id="creature-size">Creature Size<a class="anchor" href="#creature-size" aria-label="Link to this section">#</a></h4>
+<p id="p014-b018">A creature belongs to a size category, which determines the width of the square space the creature occupies on a map, as shown on the Creature Size and Space table. That table lists the sizes from smallest (Tiny) to largest (Gargantuan). A creature’s space is the area that it effectively controls in combat and the area it needs to fight effectively.</p>
+<p id="p014-b019">A character’s size is determined by species, and a monster’s size is specified in the monster’s stat block.</p>
+<div class="t-wrap">
+<table class="t" id="p014-b021">
+<caption id="p014-b020">Creature Size and Space</caption>
+<thead>
+<tr><th scope="col" id="p014-b021.r1c1">Size</th><th scope="col" id="p014-b021.r1c2">Space (Feet)</th><th scope="col" id="p014-b021.r1c3">Space (Squares)</th></tr>
+</thead>
+<tbody>
+<tr><td id="p014-b021.r2c1">Tiny</td><td id="p014-b021.r2c2">2½ by 2½ feet</td><td id="p014-b021.r2c3">4 per square</td></tr>
+<tr><td id="p014-b021.r3c1">Small</td><td id="p014-b021.r3c2">5 by 5 feet</td><td id="p014-b021.r3c3">1 square</td></tr>
+<tr><td id="p014-b021.r4c1">Medium</td><td id="p014-b021.r4c2">5 by 5 feet</td><td id="p014-b021.r4c3">1 square</td></tr>
+<tr><td id="p014-b021.r5c1">Large</td><td id="p014-b021.r5c2">10 by 10 feet</td><td id="p014-b021.r5c3">4 squares (2 by 2)</td></tr>
+<tr><td id="p014-b021.r6c1">Huge</td><td id="p014-b021.r6c2">15 by 15 feet</td><td id="p014-b021.r6c3">9 squares (3 by 3)</td></tr>
+<tr><td id="p014-b021.r7c1">Gargantuan</td><td id="p014-b021.r7c2">20 by 20 feet</td><td id="p014-b021.r7c3">16 squares (4 by 4)</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="moving-around-other-creatures">Moving around Other Creatures<a class="anchor" href="#moving-around-other-creatures" aria-label="Link to this section">#</a></h4>
+<p id="p014-b023">During your move, you can pass through the space of an ally, a creature that has the Incapacitated condition (see “<a href="rules-glossary.html">Rules Glossary</a>”), a Tiny creature, or a creature that is two sizes larger or smaller than you.</p>
+<p id="p014-b024">Another creature’s space is Difficult Terrain for you unless that creature is Tiny or your ally.</p>
+<p id="p014-b025">You can’t willingly end a move in a space occupied by another creature. If you somehow end a turn in a space with another creature, you have the Prone condition (see “<a href="rules-glossary.html">Rules Glossary</a>”) unless you are Tiny or are of a larger size than the other creature.</p>
+<h3 id="making-an-attack">Making an Attack<a class="anchor" href="#making-an-attack" aria-label="Link to this section">#</a></h3>
+<p id="p014-b027">When you take the Attack action, you make an attack. Some other actions, Bonus Actions, and Reactions also let you make an attack. Whether you strike with a Melee weapon, fire a Ranged weapon, or make an attack roll as part of a spell, an attack has the following structure:</p>
+<ol class="numbered">
+<li id="p015-b001"><strong><span class="num">1:</span>Choose a Target.</strong> Pick a target within your attack’s range: a creature, an object, or a location.</li>
+<li id="p015-b002"><strong><span class="num">2:</span>Determine Modifiers.</strong> The GM determines whether the target has Cover (see the next section) and whether you have Advantage or Disadvantage against the target. In addition, spells, special abilities, and other effects can apply penalties or bonuses to your attack roll.</li>
+<li id="p015-b003"><strong><span class="num">3:</span>Resolve the Attack.</strong> Make the attack roll, as detailed earlier in “Playing the Game.” On a hit, you roll damage unless the particular attack has rules that specify otherwise. Some attacks cause special effects in addition to or instead of damage.</li>
+</ol>
+<aside class="sidebar" id="p014-b028">
+<h5 class="sidebar-title" id="unseen-attackers-and-targets">Unseen Attackers and Targets</h5>
+<p id="p014-b028.sd2">When you make an attack roll against a target you can’t see, you have Disadvantage on the roll. This is true whether you’re guessing the target’s location or targeting a creature you can hear but not see. If the target isn’t in the location you targeted, you miss.</p>
+<p id="p014-b028.sd3">When a creature can’t see you, you have Advantage on attack rolls against it.</p>
+<p id="p014-b028.sd4">If you are hidden when you make an attack roll, you give away your location when the attack hits or misses.</p>
+</aside>
+<h3 id="cover">Cover<a class="anchor" href="#cover" aria-label="Link to this section">#</a></h3>
+<p id="p015-b005">Walls, trees, creatures, and other obstacles can provide cover, making a target more difficult to harm. As detailed in the Cover table, there are three degrees of cover, each of which gives a different benefit to a target.</p>
+<p id="p015-b006">A target can benefit from cover only when an attack or other effect originates on the opposite side of the cover. If a target is behind multiple sources of cover, only the most protective degree of cover applies; the degrees aren’t added together. For example, if a target is behind a creature that gives Half Cover and a tree trunk that gives Three-Quarters Cover, the target has Three-Quarters Cover.</p>
+<div class="t-wrap">
+<table class="t" id="p015-b008">
+<caption id="p015-b007">Cover</caption>
+<thead>
+<tr><th scope="col" id="p015-b008.r1c1">Degree</th><th scope="col" class="w" id="p015-b008.r1c2">Benefit to Target</th><th scope="col" class="w" id="p015-b008.r1c3">Offered By …</th></tr>
+</thead>
+<tbody>
+<tr><td id="p015-b008.r2c1">Half</td><td class="w" id="p015-b008.r2c2">+2 bonus to AC and Dexterity saving throws</td><td class="w" id="p015-b008.r2c3">Another creature or an object that covers at least half of the target</td></tr>
+<tr><td id="p015-b008.r3c1">Three-Quarters</td><td class="w" id="p015-b008.r3c2">+5 bonus to AC and Dexterity saving throws</td><td class="w" id="p015-b008.r3c3">An object that covers at least three-quarters of the target</td></tr>
+<tr><td id="p015-b008.r4c1">Total</td><td class="w" id="p015-b008.r4c2">Can’t be targeted directly</td><td class="w" id="p015-b008.r4c3">An object that covers the whole target</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="ranged-attacks">Ranged Attacks<a class="anchor" href="#ranged-attacks" aria-label="Link to this section">#</a></h3>
+<p id="p015-b010">When you make a ranged attack, you fire a bow, hurl an axe, or otherwise send projectiles to strike a foe at a distance. Many spells also involve making a ranged attack.</p>
+<h4 id="range">Range<a class="anchor" href="#range" aria-label="Link to this section">#</a></h4>
+<p id="p015-b012">You can make ranged attacks only against targets within a specified range. If a ranged attack, such as one made with a spell, has a single range, you can’t attack a target beyond this range.</p>
+<p id="p015-b013">Some ranged attacks, such as those made with a Longbow, have two ranges. The smaller number is the normal range, and the larger number is the long range. Your attack roll has Disadvantage when your target is beyond normal range, and you can’t attack a target beyond long range.</p>
+<h4 id="ranged-attacks-in-close-combat">Ranged Attacks in Close Combat<a class="anchor" href="#ranged-attacks-in-close-combat" aria-label="Link to this section">#</a></h4>
+<p id="p015-b015">Aiming a ranged attack is more difficult when a foe is next to you. When you make a ranged attack roll with a weapon, a spell, or some other means, you have Disadvantage on the roll if you are within 5 feet of an enemy who can see you and doesn’t have the Incapacitated condition (see “<a href="rules-glossary.html">Rules Glossary</a>”).</p>
+<h3 id="melee-attacks">Melee Attacks<a class="anchor" href="#melee-attacks" aria-label="Link to this section">#</a></h3>
+<p id="p015-b017">A melee attack allows you to attack a target within your reach. A melee attack typically uses a handheld weapon or an Unarmed Strike. Many monsters make melee attacks with claws, teeth, or other body parts. A few spells also involve melee attacks.</p>
+<h4 id="reach">Reach<a class="anchor" href="#reach" aria-label="Link to this section">#</a></h4>
+<p id="p015-b019">A creature has a 5-foot reach and can thus attack targets within 5 feet when making a melee attack. Certain creatures have melee attacks with a reach greater than 5 feet, as noted in their descriptions.</p>
+<h4 id="opportunity-attacks">Opportunity Attacks<a class="anchor" href="#opportunity-attacks" aria-label="Link to this section">#</a></h4>
+<p id="p015-b021">Combatants watch for enemies to drop their guard. If you move heedlessly past your foes, you put yourself in danger by provoking an Opportunity Attack.</p>
+<p id="p015-b022"><strong><em>Avoiding Opportunity Attacks.</em></strong> You can avoid provoking an Opportunity Attack by taking the Disengage action. You also don’t provoke an Opportunity Attack when you Teleport or when you are moved without using your movement, action, Bonus Action, or Reaction. For example, you don’t provoke an Opportunity Attack if an explosion hurls you out of a foe’s reach or if you fall past an enemy.</p>
+<p id="p015-b023"><strong><em>Making an Opportunity Attack.</em></strong> You can make an Opportunity Attack when a creature that you can see leaves your reach. To make the attack, take a Reaction to make one melee attack with a weapon or an Unarmed Strike against that creature. The attack occurs right before it leaves your reach.</p>
+<h3 id="mounted-combat">Mounted Combat<a class="anchor" href="#mounted-combat" aria-label="Link to this section">#</a></h3>
+<p id="p015-b025">A willing creature that is at least one size larger than a rider and that has an appropriate anatomy can serve as a mount, using the following rules.</p>
+<h4 id="mounting-and-dismounting">Mounting and Dismounting<a class="anchor" href="#mounting-and-dismounting" aria-label="Link to this section">#</a></h4>
+<p id="p015-b027">During your move, you can mount a creature that is within 5 feet of you or dismount. Doing so costs an amount of movement equal to half your Speed (round down). For example, if your Speed is 30 feet, you spend 15 feet of movement to mount a horse.</p>
+<h4 id="controlling-a-mount">Controlling a Mount<a class="anchor" href="#controlling-a-mount" aria-label="Link to this section">#</a></h4>
+<p id="p016-b002">You can control a mount only if it has been trained to accept a rider. Domesticated horses, mules, and similar creatures have such training.</p>
+<p id="p016-b003">The Initiative of a controlled mount changes to match yours when you mount it. It moves on your turn as you direct it, and it has only three action options during that turn: Dash, Disengage, and Dodge. A controlled mount can move and act even on the turn that you mount it.</p>
+<p id="p016-b004">In contrast, an independent mount—one that lets you ride but ignores your control—retains its place in the Initiative order and moves and acts as it likes.</p>
+<h4 id="falling-off">Falling Off<a class="anchor" href="#falling-off" aria-label="Link to this section">#</a></h4>
+<p id="p016-b006">If an effect is about to move your mount against its will while you’re on it, you must succeed on a DC 10 Dexterity saving throw or fall off, landing with the Prone condition (see “<a href="rules-glossary.html">Rules Glossary</a>”) in an unoccupied space within 5 feet of the mount.</p>
+<p id="p016-b007">While mounted, you must make the same save if you’re knocked Prone or the mount is.</p>
+<h3 id="underwater-combat">Underwater Combat<a class="anchor" href="#underwater-combat" aria-label="Link to this section">#</a></h3>
+<p id="p016-b009">A fight underwater follows these rules.</p>
+<h4 id="impeded-weapons">Impeded Weapons<a class="anchor" href="#impeded-weapons" aria-label="Link to this section">#</a></h4>
+<p id="p016-b011">When making a melee attack roll with a weapon underwater, a creature that lacks a Swim Speed has Disadvantage on the attack roll unless the weapon deals Piercing damage.</p>
+<p id="p016-b012">A ranged attack roll with a weapon underwater automatically misses a target beyond the weapon’s normal range, and the attack roll has Disadvantage against a target within normal range.</p>
+<h4 id="fire-resistance">Fire Resistance<a class="anchor" href="#fire-resistance" aria-label="Link to this section">#</a></h4>
+<p id="p016-b014">Anything underwater has Resistance to Fire damage (explained in “<a href="#damage-and-healing">Damage and Healing</a>”).</p>
+<h2 id="damage-and-healing">Damage and Healing<a class="anchor" href="#damage-and-healing" aria-label="Link to this section">#</a></h2>
+<p id="p016-b016">Injury and death are frequent threats, as detailed in the following rules.</p>
+<h3 id="hit-points">Hit Points<a class="anchor" href="#hit-points" aria-label="Link to this section">#</a></h3>
+<p id="p016-b018">Hit Points represent durability and the will to live. Creatures with more Hit Points are more difficult to kill. Your Hit Point maximum is the number of Hit Points you have when uninjured. Your current Hit Points can be any number from that maximum down to 0, which is the lowest Hit Points can go.</p>
+<p id="p016-b020">Whenever you take damage, subtract it from your Hit Points. Hit Point loss has no effect on your capabilities until you reach 0 Hit Points.</p>
+<p id="p016-b021">If you have half your Hit Points or fewer, you’re Bloodied, which has no game effect on its own but which might trigger other game effects.</p>
+<aside class="sidebar" id="p016-b019">
+<h5 class="sidebar-title" id="resting">Resting</h5>
+<p id="p016-b019.sd2">Adventurers can’t spend every hour adventuring. They need rest. Any creature can take hour-long Short Rests in the midst of a day and an 8-hour Long Rest to end it. Regaining Hit Points is one of the main benefits of a rest. “<a href="rules-glossary.html">Rules Glossary</a>” provides the rules for Short and Long Rests.</p>
+</aside>
+<h3 id="damage-rolls">Damage Rolls<a class="anchor" href="#damage-rolls" aria-label="Link to this section">#</a></h3>
+<p id="p016-b023">Each weapon, spell, and damaging monster ability specifies the damage it deals. You roll the damage dice, add any modifiers, and deal the damage to your target. If there’s a penalty to the damage, it’s possible to deal 0 damage but not negative damage.</p>
+<p id="p016-b024">When attacking with a weapon, you add your ability modifier—the same modifier used for the attack roll—to the damage roll. A spell tells you which dice to roll for damage and whether to add any modifiers. Unless a rule says otherwise, you don’t add your ability modifier to a fixed damage amount that doesn’t use a roll, such as the damage of a Blowgun. See “<a href="equipment.html">Equipment</a>” for weapons’ damage dice and “<a href="spells.html">Spells</a>” for spells’ damage dice.</p>
+<h3 id="critical-hits">Critical Hits<a class="anchor" href="#critical-hits" aria-label="Link to this section">#</a></h3>
+<p id="p016-b026">When you score a Critical Hit, you deal extra damage. Roll the attack’s damage dice twice, add them together, and add any relevant modifiers as normal. For example, if you score a Critical Hit with a Dagger, roll 2d4 for the damage rather than 1d4, and add your relevant ability modifier. If the attack involves other damage dice, such as from the Rogue’s Sneak Attack feature, you also roll those dice twice.</p>
+<h3 id="saving-throws-and-damage">Saving Throws and Damage<a class="anchor" href="#saving-throws-and-damage" aria-label="Link to this section">#</a></h3>
+<p id="p016-b028">Damage dealt via saving throws uses these rules.</p>
+<h4 id="damage-against-multiple-targets">Damage against Multiple Targets<a class="anchor" href="#damage-against-multiple-targets" aria-label="Link to this section">#</a></h4>
+<p id="p016-b030">When you create a damaging effect that forces two or more targets to make saving throws against it at the same time, roll the damage once for all the targets. For example, when a wizard casts <em>Fireball</em>, the spell’s damage is rolled once for all creatures caught in the blast.</p>
+<h4 id="half-damage">Half Damage<a class="anchor" href="#half-damage" aria-label="Link to this section">#</a></h4>
+<p id="p016-b032">Many saving throw effects deal half damage (round down) to a target when the target succeeds on the saving throw. The halved damage is equal to half the damage that would be dealt on a failed save.</p>
+<h3 id="damage-types">Damage Types<a class="anchor" href="#damage-types" aria-label="Link to this section">#</a></h3>
+<p id="p016-b034">Each instance of damage has a type, like Fire or Slashing. Damage types are listed in “<a href="rules-glossary.html">Rules Glossary</a>” and have no rules of their own, but other rules, such as Resistance, rely on damage types.</p>
+<h3 id="resistance-and-vulnerability">Resistance and Vulnerability<a class="anchor" href="#resistance-and-vulnerability" aria-label="Link to this section">#</a></h3>
+<p id="p017-b002">Some creatures and objects have Resistance or Vulnerability to certain damage types. If you have Resistance to a damage type, damage of that type is halved against you (round down). If you have Vulnerability to a damage type, damage of that type is doubled against you. For example, if you have Resistance to Cold damage, such damage is halved against you, and if you have Vulnerability to Fire damage, such damage is doubled against you.</p>
+<h4 id="no-stacking">No Stacking<a class="anchor" href="#no-stacking" aria-label="Link to this section">#</a></h4>
+<p id="p017-b004">Multiple instances of Resistance or Vulnerability that affect the same damage type count as only one instance. For example, if you have Resistance to Necrotic damage as well as Resistance to all damage, Necrotic damage is reduced by half against you.</p>
+<h4 id="order-of-application">Order of Application<a class="anchor" href="#order-of-application" aria-label="Link to this section">#</a></h4>
+<p id="p017-b006">Modifiers to damage are applied in the following order: adjustments such as bonuses, penalties, or multipliers are applied first; Resistance is applied second; and Vulnerability is applied third.</p>
+<p id="p017-b007">For example, a creature has Resistance to all damage and Vulnerability to Fire damage, and it’s within a magical aura that reduces all damage by 5. If it takes 28 Fire damage, the damage is first reduced by 5 (to 23), then halved for the creature’s Resistance (and rounded down to 11), then doubled for its Vulnerability (to 22).</p>
+<h3 id="immunity">Immunity<a class="anchor" href="#immunity" aria-label="Link to this section">#</a></h3>
+<p id="p017-b009">Some creatures and objects have Immunity to certain damage types and conditions. Immunity to a damage type means you don’t take damage of that type, and Immunity to a condition means you aren’t affected by it.</p>
+<h3 id="healing">Healing<a class="anchor" href="#healing" aria-label="Link to this section">#</a></h3>
+<p id="p017-b011">Hit Points can be restored by magic, such as the <em>Cure Wounds</em> spell or a <em>Potion of Healing</em>, or by a Short or Long Rest (see “<a href="rules-glossary.html">Rules Glossary</a>”).</p>
+<p id="p017-b013">When you receive healing, add the restored Hit Points to your current Hit Points. Your Hit Points can’t exceed your Hit Point maximum, so any Hit Points regained in excess of the maximum are lost. For example, if you receive 8 Hit Points of healing and have 14 Hit Points and a Hit Point maximum of 20, you regain 6 Hit Points, not 8.</p>
+<aside class="sidebar" id="p017-b012">
+<h5 class="sidebar-title" id="knocking-out-a-creature">Knocking Out a Creature</h5>
+<p id="p017-b012.sd2">When you would reduce a creature to 0 Hit Points with a melee attack, you can instead reduce the creature to 1 Hit Point and give it the Unconscious condition. It then starts a Short Rest, at the end of which that condition ends on it. The condition ends early if the creature regains any Hit Points or if someone takes an action to administer first aid to it, making a successful DC 10 Wisdom (Medicine) check.</p>
+</aside>
+<h3 id="dropping-to-0-hit-points">Dropping to 0 Hit Points<a class="anchor" href="#dropping-to-0-hit-points" aria-label="Link to this section">#</a></h3>
+<p id="p017-b015">When a creature drops to 0 Hit Points, it either dies outright or falls unconscious, as explained below.</p>
+<h4 id="instant-death">Instant Death<a class="anchor" href="#instant-death" aria-label="Link to this section">#</a></h4>
+<p id="p017-b017">Here are the main ways a creature can die instantly.</p>
+<p id="p017-b018"><strong><em>Monster Death.</em></strong> A monster dies the instant it drops to 0 Hit Points, although a Game Master can ignore this rule for an individual monster and treat it like a character.</p>
+<p id="p017-b019"><strong><em>Hit Point Maximum of 0.</em></strong> A creature dies if its Hit Point maximum reaches 0. Certain effects drain life energy, reducing a creature’s Hit Point maximum.</p>
+<p id="p017-b020"><strong><em>Massive Damage.</em></strong> When damage reduces a character to 0 Hit Points and damage remains, the character dies if the remainder equals or exceeds their Hit Point maximum. For example, if your character has a Hit Point maximum of 12, currently has 6 Hit Points, and takes 18 damage, the character drops to 0 Hit Points, but 12 damage remains. The character then dies, since 12 equals their Hit Point maximum.</p>
+<h4 id="character-demise">Character Demise<a class="anchor" href="#character-demise" aria-label="Link to this section">#</a></h4>
+<p id="p017-b022">If your character dies, others might find a magical way to revive your character, such as with the <em>Raise Dead</em> spell. Or talk with the GM about making a new character to join the group. “<a href="rules-glossary.html">Rules Glossary</a>” has more information on being dead.</p>
+<h4 id="falling-unconscious">Falling Unconscious<a class="anchor" href="#falling-unconscious" aria-label="Link to this section">#</a></h4>
+<p id="p017-b024">If you reach 0 Hit Points and don’t die instantly, you have the Unconscious condition (see “<a href="rules-glossary.html">Rules Glossary</a>”) until you regain any Hit Points, and you now face making Death Saving Throws (see below).</p>
+<h4 id="death-saving-throws">Death Saving Throws<a class="anchor" href="#death-saving-throws" aria-label="Link to this section">#</a></h4>
+<p id="p017-b026">Whenever you start your turn with 0 Hit Points, you must make a Death Saving Throw to determine whether you creep closer to death or hang on to life. Unlike other saving throws, this one isn’t tied to an ability score. You’re in the hands of fate now.</p>
+<p id="p017-b027"><strong><em>Three Successes/Failures.</em></strong> Roll 1d20. If the roll is 10 or higher, you succeed. Otherwise, you fail. A success or failure has no effect by itself. On your third success, you become Stable (see “<a href="#stabilizing-a-character">Stabilizing a Character</a>” below). On your third failure, you die.</p>
+<p id="p017-b028">The successes and failures don’t need to be consecutive; keep track of both until you collect three of a kind. The number of both is reset to zero when you regain any Hit Points or become Stable.</p>
+<p id="p018-b001"><strong><em>Rolling a 1 or 20.</em></strong> When you roll a 1 on the d20 for a Death Saving Throw, you suffer two failures. If you roll a 20 on the d20, you regain 1 Hit Point.</p>
+<p id="p018-b002"><strong><em>Damage at 0 Hit Points.</em></strong> If you take any damage while you have 0 Hit Points, you suffer a Death Saving Throw failure. If the damage is from a Critical Hit, you suffer two failures instead. If the damage equals or exceeds your Hit Point maximum, you die.</p>
+<h4 id="stabilizing-a-character">Stabilizing a Character<a class="anchor" href="#stabilizing-a-character" aria-label="Link to this section">#</a></h4>
+<p id="p018-b004">You can take the Help action to try to stabilize a creature with 0 Hit Points, which requires a successful DC 10 Wisdom (Medicine) check.</p>
+<p id="p018-b005">A Stable creature doesn’t make Death Saving Throws even though it has 0 Hit Points, but it still has the Unconscious condition. If the creature takes damage, it stops being Stable and starts making Death Saving Throws again. A Stable creature that isn’t healed regains 1 Hit Point after 1d4 hours.</p>
+<h3 id="temporary-hit-points">Temporary Hit Points<a class="anchor" href="#temporary-hit-points" aria-label="Link to this section">#</a></h3>
+<p id="p018-b007">Some spells and other effects confer Temporary Hit Points, which are a buffer against losing actual Hit Points, as explained below.</p>
+<h4 id="lose-temporary-hit-points-first">Lose Temporary Hit Points First<a class="anchor" href="#lose-temporary-hit-points-first" aria-label="Link to this section">#</a></h4>
+<p id="p018-b009">If you have Temporary Hit Points and take damage, those points are lost first, and any leftover damage carries over to your Hit Points. For example, if you have 5 Temporary Hit Points and take 7 damage, you lose those points and then lose 2 Hit Points.</p>
+<h4 id="duration">Duration<a class="anchor" href="#duration" aria-label="Link to this section">#</a></h4>
+<p id="p018-b011">Temporary Hit Points last until they’re depleted or you finish a Long Rest (see “<a href="rules-glossary.html">Rules Glossary</a>”).</p>
+<h4 id="they-dont-stack-1">They Don’t Stack<a class="anchor" href="#they-dont-stack-1" aria-label="Link to this section">#</a></h4>
+<p id="p018-b013">Temporary Hit Points can’t be added together. If you have Temporary Hit Points and receive more of them, you decide whether to keep the ones you have or to gain the new ones. For example, if a spell grants you 12 Temporary Hit Points when you already have 10, you can have 12 or 10, not 22.</p>
+<h4 id="theyre-not-hit-points-or-healing">They’re Not Hit Points or Healing<a class="anchor" href="#theyre-not-hit-points-or-healing" aria-label="Link to this section">#</a></h4>
+<p id="p018-b015">Temporary Hit Points can’t be added to your Hit Points, healing can’t restore them, and receiving Temporary Hit Points doesn’t count as healing. Because Temporary Hit Points aren’t Hit Points, a creature can be at full Hit Points and receive Temporary Hit Points.</p>
+<p id="p018-b016">If you have 0 Hit Points, receiving Temporary Hit Points doesn’t restore you to consciousness. Only true healing can save you.</p>
+</article>
+<nav class="pager" aria-label="Pages"><a class="next" href="character-creation.html" rel="next"><span class="pager-label">Next</span><span class="pager-title">Character Creation</span></a></nav>
+<footer class="site-footer"><p><span>This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd">https://www.dndbeyond.com/srd</a>. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</span> <span class="modification-notice">This site renders the SRD 5.2.1 original English text as a web document. The wording of the original is unchanged; the printed layout (page numbers, columns, footers) has been reorganized for the web. This site is an unofficial community project.</span> <a href="legal-information.html">Legal Information</a> · <a href="legal-information.html#font-licenses">Font Licenses</a></p></footer>
+</main>
+<aside class="toc" aria-label="On This Page">
+<p class="toc-title">On This Page</p>
+<ul>
+<li class="lvl-0"><a href="#rhythm-of-play">Rhythm of Play</a></li>
+<li class="lvl-0"><a href="#the-six-abilities">The Six Abilities</a></li>
+<li class="lvl-1"><a href="#ability-scores">Ability Scores</a></li>
+<li class="lvl-1"><a href="#ability-modifiers">Ability Modifiers</a></li>
+<li class="lvl-0"><a href="#d20-tests">D20 Tests</a></li>
+<li class="lvl-1"><a href="#ability-checks">Ability Checks</a></li>
+<li class="lvl-1"><a href="#saving-throws">Saving Throws</a></li>
+<li class="lvl-1"><a href="#attack-rolls">Attack Rolls</a></li>
+<li class="lvl-1"><a href="#advantage-disadvantage">Advantage/Disadvantage</a></li>
+<li class="lvl-0"><a href="#proficiency">Proficiency</a></li>
+<li class="lvl-1"><a href="#the-bonus-doesnt-stack">The Bonus Doesn’t Stack</a></li>
+<li class="lvl-1"><a href="#skill-proficiencies">Skill Proficiencies</a></li>
+<li class="lvl-1"><a href="#saving-throw-proficiencies">Saving Throw Proficiencies</a></li>
+<li class="lvl-1"><a href="#equipment-proficiencies">Equipment Proficiencies</a></li>
+<li class="lvl-0"><a href="#actions">Actions</a></li>
+<li class="lvl-1"><a href="#one-thing-at-a-time">One Thing at a Time</a></li>
+<li class="lvl-1"><a href="#bonus-actions">Bonus Actions</a></li>
+<li class="lvl-1"><a href="#reactions">Reactions</a></li>
+<li class="lvl-0"><a href="#social-interaction">Social Interaction</a></li>
+<li class="lvl-1"><a href="#roleplaying">Roleplaying</a></li>
+<li class="lvl-1"><a href="#ability-checks-1">Ability Checks</a></li>
+<li class="lvl-0"><a href="#exploration">Exploration</a></li>
+<li class="lvl-1"><a href="#adventuring-equipment">Adventuring Equipment</a></li>
+<li class="lvl-1"><a href="#vision-and-light">Vision and Light</a></li>
+<li class="lvl-1"><a href="#hiding">Hiding</a></li>
+<li class="lvl-1"><a href="#interacting-with-objects">Interacting with Objects</a></li>
+<li class="lvl-1"><a href="#hazards">Hazards</a></li>
+<li class="lvl-1"><a href="#travel">Travel</a></li>
+<li class="lvl-0"><a href="#combat">Combat</a></li>
+<li class="lvl-1"><a href="#the-order-of-combat">The Order of Combat</a></li>
+<li class="lvl-1"><a href="#movement-and-position">Movement and Position</a></li>
+<li class="lvl-1"><a href="#making-an-attack">Making an Attack</a></li>
+<li class="lvl-1"><a href="#cover">Cover</a></li>
+<li class="lvl-1"><a href="#ranged-attacks">Ranged Attacks</a></li>
+<li class="lvl-1"><a href="#melee-attacks">Melee Attacks</a></li>
+<li class="lvl-1"><a href="#mounted-combat">Mounted Combat</a></li>
+<li class="lvl-1"><a href="#underwater-combat">Underwater Combat</a></li>
+<li class="lvl-0"><a href="#damage-and-healing">Damage and Healing</a></li>
+<li class="lvl-1"><a href="#hit-points">Hit Points</a></li>
+<li class="lvl-1"><a href="#damage-rolls">Damage Rolls</a></li>
+<li class="lvl-1"><a href="#critical-hits">Critical Hits</a></li>
+<li class="lvl-1"><a href="#saving-throws-and-damage">Saving Throws and Damage</a></li>
+<li class="lvl-1"><a href="#damage-types">Damage Types</a></li>
+<li class="lvl-1"><a href="#resistance-and-vulnerability">Resistance and Vulnerability</a></li>
+<li class="lvl-1"><a href="#immunity">Immunity</a></li>
+<li class="lvl-1"><a href="#healing">Healing</a></li>
+<li class="lvl-1"><a href="#dropping-to-0-hit-points">Dropping to 0 Hit Points</a></li>
+<li class="lvl-1"><a href="#temporary-hit-points">Temporary Hit Points</a></li>
+</ul>
+</aside>
+</div>
+</body>
+</html>

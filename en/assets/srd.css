@@ -1,0 +1,387 @@
+/* Content styles of the SRD 5.2.1 site: the original's fonts, colours, size ratios, rules and fills on the site's
+   rem spacing scale (--sp-1 to --sp-7) and vertical rhythm (--gap-*). Every value is a custom property from
+   tokens.css. Rules are inset box-shadows, which Chromium antialiases instead of snapping. */
+
+.doc :where(h1, h2, h3, h4, h5, h6, p, ul, ol, li, table, caption, aside, section, blockquote) { margin: 0; padding: 0; }
+
+.doc {
+  font: var(--para-fst) var(--para-fw) var(--para-fs) / var(--para-lh) var(--para-ff);
+  color: var(--para-c);
+  --fwb: var(--num-b-fw);
+  overflow-wrap: break-word;
+  text-autospace: normal;
+}
+.doc:lang(zh) { hyphens: manual; line-break: strict; text-spacing-trim: trim-start; }
+.doc:lang(en) { hyphens: auto; }
+/* Elements that would only inherit their font name it, so an untranslated one (lang=en) takes the Latin stack. */
+.doc :is(p:not([class]), p.meta, blockquote) { font-family: var(--para-ff); }
+
+.doc strong { font-weight: var(--fwb); }
+.doc em { font-style: italic; } /* Chinese italics, bold ones too, are the browser's oblique, as the book sets them. */
+.doc .sc { font-variant-caps: small-caps; }
+.doc a { color: var(--c-link-blue); text-underline-offset: 0.15em; }
+
+/* The English name after a Chinese one: no separator character, a gap instead; never broken inside a heading. A
+   bilingual heading sets its two names as flex items a column gap apart, so an English name that does not fit moves
+   whole to the next line and starts flush there, where an inline margin would indent it. */
+.doc .en { margin-inline-start: 0.3em; }
+.doc :is(h1, h2, h3, h4, h5, h6, caption, .caption) .en { display: inline-block; }
+.doc :is(h1, h2, h3, h4, caption, .caption, .sb-name, .sidebar-title) .en { font-weight: 400; }
+.doc :is(h1, h2, h3, h4, .sidebar-title, .sb-section):has(> .en) { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.3em; }
+.doc .sb-name > span:has(> .en) { display: inline-flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.3em; }
+.doc :is(h1, h2, h3, h4, .sidebar-title, .sb-section, .sb-name > span) > .en { margin-inline-start: 0; max-width: 100%; }
+
+/* A link to the heading itself, shown on hover and focus. Hidden, it has no width: it never wraps onto a line of its
+   own, which would leave a blank line under the heading. */
+.doc .anchor {
+  display: inline-block;
+  width: 0;
+  overflow: hidden;
+  vertical-align: top;
+  align-self: flex-start;
+  color: var(--c-sb-type-gray);
+  font-weight: 400;
+  text-decoration: none;
+  opacity: 0;
+}
+.doc :is(h2, h3, h4, h5):hover > .anchor, .doc .anchor:focus-visible { width: auto; overflow: visible; margin-inline-start: 0.3em; opacity: 1; }
+/* In a flex heading the column gap stands in for the margin, and a hidden anchor gives the gap back, so it always fits
+   beside the English name. */
+.doc :is(h1, h2, h3, h4):has(> .en) > .anchor { margin-inline-start: -0.3em; }
+.doc :is(h1, h2, h3, h4):has(> .en):hover > .anchor, .doc :is(h1, h2, h3, h4):has(> .en) > .anchor:focus-visible { margin-inline-start: 0; }
+
+/* Vertical rhythm: the gaps between blocks, in lines of body text (--gap-* in tokens.css): item 1/8, paragraph 1/4,
+   block 1/2, entry 1, subsection 1 1/2, section 2. Running text has no gap: a paragraph that follows a paragraph runs
+   on, and the items of a list, the lines of a property group, hanging entries and formulas follow each other
+   directly. A heading keeps what follows it close. A hairline closes every entry. Every rule has the specificity of
+   one class, so the last rule that matches decides. First-line indents: in Chinese every body paragraph, as Chinese
+   text is set; in English a paragraph that follows a paragraph. Meta lines, property lines, stat block lines, list
+   items, notes and formulas are not body paragraphs. */
+.doc { --indent: 2em; }
+.doc:lang(en) { --indent: 1em; }
+.doc > :where(* + *), .doc :where(section, aside.sidebar, .result-body) > :where(* + *) { margin-top: var(--gap-para); }
+.doc :where(p:not([class]) + p:not([class])) { margin-top: 0; text-indent: var(--indent); }
+.doc:lang(zh) :where(p:is(:not([class]), .modification-notice)) { text-indent: var(--indent); }
+.doc :where(:is(ul.bullets, ul.terms, ol.numbered) > li + li, li > ul.bullets, p.hang + p.hang, p.formula + p.formula,
+  p.prop + p.prop, :is(.spell-prop, .trap-prop) + :is(.spell-prop, .trap-prop)) { margin-top: 0; }
+/* Blocks set off within an entry: a quotation, a table, a sidebar, a stat block; a table's note stays with it. */
+.doc :where(* + :is(blockquote, .t-wrap, aside.sidebar, .statblock), :is(blockquote, .t-wrap, aside.sidebar, .statblock) + *) { margin-top: var(--gap-block); }
+.doc :where(.t-wrap + p.footnote) { margin-top: var(--gap-item); }
+/* Entries, subsections, sections. The hairline of an entry sits in the middle of the gap above its name, in the
+   stat block's thin rule weight and the grey of its name bar; an entry right under a heading needs none. */
+.doc > :where(h4, section:is(.spell, .item, .trap), .statblock + .statblock) { margin-top: var(--gap-entry); }
+.doc > :where(h4, section:is(.spell, .item, .trap)):where(:not(:is(h1, h2, h3, h4, .toc-inline) + *)) {
+  margin-top: calc(var(--gap-entry) / 2);
+  padding-top: calc(var(--gap-entry) / 2);
+  box-shadow: inset 0 var(--sb-rule-w) 0 var(--c-shade-20);
+}
+.doc > :where(h3) { margin-top: var(--gap-subsection); }
+.doc > :where(h2) { margin-top: var(--gap-section); }
+/* Below a heading. An h3's text sits on its gold rule and what follows stands half a line below the rule. An
+   entry's name, its meta line and its property lines are one unit; the text follows a step below. A monster's
+   heading stands an entry gap above its stat block, whose name bar repeats the name. */
+.doc > :where(h1.chapter + *, .toc-inline + *) { margin-top: var(--gap-entry); }
+.doc > :where(.eyebrow + h1.chapter, h1.chapter + .toc-inline) { margin-top: var(--sp-4); }
+.doc > :where(h2 + *) { margin-top: var(--gap-para); }
+.doc > :where(h3 + *) { margin-top: var(--gap-block); }
+.doc > :where(h2 + :is(.t-wrap, aside.sidebar)) { margin-top: var(--gap-block); }
+.doc > :where(h2 + .statblock) { margin-top: var(--gap-entry); }
+.doc :where(h4 + *) { margin-top: 0; }
+.doc :where(h4 + :is(.t-wrap, aside.sidebar, .statblock)) { margin-top: var(--gap-para); }
+.doc :where(:is(.item-meta, p.meta) + *, :is(.spell-prop, .trap-prop) + :not(.spell-prop, .trap-prop)) { margin-top: var(--gap-para); }
+.doc :where(.sidebar-title + *) { margin-top: var(--gap-item); }
+/* A stat block: the name bar, type line and property lines run on; its entries and text paragraphs sit an item gap
+   apart, and a spell list that continues an entry runs on. */
+.doc :where(.statblock > * + *) { margin-top: 0; }
+.doc :where(.statblock > .sb-abilities, .statblock > :is(.sb-type, .sb-abilities) + *) { margin-top: var(--gap-para); }
+.doc :where(.statblock > .sb-section) { margin-top: var(--gap-block); }
+.doc :where(.statblock > .sb-section + *, .statblock > :is(.sb-entry, .sb-text) + :is(.sb-entry, .sb-text)) { margin-top: var(--gap-item); }
+.doc :where(.statblock > :is(.sb-entry, .sb-text) + ul.spells) { margin-top: 0; }
+
+h1.chapter {
+  font: var(--chapter-fst) var(--chapter-fw) var(--chapter-fs) / var(--chapter-lh) var(--chapter-ff);
+  color: var(--chapter-c);
+}
+.doc h2 {
+  font: var(--h2-fst) var(--h2-fw) var(--h2-fs) / var(--h2-lh) var(--h2-ff);
+  color: var(--h2-c);
+}
+.doc h3 {
+  font: var(--h3-fst) var(--h3-fw) var(--h3-fs) / var(--h3-lh) var(--h3-ff);
+  color: var(--h3-c);
+  box-shadow: inset 0 calc(-1 * var(--h3-rule-w)) 0 var(--h3-rule-c);
+}
+.doc h4 {
+  font: var(--h4-fst) var(--h4-fw) var(--h4-fs) / var(--h4-lh) var(--h4-ff);
+  color: var(--h4-c);
+}
+
+/* Bold-lead entries hang. */
+p.hang {
+  font: var(--hang-fst) var(--hang-fw) var(--hang-fs) / var(--hang-lh) var(--hang-ff);
+  --fwb: var(--hang-b-fw);
+  padding-left: var(--sp-4);
+  text-indent: calc(-1 * var(--sp-4));
+}
+.doc blockquote { padding-left: var(--sp-5); }
+
+/* Label and value lines of backgrounds, species and tools. */
+p.prop { padding-left: var(--sp-4); text-indent: calc(-1 * var(--sp-4)); }
+p.prop.origin {
+  font: var(--prop-origin-fst) var(--prop-origin-fw) var(--prop-origin-fs) / var(--prop-origin-lh) var(--prop-origin-ff);
+  color: var(--prop-origin-c);
+  --fwb: var(--prop-origin-b-fw);
+}
+p.prop.tool {
+  font: var(--prop-tool-fst) var(--prop-tool-fw) var(--prop-tool-fs) / var(--prop-tool-lh) var(--prop-tool-ff);
+  color: var(--prop-tool-c);
+  --fwb: var(--prop-tool-b-fw);
+}
+
+ul.bullets, ol.numbered, ul.terms { list-style: none; }
+ul.bullets > li {
+  font: var(--list-fst) var(--list-fw) var(--list-fs) / var(--list-lh) var(--list-ff);
+  color: var(--list-c);
+  position: relative;
+  padding-left: var(--sp-5);
+}
+ul.bullets > li::before {
+  content: "";
+  position: absolute;
+  left: var(--sp-2);
+  top: calc(0.5lh - 0.15em);
+  width: 0.3em;
+  height: 0.3em;
+  border-radius: 50%;
+  background: currentColor;
+}
+ul.glossary > li { font: var(--gloss-fst) var(--gloss-fw) var(--gloss-fs) / var(--gloss-lh) var(--gloss-ff); color: var(--gloss-c); }
+ul.terms > li { font: var(--term-fst) var(--term-fw) var(--term-fs) / var(--term-lh) var(--term-ff); color: var(--term-c); }
+ol.numbered > li {
+  font: var(--num-fst) var(--num-fw) var(--num-fs) / var(--num-lh) var(--num-ff);
+  color: var(--num-c);
+  --fwb: var(--num-b-fw);
+  padding-left: var(--sp-5);
+}
+ol.numbered .num { display: inline-block; min-width: var(--sp-5); margin-left: calc(-1 * var(--sp-5)); }
+
+/* A list of terms set in columns and read down them, as the book sets its hazards, actions, conditions: no bullets,
+   no shading, as wide as a narrow table. A column is at least as wide as the longest English term, so a narrow
+   screen shows fewer columns. */
+ul.columns { list-style: none; max-width: var(--table-min-w); columns: 7em 3; column-gap: var(--sp-5); }
+ul.columns.n4 { columns: 5.5em 4; }
+ul.columns > li {
+  font: var(--term-fst) var(--term-fw) var(--term-fs) / var(--term-lh) var(--term-ff);
+  color: var(--term-c);
+  break-inside: avoid;
+}
+
+p.formula {
+  font: var(--formula-fst) var(--formula-fw) var(--formula-fs) / var(--formula-lh) var(--formula-ff);
+  color: var(--formula-c);
+  --fwb: var(--formula-b-fw);
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--sp-2);
+}
+p.formula .lhs { flex: none; }
+
+p.footnote {
+  font: var(--footnote-fst) var(--footnote-fw) var(--footnote-fs) / var(--footnote-lh) var(--footnote-ff);
+  color: var(--footnote-c);
+}
+/* A note dagger as the book sets it: the Latin face at 58 % of the text size, raised by 58 % of its own size
+   (p. 192: 5.54 pt on 9.5 pt cells, raised 3.2 pt; 4.66 pt on 8 pt notes, raised 2.66 pt); it takes no line height. */
+sup.fn { font-family: var(--ff-gill-latin); font-size: 0.58em; line-height: 0; vertical-align: 0.58em; }
+
+/* Tables: caption, group labels, unshaded header, zebra body rows from the first, no strokes. Cells stay on one
+   line unless the builder marked their column as wrapping (class w); a wide table scrolls in its wrapper. */
+.t-wrap { overflow-x: auto; }
+table.t {
+  border-collapse: collapse;
+  min-width: min(100%, var(--table-min-w));
+  font: var(--td-fst) var(--td-fw) var(--td-fs) / var(--td-lh) var(--td-ff);
+  color: var(--td-c);
+  font-variant-numeric: tabular-nums;
+}
+.t-wrap.wide > table.t { width: 100%; }
+:is(table.t caption, p.caption) {
+  font: var(--caption-fst) var(--caption-fw) var(--caption-fs) / var(--caption-lh) var(--caption-ff);
+  color: var(--caption-c);
+  letter-spacing: var(--caption-ls);
+  text-align: left;
+}
+table.t caption { padding-bottom: var(--sp-2); }
+table.t :is(th, td) {
+  padding: var(--sp-1) var(--sp-3);
+  text-align: left;
+  vertical-align: top;
+  font-weight: inherit;
+  white-space: nowrap;
+}
+table.t td { font-family: var(--td-ff); }
+table.t .w { white-space: normal; min-width: 12em; }
+table.t thead th {
+  font: var(--th-fst) var(--th-fw) var(--th-fs) / var(--th-lh) var(--th-ff);
+  color: var(--th-c);
+  vertical-align: bottom;
+  padding-bottom: var(--sp-2);
+}
+table.t thead tr.groups th { text-align: center; padding-bottom: 0; }
+table.t tbody th {
+  font: var(--rowlabel-fst) var(--rowlabel-fw) var(--rowlabel-fs) / var(--rowlabel-lh) var(--rowlabel-ff);
+  color: var(--rowlabel-c);
+}
+table.t .c { text-align: center; }
+table.t tbody tr:nth-child(odd) { background: var(--row-bg); }
+/* A table that scrolls fades at the edge where more columns are hidden; site.js sets the classes. */
+.t-wrap.scrolls:not(.at-end) { mask-image: linear-gradient(to right, var(--c-ink) calc(100% - var(--sp-6)), transparent); }
+
+/* Sidebars: grey fill, soft shadow, small-caps title. */
+aside.sidebar {
+  background: var(--sidebar-bg);
+  padding: var(--sp-5) var(--sp-5) var(--sp-5);
+  box-shadow: var(--sidebar-shadow-x) var(--sidebar-shadow-y) var(--sidebar-shadow-blur) color-mix(in srgb, var(--c-ink) var(--sidebar-shadow-alpha), transparent);
+  font: var(--sidebar-fst) var(--sidebar-fw) var(--sidebar-fs) / var(--sidebar-lh) var(--sidebar-ff);
+  color: var(--sidebar-c);
+}
+.doc aside.sidebar :is(p, li) { font: inherit; font-family: var(--sidebar-ff); color: inherit; }
+.sidebar-title {
+  font: var(--sidebar-title-fst) var(--sidebar-title-fw) var(--sidebar-title-fs) / var(--sidebar-title-lh) var(--sidebar-title-ff);
+  font-variant-caps: var(--sidebar-title-caps);
+  color: var(--sidebar-title-c);
+}
+
+/* Spell, item and trap entries: name, italic meta line, property lines, description. */
+:is(.spell-meta, .trap-meta) {
+  font: var(--spell-meta-fst) var(--spell-meta-fw) var(--spell-meta-fs) / var(--spell-meta-lh) var(--spell-meta-ff);
+  color: var(--spell-meta-c);
+}
+.item-meta {
+  font: var(--item-meta-fst) var(--item-meta-fw) var(--item-meta-fs) / var(--item-meta-lh) var(--item-meta-ff);
+  color: var(--item-meta-c);
+}
+.spell-prop {
+  font: var(--spell-prop-fst) var(--spell-prop-fw) var(--spell-prop-fs) / var(--spell-prop-lh) var(--spell-prop-ff);
+  color: var(--spell-prop-c);
+  --fwb: var(--spell-prop-b-fw);
+}
+.trap-prop {
+  font: var(--trap-prop-fst) var(--trap-prop-fw) var(--trap-prop-fs) / var(--trap-prop-lh) var(--trap-prop-ff);
+  color: var(--trap-prop-c);
+  --fwb: var(--trap-prop-b-fw);
+}
+
+/* Stat blocks span the text measure. */
+.sb-name {
+  font: var(--sb-name-fst) var(--sb-name-fw) var(--sb-name-fs) / var(--sb-name-lh) var(--sb-name-ff);
+  color: var(--sb-name-c);
+  background: var(--sb-name-bg);
+  box-shadow: inset 0 calc(-1 * var(--sb-rule-w)) 0 var(--c-heading-red);
+  padding: var(--sp-1) var(--sp-2) calc(var(--sp-1) + var(--sb-rule-w));
+}
+/* The original's horizontal scale suits Latin letters only. */
+:is(.sb-name > span:lang(en), .sb-name .en) { display: inline-block; transform: scaleX(var(--sb-name-hscale)); transform-origin: left; }
+.sb-type {
+  font: var(--sb-type-fst) var(--sb-type-fw) var(--sb-type-fs) / var(--sb-type-lh) var(--sb-type-ff);
+  color: var(--sb-type-c);
+}
+.sb-prop {
+  font: var(--sb-prop-fst) var(--sb-prop-fw) var(--sb-prop-fs) / var(--sb-prop-lh) var(--sb-prop-ff);
+  color: var(--sb-prop-c);
+  --fwb: var(--sb-prop-b-fw);
+  padding-left: var(--sp-4);
+  text-indent: calc(-1 * var(--sp-4));
+}
+.sb-pair { display: flex; }
+.sb-pair > .sb-prop:first-child { flex: none; width: var(--sb-initiative-x); box-sizing: border-box; }
+
+.sb-abilities {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  font: var(--sb-ab-fst) var(--sb-ab-fw) var(--sb-ab-fs) / var(--sb-ab-lh) var(--sb-ab-ff);
+  color: var(--sb-ab-c);
+  font-variant-numeric: tabular-nums;
+}
+.sb-abilities :is(th, td) {
+  box-sizing: border-box;
+  padding: var(--sp-1) 0 var(--sp-1) var(--sp-1);
+  text-align: left;
+  vertical-align: top;
+  font-weight: inherit;
+  white-space: nowrap;
+}
+.sb-abilities tbody :is(th, td) { background-clip: padding-box; font-family: var(--sb-ab-ff); }
+.sb-abilities tbody tr + tr > * { box-shadow: inset 0 var(--sb-sep-w) 0 var(--sb-sep-c); }
+.sb-abilities tbody th { padding-right: var(--sb-score-pr); }
+.sb-abilities :is(td, thead th) { padding-left: 0; text-align: center; }
+.sb-abilities tbody th { background-color: var(--sb-score-bg); }
+.sb-abilities tbody td { background-color: var(--sb-mod-bg); }
+.sb-abilities .gs { border-left: var(--sp-2) solid transparent; }
+.sb-abilities thead :is(th, td) {
+  font: var(--sb-ab-fst) var(--sb-ab-fw) var(--sb-label-fs) / var(--sb-ab-lh) var(--sb-ab-ff);
+  color: var(--sb-label-c);
+  padding-top: 0;
+  padding-bottom: 0;
+  vertical-align: bottom;
+}
+.sb-abilities thead > tr > :nth-child(3n+1) { width: var(--sb-score-w); }
+.sb-abilities thead > tr > .gs { width: calc(var(--sb-score-w) + var(--sb-gap-w)); }
+.sb-abilities thead > tr > :nth-child(3n+2) { width: var(--sb-mod-w); }
+.sb-abilities thead > tr > :nth-child(3n) { width: var(--sb-save-w); }
+.sb-abilities .ab { font-weight: var(--sb-ab-name-fw); font-variant-caps: var(--sb-ab-name-caps); }
+.sb-abilities .score { float: right; }
+/* CJK has no small caps: ability names are set smaller instead. */
+.sb-abilities .ab:lang(zh) { font-size: 0.85em; }
+
+.sb-section {
+  font: var(--sb-section-fst) var(--sb-section-fw) var(--sb-section-fs) / var(--sb-section-lh) var(--sb-section-ff);
+  color: var(--sb-section-c);
+  box-shadow: inset 0 calc(-1 * var(--sb-rule-w)) 0 var(--c-heading-red);
+}
+.sb-entry {
+  font: var(--sb-entry-fst) var(--sb-entry-fw) var(--sb-entry-fs) / var(--sb-entry-lh) var(--sb-entry-ff);
+  color: var(--sb-entry-c);
+  --fwb: var(--sb-entry-bi-fw);
+}
+.sb-text {
+  font: var(--sb-text-fst) var(--sb-text-fw) var(--sb-text-fs) / var(--sb-text-lh) var(--sb-text-ff);
+  color: var(--sb-text-c);
+}
+.sb-text.intro { color: var(--sb-type-c); }
+/* A spell list: one line per group, its wrapped lines hanging like those of a property line. */
+ul.spells { list-style: none; }
+ul.spells > li { padding-left: var(--sp-4); text-indent: calc(-1 * var(--sp-4)); }
+
+/* Generated lists: the parts of a divided chapter and the font licenses. */
+ul.parts, ul.font-licenses { list-style: none; }
+ul.parts > li + li { margin-top: var(--sp-2); }
+ul.parts.by-initial > li { display: flex; gap: var(--sp-4); align-items: baseline; }
+ul.parts .letter {
+  flex: none;
+  min-width: var(--sp-6);
+  font: var(--h3-fst) var(--h3-fw) var(--h3-fs) / var(--h3-lh) var(--h3-ff);
+  color: var(--h3-c);
+  text-decoration: none;
+}
+ul.parts .entries { list-style: none; display: flex; flex-wrap: wrap; gap: var(--sp-1) var(--sp-4); }
+ul.font-licenses .license { margin-left: var(--sp-2); color: var(--c-sb-type-gray); font-family: var(--ff-gill); font-size: 0.85em; }
+
+@media (max-width: 599.98px) {
+  h1.chapter { font-size: var(--chapter-fs-narrow); }
+  .doc h2 { font-size: var(--h2-fs-narrow); }
+  .doc h3 { font-size: var(--h3-fs-narrow); }
+  .doc h4 { font-size: var(--h4-fs-narrow); }
+  aside.sidebar { padding: var(--sp-4) calc(var(--sp-4) + var(--sp-1) / 2); }
+  .sb-abilities .ab:lang(zh) { font-size: 0.75em; }
+  /* On phones the paddings shrink and, in Chinese, the score column takes width from the modifier and save columns
+     (the three still add up as before), so an ability's name and score stay on one line down to 360 px. The labels
+     shrink to fit: MOD and SAVE return to the original's size, where SAVE would not fit its column, and the Chinese
+     labels as much. */
+  .sb-abilities tbody th { padding-right: var(--sp-1); }
+  .sb-abilities .gs { border-left-width: var(--sp-1); }
+  .sb-abilities:lang(zh) { --sb-score-w: 17.5%; --sb-mod-w: 7.28%; --sb-save-w: 7.28%; }
+  .sb-abilities thead th { font-size: calc(var(--sb-label-fs) * 5 / 6); }
+}

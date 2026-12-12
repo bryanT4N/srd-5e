@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spells: C · System Reference Document 5.2.1</title>
+<script>if(location.search!=="?static"&&!!(window.MessageChannel&&window.ResizeObserver&&window.WeakRef&&window.CSS&&CSS.escape&&CSS.supports&&Element.prototype.replaceChildren)){location.replace("../index.html#spells/c.html"+location.hash);document.write("<style>html{display:none}<\/style>")}</script>
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/srd.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/shell.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+<div class="topbar-inner">
+<button class="menu" type="button" aria-controls="sitenav" aria-expanded="false" aria-label="Chapters"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<a class="brand" href="../index.html">System Reference Document 5.2.1</a>
+<div class="search" id="site-search" role="search">
+<label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="search-input" type="search" placeholder="Search" aria-label="Search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><kbd class="search-key">/</kbd></label>
+<div id="search-results" class="search-results" role="listbox"></div>
+</div>
+<button class="search-toggle" type="button" aria-controls="site-search" aria-expanded="false" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+</div>
+</header>
+<div class="layout">
+<nav id="sitenav" class="sitenav" aria-label="Chapters">
+<ul class="nav">
+<li class="chapter"><a href="../playing-the-game.html">Playing the Game</a><details><summary aria-label="Playing the Game"></summary><ul><li><a href="../playing-the-game.html#rhythm-of-play">Rhythm of Play</a></li><li><a href="../playing-the-game.html#the-six-abilities">The Six Abilities</a></li><li><a href="../playing-the-game.html#d20-tests">D20 Tests</a><details><summary aria-label="D20 Tests"></summary><ul><li><a href="../playing-the-game.html#ability-checks">Ability Checks</a></li><li><a href="../playing-the-game.html#saving-throws">Saving Throws</a></li><li><a href="../playing-the-game.html#attack-rolls">Attack Rolls</a></li><li><a href="../playing-the-game.html#advantage-disadvantage">Advantage/Disadvantage</a></li></ul></details></li><li><a href="../playing-the-game.html#proficiency">Proficiency</a></li><li><a href="../playing-the-game.html#actions">Actions</a><details><summary aria-label="Actions"></summary><ul><li><a href="../playing-the-game.html#bonus-actions">Bonus Actions</a></li><li><a href="../playing-the-game.html#reactions">Reactions</a></li></ul></details></li><li><a href="../playing-the-game.html#social-interaction">Social Interaction</a></li><li><a href="../playing-the-game.html#exploration">Exploration</a><details><summary aria-label="Exploration"></summary><ul><li><a href="../playing-the-game.html#vision-and-light">Vision and Light</a></li><li><a href="../playing-the-game.html#hiding">Hiding</a></li><li><a href="../playing-the-game.html#interacting-with-objects">Interacting with Objects</a></li><li><a href="../playing-the-game.html#hazards">Hazards</a></li><li><a href="../playing-the-game.html#travel">Travel</a></li></ul></details></li><li><a href="../playing-the-game.html#combat">Combat</a><details><summary aria-label="Combat"></summary><ul><li><a href="../playing-the-game.html#the-order-of-combat">The Order of Combat</a></li><li><a href="../playing-the-game.html#movement-and-position">Movement and Position</a></li><li><a href="../playing-the-game.html#making-an-attack">Making an Attack</a></li><li><a href="../playing-the-game.html#cover">Cover</a></li><li><a href="../playing-the-game.html#ranged-attacks">Ranged Attacks</a></li><li><a href="../playing-the-game.html#melee-attacks">Melee Attacks</a></li><li><a href="../playing-the-game.html#mounted-combat">Mounted Combat</a></li><li><a href="../playing-the-game.html#underwater-combat">Underwater Combat</a></li></ul></details></li><li><a href="../playing-the-game.html#damage-and-healing">Damage and Healing</a><details><summary aria-label="Damage and Healing"></summary><ul><li><a href="../playing-the-game.html#hit-points">Hit Points</a></li><li><a href="../playing-the-game.html#damage-rolls">Damage Rolls</a></li><li><a href="../playing-the-game.html#critical-hits">Critical Hits</a></li><li><a href="../playing-the-game.html#saving-throws-and-damage">Saving Throws and Damage</a></li><li><a href="../playing-the-game.html#damage-types">Damage Types</a></li><li><a href="../playing-the-game.html#resistance-and-vulnerability">Resistance and Vulnerability</a></li><li><a href="../playing-the-game.html#immunity">Immunity</a></li><li><a href="../playing-the-game.html#healing">Healing</a></li><li><a href="../playing-the-game.html#dropping-to-0-hit-points">Dropping to 0 Hit Points</a></li><li><a href="../playing-the-game.html#temporary-hit-points">Temporary Hit Points</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../character-creation.html">Character Creation</a><details><summary aria-label="Character Creation"></summary><ul><li><a href="../character-creation.html#choose-a-character-sheet">Choose a Character Sheet</a></li><li><a href="../character-creation.html#create-your-character">Create Your Character</a><details><summary aria-label="Create Your Character"></summary><ul><li><a href="../character-creation.html#step-1-choose-class">Step 1: Choose Class</a></li><li><a href="../character-creation.html#step-2-character-origin">Step 2: Character Origin</a></li><li><a href="../character-creation.html#step-3-ability-scores">Step 3: Ability Scores</a></li><li><a href="../character-creation.html#step-4-alignment">Step 4: Alignment</a></li><li><a href="../character-creation.html#step-5-character-creation-details">Step 5: Character Creation Details</a></li></ul></details></li><li><a href="../character-creation.html#level-advancement">Level Advancement</a></li><li><a href="../character-creation.html#starting-at-higher-levels">Starting at Higher Levels</a></li><li><a href="../character-creation.html#multiclassing">Multiclassing</a></li><li><a href="../character-creation.html#trinkets">Trinkets</a></li></ul></details></li>
+<li class="chapter"><a href="../classes.html">Classes</a><details><summary aria-label="Classes"></summary><ul><li><a href="../classes/barbarian.html">Barbarian</a><details><summary aria-label="Barbarian"></summary><ul><li><a href="../classes/barbarian.html#barbarian-subclass-path-of-the-berserker">Barbarian Subclass: Path of the Berserker</a></li></ul></details></li><li><a href="../classes/bard.html">Bard</a><details><summary aria-label="Bard"></summary><ul><li><a href="../classes/bard.html#bard-spell-list">Bard Spell List</a></li><li><a href="../classes/bard.html#bard-subclass-college-of-lore">Bard Subclass: College of Lore</a></li></ul></details></li><li><a href="../classes/cleric.html">Cleric</a><details><summary aria-label="Cleric"></summary><ul><li><a href="../classes/cleric.html#cleric-spell-list">Cleric Spell List</a></li><li><a href="../classes/cleric.html#cleric-subclass-life-domain">Cleric Subclass: Life Domain</a></li></ul></details></li><li><a href="../classes/druid.html">Druid</a><details><summary aria-label="Druid"></summary><ul><li><a href="../classes/druid.html#druid-spell-list">Druid Spell List</a></li><li><a href="../classes/druid.html#druid-subclass-circle-of-the-land">Druid Subclass: Circle of the Land</a></li></ul></details></li><li><a href="../classes/fighter.html">Fighter</a><details><summary aria-label="Fighter"></summary><ul><li><a href="../classes/fighter.html#fighter-subclass-champion">Fighter Subclass: Champion</a></li></ul></details></li><li><a href="../classes/monk.html">Monk</a><details><summary aria-label="Monk"></summary><ul><li><a href="../classes/monk.html#monk-subclass-warrior-of-the-open-hand">Monk Subclass: Warrior of the Open Hand</a></li></ul></details></li><li><a href="../classes/paladin.html">Paladin</a><details><summary aria-label="Paladin"></summary><ul><li><a href="../classes/paladin.html#paladin-spell-list">Paladin Spell List</a></li><li><a href="../classes/paladin.html#paladin-subclass-oath-of-devotion">Paladin Subclass: Oath of Devotion</a></li></ul></details></li><li><a href="../classes/ranger.html">Ranger</a><details><summary aria-label="Ranger"></summary><ul><li><a href="../classes/ranger.html#ranger-spell-list">Ranger Spell List</a></li><li><a href="../classes/ranger.html#ranger-subclass-hunter">Ranger Subclass: Hunter</a></li></ul></details></li><li><a href="../classes/rogue.html">Rogue</a><details><summary aria-label="Rogue"></summary><ul><li><a href="../classes/rogue.html#rogue-subclass-thief">Rogue Subclass: Thief</a></li></ul></details></li><li><a href="../classes/sorcerer.html">Sorcerer</a><details><summary aria-label="Sorcerer"></summary><ul><li><a href="../classes/sorcerer.html#metamagic-options">Metamagic Options</a></li><li><a href="../classes/sorcerer.html#sorcerer-spell-list">Sorcerer Spell List</a></li><li><a href="../classes/sorcerer.html#sorcerer-subclass-draconic-sorcery">Sorcerer Subclass: Draconic Sorcery</a></li></ul></details></li><li><a href="../classes/warlock.html">Warlock</a><details><summary aria-label="Warlock"></summary><ul><li><a href="../classes/warlock.html#eldritch-invocation-options">Eldritch Invocation Options</a></li><li><a href="../classes/warlock.html#warlock-spell-list">Warlock Spell List</a></li><li><a href="../classes/warlock.html#warlock-subclass-fiend-patron">Warlock Subclass: Fiend Patron</a></li></ul></details></li><li><a href="../classes/wizard.html">Wizard</a><details><summary aria-label="Wizard"></summary><ul><li><a href="../classes/wizard.html#wizard-spell-list">Wizard Spell List</a></li><li><a href="../classes/wizard.html#wizard-subclass-evoker">Wizard Subclass: Evoker</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../character-origins.html">Character Origins</a><details><summary aria-label="Character Origins"></summary><ul><li><a href="../character-origins.html#character-backgrounds">Character Backgrounds</a><details><summary aria-label="Character Backgrounds"></summary><ul><li><a href="../character-origins.html#acolyte">Acolyte</a></li><li><a href="../character-origins.html#criminal">Criminal</a></li><li><a href="../character-origins.html#sage">Sage</a></li><li><a href="../character-origins.html#soldier">Soldier</a></li></ul></details></li><li><a href="../character-origins.html#character-species">Character Species</a><details><summary aria-label="Character Species"></summary><ul><li><a href="../character-origins.html#dragonborn">Dragonborn</a></li><li><a href="../character-origins.html#dwarf">Dwarf</a></li><li><a href="../character-origins.html#elf">Elf</a></li><li><a href="../character-origins.html#gnome">Gnome</a></li><li><a href="../character-origins.html#goliath">Goliath</a></li><li><a href="../character-origins.html#halfling">Halfling</a></li><li><a href="../character-origins.html#human">Human</a></li><li><a href="../character-origins.html#orc">Orc</a></li><li><a href="../character-origins.html#tiefling">Tiefling</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../feats.html">Feats</a><details><summary aria-label="Feats"></summary><ul><li><a href="../feats.html#feat-descriptions">Feat Descriptions</a><details><summary aria-label="Feat Descriptions"></summary><ul><li><a href="../feats.html#origin-feats">Origin Feats</a></li><li><a href="../feats.html#general-feats">General Feats</a></li><li><a href="../feats.html#fighting-style-feats">Fighting Style Feats</a></li><li><a href="../feats.html#epic-boon-feats">Epic Boon Feats</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../equipment.html">Equipment</a><details><summary aria-label="Equipment"></summary><ul><li><a href="../equipment.html#coins">Coins</a></li><li><a href="../equipment.html#weapons">Weapons</a><details><summary aria-label="Weapons"></summary><ul><li><a href="../equipment.html#properties">Properties</a></li><li><a href="../equipment.html#mastery-properties">Mastery Properties</a></li></ul></details></li><li><a href="../equipment.html#armor">Armor</a></li><li><a href="../equipment.html#tools">Tools</a></li><li><a href="../equipment.html#adventuring-gear">Adventuring Gear</a></li><li><a href="../equipment.html#mounts-and-vehicles">Mounts and Vehicles</a></li><li><a href="../equipment.html#lifestyle-expenses">Lifestyle Expenses</a></li><li><a href="../equipment.html#food-drink-and-lodging">Food, Drink, and Lodging</a></li><li><a href="../equipment.html#hirelings">Hirelings</a></li><li><a href="../equipment.html#spellcasting">Spellcasting</a></li><li><a href="../equipment.html#magic-items">Magic Items</a></li><li><a href="../equipment.html#crafting-nonmagical-items">Crafting Nonmagical Items</a></li><li><a href="../equipment.html#brewing-potions-of-healing">Brewing Potions of Healing</a></li><li><a href="../equipment.html#scribing-spell-scrolls">Scribing Spell Scrolls</a></li></ul></details></li>
+<li class="chapter current"><a href="../spells.html">Spells</a><details open><summary aria-label="Spells"></summary><ul><li><a href="../spells.html#gaining-spells">Gaining Spells</a></li><li><a href="../spells.html#casting-spells">Casting Spells</a></li><li><a href="../spells.html#spell-descriptions">Spell Descriptions</a><details open><summary aria-label="Spell Descriptions"></summary><ul><li><ul class="letters"><li class="browse"><a href="list.html">Browse Spells</a></li><li><a href="a.html">A</a></li><li><a href="b.html">B</a></li><li><a href="c.html" aria-current="page">C</a></li><li><a href="d.html">D</a></li><li><a href="e.html">E</a></li><li><a href="f.html">F</a></li><li><a href="g.html">G</a></li><li><a href="h.html">H</a></li><li><a href="i.html">I</a></li><li><a href="j.html">J</a></li><li><a href="k.html">K</a></li><li><a href="l.html">L</a></li><li><a href="m.html">M</a></li><li><a href="n.html">N</a></li><li><a href="p.html">P</a></li><li><a href="r.html">R</a></li><li><a href="s.html">S</a></li><li><a href="t.html">T</a></li><li><a href="u.html">U</a></li><li><a href="v.html">V</a></li><li><a href="w.html">W</a></li><li><a href="z.html">Z</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../rules-glossary.html">Rules Glossary</a><details><summary aria-label="Rules Glossary"></summary><ul><li><ul class="letters"><li class="browse"><a href="../rules-glossary/list.html">Browse Rules Glossary</a></li><li><a href="../rules-glossary/a.html">A</a></li><li><a href="../rules-glossary/b.html">B</a></li><li><a href="../rules-glossary/c.html">C</a></li><li><a href="../rules-glossary/d.html">D</a></li><li><a href="../rules-glossary/e.html">E</a></li><li><a href="../rules-glossary/f.html">F</a></li><li><a href="../rules-glossary/g.html">G</a></li><li><a href="../rules-glossary/h.html">H</a></li><li><a href="../rules-glossary/i.html">I</a></li><li><a href="../rules-glossary/j.html">J</a></li><li><a href="../rules-glossary/k.html">K</a></li><li><a href="../rules-glossary/l.html">L</a></li><li><a href="../rules-glossary/m.html">M</a></li><li><a href="../rules-glossary/n.html">N</a></li><li><a href="../rules-glossary/o.html">O</a></li><li><a href="../rules-glossary/p.html">P</a></li><li><a href="../rules-glossary/r.html">R</a></li><li><a href="../rules-glossary/s.html">S</a></li><li><a href="../rules-glossary/t.html">T</a></li><li><a href="../rules-glossary/u.html">U</a></li><li><a href="../rules-glossary/v.html">V</a></li><li><a href="../rules-glossary/w.html">W</a></li></ul></li></ul></details></li>
+<li class="chapter"><a href="../gameplay-toolbox.html">Gameplay Toolbox</a><details><summary aria-label="Gameplay Toolbox"></summary><ul><li><a href="../gameplay-toolbox.html#travel-pace">Travel Pace</a></li><li><a href="../gameplay-toolbox.html#creating-a-background">Creating a Background</a></li><li><a href="../gameplay-toolbox.html#curses-and-magical-contagions">Curses and Magical Contagions</a><details><summary aria-label="Curses and Magical Contagions"></summary><ul><li><a href="../gameplay-toolbox.html#curses">Curses</a></li><li><a href="../gameplay-toolbox.html#magical-contagions">Magical Contagions</a></li></ul></details></li><li><a href="../gameplay-toolbox.html#environmental-effects">Environmental Effects</a></li><li><a href="../gameplay-toolbox.html#fear-and-mental-stress">Fear and Mental Stress</a><details><summary aria-label="Fear and Mental Stress"></summary><ul><li><a href="../gameplay-toolbox.html#fear-effects">Fear Effects</a></li><li><a href="../gameplay-toolbox.html#mental-stress-effects">Mental Stress Effects</a></li></ul></details></li><li><a href="../gameplay-toolbox.html#poison">Poison</a></li><li><a href="../gameplay-toolbox.html#traps">Traps</a></li><li><a href="../gameplay-toolbox.html#combat-encounters">Combat Encounters</a></li></ul></details></li>
+<li class="chapter"><a href="../magic-items.html">Magic Items</a><details><summary aria-label="Magic Items"></summary><ul><li><a href="../magic-items.html#magic-item-categories">Magic Item Categories</a></li><li><a href="../magic-items.html#magic-item-rarity">Magic Item Rarity</a></li><li><a href="../magic-items.html#activating-a-magic-item">Activating a Magic Item</a></li><li><a href="../magic-items.html#the-next-dawn">“The Next Dawn”</a></li><li><a href="../magic-items.html#cursed-items">Cursed Items</a></li><li><a href="../magic-items.html#magic-item-resilience">Magic Item Resilience</a></li><li><a href="../magic-items.html#crafting-magic-items">Crafting Magic Items</a></li><li><a href="../magic-items.html#sentient-magic-items">Sentient Magic Items</a></li><li><a href="../magic-items.html#magic-items-a-z">Magic Items A–Z</a><details><summary aria-label="Magic Items A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="../magic-items/list.html">Browse Magic Items</a></li><li><a href="../magic-items/a.html">A</a></li><li><a href="../magic-items/b.html">B</a></li><li><a href="../magic-items/c.html">C</a></li><li><a href="../magic-items/d.html">D</a></li><li><a href="../magic-items/e.html">E</a></li><li><a href="../magic-items/f.html">F</a></li><li><a href="../magic-items/g.html">G</a></li><li><a href="../magic-items/h.html">H</a></li><li><a href="../magic-items/i.html">I</a></li><li><a href="../magic-items/j.html">J</a></li><li><a href="../magic-items/l.html">L</a></li><li><a href="../magic-items/m.html">M</a></li><li><a href="../magic-items/n.html">N</a></li><li><a href="../magic-items/o.html">O</a></li><li><a href="../magic-items/p.html">P</a></li><li><a href="../magic-items/q.html">Q</a></li><li><a href="../magic-items/r.html">R</a></li><li><a href="../magic-items/s.html">S</a></li><li><a href="../magic-items/t.html">T</a></li><li><a href="../magic-items/u.html">U</a></li><li><a href="../magic-items/v.html">V</a></li><li><a href="../magic-items/w.html">W</a></li></ul></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../monsters.html">Monsters</a><details><summary aria-label="Monsters"></summary><ul><li><a href="../monsters.html#stat-block-overview">Stat Block Overview</a></li><li><a href="../monsters.html#parts-of-a-stat-block">Parts of a Stat Block</a></li><li><a href="../monsters.html#running-a-monster">Running a Monster</a></li></ul></details></li>
+<li class="chapter"><a href="../monsters-a-z.html">Monsters A–Z</a><details><summary aria-label="Monsters A–Z"></summary><ul><li><ul class="letters"><li class="browse"><a href="../index-of-stat-blocks.html#source=monsters">Browse Monsters</a></li><li><a href="../monsters-a-z/a.html">A</a></li><li><a href="../monsters-a-z/b.html">B</a></li><li><a href="../monsters-a-z/c.html">C</a></li><li><a href="../monsters-a-z/d.html">D</a></li><li><a href="../monsters-a-z/e.html">E</a></li><li><a href="../monsters-a-z/f.html">F</a></li><li><a href="../monsters-a-z/g.html">G</a></li><li><a href="../monsters-a-z/h.html">H</a></li><li><a href="../monsters-a-z/i.html">I</a></li><li><a href="../monsters-a-z/k.html">K</a></li><li><a href="../monsters-a-z/l.html">L</a></li><li><a href="../monsters-a-z/m.html">M</a></li><li><a href="../monsters-a-z/n.html">N</a></li><li><a href="../monsters-a-z/o.html">O</a></li><li><a href="../monsters-a-z/p.html">P</a></li><li><a href="../monsters-a-z/q.html">Q</a></li><li><a href="../monsters-a-z/r.html">R</a></li><li><a href="../monsters-a-z/s.html">S</a></li><li><a href="../monsters-a-z/t.html">T</a></li><li><a href="../monsters-a-z/u.html">U</a></li><li><a href="../monsters-a-z/v.html">V</a></li><li><a href="../monsters-a-z/w.html">W</a></li><li><a href="../monsters-a-z/x.html">X</a></li><li><a href="../monsters-a-z/z.html">Z</a></li></ul></li><li><a href="../monsters-a-z/a.html#aboleth">Aboleth</a></li><li><a href="../monsters-a-z/a.html#air-elemental">Air Elemental</a></li><li><a href="../monsters-a-z/a.html#animated-objects">Animated Objects</a><details><summary aria-label="Animated Objects"></summary><ul><li><a href="../monsters-a-z/a.html#animated-armor">Animated Armor</a></li><li><a href="../monsters-a-z/a.html#animated-flying-sword">Animated Flying Sword</a></li><li><a href="../monsters-a-z/a.html#animated-rug-of-smothering">Animated Rug of Smothering</a></li></ul></details></li><li><a href="../monsters-a-z/a.html#ankheg">Ankheg</a></li><li><a href="../monsters-a-z/a.html#assassin">Assassin</a></li><li><a href="../monsters-a-z/a.html#awakened-plants">Awakened Plants</a><details><summary aria-label="Awakened Plants"></summary><ul><li><a href="../monsters-a-z/a.html#awakened-shrub">Awakened Shrub</a></li><li><a href="../monsters-a-z/a.html#awakened-tree">Awakened Tree</a></li></ul></details></li><li><a href="../monsters-a-z/a.html#axe-beak">Axe Beak</a></li><li><a href="../monsters-a-z/a.html#azer-sentinel">Azer Sentinel</a></li><li><a href="../monsters-a-z/b.html#balor">Balor</a></li><li><a href="../monsters-a-z/b.html#bandits">Bandits</a><details><summary aria-label="Bandits"></summary><ul><li><a href="../monsters-a-z/b.html#bandit">Bandit</a></li><li><a href="../monsters-a-z/b.html#bandit-captain">Bandit Captain</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#barbed-devil">Barbed Devil</a></li><li><a href="../monsters-a-z/b.html#basilisk">Basilisk</a></li><li><a href="../monsters-a-z/b.html#bearded-devil">Bearded Devil</a></li><li><a href="../monsters-a-z/b.html#behir">Behir</a></li><li><a href="../monsters-a-z/b.html#berserker">Berserker</a></li><li><a href="../monsters-a-z/b.html#black-dragons">Black Dragons</a><details><summary aria-label="Black Dragons"></summary><ul><li><a href="../monsters-a-z/b.html#black-dragon-wyrmling">Black Dragon Wyrmling</a></li><li><a href="../monsters-a-z/b.html#young-black-dragon">Young Black Dragon</a></li><li><a href="../monsters-a-z/b.html#adult-black-dragon">Adult Black Dragon</a></li><li><a href="../monsters-a-z/b.html#ancient-black-dragon">Ancient Black Dragon</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#black-pudding">Black Pudding</a></li><li><a href="../monsters-a-z/b.html#blink-dog">Blink Dog</a></li><li><a href="../monsters-a-z/b.html#blue-dragons">Blue Dragons</a><details><summary aria-label="Blue Dragons"></summary><ul><li><a href="../monsters-a-z/b.html#blue-dragon-wyrmling">Blue Dragon Wyrmling</a></li><li><a href="../monsters-a-z/b.html#young-blue-dragon">Young Blue Dragon</a></li><li><a href="../monsters-a-z/b.html#adult-blue-dragon">Adult Blue Dragon</a></li><li><a href="../monsters-a-z/b.html#ancient-blue-dragon">Ancient Blue Dragon</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#bone-devil">Bone Devil</a></li><li><a href="../monsters-a-z/b.html#brass-dragons">Brass Dragons</a><details><summary aria-label="Brass Dragons"></summary><ul><li><a href="../monsters-a-z/b.html#brass-dragon-wyrmling">Brass Dragon Wyrmling</a></li><li><a href="../monsters-a-z/b.html#young-brass-dragon">Young Brass Dragon</a></li><li><a href="../monsters-a-z/b.html#adult-brass-dragon">Adult Brass Dragon</a></li><li><a href="../monsters-a-z/b.html#ancient-brass-dragon">Ancient Brass Dragon</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#bronze-dragons">Bronze Dragons</a><details><summary aria-label="Bronze Dragons"></summary><ul><li><a href="../monsters-a-z/b.html#bronze-dragon-wyrmling">Bronze Dragon Wyrmling</a></li><li><a href="../monsters-a-z/b.html#young-bronze-dragon">Young Bronze Dragon</a></li><li><a href="../monsters-a-z/b.html#adult-bronze-dragon">Adult Bronze Dragon</a></li><li><a href="../monsters-a-z/b.html#ancient-bronze-dragon">Ancient Bronze Dragon</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#bugbears">Bugbears</a><details><summary aria-label="Bugbears"></summary><ul><li><a href="../monsters-a-z/b.html#bugbear-stalker">Bugbear Stalker</a></li><li><a href="../monsters-a-z/b.html#bugbear-warrior">Bugbear Warrior</a></li></ul></details></li><li><a href="../monsters-a-z/b.html#bulette">Bulette</a></li><li><a href="../monsters-a-z/c.html#centaur-trooper">Centaur Trooper</a></li><li><a href="../monsters-a-z/c.html#chain-devil">Chain Devil</a></li><li><a href="../monsters-a-z/c.html#chimera">Chimera</a></li><li><a href="../monsters-a-z/c.html#chuul">Chuul</a></li><li><a href="../monsters-a-z/c.html#clay-golem">Clay Golem</a></li><li><a href="../monsters-a-z/c.html#cloaker">Cloaker</a></li><li><a href="../monsters-a-z/c.html#cloud-giant">Cloud Giant</a></li><li><a href="../monsters-a-z/c.html#cockatrice">Cockatrice</a></li><li><a href="../monsters-a-z/c.html#commoner">Commoner</a></li><li><a href="../monsters-a-z/c.html#copper-dragons">Copper Dragons</a><details><summary aria-label="Copper Dragons"></summary><ul><li><a href="../monsters-a-z/c.html#copper-dragon-wyrmling">Copper Dragon Wyrmling</a></li><li><a href="../monsters-a-z/c.html#young-copper-dragon">Young Copper Dragon</a></li><li><a href="../monsters-a-z/c.html#adult-copper-dragon">Adult Copper Dragon</a></li><li><a href="../monsters-a-z/c.html#ancient-copper-dragon">Ancient Copper Dragon</a></li></ul></details></li><li><a href="../monsters-a-z/c.html#couatl">Couatl</a></li><li><a href="../monsters-a-z/c.html#swarm-of-crawling-claws">Swarm of Crawling Claws</a></li><li><a href="../monsters-a-z/c.html#cultists">Cultists</a><details><summary aria-label="Cultists"></summary><ul><li><a href="../monsters-a-z/c.html#cultist">Cultist</a></li><li><a href="../monsters-a-z/c.html#cultist-fanatic">Cultist Fanatic</a></li></ul></details></li><li><a href="../monsters-a-z/d.html#darkmantle">Darkmantle</a></li><li><a href="../monsters-a-z/d.html#death-dog">Death Dog</a></li><li><a href="../monsters-a-z/d.html#deva">Deva</a></li><li><a href="../monsters-a-z/d.html#djinni">Djinni</a></li><li><a href="../monsters-a-z/d.html#doppelganger">Doppelganger</a></li><li><a href="../monsters-a-z/d.html#dragon-turtle">Dragon Turtle</a></li><li><a href="../monsters-a-z/d.html#dretch">Dretch</a></li><li><a href="../monsters-a-z/d.html#drider">Drider</a></li><li><a href="../monsters-a-z/d.html#druid">Druid</a></li><li><a href="../monsters-a-z/d.html#dryad">Dryad</a></li><li><a href="../monsters-a-z/e.html#earth-elemental">Earth Elemental</a></li><li><a href="../monsters-a-z/e.html#efreeti">Efreeti</a></li><li><a href="../monsters-a-z/e.html#erinyes">Erinyes</a></li><li><a href="../monsters-a-z/e.html#ettercap">Ettercap</a></li><li><a href="../monsters-a-z/e.html#ettin">Ettin</a></li><li><a href="../monsters-a-z/f.html#fire-elemental">Fire Elemental</a></li><li><a href="../monsters-a-z/f.html#fire-giant">Fire Giant</a></li><li><a href="../monsters-a-z/f.html#flesh-golem">Flesh Golem</a></li><li><a href="../monsters-a-z/f.html#frost-giant">Frost Giant</a></li><li><a href="../monsters-a-z/f.html#fungi">Fungi</a><details><summary aria-label="Fungi"></summary><ul><li><a href="../monsters-a-z/f.html#shrieker-fungus">Shrieker Fungus</a></li><li><a href="../monsters-a-z/f.html#violet-fungus">Violet Fungus</a></li></ul></details></li><li><a href="../monsters-a-z/g.html#gargoyle">Gargoyle</a></li><li><a href="../monsters-a-z/g.html#gelatinous-cube">Gelatinous Cube</a></li><li><a href="../monsters-a-z/g.html#ghast">Ghast</a></li><li><a href="../monsters-a-z/g.html#ghost">Ghost</a></li><li><a href="../monsters-a-z/g.html#ghoul">Ghoul</a></li><li><a href="../monsters-a-z/g.html#gibbering-mouther">Gibbering Mouther</a></li><li><a href="../monsters-a-z/g.html#glabrezu">Glabrezu</a></li><li><a href="../monsters-a-z/g.html#gladiator">Gladiator</a></li><li><a href="../monsters-a-z/g.html#gnoll-warrior">Gnoll Warrior</a></li><li><a href="../monsters-a-z/g.html#goblins">Goblins</a><details><summary aria-label="Goblins"></summary><ul><li><a href="../monsters-a-z/g.html#goblin-minion">Goblin Minion</a></li><li><a href="../monsters-a-z/g.html#goblin-warrior">Goblin Warrior</a></li><li><a href="../monsters-a-z/g.html#goblin-boss">Goblin Boss</a></li></ul></details></li><li><a href="../monsters-a-z/g.html#gold-dragons">Gold Dragons</a><details><summary aria-label="Gold Dragons"></summary><ul><li><a href="../monsters-a-z/g.html#gold-dragon-wyrmling">Gold Dragon Wyrmling</a></li><li><a href="../monsters-a-z/g.html#young-gold-dragon">Young Gold Dragon</a></li><li><a href="../monsters-a-z/g.html#adult-gold-dragon">Adult Gold Dragon</a></li><li><a href="../monsters-a-z/g.html#ancient-gold-dragon">Ancient Gold Dragon</a></li></ul></details></li><li><a href="../monsters-a-z/g.html#gorgon">Gorgon</a></li><li><a href="../monsters-a-z/g.html#gray-ooze">Gray Ooze</a></li><li><a href="../monsters-a-z/g.html#green-dragons">Green Dragons</a><details><summary aria-label="Green Dragons"></summary><ul><li><a href="../monsters-a-z/g.html#green-dragon-wyrmling">Green Dragon Wyrmling</a></li><li><a href="../monsters-a-z/g.html#young-green-dragon">Young Green Dragon</a></li><li><a href="../monsters-a-z/g.html#adult-green-dragon">Adult Green Dragon</a></li><li><a href="../monsters-a-z/g.html#ancient-green-dragon">Ancient Green Dragon</a></li></ul></details></li><li><a href="../monsters-a-z/g.html#green-hag">Green Hag</a></li><li><a href="../monsters-a-z/g.html#grick">Grick</a></li><li><a href="../monsters-a-z/g.html#griffon">Griffon</a></li><li><a href="../monsters-a-z/g.html#grimlock">Grimlock</a></li><li><a href="../monsters-a-z/g.html#guardian-naga">Guardian Naga</a></li><li><a href="../monsters-a-z/g.html#guards">Guards</a><details><summary aria-label="Guards"></summary><ul><li><a href="../monsters-a-z/g.html#guard">Guard</a></li><li><a href="../monsters-a-z/g.html#guard-captain">Guard Captain</a></li></ul></details></li><li><a href="../monsters-a-z/h.html#half-dragon">Half-Dragon</a></li><li><a href="../monsters-a-z/h.html#harpy">Harpy</a></li><li><a href="../monsters-a-z/h.html#hell-hound">Hell Hound</a></li><li><a href="../monsters-a-z/h.html#hezrou">Hezrou</a></li><li><a href="../monsters-a-z/h.html#hill-giant">Hill Giant</a></li><li><a href="../monsters-a-z/h.html#hippogriff">Hippogriff</a></li><li><a href="../monsters-a-z/h.html#hobgoblins">Hobgoblins</a><details><summary aria-label="Hobgoblins"></summary><ul><li><a href="../monsters-a-z/h.html#hobgoblin-warrior">Hobgoblin Warrior</a></li><li><a href="../monsters-a-z/h.html#hobgoblin-captain">Hobgoblin Captain</a></li></ul></details></li><li><a href="../monsters-a-z/h.html#homunculus">Homunculus</a></li><li><a href="../monsters-a-z/h.html#horned-devil">Horned Devil</a></li><li><a href="../monsters-a-z/h.html#hydra">Hydra</a></li><li><a href="../monsters-a-z/i.html#ice-devil">Ice Devil</a></li><li><a href="../monsters-a-z/i.html#imp">Imp</a></li><li><a href="../monsters-a-z/i.html#incubus">Incubus</a></li><li><a href="../monsters-a-z/i.html#invisible-stalker">Invisible Stalker</a></li><li><a href="../monsters-a-z/i.html#iron-golem">Iron Golem</a></li><li><a href="../monsters-a-z/k.html#knight">Knight</a></li><li><a href="../monsters-a-z/k.html#kobold-warrior">Kobold Warrior</a></li><li><a href="../monsters-a-z/k.html#kraken">Kraken</a></li><li><a href="../monsters-a-z/l.html#lamia">Lamia</a></li><li><a href="../monsters-a-z/l.html#lemure">Lemure</a></li><li><a href="../monsters-a-z/l.html#lich">Lich</a></li><li><a href="../monsters-a-z/m.html#mages">Mages</a><details><summary aria-label="Mages"></summary><ul><li><a href="../monsters-a-z/m.html#mage">Mage</a></li><li><a href="../monsters-a-z/m.html#archmage">Archmage</a></li></ul></details></li><li><a href="../monsters-a-z/m.html#magmin">Magmin</a></li><li><a href="../monsters-a-z/m.html#manticore">Manticore</a></li><li><a href="../monsters-a-z/m.html#marilith">Marilith</a></li><li><a href="../monsters-a-z/m.html#medusa">Medusa</a></li><li><a href="../monsters-a-z/m.html#mephits">Mephits</a><details><summary aria-label="Mephits"></summary><ul><li><a href="../monsters-a-z/m.html#dust-mephit">Dust Mephit</a></li><li><a href="../monsters-a-z/m.html#ice-mephit">Ice Mephit</a></li><li><a href="../monsters-a-z/m.html#magma-mephit">Magma Mephit</a></li><li><a href="../monsters-a-z/m.html#steam-mephit">Steam Mephit</a></li></ul></details></li><li><a href="../monsters-a-z/m.html#merfolk-skirmisher">Merfolk Skirmisher</a></li><li><a href="../monsters-a-z/m.html#merrow">Merrow</a></li><li><a href="../monsters-a-z/m.html#mimic">Mimic</a></li><li><a href="../monsters-a-z/m.html#minotaur-of-baphomet">Minotaur of Baphomet</a></li><li><a href="../monsters-a-z/m.html#mummies">Mummies</a><details><summary aria-label="Mummies"></summary><ul><li><a href="../monsters-a-z/m.html#mummy">Mummy</a></li><li><a href="../monsters-a-z/m.html#mummy-lord">Mummy Lord</a></li></ul></details></li><li><a href="../monsters-a-z/n.html#nalfeshnee">Nalfeshnee</a></li><li><a href="../monsters-a-z/n.html#night-hag">Night Hag</a></li><li><a href="../monsters-a-z/n.html#nightmare">Nightmare</a></li><li><a href="../monsters-a-z/n.html#noble">Noble</a></li><li><a href="../monsters-a-z/o.html#ochre-jelly">Ochre Jelly</a></li><li><a href="../monsters-a-z/o.html#ogre">Ogre</a></li><li><a href="../monsters-a-z/o.html#oni">Oni</a></li><li><a href="../monsters-a-z/o.html#otyugh">Otyugh</a></li><li><a href="../monsters-a-z/o.html#owlbear">Owlbear</a></li><li><a href="../monsters-a-z/p.html#pegasus">Pegasus</a></li><li><a href="../monsters-a-z/p.html#phase-spider">Phase Spider</a></li><li><a href="../monsters-a-z/p.html#pirates">Pirates</a><details><summary aria-label="Pirates"></summary><ul><li><a href="../monsters-a-z/p.html#pirate">Pirate</a></li><li><a href="../monsters-a-z/p.html#pirate-captain">Pirate Captain</a></li></ul></details></li><li><a href="../monsters-a-z/p.html#pit-fiend">Pit Fiend</a></li><li><a href="../monsters-a-z/p.html#planetar">Planetar</a></li><li><a href="../monsters-a-z/p.html#priests">Priests</a><details><summary aria-label="Priests"></summary><ul><li><a href="../monsters-a-z/p.html#priest-acolyte">Priest Acolyte</a></li><li><a href="../monsters-a-z/p.html#priest">Priest</a></li></ul></details></li><li><a href="../monsters-a-z/p.html#pseudodragon">Pseudodragon</a></li><li><a href="../monsters-a-z/p.html#purple-worm">Purple Worm</a></li><li><a href="../monsters-a-z/q.html#quasit">Quasit</a></li><li><a href="../monsters-a-z/r.html#rakshasa">Rakshasa</a></li><li><a href="../monsters-a-z/r.html#red-dragons">Red Dragons</a><details><summary aria-label="Red Dragons"></summary><ul><li><a href="../monsters-a-z/r.html#red-dragon-wyrmling">Red Dragon Wyrmling</a></li><li><a href="../monsters-a-z/r.html#young-red-dragon">Young Red Dragon</a></li><li><a href="../monsters-a-z/r.html#adult-red-dragon">Adult Red Dragon</a></li><li><a href="../monsters-a-z/r.html#ancient-red-dragon">Ancient Red Dragon</a></li></ul></details></li><li><a href="../monsters-a-z/r.html#remorhaz">Remorhaz</a></li><li><a href="../monsters-a-z/r.html#roc">Roc</a></li><li><a href="../monsters-a-z/r.html#roper">Roper</a></li><li><a href="../monsters-a-z/r.html#rust-monster">Rust Monster</a></li><li><a href="../monsters-a-z/s.html#sahuagin-warrior">Sahuagin Warrior</a></li><li><a href="../monsters-a-z/s.html#salamander">Salamander</a></li><li><a href="../monsters-a-z/s.html#satyr">Satyr</a></li><li><a href="../monsters-a-z/s.html#scout">Scout</a></li><li><a href="../monsters-a-z/s.html#sea-hag">Sea Hag</a></li><li><a href="../monsters-a-z/s.html#shadow">Shadow</a></li><li><a href="../monsters-a-z/s.html#shambling-mound">Shambling Mound</a></li><li><a href="../monsters-a-z/s.html#shield-guardian">Shield Guardian</a></li><li><a href="../monsters-a-z/s.html#silver-dragons">Silver Dragons</a><details><summary aria-label="Silver Dragons"></summary><ul><li><a href="../monsters-a-z/s.html#silver-dragon-wyrmling">Silver Dragon Wyrmling</a></li><li><a href="../monsters-a-z/s.html#young-silver-dragon">Young Silver Dragon</a></li><li><a href="../monsters-a-z/s.html#adult-silver-dragon">Adult Silver Dragon</a></li><li><a href="../monsters-a-z/s.html#ancient-silver-dragon">Ancient Silver Dragon</a></li></ul></details></li><li><a href="../monsters-a-z/s.html#skeletons">Skeletons</a><details><summary aria-label="Skeletons"></summary><ul><li><a href="../monsters-a-z/s.html#skeleton">Skeleton</a></li><li><a href="../monsters-a-z/s.html#warhorse-skeleton">Warhorse Skeleton</a></li><li><a href="../monsters-a-z/s.html#minotaur-skeleton">Minotaur Skeleton</a></li></ul></details></li><li><a href="../monsters-a-z/s.html#solar">Solar</a></li><li><a href="../monsters-a-z/s.html#specter">Specter</a></li><li><a href="../monsters-a-z/s.html#sphinxes">Sphinxes</a><details><summary aria-label="Sphinxes"></summary><ul><li><a href="../monsters-a-z/s.html#sphinx-of-wonder">Sphinx of Wonder</a></li><li><a href="../monsters-a-z/s.html#sphinx-of-lore">Sphinx of Lore</a></li><li><a href="../monsters-a-z/s.html#sphinx-of-valor">Sphinx of Valor</a></li></ul></details></li><li><a href="../monsters-a-z/s.html#spirit-naga">Spirit Naga</a></li><li><a href="../monsters-a-z/s.html#sprite">Sprite</a></li><li><a href="../monsters-a-z/s.html#spy">Spy</a></li><li><a href="../monsters-a-z/s.html#stirge">Stirge</a></li><li><a href="../monsters-a-z/s.html#stone-giant">Stone Giant</a></li><li><a href="../monsters-a-z/s.html#stone-golem">Stone Golem</a></li><li><a href="../monsters-a-z/s.html#storm-giant">Storm Giant</a></li><li><a href="../monsters-a-z/s.html#succubus">Succubus</a></li><li><a href="../monsters-a-z/t.html#tarrasque">Tarrasque</a></li><li><a href="../monsters-a-z/t.html#toughs">Toughs</a><details><summary aria-label="Toughs"></summary><ul><li><a href="../monsters-a-z/t.html#tough">Tough</a></li><li><a href="../monsters-a-z/t.html#tough-boss">Tough Boss</a></li></ul></details></li><li><a href="../monsters-a-z/t.html#treant">Treant</a></li><li><a href="../monsters-a-z/t.html#troll">Troll</a></li><li><a href="../monsters-a-z/t.html#troll-limb">Troll Limb</a></li><li><a href="../monsters-a-z/u.html#unicorn">Unicorn</a></li><li><a href="../monsters-a-z/v.html#vampires">Vampires</a><details><summary aria-label="Vampires"></summary><ul><li><a href="../monsters-a-z/v.html#vampire-familiar">Vampire Familiar</a></li><li><a href="../monsters-a-z/v.html#vampire-spawn">Vampire Spawn</a></li><li><a href="../monsters-a-z/v.html#vampire">Vampire</a></li></ul></details></li><li><a href="../monsters-a-z/v.html#vrock">Vrock</a></li><li><a href="../monsters-a-z/w.html#warriors">Warriors</a></li><li><a href="../monsters-a-z/w.html#warrior-infantry">Warrior Infantry</a></li><li><a href="../monsters-a-z/w.html#warrior-veteran">Warrior Veteran</a></li><li><a href="../monsters-a-z/w.html#water-elemental">Water Elemental</a></li><li><a href="../monsters-a-z/w.html#werebear">Werebear</a></li><li><a href="../monsters-a-z/w.html#wereboar">Wereboar</a></li><li><a href="../monsters-a-z/w.html#wererat">Wererat</a></li><li><a href="../monsters-a-z/w.html#weretiger">Weretiger</a></li><li><a href="../monsters-a-z/w.html#werewolf">Werewolf</a></li><li><a href="../monsters-a-z/w.html#white-dragons">White Dragons</a><details><summary aria-label="White Dragons"></summary><ul><li><a href="../monsters-a-z/w.html#white-dragon-wyrmling">White Dragon Wyrmling</a></li><li><a href="../monsters-a-z/w.html#young-white-dragon">Young White Dragon</a></li><li><a href="../monsters-a-z/w.html#adult-white-dragon">Adult White Dragon</a></li><li><a href="../monsters-a-z/w.html#ancient-white-dragon">Ancient White Dragon</a></li></ul></details></li><li><a href="../monsters-a-z/w.html#wight">Wight</a></li><li><a href="../monsters-a-z/w.html#will-o-wisp">Will-o’-Wisp</a></li><li><a href="../monsters-a-z/w.html#winter-wolf">Winter Wolf</a></li><li><a href="../monsters-a-z/w.html#worg">Worg</a></li><li><a href="../monsters-a-z/w.html#wraith">Wraith</a></li><li><a href="../monsters-a-z/w.html#wyvern">Wyvern</a></li><li><a href="../monsters-a-z/x.html#xorn">Xorn</a></li><li><a href="../monsters-a-z/z.html#zombies">Zombies</a><details><summary aria-label="Zombies"></summary><ul><li><a href="../monsters-a-z/z.html#zombie">Zombie</a></li><li><a href="../monsters-a-z/z.html#ogre-zombie">Ogre Zombie</a></li></ul></details></li></ul></details></li>
+<li class="chapter"><a href="../animals.html">Animals</a><details><summary aria-label="Animals"></summary><ul><li><ul class="letters"><li class="browse"><a href="../index-of-stat-blocks.html#source=animals">Browse Animals</a></li><li><a href="../animals/a.html">A</a></li><li><a href="../animals/b.html">B</a></li><li><a href="../animals/c.html">C</a></li><li><a href="../animals/d.html">D</a></li><li><a href="../animals/e.html">E</a></li><li><a href="../animals/f.html">F</a></li><li><a href="../animals/g.html">G</a></li><li><a href="../animals/h.html">H</a></li><li><a href="../animals/j.html">J</a></li><li><a href="../animals/k.html">K</a></li><li><a href="../animals/l.html">L</a></li><li><a href="../animals/m.html">M</a></li><li><a href="../animals/o.html">O</a></li><li><a href="../animals/p.html">P</a></li><li><a href="../animals/r.html">R</a></li><li><a href="../animals/s.html">S</a></li><li><a href="../animals/t.html">T</a></li><li><a href="../animals/v.html">V</a></li><li><a href="../animals/w.html">W</a></li></ul></li><li><a href="../animals/a.html#allosaurus">Allosaurus</a></li><li><a href="../animals/a.html#ankylosaurus">Ankylosaurus</a></li><li><a href="../animals/a.html#ape">Ape</a></li><li><a href="../animals/a.html#archelon">Archelon</a></li><li><a href="../animals/b.html#baboon">Baboon</a></li><li><a href="../animals/b.html#badger">Badger</a></li><li><a href="../animals/b.html#bat">Bat</a></li><li><a href="../animals/b.html#black-bear">Black Bear</a></li><li><a href="../animals/b.html#blood-hawk">Blood Hawk</a></li><li><a href="../animals/b.html#boar">Boar</a></li><li><a href="../animals/b.html#brown-bear">Brown Bear</a></li><li><a href="../animals/c.html#camel">Camel</a></li><li><a href="../animals/c.html#cat">Cat</a></li><li><a href="../animals/c.html#constrictor-snake">Constrictor Snake</a></li><li><a href="../animals/c.html#crab">Crab</a></li><li><a href="../animals/c.html#crocodile">Crocodile</a></li><li><a href="../animals/d.html#deer">Deer</a></li><li><a href="../animals/d.html#dire-wolf">Dire Wolf</a></li><li><a href="../animals/d.html#draft-horse">Draft Horse</a></li><li><a href="../animals/e.html#eagle">Eagle</a></li><li><a href="../animals/e.html#elephant">Elephant</a></li><li><a href="../animals/e.html#elk">Elk</a></li><li><a href="../animals/f.html#flying-snake">Flying Snake</a></li><li><a href="../animals/f.html#frog">Frog</a></li><li><a href="../animals/g.html#giant-ape">Giant Ape</a></li><li><a href="../animals/g.html#giant-badger">Giant Badger</a></li><li><a href="../animals/g.html#giant-bat">Giant Bat</a></li><li><a href="../animals/g.html#giant-boar">Giant Boar</a></li><li><a href="../animals/g.html#giant-centipede">Giant Centipede</a></li><li><a href="../animals/g.html#giant-constrictor-snake">Giant Constrictor Snake</a></li><li><a href="../animals/g.html#giant-crab">Giant Crab</a></li><li><a href="../animals/g.html#giant-crocodile">Giant Crocodile</a></li><li><a href="../animals/g.html#giant-eagle">Giant Eagle</a></li><li><a href="../animals/g.html#giant-elk">Giant Elk</a></li><li><a href="../animals/g.html#giant-fire-beetle">Giant Fire Beetle</a></li><li><a href="../animals/g.html#giant-frog">Giant Frog</a></li><li><a href="../animals/g.html#giant-goat">Giant Goat</a></li><li><a href="../animals/g.html#giant-hyena">Giant Hyena</a></li><li><a href="../animals/g.html#giant-lizard">Giant Lizard</a></li><li><a href="../animals/g.html#giant-octopus">Giant Octopus</a></li><li><a href="../animals/g.html#giant-owl">Giant Owl</a></li><li><a href="../animals/g.html#giant-rat">Giant Rat</a></li><li><a href="../animals/g.html#giant-scorpion">Giant Scorpion</a></li><li><a href="../animals/g.html#giant-seahorse">Giant Seahorse</a></li><li><a href="../animals/g.html#giant-shark">Giant Shark</a></li><li><a href="../animals/g.html#giant-spider">Giant Spider</a></li><li><a href="../animals/g.html#giant-toad">Giant Toad</a></li><li><a href="../animals/g.html#giant-venomous-snake">Giant Venomous Snake</a></li><li><a href="../animals/g.html#giant-vulture">Giant Vulture</a></li><li><a href="../animals/g.html#giant-wasp">Giant Wasp</a></li><li><a href="../animals/g.html#giant-weasel">Giant Weasel</a></li><li><a href="../animals/g.html#giant-wolf-spider">Giant Wolf Spider</a></li><li><a href="../animals/g.html#goat">Goat</a></li><li><a href="../animals/h.html#hawk">Hawk</a></li><li><a href="../animals/h.html#hippopotamus">Hippopotamus</a></li><li><a href="../animals/h.html#hunter-shark">Hunter Shark</a></li><li><a href="../animals/h.html#hyena">Hyena</a></li><li><a href="../animals/j.html#jackal">Jackal</a></li><li><a href="../animals/k.html#killer-whale">Killer Whale</a></li><li><a href="../animals/l.html#lion">Lion</a></li><li><a href="../animals/l.html#lizard">Lizard</a></li><li><a href="../animals/m.html#mammoth">Mammoth</a></li><li><a href="../animals/m.html#mastiff">Mastiff</a></li><li><a href="../animals/m.html#mule">Mule</a></li><li><a href="../animals/o.html#octopus">Octopus</a></li><li><a href="../animals/o.html#owl">Owl</a></li><li><a href="../animals/p.html#panther">Panther</a></li><li><a href="../animals/p.html#piranha">Piranha</a></li><li><a href="../animals/p.html#plesiosaurus">Plesiosaurus</a></li><li><a href="../animals/p.html#polar-bear">Polar Bear</a></li><li><a href="../animals/p.html#pony">Pony</a></li><li><a href="../animals/p.html#pteranodon">Pteranodon</a></li><li><a href="../animals/r.html#rat">Rat</a></li><li><a href="../animals/r.html#raven">Raven</a></li><li><a href="../animals/r.html#reef-shark">Reef Shark</a></li><li><a href="../animals/r.html#rhinoceros">Rhinoceros</a></li><li><a href="../animals/r.html#riding-horse">Riding Horse</a></li><li><a href="../animals/s.html#saber-toothed-tiger">Saber-Toothed Tiger</a></li><li><a href="../animals/s.html#scorpion">Scorpion</a></li><li><a href="../animals/s.html#seahorse">Seahorse</a></li><li><a href="../animals/s.html#spider">Spider</a></li><li><a href="../animals/s.html#swarm-of-bats">Swarm of Bats</a></li><li><a href="../animals/s.html#swarm-of-insects">Swarm of Insects</a></li><li><a href="../animals/s.html#swarm-of-piranhas">Swarm of Piranhas</a></li><li><a href="../animals/s.html#swarm-of-rats">Swarm of Rats</a></li><li><a href="../animals/s.html#swarm-of-ravens">Swarm of Ravens</a></li><li><a href="../animals/s.html#swarm-of-venomous-snakes">Swarm of Venomous Snakes</a></li><li><a href="../animals/t.html#tiger">Tiger</a></li><li><a href="../animals/t.html#triceratops">Triceratops</a></li><li><a href="../animals/t.html#tyrannosaurus-rex">Tyrannosaurus Rex</a></li><li><a href="../animals/v.html#venomous-snake">Venomous Snake</a></li><li><a href="../animals/v.html#vulture">Vulture</a></li><li><a href="../animals/w.html#warhorse">Warhorse</a></li><li><a href="../animals/w.html#weasel">Weasel</a></li><li><a href="../animals/w.html#wolf">Wolf</a></li></ul></details></li>
+<li class="chapter"><a href="../index-of-stat-blocks.html">Index of Stat Blocks</a></li>
+</ul>
+</nav>
+<div class="scrim"></div>
+<main id="main" class="main">
+<article class="doc">
+<p class="eyebrow"><a href="../spells.html">Spells</a></p>
+<h1 class="chapter" id="c">Spells: C</h1>
+<details class="toc-inline">
+<summary>On This Page</summary>
+<ul>
+<li class="lvl-0"><a href="#call-lightning">Call Lightning</a></li>
+<li class="lvl-0"><a href="#calm-emotions">Calm Emotions</a></li>
+<li class="lvl-0"><a href="#chain-lightning">Chain Lightning</a></li>
+<li class="lvl-0"><a href="#charm-monster">Charm Monster</a></li>
+<li class="lvl-0"><a href="#charm-person">Charm Person</a></li>
+<li class="lvl-0"><a href="#chill-touch">Chill Touch</a></li>
+<li class="lvl-0"><a href="#chromatic-orb">Chromatic Orb</a></li>
+<li class="lvl-0"><a href="#circle-of-death">Circle of Death</a></li>
+<li class="lvl-0"><a href="#clairvoyance">Clairvoyance</a></li>
+<li class="lvl-0"><a href="#clone">Clone</a></li>
+<li class="lvl-0"><a href="#cloudkill">Cloudkill</a></li>
+<li class="lvl-0"><a href="#color-spray">Color Spray</a></li>
+<li class="lvl-0"><a href="#command">Command</a></li>
+<li class="lvl-0"><a href="#commune">Commune</a></li>
+<li class="lvl-0"><a href="#commune-with-nature">Commune with Nature</a></li>
+<li class="lvl-0"><a href="#comprehend-languages">Comprehend Languages</a></li>
+<li class="lvl-0"><a href="#compulsion">Compulsion</a></li>
+<li class="lvl-0"><a href="#cone-of-cold">Cone of Cold</a></li>
+<li class="lvl-0"><a href="#confusion">Confusion</a></li>
+<li class="lvl-0"><a href="#conjure-animals">Conjure Animals</a></li>
+<li class="lvl-0"><a href="#conjure-celestial">Conjure Celestial</a></li>
+<li class="lvl-0"><a href="#conjure-elemental">Conjure Elemental</a></li>
+<li class="lvl-0"><a href="#conjure-fey">Conjure Fey</a></li>
+<li class="lvl-0"><a href="#conjure-minor-elementals">Conjure Minor Elementals</a></li>
+<li class="lvl-0"><a href="#conjure-woodland-beings">Conjure Woodland Beings</a></li>
+<li class="lvl-0"><a href="#contact-other-plane">Contact Other Plane</a></li>
+<li class="lvl-0"><a href="#contagion">Contagion</a></li>
+<li class="lvl-0"><a href="#contingency">Contingency</a></li>
+<li class="lvl-0"><a href="#continual-flame">Continual Flame</a></li>
+<li class="lvl-0"><a href="#control-water">Control Water</a></li>
+<li class="lvl-0"><a href="#control-weather">Control Weather</a></li>
+<li class="lvl-0"><a href="#counterspell">Counterspell</a></li>
+<li class="lvl-0"><a href="#create-food-and-water">Create Food and Water</a></li>
+<li class="lvl-0"><a href="#create-or-destroy-water">Create or Destroy Water</a></li>
+<li class="lvl-0"><a href="#create-undead">Create Undead</a></li>
+<li class="lvl-0"><a href="#creation">Creation</a></li>
+<li class="lvl-0"><a href="#cure-wounds">Cure Wounds</a></li>
+</ul>
+</details>
+<section class="spell">
+<h4 id="call-lightning">Call Lightning<a class="anchor" href="#call-lightning" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p114-b019">Level 3 Conjuration (Druid)</p>
+<p class="spell-prop" id="p114-b020"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p114-b021"><strong>Range:</strong> 120 feet</p>
+<p class="spell-prop" id="p114-b022"><strong>Components:</strong> V, S</p>
+<p class="spell-prop" id="p114-b023"><strong>Duration:</strong> Concentration, up to 10 minutes</p>
+<p id="p114-b024">A storm cloud appears at a point within range that you can see above yourself. It takes the shape of a Cylinder that is 10 feet tall with a 60-foot radius.</p>
+<p id="p114-b025">When you cast the spell, choose a point you can see under the cloud. A lightning bolt shoots from the cloud to that point. Each creature within 5 feet of that point makes a Dexterity saving throw, taking 3d10 Lightning damage on a failed save or half as much damage on a successful one.</p>
+<p id="p114-b026">Until the spell ends, you can take a Magic action to call down lightning in that way again, targeting the same point or a different one.</p>
+<p id="p114-b027">If you’re outdoors in a storm when you cast this spell, the spell gives you control over that storm instead of creating a new one. Under such conditions, the spell’s damage increases by 1d10.</p>
+<p id="p114-b028"><strong><em>Using a Higher-Level Spell Slot.</em></strong> The damage increases by 1d10 for each spell slot level above 3.</p>
+</section>
+<section class="spell">
+<h4 id="calm-emotions">Calm Emotions<a class="anchor" href="#calm-emotions" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p114-b030">Level 2 Enchantment (Bard, Cleric)</p>
+<p class="spell-prop" id="p114-b031"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p114-b032"><strong>Range:</strong> 60 feet</p>
+<p class="spell-prop" id="p114-b033"><strong>Components:</strong> V, S</p>
+<p class="spell-prop" id="p114-b034"><strong>Duration:</strong> Concentration, up to 1 minute</p>
+<p id="p114-b035">Each Humanoid in a 20-foot-radius Sphere centered on a point you choose within range must succeed on a Charisma saving throw or be affected by one of the following effects (choose for each creature):</p>
+<ul class="bullets">
+<li id="p114-b036">The creature has Immunity to the Charmed and Frightened conditions until the spell ends. If the creature was already Charmed or Frightened, those conditions are suppressed for the duration.</li>
+<li id="p114-b037">The creature becomes Indifferent about creatures of your choice that it’s Hostile toward. This indifference ends if the target takes damage or witnesses its allies taking damage. When the spell ends, the creature’s attitude returns to normal.</li>
+</ul>
+</section>
+<section class="spell">
+<h4 id="chain-lightning">Chain Lightning<a class="anchor" href="#chain-lightning" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p114-b039">Level 6 Evocation (Sorcerer, Wizard)</p>
+<p class="spell-prop" id="p114-b040"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p114-b041"><strong>Range:</strong> 150 feet</p>
+<p class="spell-prop" id="p114-b042"><strong>Components:</strong> V, S, M (three silver pins)</p>
+<p class="spell-prop" id="p114-b043"><strong>Duration:</strong> Instantaneous</p>
+<p id="p114-b044">You launch a lightning bolt toward a target you can see within range. Three bolts then leap from that target to as many as three other targets of your choice, each of which must be within 30 feet of the first target. A target can be a creature or an object and can be targeted by only one of the bolts.</p>
+<p id="p114-b045">Each target makes a Dexterity saving throw, taking 10d8 Lightning damage on a failed save or half as much damage on a successful one.</p>
+<p id="p114-b046"><strong><em>Using a Higher-Level Spell Slot.</em></strong> One additional bolt leaps from the first target to another target for each spell slot level above 6.</p>
+</section>
+<section class="spell">
+<h4 id="charm-monster">Charm Monster<a class="anchor" href="#charm-monster" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p114-b048">Level 4 Enchantment (Bard, Druid, Sorcerer, Warlock, Wizard)</p>
+<p class="spell-prop" id="p114-b049"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p114-b050"><strong>Range:</strong> 30 feet</p>
+<p class="spell-prop" id="p114-b051"><strong>Components:</strong> V, S</p>
+<p class="spell-prop" id="p114-b052"><strong>Duration:</strong> 1 hour</p>
+<p id="p115-b001">One creature you can see within range makes a Wisdom saving throw. It does so with Advantage if you or your allies are fighting it. On a failed save, the target has the Charmed condition until the spell ends or until you or your allies damage it. The Charmed creature is Friendly to you. When the spell ends, the target knows it was Charmed by you.</p>
+<p id="p115-b002"><strong><em>Using a Higher-Level Spell Slot.</em></strong> You can target one additional creature for each spell slot level above 4.</p>
+</section>
+<section class="spell">
+<h4 id="charm-person">Charm Person<a class="anchor" href="#charm-person" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p115-b004">Level 1 Enchantment (Bard, Druid, Sorcerer, Warlock, Wizard)</p>
+<p class="spell-prop" id="p115-b005"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p115-b006"><strong>Range:</strong> 30 feet</p>
+<p class="spell-prop" id="p115-b007"><strong>Components:</strong> V, S</p>
+<p class="spell-prop" id="p115-b008"><strong>Duration:</strong> 1 hour</p>
+<p id="p115-b009">One Humanoid you can see within range makes a Wisdom saving throw. It does so with Advantage if you or your allies are fighting it. On a failed save, the target has the Charmed condition until the spell ends or until you or your allies damage it. The Charmed creature is Friendly to you. When the spell ends, the target knows it was Charmed by you.</p>
+<p id="p115-b010"><strong><em>Using a Higher-Level Spell Slot.</em></strong> You can target one additional creature for each spell slot level above 1.</p>
+</section>
+<section class="spell">
+<h4 id="chill-touch">Chill Touch<a class="anchor" href="#chill-touch" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p115-b012">Necromancy Cantrip (Sorcerer, Warlock, Wizard)</p>
+<p class="spell-prop" id="p115-b013"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p115-b014"><strong>Range:</strong> Touch</p>
+<p class="spell-prop" id="p115-b015"><strong>Components:</strong> V, S</p>
+<p class="spell-prop" id="p115-b016"><strong>Duration:</strong> Instantaneous</p>
+<p id="p115-b017">Channeling the chill of the grave, make a melee spell attack against a target within reach. On a hit, the target takes 1d10 Necrotic damage, and it can’t regain Hit Points until the end of your next turn.</p>
+<p id="p115-b018"><strong><em>Cantrip Upgrade.</em></strong> The damage increases by 1d10 when you reach levels 5 (2d10), 11 (3d10), and 17 (4d10).</p>
+</section>
+<section class="spell">
+<h4 id="chromatic-orb">Chromatic Orb<a class="anchor" href="#chromatic-orb" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p115-b020">Level 1 Evocation (Sorcerer, Wizard)</p>
+<p class="spell-prop" id="p115-b021"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p115-b022"><strong>Range:</strong> 90 feet</p>
+<p class="spell-prop" id="p115-b023"><strong>Components:</strong> V, S, M (a diamond worth 50+ GP)</p>
+<p class="spell-prop" id="p115-b024"><strong>Duration:</strong> Instantaneous</p>
+<p id="p115-b025">You hurl an orb of energy at a target within range. Choose Acid, Cold, Fire, Lightning, Poison, or Thunder for the type of orb you create, and then make a ranged spell attack against the target. On a hit, the target takes 3d8 damage of the chosen type.</p>
+<p id="p115-b026">If you roll the same number on two or more of the d8s, the orb leaps to a different target of your choice within 30 feet of the target. Make an attack roll against the new target, and make a new damage roll. The orb can’t leap again unless you cast the spell with a level 2+ spell slot.</p>
+<p id="p115-b027"><strong><em>Using a Higher-Level Spell Slot.</em></strong> The damage increases by 1d8 for each spell slot level above 1. The orb can leap a maximum number of times equal to the level of the slot expended, and a creature can be targeted only once by each casting of this spell.</p>
+</section>
+<section class="spell">
+<h4 id="circle-of-death">Circle of Death<a class="anchor" href="#circle-of-death" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p115-b029">Level 6 Necromancy (Sorcerer, Warlock, Wizard)</p>
+<p class="spell-prop" id="p115-b030"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p115-b031"><strong>Range:</strong> 150 feet</p>
+<p class="spell-prop" id="p115-b032"><strong>Components:</strong> V, S, M (the powder of a crushed black pearl worth 500+ GP)</p>
+<p class="spell-prop" id="p115-b033"><strong>Duration:</strong> Instantaneous</p>
+<p id="p115-b034">Negative energy ripples out in a 60-foot-radius Sphere from a point you choose within range. Each creature in that area makes a Constitution saving throw, taking 8d8 Necrotic damage on a failed save or half as much damage on a successful one.</p>
+<p id="p115-b035"><strong><em>Using a Higher-Level Spell Slot.</em></strong> The damage increases by 2d8 for each spell slot level above 6.</p>
+</section>
+<section class="spell">
+<h4 id="clairvoyance">Clairvoyance<a class="anchor" href="#clairvoyance" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p115-b037">Level 3 Divination (Bard, Cleric, Sorcerer, Wizard)</p>
+<p class="spell-prop" id="p115-b038"><strong>Casting Time:</strong> 10 minutes</p>
+<p class="spell-prop" id="p115-b039"><strong>Range:</strong> 1 mile</p>
+<p class="spell-prop" id="p115-b040"><strong>Components:</strong> V, S, M (a focus worth 100+ GP, either a jeweled horn for hearing or a glass eye for seeing)</p>
+<p class="spell-prop" id="p115-b041"><strong>Duration:</strong> Concentration, up to 10 minutes</p>
+<p id="p115-b042">You create an Invisible sensor within range in a location familiar to you (a place you have visited or seen before) or in an obvious location that is unfamiliar to you (such as behind a door, around a corner, or in a grove of trees). The intangible, invulnerable sensor remains in place for the duration.</p>
+<p id="p115-b043">When you cast the spell, choose seeing or hearing. You can use the chosen sense through the sensor as if you were in its space. As a Bonus Action, you can switch between seeing and hearing.</p>
+<p id="p115-b044">A creature that sees the sensor (such as a creature benefiting from <em>See Invisibility</em> or Truesight) sees a luminous orb about the size of your fist.</p>
+</section>
+<section class="spell">
+<h4 id="clone">Clone<a class="anchor" href="#clone" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p115-b046">Level 8 Necromancy (Wizard)</p>
+<p class="spell-prop" id="p115-b047"><strong>Casting Time:</strong> 1 hour</p>
+<p class="spell-prop" id="p115-b048"><strong>Range:</strong> Touch</p>
+<p class="spell-prop" id="p115-b049"><strong>Components:</strong> V, S, M (a diamond worth 1,000+ GP, which the spell consumes, and a sealable vessel worth 2,000+ GP that is large enough to hold the creature being cloned)</p>
+<p class="spell-prop" id="p115-b050"><strong>Duration:</strong> Instantaneous</p>
+<p id="p116-b001">You touch a creature or at least 1 cubic inch of its flesh. An inert duplicate of that creature forms inside the vessel used in the spell’s casting and finishes growing after 120 days; you choose whether the finished clone is the same age as the creature or younger. The clone remains inert and endures indefinitely while its vessel remains undisturbed.</p>
+<p id="p116-b002">If the original creature dies after the clone finishes forming, the creature’s soul transfers to the clone if the soul is free and willing to return. The clone is physically identical to the original and has the same personality, memories, and abilities, but none of the original’s equipment. The creature’s original remains, if any, become inert and can’t be revived, since the creature’s soul is elsewhere.</p>
+</section>
+<section class="spell">
+<h4 id="cloudkill">Cloudkill<a class="anchor" href="#cloudkill" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p116-b004">Level 5 Conjuration (Sorcerer, Wizard)</p>
+<p class="spell-prop" id="p116-b005"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p116-b006"><strong>Range:</strong> 120 feet</p>
+<p class="spell-prop" id="p116-b007"><strong>Components:</strong> V, S</p>
+<p class="spell-prop" id="p116-b008"><strong>Duration:</strong> Concentration, up to 10 minutes</p>
+<p id="p116-b009">You create a 20-foot-radius Sphere of yellow-green fog centered on a point within range. The fog lasts for the duration or until strong wind (such as the one created by <em>Gust of Wind</em>) disperses it, ending the spell. Its area is Heavily Obscured.</p>
+<p id="p116-b010">Each creature in the Sphere makes a Constitution saving throw, taking 5d8 Poison damage on a failed save or half as much damage on a successful one. A creature must also make this save when the Sphere moves into its space and when it enters the Sphere or ends its turn there. A creature makes this save only once per turn.</p>
+<p id="p116-b011">The Sphere moves 10 feet away from you at the start of each of your turns.</p>
+<p id="p116-b012"><strong><em>Using a Higher-Level Spell Slot.</em></strong> The damage increases by 1d8 for each spell slot level above 5.</p>
+</section>
+<section class="spell">
+<h4 id="color-spray">Color Spray<a class="anchor" href="#color-spray" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p116-b014">Level 1 Illusion (Bard, Sorcerer, Wizard)</p>
+<p class="spell-prop" id="p116-b015"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p116-b016"><strong>Range:</strong> Self</p>
+<p class="spell-prop" id="p116-b017"><strong>Components:</strong> V, S, M (a pinch of colorful sand)</p>
+<p class="spell-prop" id="p116-b018"><strong>Duration:</strong> Instantaneous</p>
+<p id="p116-b019">You launch a dazzling array of flashing, colorful light. Each creature in a 15-foot Cone originating from you must succeed on a Constitution saving throw or have the Blinded condition until the end of your next turn.</p>
+</section>
+<section class="spell">
+<h4 id="command">Command<a class="anchor" href="#command" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p116-b021">Level 1 Enchantment (Bard, Cleric, Paladin)</p>
+<p class="spell-prop" id="p116-b022"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p116-b023"><strong>Range:</strong> 60 feet</p>
+<p class="spell-prop" id="p116-b024"><strong>Components:</strong> V</p>
+<p class="spell-prop" id="p116-b025"><strong>Duration:</strong> Instantaneous</p>
+<p id="p116-b026">You speak a one-word command to a creature you can see within range. The target must succeed on a Wisdom saving throw or follow the command on its next turn. Choose the command from these options:</p>
+<p class="hang" id="p116-b027"><strong>Approach.</strong> The target moves toward you by the shortest and most direct route, ending its turn if it moves within 5 feet of you.</p>
+<p class="hang" id="p116-b028"><strong>Drop.</strong> The target drops whatever it is holding and then ends its turn.</p>
+<p class="hang" id="p116-b029"><strong>Flee.</strong> The target spends its turn moving away from you by the fastest available means.</p>
+<p class="hang" id="p116-b030"><strong>Grovel.</strong> The target has the Prone condition and then ends its turn.</p>
+<p class="hang" id="p116-b031"><strong>Halt.</strong> On its turn, the target doesn’t move and takes no action or Bonus Action.</p>
+<p id="p116-b032"><strong><em>Using a Higher-Level Spell Slot.</em></strong> You can affect one additional creature for each spell slot level above 1.</p>
+</section>
+<section class="spell">
+<h4 id="commune">Commune<a class="anchor" href="#commune" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p116-b034">Level 5 Divination (Cleric)</p>
+<p class="spell-prop" id="p116-b035"><strong>Casting Time:</strong> 1 minute or Ritual</p>
+<p class="spell-prop" id="p116-b036"><strong>Range:</strong> Self</p>
+<p class="spell-prop" id="p116-b037"><strong>Components:</strong> V, S, M (incense)</p>
+<p class="spell-prop" id="p116-b038"><strong>Duration:</strong> 1 minute</p>
+<p id="p116-b039">You contact a deity or a divine proxy and ask up to three questions that can be answered with yes or no. You must ask your questions before the spell ends. You receive a correct answer for each question.</p>
+<p id="p116-b040">Divine beings aren’t necessarily omniscient, so you might receive “unclear” as an answer if a question pertains to information that lies beyond the deity’s knowledge. In a case where a one-word answer could be misleading or contrary to the deity’s interests, the GM might offer a short phrase as an answer instead.</p>
+<p id="p116-b041">If you cast the spell more than once before finishing a Long Rest, there is a cumulative 25 percent chance for each casting after the first that you get no answer.</p>
+</section>
+<section class="spell">
+<h4 id="commune-with-nature">Commune with Nature<a class="anchor" href="#commune-with-nature" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p116-b043">Level 5 Divination (Druid, Ranger)</p>
+<p class="spell-prop" id="p116-b044"><strong>Casting Time:</strong> 1 minute or Ritual</p>
+<p class="spell-prop" id="p116-b045"><strong>Range:</strong> Self</p>
+<p class="spell-prop" id="p116-b046"><strong>Components:</strong> V, S</p>
+<p class="spell-prop" id="p116-b047"><strong>Duration:</strong> Instantaneous</p>
+<p id="p116-b048">You commune with nature spirits and gain knowledge of the surrounding area. In the outdoors, the spell gives you knowledge of the area within 3 miles of you. In caves and other natural underground settings, the radius is limited to 300 feet. The spell doesn’t function where nature has been replaced by construction, such as in castles and settlements.</p>
+<p id="p117-b001">Choose three of the following facts; you learn those facts as they pertain to the spell’s area:</p>
+<ul class="bullets">
+<li id="p117-b002">Locations of settlements</li>
+<li id="p117-b003">Locations of portals to other planes of existence</li>
+<li id="p117-b004">Location of one Challenge Rating 10+ creature (GM’s choice) that is a Celestial, an Elemental, a Fey, a Fiend, or an Undead</li>
+<li id="p117-b005">The most prevalent kind of plant, mineral, or Beast (you choose which to learn)</li>
+<li id="p117-b006">Locations of bodies of water</li>
+</ul>
+<p id="p117-b007">For example, you could determine the location of a powerful monster in the area, the locations of bodies of water, and the locations of any towns.</p>
+</section>
+<section class="spell">
+<h4 id="comprehend-languages">Comprehend Languages<a class="anchor" href="#comprehend-languages" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p117-b009">Level 1 Divination (Bard, Sorcerer, Warlock, Wizard)</p>
+<p class="spell-prop" id="p117-b010"><strong>Casting Time:</strong> Action or Ritual</p>
+<p class="spell-prop" id="p117-b011"><strong>Range:</strong> Self</p>
+<p class="spell-prop" id="p117-b012"><strong>Components:</strong> V, S, M (a pinch of soot and salt)</p>
+<p class="spell-prop" id="p117-b013"><strong>Duration:</strong> 1 hour</p>
+<p id="p117-b014">For the duration, you understand the literal meaning of any language that you hear or see signed. You also understand any written language that you see, but you must be touching the surface on which the words are written. It takes about 1 minute to read one page of text. This spell doesn’t decode symbols or secret messages.</p>
+</section>
+<section class="spell">
+<h4 id="compulsion">Compulsion<a class="anchor" href="#compulsion" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p117-b016">Level 4 Enchantment (Bard)</p>
+<p class="spell-prop" id="p117-b017"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p117-b018"><strong>Range:</strong> 30 feet</p>
+<p class="spell-prop" id="p117-b019"><strong>Components:</strong> V, S</p>
+<p class="spell-prop" id="p117-b020"><strong>Duration:</strong> Concentration, up to 1 minute</p>
+<p id="p117-b021">Each creature of your choice that you can see within range must succeed on a Wisdom saving throw or have the Charmed condition until the spell ends.</p>
+<p id="p117-b022">For the duration, you can take a Bonus Action to designate a direction that is horizontal to you. Each Charmed target must use as much of its movement as possible to move in that direction on its next turn, taking the safest route. After moving in this way, a target repeats the save, ending the spell on itself on a success.</p>
+</section>
+<section class="spell">
+<h4 id="cone-of-cold">Cone of Cold<a class="anchor" href="#cone-of-cold" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p117-b024">Level 5 Evocation (Druid, Sorcerer, Wizard)</p>
+<p class="spell-prop" id="p117-b025"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p117-b026"><strong>Range:</strong> Self</p>
+<p class="spell-prop" id="p117-b027"><strong>Components:</strong> V, S, M (a small crystal or glass cone)</p>
+<p class="spell-prop" id="p117-b028"><strong>Duration:</strong> Instantaneous</p>
+<p id="p117-b029">You unleash a blast of cold air. Each creature in a 60-foot Cone originating from you makes a Constitution saving throw, taking 8d8 Cold damage on a failed save or half as much damage on a successful one. A creature killed by this spell becomes a frozen statue until it thaws.</p>
+<p id="p117-b030"><strong><em>Using a Higher-Level Spell Slot.</em></strong> The damage increases by 1d8 for each spell slot level above 5.</p>
+</section>
+<section class="spell">
+<h4 id="confusion">Confusion<a class="anchor" href="#confusion" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p117-b032">Level 4 Enchantment (Bard, Druid, Sorcerer, Wizard)</p>
+<p class="spell-prop" id="p117-b033"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p117-b034"><strong>Range:</strong> 90 feet</p>
+<p class="spell-prop" id="p117-b035"><strong>Components:</strong> V, S, M (three nut shells)</p>
+<p class="spell-prop" id="p117-b036"><strong>Duration:</strong> Concentration, up to 1 minute</p>
+<p id="p117-b037">Each creature in a 10-foot-radius Sphere centered on a point you choose within range must succeed on a Wisdom saving throw, or that target can’t take Bonus Actions or Reactions and must roll 1d10 at the start of each of its turns to determine its behavior for that turn, consulting the table below.</p>
+<div class="t-wrap">
+<table class="t" id="p117-b038">
+<thead>
+<tr><th scope="col" class="c" id="p117-b038.r1c1">1d10</th><th scope="col" class="w" id="p117-b038.r1c2">Behavior for the Turn</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p117-b038.r2c1">1</td><td class="w" id="p117-b038.r2c2">The target doesn’t take an action, and it uses all its movement to move. Roll 1d4 for the direction: 1, north; 2, east; 3, south; or 4, west.</td></tr>
+<tr><td class="c" id="p117-b038.r3c1">2–6</td><td class="w" id="p117-b038.r3c2">The target doesn’t move or take actions.</td></tr>
+<tr><td class="c" id="p117-b038.r4c1">7–8</td><td class="w" id="p117-b038.r4c2">The target doesn’t move, and it takes the Attack action to make one melee attack against a random creature within reach. If none are within reach, the target takes no action.</td></tr>
+<tr><td class="c" id="p117-b038.r5c1">9–10</td><td class="w" id="p117-b038.r5c2">The target chooses its behavior.</td></tr>
+</tbody>
+</table>
+</div>
+<p id="p117-b039">At the end of each of its turns, an affected target repeats the save, ending the spell on itself on a success.</p>
+<p id="p117-b040"><strong><em>Using a Higher-Level Spell Slot.</em></strong> The Sphere’s radius increases by 5 feet for each spell slot level above 4.</p>
+</section>
+<section class="spell">
+<h4 id="conjure-animals">Conjure Animals<a class="anchor" href="#conjure-animals" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p117-b042">Level 3 Conjuration (Druid, Ranger)</p>
+<p class="spell-prop" id="p117-b043"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p117-b044"><strong>Range:</strong> 60 feet</p>
+<p class="spell-prop" id="p117-b045"><strong>Components:</strong> V, S</p>
+<p class="spell-prop" id="p117-b046"><strong>Duration:</strong> Concentration, up to 10 minutes</p>
+<p id="p117-b047">You conjure nature spirits that appear as a Large pack of spectral, intangible animals in an unoccupied space you can see within range. The pack lasts for the duration, and you choose the spirits’ animal form, such as wolves, serpents, or birds.</p>
+<p id="p117-b048">You have Advantage on Strength saving throws while you’re within 5 feet of the pack, and when you move on your turn, you can also move the pack up to 30 feet to an unoccupied space you can see.</p>
+<p id="p117-b049">Whenever the pack moves within 10 feet of a creature you can see and whenever a creature you can see enters a space within 10 feet of the pack or ends its turn there, you can force that creature to make a Dexterity saving throw. On a failed save, the creature takes 3d10 Slashing damage. A creature makes this save only once per turn.</p>
+<p id="p118-b001"><strong><em>Using a Higher-Level Spell Slot.</em></strong> The damage increases by 1d10 for each spell slot level above 3.</p>
+</section>
+<section class="spell">
+<h4 id="conjure-celestial">Conjure Celestial<a class="anchor" href="#conjure-celestial" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p118-b003">Level 7 Conjuration (Cleric)</p>
+<p class="spell-prop" id="p118-b004"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p118-b005"><strong>Range:</strong> 90 feet</p>
+<p class="spell-prop" id="p118-b006"><strong>Components:</strong> V, S</p>
+<p class="spell-prop" id="p118-b007"><strong>Duration:</strong> Concentration, up to 10 minutes</p>
+<p id="p118-b008">You conjure a spirit from the Upper Planes, which manifests as a pillar of light in a 10-foot-radius, 40-foot-high Cylinder centered on a point within range. For each creature you can see in the Cylinder, choose which of these lights shines on it:</p>
+<p class="hang" id="p118-b009"><strong>Healing Light.</strong> The target regains Hit Points equal to 4d12 plus your spellcasting ability modifier.</p>
+<p class="hang" id="p118-b010"><strong>Searing Light.</strong> The target makes a Dexterity saving throw, taking 6d12 Radiant damage on a failed save or half as much damage on a successful one.</p>
+<p id="p118-b011">Until the spell ends, Bright Light fills the Cylinder, and when you move on your turn, you can also move the Cylinder up to 30 feet.</p>
+<p id="p118-b012">Whenever the Cylinder moves into the space of a creature you can see and whenever a creature you can see enters the Cylinder or ends its turn there, you can bathe it in one of the lights. A creature can be affected by this spell only once per turn.</p>
+<p id="p118-b013"><strong><em>Using a Higher-Level Spell Slot.</em></strong> The healing and damage increase by 1d12 for each spell slot level above 7.</p>
+</section>
+<section class="spell">
+<h4 id="conjure-elemental">Conjure Elemental<a class="anchor" href="#conjure-elemental" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p118-b015">Level 5 Conjuration (Druid, Wizard)</p>
+<p class="spell-prop" id="p118-b016"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p118-b017"><strong>Range:</strong> 60 feet</p>
+<p class="spell-prop" id="p118-b018"><strong>Components:</strong> V, S</p>
+<p class="spell-prop" id="p118-b019"><strong>Duration:</strong> Concentration, up to 10 minutes</p>
+<p id="p118-b020">You conjure a Large, intangible spirit from the Elemental Planes that appears in an unoccupied space within range. Choose the spirit’s element, which determines its damage type: air (Lightning), earth (Thunder), fire (Fire), or water (Cold). The spirit lasts for the duration.</p>
+<p id="p118-b021">Whenever a creature you can see enters the spirit’s space or starts its turn within 5 feet of the spirit, you can force that creature to make a Dexterity saving throw if the spirit has no creature Restrained. On failed save, the target takes 8d8 damage of the spirit’s type, and the target has the Restrained condition until the spell ends. At the start of each of its turns, the Restrained target repeats the save. On a failed save, the target takes 4d8 damage of the spirit’s type. On a successful save, the target isn’t Restrained by the spirit.</p>
+<p id="p118-b022"><strong><em>Using a Higher-Level Spell Slot.</em></strong> The damage increases by 1d8 for each spell slot level above 5.</p>
+</section>
+<section class="spell">
+<h4 id="conjure-fey">Conjure Fey<a class="anchor" href="#conjure-fey" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p118-b024">Level 6 Conjuration (Druid)</p>
+<p class="spell-prop" id="p118-b025"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p118-b026"><strong>Range:</strong> 60 feet</p>
+<p class="spell-prop" id="p118-b027"><strong>Components:</strong> V, S</p>
+<p class="spell-prop" id="p118-b028"><strong>Duration:</strong> Concentration, up to 10 minutes</p>
+<p id="p118-b029">You conjure a Medium spirit from the Feywild in an unoccupied space you can see within range. The spirit lasts for the duration, and it looks like a Fey creature of your choice. When the spirit appears, you can make one melee spell attack against a creature within 5 feet of it. On a hit, the target takes Psychic damage equal to 3d12 plus your spellcasting ability modifier, and the target has the Frightened condition until the start of your next turn, with both you and the spirit as the source of the fear.</p>
+<p id="p118-b030">As a Bonus Action on your later turns, you can teleport the spirit to an unoccupied space you can see within 30 feet of the space it left and make the attack against a creature within 5 feet of it.</p>
+<p id="p118-b031"><strong><em>Using a Higher-Level Spell Slot.</em></strong> The damage increases by 1d12 for each spell slot level above 6.</p>
+</section>
+<section class="spell">
+<h4 id="conjure-minor-elementals">Conjure Minor Elementals<a class="anchor" href="#conjure-minor-elementals" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p118-b033">Level 4 Conjuration (Druid, Wizard)</p>
+<p class="spell-prop" id="p118-b034"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p118-b035"><strong>Range:</strong> Self</p>
+<p class="spell-prop" id="p118-b036"><strong>Components:</strong> V, S</p>
+<p class="spell-prop" id="p118-b037"><strong>Duration:</strong> Concentration, up to 10 minutes</p>
+<p id="p118-b038">You conjure spirits from the Elemental Planes that flit around you in a 15-foot Emanation for the duration. Until the spell ends, any attack you make deals an extra 2d8 damage when you hit a creature in the Emanation. This damage is Acid, Cold, Fire, or Lightning (your choice when you make the attack).</p>
+<p id="p118-b039">In addition, the ground in the Emanation is Difficult Terrain for your enemies.</p>
+<p id="p118-b040"><strong><em>Using a Higher-Level Spell Slot.</em></strong> The damage increases by 1d8 for each spell slot level above 4.</p>
+</section>
+<section class="spell">
+<h4 id="conjure-woodland-beings">Conjure Woodland Beings<a class="anchor" href="#conjure-woodland-beings" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p118-b042">Level 4 Conjuration (Druid, Ranger)</p>
+<p class="spell-prop" id="p118-b043"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p118-b044"><strong>Range:</strong> Self</p>
+<p class="spell-prop" id="p118-b045"><strong>Components:</strong> V, S</p>
+<p class="spell-prop" id="p118-b046"><strong>Duration:</strong> Concentration, up to 10 minutes</p>
+<p id="p118-b047">You conjure nature spirits that flit around you in a 10-foot Emanation for the duration. Whenever the Emanation enters the space of a creature you can see and whenever a creature you can see enters the Emanation or ends its turn there, you can force that creature to make a Wisdom saving throw. The creature takes 5d8 Force damage on a failed save or half as much damage on a successful one. A creature makes this save only once per turn.</p>
+<p id="p119-b001">In addition, you can take the Disengage action as a Bonus Action for the spell’s duration.</p>
+<p id="p119-b002"><strong><em>Using a Higher-Level Spell Slot.</em></strong> The damage increases by 1d8 for each spell slot level above 4.</p>
+</section>
+<section class="spell">
+<h4 id="contact-other-plane">Contact Other Plane<a class="anchor" href="#contact-other-plane" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p119-b004">Level 5 Divination (Warlock, Wizard)</p>
+<p class="spell-prop" id="p119-b005"><strong>Casting Time:</strong> 1 minute or Ritual</p>
+<p class="spell-prop" id="p119-b006"><strong>Range:</strong> Self</p>
+<p class="spell-prop" id="p119-b007"><strong>Components:</strong> V</p>
+<p class="spell-prop" id="p119-b008"><strong>Duration:</strong> 1 minute</p>
+<p id="p119-b009">You mentally contact a demigod, the spirit of a long-dead sage, or some other knowledgeable entity from another plane. Contacting this otherworldly intelligence can break your mind. When you cast this spell, make a DC 15 Intelligence saving throw. On a successful save, you can ask the entity up to five questions. You must ask your questions before the spell ends. The GM answers each question with one word, such as “yes,” “no,” “maybe,” “never,” “irrelevant,” or “unclear” (if the entity doesn’t know the answer to the question). If a one-word answer would be misleading, the GM might instead offer a short phrase as an answer.</p>
+<p id="p119-b010">On a failed save, you take 6d6 Psychic damage and have the Incapacitated condition until you finish a Long Rest. A <em>Greater Restoration</em> spell cast on you ends this effect.</p>
+</section>
+<section class="spell">
+<h4 id="contagion">Contagion<a class="anchor" href="#contagion" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p119-b012">Level 5 Necromancy (Cleric, Druid)</p>
+<p class="spell-prop" id="p119-b013"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p119-b014"><strong>Range:</strong> Touch</p>
+<p class="spell-prop" id="p119-b015"><strong>Component:</strong> V, S</p>
+<p class="spell-prop" id="p119-b016"><strong>Duration:</strong> 7 days</p>
+<p id="p119-b017">Your touch inflicts a magical contagion. The target must succeed on a Constitution saving throw or take 11d8 Necrotic damage and have the Poisoned condition. Also, choose one ability when you cast the spell. While Poisoned, the target has Disadvantage on saving throws made with the chosen ability.</p>
+<p id="p119-b018">The target must repeat the saving throw at the end of each of its turns until it gets three successes or failures. If the target succeeds on three of these saves, the spell ends on the target. If the target fails three of the saves, the spell lasts for 7 days on it.</p>
+<p id="p119-b019">Whenever the Poisoned target receives an effect that would end the Poisoned condition, the target must succeed on a Constitution saving throw, or the Poisoned condition doesn’t end on it.</p>
+</section>
+<section class="spell">
+<h4 id="contingency">Contingency<a class="anchor" href="#contingency" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p119-b021">Level 6 Abjuration (Wizard)</p>
+<p class="spell-prop" id="p119-b022"><strong>Casting Time:</strong> 10 minutes</p>
+<p class="spell-prop" id="p119-b023"><strong>Range:</strong> Self</p>
+<p class="spell-prop" id="p119-b024"><strong>Components:</strong> V, S, M (a gem-encrusted statuette of yourself worth 1,500+ GP)</p>
+<p class="spell-prop" id="p119-b025"><strong>Duration:</strong> 10 days</p>
+<p id="p119-b026">Choose a spell of level 5 or lower that you can cast, that has a casting time of an action, and that can target you. You cast that spell—called the contingent spell—as part of casting <em>Contingency</em>, expending spell slots for both, but the contingent spell doesn’t come into effect. Instead, it takes effect when a certain trigger occurs. You describe that trigger when you cast the two spells. For example, a <em>Contingency</em> cast with <em>Water Breathing</em> might stipulate that <em>Water Breathing</em> comes into effect when you are engulfed in water or a similar liquid.</p>
+<p id="p119-b027">The contingent spell takes effect immediately after the trigger occurs for the first time, whether or not you want it to, and then <em>Contingency</em> ends.</p>
+<p id="p119-b028">The contingent spell takes effect only on you, even if it can normally target others. You can use only one <em>Contingency</em> spell at a time. If you cast this spell again, the effect of another <em>Contingency</em> spell on you ends. Also, <em>Contingency</em> ends on you if its material component is ever not on your person.</p>
+</section>
+<section class="spell">
+<h4 id="continual-flame">Continual Flame<a class="anchor" href="#continual-flame" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p119-b030">Level 2 Evocation (Cleric, Druid, Wizard)</p>
+<p class="spell-prop" id="p119-b031"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p119-b032"><strong>Range:</strong> Touch</p>
+<p class="spell-prop" id="p119-b033"><strong>Components:</strong> V, S, M (ruby dust worth 50+ GP, which the spell consumes)</p>
+<p class="spell-prop" id="p119-b034"><strong>Duration:</strong> Until dispelled</p>
+<p id="p119-b035">A flame springs from an object that you touch. The effect casts Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. It looks like a regular flame, but it creates no heat and consumes no fuel. The flame can be covered or hidden but not smothered or quenched.</p>
+</section>
+<section class="spell">
+<h4 id="control-water">Control Water<a class="anchor" href="#control-water" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p119-b037">Level 4 Transmutation (Cleric, Druid, Wizard)</p>
+<p class="spell-prop" id="p119-b038"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p119-b039"><strong>Range:</strong> 300 feet</p>
+<p class="spell-prop" id="p119-b040"><strong>Components:</strong> V, S, M (a mixture of water and dust)</p>
+<p class="spell-prop" id="p119-b041"><strong>Duration:</strong> Concentration, up to 10 minutes</p>
+<p id="p119-b042">Until the spell ends, you control any water inside an area you choose that is a Cube up to 100 feet on a side, using one of the following effects. As a Magic action on your later turns, you can repeat the same effect or choose a different one.</p>
+<p id="p119-b043"><strong><em>Flood.</em></strong> You cause the water level of all standing water in the area to rise by as much as 20 feet. If you choose an area in a large body of water, you instead create a 20-foot tall wave that travels from one side of the area to the other and then crashes. Any Huge or smaller vehicles in the wave’s path are carried with it to the other side. Any Huge or smaller vehicles struck by the wave have a 25 percent chance of capsizing.</p>
+<p id="p120-b001">The water level remains elevated until the spell ends or you choose a different effect. If this effect produced a wave, the wave repeats on the start of your next turn while the flood effect lasts.</p>
+<p id="p120-b002"><strong><em>Part Water.</em></strong> You part water in the area and create a trench. The trench extends across the spell’s area, and the separated water forms a wall to either side. The trench remains until the spell ends or you choose a different effect. The water then slowly fills in the trench over the course of the next round until the normal water level is restored.</p>
+<p id="p120-b003"><strong><em>Redirect Flow.</em></strong> You cause flowing water in the area to move in a direction you choose, even if the water has to flow over obstacles, up walls, or in other unlikely directions. The water in the area moves as you direct it, but once it moves beyond the spell’s area, it resumes its flow based on the terrain. The water continues to move in the direction you chose until the spell ends or you choose a different effect.</p>
+<p id="p120-b004"><strong><em>Whirlpool.</em></strong> You cause a whirlpool to form in the center of the area, which must be at least 50 feet square and 25 feet deep. The whirlpool lasts until you choose a different effect or the spell ends. The whirlpool is 5 feet wide at the base, up to 50 feet wide at the top, and 25 feet tall. Any creature in the water and within 25 feet of the whirlpool is pulled 10 feet toward it. When a creature enters the whirlpool for the first time on a turn or ends its turn there, it makes a Strength saving throw. On a failed save, the creature takes 2d8 Bludgeoning damage. On a successful save, the creature takes half as much damage. A creature can swim away from the whirlpool only if it first takes an action to pull away and succeeds on a Strength (Athletics) check against your spell save DC.</p>
+</section>
+<section class="spell">
+<h4 id="control-weather">Control Weather<a class="anchor" href="#control-weather" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p120-b006">Level 8 Transmutation (Cleric, Druid, Wizard)</p>
+<p class="spell-prop" id="p120-b007"><strong>Casting Time:</strong> 10 minutes</p>
+<p class="spell-prop" id="p120-b008"><strong>Range:</strong> Self</p>
+<p class="spell-prop" id="p120-b009"><strong>Components:</strong> V, S, M (burning incense)</p>
+<p class="spell-prop" id="p120-b010"><strong>Duration:</strong> Concentration, up to 8 hours</p>
+<p id="p120-b011">You take control of the weather within 5 miles of you for the duration. You must be outdoors to cast this spell, and it ends early if you go indoors.</p>
+<p id="p120-b012">When you cast the spell, you change the current weather conditions, which are determined by the GM. You can change precipitation, temperature, and wind. It takes 1d4 × 10 minutes for the new conditions to take effect. Once they do so, you can change the conditions again. When the spell ends, the weather gradually returns to normal.</p>
+<p id="p120-b013">When you change the weather conditions, find a current condition on the following tables and change its stage by one, up or down. When changing the wind, you can change its direction.</p>
+<div class="t-wrap">
+<table class="t" id="p120-b015">
+<caption id="p120-b014">Precipitation</caption>
+<thead>
+<tr><th scope="col" class="c" id="p120-b015.r1c1">Stage</th><th scope="col" class="w" id="p120-b015.r1c2">Condition</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p120-b015.r2c1">1</td><td class="w" id="p120-b015.r2c2">Clear</td></tr>
+<tr><td class="c" id="p120-b015.r3c1">2</td><td class="w" id="p120-b015.r3c2">Light clouds</td></tr>
+<tr><td class="c" id="p120-b015.r4c1">3</td><td class="w" id="p120-b015.r4c2">Overcast or ground fog</td></tr>
+<tr><td class="c" id="p120-b015.r5c1">4</td><td class="w" id="p120-b015.r5c2">Rain, hail, or snow</td></tr>
+<tr><td class="c" id="p120-b015.r6c1">5</td><td class="w" id="p120-b015.r6c2">Torrential rain, driving hail, or blizzard</td></tr>
+</tbody>
+</table>
+</div>
+<div class="t-wrap">
+<table class="t" id="p120-b017">
+<caption id="p120-b016">Temperature</caption>
+<thead>
+<tr><th scope="col" class="c" id="p120-b017.r1c1">Stage</th><th scope="col" id="p120-b017.r1c2">Condition</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p120-b017.r2c1">1</td><td id="p120-b017.r2c2">Heat wave</td></tr>
+<tr><td class="c" id="p120-b017.r3c1">2</td><td id="p120-b017.r3c2">Hot</td></tr>
+<tr><td class="c" id="p120-b017.r4c1">3</td><td id="p120-b017.r4c2">Warm</td></tr>
+<tr><td class="c" id="p120-b017.r5c1">4</td><td id="p120-b017.r5c2">Cool</td></tr>
+<tr><td class="c" id="p120-b017.r6c1">5</td><td id="p120-b017.r6c2">Cold</td></tr>
+<tr><td class="c" id="p120-b017.r7c1">6</td><td id="p120-b017.r7c2">Freezing</td></tr>
+</tbody>
+</table>
+</div>
+<div class="t-wrap">
+<table class="t" id="p120-b019">
+<caption id="p120-b018">Wind</caption>
+<thead>
+<tr><th scope="col" class="c" id="p120-b019.r1c1">Stage</th><th scope="col" id="p120-b019.r1c2">Condition</th></tr>
+</thead>
+<tbody>
+<tr><td class="c" id="p120-b019.r2c1">1</td><td id="p120-b019.r2c2">Calm</td></tr>
+<tr><td class="c" id="p120-b019.r3c1">2</td><td id="p120-b019.r3c2">Moderate wind</td></tr>
+<tr><td class="c" id="p120-b019.r4c1">3</td><td id="p120-b019.r4c2">Strong wind</td></tr>
+<tr><td class="c" id="p120-b019.r5c1">4</td><td id="p120-b019.r5c2">Gale</td></tr>
+<tr><td class="c" id="p120-b019.r6c1">5</td><td id="p120-b019.r6c2">Storm</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="spell">
+<h4 id="counterspell">Counterspell<a class="anchor" href="#counterspell" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p120-b021">Level 3 Abjuration (Sorcerer, Warlock, Wizard)</p>
+<p class="spell-prop" id="p120-b022"><strong>Casting Time:</strong> Reaction, which you take when you see a creature within 60 feet of yourself casting a spell with Verbal, Somatic, or Material components</p>
+<p class="spell-prop" id="p120-b023"><strong>Range:</strong> 60 feet</p>
+<p class="spell-prop" id="p120-b024"><strong>Components:</strong> S</p>
+<p class="spell-prop" id="p120-b025"><strong>Duration:</strong> Instantaneous</p>
+<p id="p120-b026">You attempt to interrupt a creature in the process of casting a spell. The creature makes a Constitution saving throw. On a failed save, the spell dissipates with no effect, and the action, Bonus Action, or Reaction used to cast it is wasted. If that spell was cast with a spell slot, the slot isn’t expended.</p>
+</section>
+<section class="spell">
+<h4 id="create-food-and-water">Create Food and Water<a class="anchor" href="#create-food-and-water" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p120-b028">Level 3 Conjuration (Cleric, Paladin)</p>
+<p class="spell-prop" id="p120-b029"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p120-b030"><strong>Range:</strong> 30 feet</p>
+<p class="spell-prop" id="p120-b031"><strong>Components:</strong> V, S</p>
+<p class="spell-prop" id="p120-b032"><strong>Duration:</strong> Instantaneous</p>
+<p id="p120-b033">You create 45 pounds of food and 30 gallons of fresh water on the ground or in containers within range—both useful in fending off the hazards of malnutrition and dehydration. The food is bland but nourishing and looks like a food of your choice, and the water is clean. The food spoils after 24 hours if uneaten.</p>
+</section>
+<section class="spell">
+<h4 id="create-or-destroy-water">Create or Destroy Water<a class="anchor" href="#create-or-destroy-water" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p121-b002">Level 1 Transmutation (Cleric, Druid)</p>
+<p class="spell-prop" id="p121-b003"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p121-b004"><strong>Range:</strong> 30 feet</p>
+<p class="spell-prop" id="p121-b005"><strong>Components:</strong> V, S, M (a mix of water and sand)</p>
+<p class="spell-prop" id="p121-b006"><strong>Duration:</strong> Instantaneous</p>
+<p id="p121-b007">You do one of the following:</p>
+<p class="hang" id="p121-b008"><strong>Create Water.</strong> You create up to 10 gallons of clean water within range in an open container. Alternatively, the water falls as rain in a 30-foot Cube within range, extinguishing exposed flames there.</p>
+<p class="hang" id="p121-b009"><strong>Destroy Water.</strong> You destroy up to 10 gallons of water in an open container within range. Alternatively, you destroy fog in a 30-foot Cube within range.</p>
+<p id="p121-b010"><strong><em>Using a Higher-Level Spell Slot.</em></strong> You create or destroy 10 additional gallons of water, or the size of the Cube increases by 5 feet, for each spell slot level above 1.</p>
+</section>
+<section class="spell">
+<h4 id="create-undead">Create Undead<a class="anchor" href="#create-undead" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p121-b012">Level 6 Necromancy (Cleric, Warlock, Wizard)</p>
+<p class="spell-prop" id="p121-b013"><strong>Casting Time:</strong> 1 minute</p>
+<p class="spell-prop" id="p121-b014"><strong>Range:</strong> 10 feet</p>
+<p class="spell-prop" id="p121-b015"><strong>Components:</strong> V, S, M (one 150+ GP black onyx stone for each corpse)</p>
+<p class="spell-prop" id="p121-b016"><strong>Duration:</strong> Instantaneous</p>
+<p id="p121-b017">You can cast this spell only at night. Choose up to three corpses of Medium or Small Humanoids within range. Each one becomes a <strong>Ghoul</strong> under your control (see “<a href="../monsters.html">Monsters</a>” for its stat block).</p>
+<p id="p121-b018">As a Bonus Action on each of your turns, you can mentally command any creature you animated with this spell if the creature is within 120 feet of you (if you control multiple creatures, you can command any of them at the same time, issuing the same command to them). You decide what action the creature will take and where it will move on its next turn, or you can issue a general command, such as to guard a particular place. If you issue no commands, the creature takes the Dodge action and moves only to avoid harm. Once given an order, the creature continues to follow the order until its task is complete.</p>
+<p id="p121-b019">The creature is under your control for 24 hours, after which it stops obeying any command you’ve given it. To maintain control of the creature for another 24 hours, you must cast this spell on the creature before the current 24-hour period ends. This use of the spell reasserts your control over up to three creatures you have animated with this spell rather than animating new ones.</p>
+<p id="p121-b020"><strong><em>Using a Higher-Level Spell Slot.</em></strong> If you use a level 7 spell slot, you can animate or reassert control over four <strong>Ghouls</strong>. If you use a level 8 spell slot, you can animate or reassert control over five <strong>Ghouls</strong> or two <strong>Ghasts</strong> or <strong>Wights</strong>. If you use a level 9 spell slot, you can animate or reassert control over six <strong>Ghouls</strong>, three <strong>Ghasts</strong> or <strong>Wights</strong>, or two <strong>Mummies</strong>. See “<a href="../monsters.html">Monsters</a>” for these stat blocks.</p>
+</section>
+<section class="spell">
+<h4 id="creation">Creation<a class="anchor" href="#creation" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p121-b022">Level 5 Illusion (Sorcerer, Wizard)</p>
+<p class="spell-prop" id="p121-b023"><strong>Casting Time:</strong> 1 minute</p>
+<p class="spell-prop" id="p121-b024"><strong>Range:</strong> 30 feet</p>
+<p class="spell-prop" id="p121-b025"><strong>Components:</strong> V, S, M (a paintbrush)</p>
+<p class="spell-prop" id="p121-b026"><strong>Duration:</strong> Special</p>
+<p id="p121-b027">You pull wisps of shadow material from the Shadowfell to create an object within range. It is either an object of vegetable matter (soft goods, rope, wood, and the like) or mineral matter (stone, crystal, metal, and the like). The object must be no larger than a 5-foot Cube, and the object must be of a form and material that you have seen.</p>
+<p id="p121-b028">The spell’s duration depends on the object’s material, as shown in the Materials table. If the object is composed of multiple materials, use the shortest duration. Using any object created by this spell as another spell’s Material component causes the other spell to fail.</p>
+<div class="t-wrap">
+<table class="t" id="p121-b030">
+<caption id="p121-b029">Materials</caption>
+<thead>
+<tr><th scope="col" id="p121-b030.r1c1">Material</th><th scope="col" id="p121-b030.r1c2">Duration</th></tr>
+</thead>
+<tbody>
+<tr><td id="p121-b030.r2c1">Vegetable matter</td><td id="p121-b030.r2c2">24 hours</td></tr>
+<tr><td id="p121-b030.r3c1">Stone or crystal</td><td id="p121-b030.r3c2">12 hours</td></tr>
+<tr><td id="p121-b030.r4c1">Precious metals</td><td id="p121-b030.r4c2">1 hour</td></tr>
+<tr><td id="p121-b030.r5c1">Gems</td><td id="p121-b030.r5c2">10 minutes</td></tr>
+<tr><td id="p121-b030.r6c1">Adamantine or mithral</td><td id="p121-b030.r6c2">1 minute</td></tr>
+</tbody>
+</table>
+</div>
+<p id="p121-b031"><strong><em>Using a Higher-Level Spell Slot.</em></strong> The Cube increases by 5 feet for each spell slot level above 5.</p>
+</section>
+<section class="spell">
+<h4 id="cure-wounds">Cure Wounds<a class="anchor" href="#cure-wounds" aria-label="Link to this section">#</a></h4>
+<p class="spell-meta" id="p121-b033">Level 1 Abjuration (Bard, Cleric, Druid, Paladin, Ranger)</p>
+<p class="spell-prop" id="p121-b034"><strong>Casting Time:</strong> Action</p>
+<p class="spell-prop" id="p121-b035"><strong>Range:</strong> Touch</p>
+<p class="spell-prop" id="p121-b036"><strong>Components:</strong> V, S</p>
+<p class="spell-prop" id="p121-b037"><strong>Duration:</strong> Instantaneous</p>
+<p id="p121-b038">A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier.</p>
+<p id="p121-b039"><strong><em>Using a Higher-Level Spell Slot.</em></strong> The healing increases by 2d8 for each spell slot level above 1.</p>
+</section>
+</article>
+<nav class="pager" aria-label="Pages"><a class="prev" href="b.html" rel="prev"><span class="pager-label">Previous</span><span class="pager-title">Spells: B</span></a><a class="next" href="d.html" rel="next"><span class="pager-label">Next</span><span class="pager-title">Spells: D</span></a></nav>
+<footer class="site-footer"><p><span>This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd">https://www.dndbeyond.com/srd</a>. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</span> <span class="modification-notice">This site renders the SRD 5.2.1 original English text as a web document. The wording of the original is unchanged; the printed layout (page numbers, columns, footers) has been reorganized for the web. This site is an unofficial community project.</span> <a href="../legal-information.html">Legal Information</a> · <a href="../legal-information.html#font-licenses">Font Licenses</a></p></footer>
+</main>
+<aside class="toc" aria-label="On This Page">
+<p class="toc-title">On This Page</p>
+<ul>
+<li class="lvl-0"><a href="#call-lightning">Call Lightning</a></li>
+<li class="lvl-0"><a href="#calm-emotions">Calm Emotions</a></li>
+<li class="lvl-0"><a href="#chain-lightning">Chain Lightning</a></li>
+<li class="lvl-0"><a href="#charm-monster">Charm Monster</a></li>
+<li class="lvl-0"><a href="#charm-person">Charm Person</a></li>
+<li class="lvl-0"><a href="#chill-touch">Chill Touch</a></li>
+<li class="lvl-0"><a href="#chromatic-orb">Chromatic Orb</a></li>
+<li class="lvl-0"><a href="#circle-of-death">Circle of Death</a></li>
+<li class="lvl-0"><a href="#clairvoyance">Clairvoyance</a></li>
+<li class="lvl-0"><a href="#clone">Clone</a></li>
+<li class="lvl-0"><a href="#cloudkill">Cloudkill</a></li>
+<li class="lvl-0"><a href="#color-spray">Color Spray</a></li>
+<li class="lvl-0"><a href="#command">Command</a></li>
+<li class="lvl-0"><a href="#commune">Commune</a></li>
+<li class="lvl-0"><a href="#commune-with-nature">Commune with Nature</a></li>
+<li class="lvl-0"><a href="#comprehend-languages">Comprehend Languages</a></li>
+<li class="lvl-0"><a href="#compulsion">Compulsion</a></li>
+<li class="lvl-0"><a href="#cone-of-cold">Cone of Cold</a></li>
+<li class="lvl-0"><a href="#confusion">Confusion</a></li>
+<li class="lvl-0"><a href="#conjure-animals">Conjure Animals</a></li>
+<li class="lvl-0"><a href="#conjure-celestial">Conjure Celestial</a></li>
+<li class="lvl-0"><a href="#conjure-elemental">Conjure Elemental</a></li>
+<li class="lvl-0"><a href="#conjure-fey">Conjure Fey</a></li>
+<li class="lvl-0"><a href="#conjure-minor-elementals">Conjure Minor Elementals</a></li>
+<li class="lvl-0"><a href="#conjure-woodland-beings">Conjure Woodland Beings</a></li>
+<li class="lvl-0"><a href="#contact-other-plane">Contact Other Plane</a></li>
+<li class="lvl-0"><a href="#contagion">Contagion</a></li>
+<li class="lvl-0"><a href="#contingency">Contingency</a></li>
+<li class="lvl-0"><a href="#continual-flame">Continual Flame</a></li>
+<li class="lvl-0"><a href="#control-water">Control Water</a></li>
+<li class="lvl-0"><a href="#control-weather">Control Weather</a></li>
+<li class="lvl-0"><a href="#counterspell">Counterspell</a></li>
+<li class="lvl-0"><a href="#create-food-and-water">Create Food and Water</a></li>
+<li class="lvl-0"><a href="#create-or-destroy-water">Create or Destroy Water</a></li>
+<li class="lvl-0"><a href="#create-undead">Create Undead</a></li>
+<li class="lvl-0"><a href="#creation">Creation</a></li>
+<li class="lvl-0"><a href="#cure-wounds">Cure Wounds</a></li>
+</ul>
+</aside>
+</div>
+</body>
+</html>
